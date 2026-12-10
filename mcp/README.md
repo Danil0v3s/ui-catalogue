@@ -82,7 +82,20 @@ Ask your agent things like:
 | `UI_CATALOGUE_CACHE` | `~/.cache/ui-catalogue-mcp` | Where downloaded indexes and images are kept |
 | `UI_CATALOGUE_REPO` | `Danil0v3s/ui-catalogue` | GitHub repo to read from in remote mode |
 
-Check what it loads with `python3 mcp/server.py --check`, and run the tests with `python3 mcp/test_server.py`.
+Check what it loads with `python3 mcp/server.py --check`.
+
+## Tests
+
+```bash
+python3 mcp/test_server.py              # end-to-end tests over stdio (under a second)
+python3 mcp/stress_test.py              # stress test and integrity check (about 40 s)
+python3 mcp/stress_test.py --quick      # smaller samples
+python3 mcp/stress_test.py --remote     # also load-test GitHub mode with an empty cache
+```
+
+The stress test checks that every design, app, screen and image is reachable and that counts match `data/stats.json` and `data/taxonomy.json`. It also checks that every design can be found by searching its own title, and fuzzes the tools with 20,000 calls of junk arguments. Finally, it floods the server with 10,000 pipelined requests mixed with malformed input, checking that each one is answered exactly once and that memory stays flat. Run it after rebuilding `data/`.
+
+Typical numbers on a laptop: a call takes about 0.3 ms round trip; the server handles about 2,000 requests a second; the indexes load in 0.4 s from a clone, or in about 2 s with the first download from GitHub; memory is about 150 MB.
 
 ## Attribution
 

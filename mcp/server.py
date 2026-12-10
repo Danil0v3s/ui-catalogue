@@ -18,16 +18,20 @@ Data source, in order:
 """
 
 import base64
+import gzip
 import json
 import os
 import re
 import sys
 import threading
+import time
+import urllib.error
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 SERVER_NAME = "ui-catalogue"
-SERVER_VERSION = "1.0.0"
+SERVER_VERSION = "1.1.0"
 PROTOCOL_VERSIONS = ["2025-11-25", "2025-06-18", "2025-03-26", "2024-11-05"]
 REPO_SLUG = os.environ.get("UI_CATALOGUE_REPO", "Danil0v3s/ui-catalogue")
 RAW_BASE = f"https://raw.githubusercontent.com/{REPO_SLUG}/main/"
@@ -36,8 +40,12 @@ USER_AGENT = f"{SERVER_NAME}-mcp/{SERVER_VERSION}"
 MAX_LIMIT = 50
 MAX_IMAGES = 8
 MAX_IMAGE_BYTES = 4 * 1024 * 1024
+MAX_STRING = 1000
 MEDIA_PATH_RE = re.compile(r"^media/(designs|apps)/[A-Za-z0-9]+/[A-Za-z0-9._-]+\.(webp|png|jpe?g|gif)$")
 IMAGE_MIME = {"webp": "image/webp", "png": "image/png", "jpg": "image/jpeg", "jpeg": "image/jpeg", "gif": "image/gif"}
+
+# Image fetches run here so a remote view_images call loads its images in parallel.
+IO_POOL = ThreadPoolExecutor(max_workers=8, thread_name_prefix="io")
 
 INSTRUCTIONS = """\
 UI Catalogue: a free design reference library. 5,627 designs (sites, UI elements, motion, graphics, ads, app shots; images and videos) and 192 real apps with 66,846 captioned screens.
@@ -54,6 +62,10 @@ def log(*args):
     print(f"[{SERVER_NAME}]", *args, file=sys.stderr, flush=True)
 
 
+def dumps(obj):
+    return json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
+
+
 # ---------------------------------------------------------------- data source
 
 def _find_local_root():
@@ -67,10 +79,30 @@ def _find_local_root():
     return None
 
 
-def _http_get(url, timeout=60):
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return resp.read()
+def _http_get(url, timeout=60, attempts=3):
+    """GET with gzip and a couple of retries on network errors and 5xx."""
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept-Encoding": "gzip"})
+    for attempt in range(attempts):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                data = resp.read()
+                if resp.headers.get("Content-Encoding") == "gzip":
+                    data = gzip.decompress(data)
+                return data
+        except urllib.error.HTTPError as e:
+            if e.code < 500 or attempt == attempts - 1:
+                raise
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            if attempt == attempts - 1:
+                raise
+        time.sleep(0.5 * 2**attempt)
+
+
+def _write_atomic(path, data):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_name(f"{path.name}.{os.getpid()}.{threading.get_ident()}.part")
+    tmp.write_bytes(data)
+    tmp.replace(path)
 
 
 class Source:
@@ -103,10 +135,7 @@ class Source:
         p = self.cache / rel
         if not p.is_file():
             log(f"downloading {rel} from GitHub…")
-            p.parent.mkdir(parents=True, exist_ok=True)
-            tmp = p.with_suffix(p.suffix + ".part")
-            tmp.write_bytes(_http_get(self.url(rel), timeout=300))
-            tmp.replace(p)
+            _write_atomic(p, _http_get(self.url(rel), timeout=300))
         return p
 
     def read_media(self, rel):
@@ -115,9 +144,7 @@ class Source:
             return Path(local).read_bytes()
         data = _http_get(self.url(rel))
         try:
-            p = self.cache / rel
-            p.parent.mkdir(parents=True, exist_ok=True)
-            p.write_bytes(data)
+            _write_atomic(self.cache / rel, data)
         except OSError:
             pass
         return data
@@ -146,32 +173,71 @@ def query_terms(query):
     return [stem(w) for w in dict.fromkeys(_WORD.findall((query or "").lower()))]
 
 
-def rank(items, query, fields, tiebreak=None):
-    """Score items against query terms. fields: [(key, weight)] where
-    item["_tok"][key] is a token set. Every term must match, unless nothing
-    matches every term; then the best partial matches are returned."""
-    terms = query_terms(query)
-    if not terms:
-        return items, False
-    scored = []
-    for it in items:
-        tok = it["_tok"]
-        matched, score = 0, 0.0
+_popcount = getattr(int, "bit_count", None) or (lambda x: bin(x).count("1"))  # int.bit_count is 3.10+
+
+
+def norm(text):
+    return " ".join(_WORD.findall((text or "").lower()))
+
+
+class TextIndex:
+    """Inverted index over weighted fields: field -> token -> [item index].
+
+    A query matches an item when every term is found in some field. If no item
+    matches every term, items matching the most terms are returned instead.
+    A term found nowhere is widened to the words it is a prefix of ("nav" ->
+    "navigation"), so partial words still work."""
+
+    def __init__(self, fields):
+        self.fields = sorted(fields, key=lambda f: -f[1])  # [(name, weight)], heaviest first
+        self.post = {name: {} for name, _ in fields}
+        self._vocab = None
+
+    def add(self, i, field, toks):
+        p = self.post[field]
+        for t in toks:
+            lst = p.get(t)
+            if lst is None:
+                p[t] = [i]
+            else:
+                lst.append(i)
+
+    def _variants(self, term):
+        if any(term in p for p in self.post.values()):
+            return [term]
+        if len(term) < 3:
+            return []
+        if self._vocab is None:
+            self._vocab = sorted(set().union(*self.post.values()))
+        import bisect
+
+        out, j = [], bisect.bisect_left(self._vocab, term)
+        while j < len(self._vocab) and self._vocab[j].startswith(term) and len(out) < 50:
+            out.append(self._vocab[j])
+            j += 1
+        return out
+
+    def search(self, terms, allowed=None):
+        """-> (ids, matched, score, partial). ids are unsorted."""
+        matched, score = {}, {}
         for t in terms:
-            best = 0.0
-            for key, weight in fields:
-                if t in tok[key] and weight > best:
-                    best = weight
-            if best:
-                matched += 1
-                score += best
-        if matched:
-            scored.append((matched, score, it))
-    full = [s for s in scored if s[0] == len(terms)]
-    partial = not full and bool(scored)
-    pool = full or scored
-    pool.sort(key=lambda s: (s[0], s[1], tiebreak(s[2]) if tiebreak else 0), reverse=True)
-    return [s[2] for s in pool], partial
+            best = {}
+            for v in self._variants(t):
+                for name, w in self.fields:
+                    for i in self.post[name].get(v, ()):
+                        if best.get(i, 0) < w:
+                            best[i] = w
+            for i, w in best.items():
+                matched[i] = matched.get(i, 0) + 1
+                score[i] = score.get(i, 0.0) + w
+        if allowed is not None:
+            ids = [i for i in matched if i in allowed]
+        else:
+            ids = list(matched)
+        full = [i for i in ids if matched[i] == len(terms)]
+        if full:
+            return full, matched, score, False
+        return ids, matched, score, bool(ids)
 
 
 # ---------------------------------------------------------------- catalogue
@@ -202,44 +268,92 @@ class Catalogue:
         return self._apps
 
     def _load_designs(self):
+        t0 = time.perf_counter()
         items, by_id = [], {}
+        index = TextIndex([("title", 5), ("tags", 4), ("category", 3), ("creator", 2), ("description", 1.5)])
+        by_tag, by_section, by_category, by_type = {}, {}, {}, {}
+        tag_names, tag_counts, tag_bits = {}, {}, {}
         with open(self.src.data_file("data/designs.jsonl"), encoding="utf-8") as f:
             for line in f:
                 if not line.strip():
                     continue
                 d = json.loads(line)
+                i = len(items)
+                tags = d.get("tags") or []
                 creator = (d.get("creator") or {}).get("name") or ""
-                d["_tags_lower"] = {t.lower() for t in d.get("tags") or []}
-                d["_tok"] = {
-                    "title": tokens(d.get("title")) | tokens(d.get("slug")),
-                    "tags": set().union(*(tokens(t) for t in d.get("tags") or [])) if d.get("tags") else set(),
-                    "category": tokens(d.get("category")) | tokens(d.get("section")),
-                    "description": tokens(d.get("description")),
-                    "creator": tokens(creator),
-                }
+                title_tok = tokens(d.get("title")) | tokens(d.get("slug"))
+                index.add(i, "title", title_tok)
+                index.add(i, "tags", set().union(*map(tokens, tags)) if tags else ())
+                index.add(i, "category", tokens(d.get("category")) | tokens(d.get("section")))
+                index.add(i, "creator", tokens(creator))
+                index.add(i, "description", tokens(d.get("description")))
+                d["_i"] = i
+                d["_title_tok"] = title_tok
+                d["_title_norm"] = norm(d.get("title"))
+                d["_creator_lower"] = creator.lower()
+                d["_tags_lower"] = frozenset(t.lower() for t in tags)
+                mask = 0
+                for tl in d["_tags_lower"]:
+                    mask |= 1 << tag_bits.setdefault(tl, len(tag_bits))
+                d["_tagmask"], d["_ntags"] = mask, len(d["_tags_lower"])
+                for t in tags:
+                    tl = t.lower()
+                    by_tag.setdefault(tl, set()).add(i)
+                    tag_names.setdefault(tl, t)
+                    tag_counts[t] = tag_counts.get(t, 0) + 1
+                by_section.setdefault((d.get("section") or "").lower(), set()).add(i)
+                by_category.setdefault((d.get("category") or "").lower(), set()).add(i)
+                by_type.setdefault(d.get("type"), set()).add(i)
                 items.append(d)
                 by_id[d["id"]] = d
                 by_id[d["slug"]] = d
         self.design_by_id = by_id
-        log(f"loaded {len(items)} designs ({self.src.mode})")
+        self.design_index = index
+        self.by_tag, self.by_section, self.by_category, self.by_type = by_tag, by_section, by_category, by_type
+        self.tag_names = tag_names
+        self.tag_counts = dict(sorted(tag_counts.items(), key=lambda kv: (-kv[1], kv[0])))
+        sections = {}
+        for d in items:
+            sec = sections.setdefault(d.get("section"), {"total": 0, "categories": {}})
+            sec["total"] += 1
+            if d.get("category"):
+                sec["categories"][d["category"]] = sec["categories"].get(d["category"], 0) + 1
+        for sec in sections.values():
+            sec["categories"] = dict(sorted(sec["categories"].items(), key=lambda kv: -kv[1]))
+        self.sections = sections
+        log(f"loaded {len(items)} designs in {(time.perf_counter() - t0) * 1000:.0f}ms ({self.src.mode})")
         return items
 
     def _load_apps(self):
+        t0 = time.perf_counter()
         apps, screens = [], []
+        app_index = TextIndex([("name", 3), ("topics", 1)])
+        screen_index = TextIndex([("caption", 2), ("app", 1)])
+        by_platform = {}
         with open(self.src.data_file("data/apps.jsonl"), encoding="utf-8") as f:
             for line in f:
                 if not line.strip():
                     continue
                 a = json.loads(line)
-                a["_tok"] = {"name": tokens(a["name"]) | tokens(a["slug"]), "topics": tokens(" ".join(a.get("screen_topics") or []))}
-                apps.append(a)
+                ai = len(apps)
+                name_tok = tokens(a["name"]) | tokens(a["slug"])
+                app_index.add(ai, "name", name_tok)
+                app_index.add(ai, "topics", tokens(" ".join(a.get("screen_topics") or [])))
+                start = len(screens)
                 for s in a.get("screens") or []:
+                    i = len(screens)
                     s["app_id"], s["app"], s["platform"] = a["id"], a["name"], a["platform"]
-                    s["_tok"] = {"caption": tokens(s.get("caption")), "app": a["_tok"]["name"]}
+                    screen_index.add(i, "caption", tokens(s.get("caption")))
+                    screen_index.add(i, "app", name_tok)
                     screens.append(s)
+                a["_range"] = range(start, len(screens))
+                by_platform.setdefault(a["platform"], set()).update(a["_range"])
+                apps.append(a)
         self.screens = screens
         self.screen_by_file = {s["file"]: s for s in screens}
-        log(f"loaded {len(apps)} apps, {len(screens)} screens ({self.src.mode})")
+        self.app_index, self.screen_index = app_index, screen_index
+        self.screens_by_platform = by_platform
+        log(f"loaded {len(apps)} apps, {len(screens)} screens in {(time.perf_counter() - t0) * 1000:.0f}ms ({self.src.mode})")
         return apps
 
     # -- formatting
@@ -253,7 +367,6 @@ class Catalogue:
 
     def design_summary(self, d, full=False):
         m = d.get("media") or {}
-        preview = m.get("poster") or m.get("file")
         out = {
             "id": d["id"],
             "title": d.get("title"),
@@ -264,7 +377,7 @@ class Catalogue:
             "tags": d.get("tags"),
             "creator": d.get("creator"),
             "source_url": d.get("source_url"),
-            "preview": preview,
+            "preview": m.get("poster") or m.get("file"),
         }
         if full:
             out["slug"] = d.get("slug")
@@ -306,39 +419,78 @@ class Catalogue:
             hits = [a for a in hits if a["platform"] == platform]
         return hits
 
-    def canonical_tags(self, tags):
-        known = {}
-        for d in self.designs:
-            for t in d.get("tags") or []:
-                known.setdefault(t.lower(), t)
-        out, unknown = [], []
-        for t in tags or []:
-            k = known.get(t.strip().lower())
-            (out if k else unknown).append(k or t)
-        return out, unknown
-
 
 class ToolError(Exception):
     pass
 
 
-def _limit(args, default=10, maximum=MAX_LIMIT):
-    try:
-        n = int(args.get("limit", default))
-    except (TypeError, ValueError):
-        n = default
-    return max(1, min(n, maximum))
+# ---------------------------------------------------------------- arguments
+
+def validate(tool, args):
+    """Check and coerce arguments against the tool's input schema, so handlers
+    get clean values and bad input gets a clear message instead of a crash."""
+    if args is None:
+        args = {}
+    if not isinstance(args, dict):
+        raise ToolError("arguments must be a JSON object")
+    schema = tool["inputSchema"]
+    props = schema["properties"]
+    out = {}
+    for key, v in args.items():
+        spec = props.get(key)
+        if spec is None or v is None:
+            continue  # ignore unknown and null arguments
+        typ = spec["type"]
+        if typ == "string":
+            if isinstance(v, (int, float)) and not isinstance(v, bool):
+                v = str(v)
+            if not isinstance(v, str):
+                raise ToolError(f"{key} must be a string")
+            v = v.strip()
+            if len(v) > MAX_STRING:
+                raise ToolError(f"{key} is too long (at most {MAX_STRING} characters)")
+            if not v:
+                continue
+            if "enum" in spec:
+                match = next((e for e in spec["enum"] if e.lower() == v.lower()), None)
+                if match is None:
+                    raise ToolError(f"{key} must be one of {spec['enum']}")
+                v = match
+        elif typ == "integer":
+            if isinstance(v, float) and v.is_integer():
+                v = int(v)
+            elif isinstance(v, str) and re.fullmatch(r"\s*-?\d{1,12}\s*", v):
+                v = int(v)
+            if not isinstance(v, int) or isinstance(v, bool):
+                raise ToolError(f"{key} must be an integer")
+            v = max(spec.get("minimum", v), min(v, spec.get("maximum", v)))
+        elif typ == "boolean":
+            if isinstance(v, str) and v.strip().lower() in ("true", "false", "1", "0", "yes", "no"):
+                v = v.strip().lower() in ("true", "1", "yes")
+            if not isinstance(v, bool):
+                raise ToolError(f"{key} must be true or false")
+        elif typ == "array":
+            if isinstance(v, str):
+                v = [v]
+            if not isinstance(v, list) or not all(isinstance(x, str) for x in v):
+                raise ToolError(f"{key} must be a list of strings")
+            v = [x.strip() for x in v if x.strip()]
+            if any(len(x) > MAX_STRING for x in v):
+                raise ToolError(f"{key} has an item that is too long")
+            if len(v) > spec.get("maxItems", 100):
+                raise ToolError(f"{key} takes at most {spec.get('maxItems', 100)} items")
+        out[key] = v
+    for key in schema.get("required", []):
+        if key not in out or out[key] in ("", []):
+            raise ToolError(f"{key} is required")
+    for key, spec in props.items():
+        if key not in out and "default" in spec:
+            out[key] = spec["default"]
+    return out
 
 
-def _offset(args):
-    try:
-        return max(0, int(args.get("offset", 0)))
-    except (TypeError, ValueError):
-        return 0
-
-
-def _page(items, args, default=10):
-    limit, offset = _limit(args, default), _offset(args)
+def _page(items, args):
+    limit, offset = args["limit"], args["offset"]
     page = items[offset : offset + limit]
     nxt = offset + limit if offset + limit < len(items) else None
     return page, {"total": len(items), "offset": offset, "returned": len(page), "next_offset": nxt}
@@ -347,37 +499,55 @@ def _page(items, args, default=10):
 # ---------------------------------------------------------------- tools
 
 def tool_search_designs(cat, args):
-    items = cat.designs
+    designs = cat.designs
     notes = []
-    section = (args.get("section") or "").strip().lower()
-    category = (args.get("category") or "").strip().lower()
-    typ = (args.get("type") or "").strip().lower()
-    creator = (args.get("creator") or "").strip().lower()
-    if section:
-        items = [d for d in items if (d.get("section") or "").lower() == section]
-    if category:
-        items = [d for d in items if (d.get("category") or "").lower() == category]
-    if typ in ("image", "video"):
-        items = [d for d in items if d.get("type") == typ]
-    if creator:
-        items = [d for d in items if creator in (((d.get("creator") or {}).get("name")) or "").lower()]
-    tags, unknown = cat.canonical_tags(args.get("tags") or [])
+    allowed = None
+
+    def narrow(ids):
+        nonlocal allowed
+        allowed = set(ids) if allowed is None else allowed & ids
+
+    if "section" in args:
+        narrow(cat.by_section.get(args["section"].lower(), set()))
+    if "category" in args:
+        narrow(cat.by_category.get(args["category"].lower(), set()))
+    if "type" in args:
+        narrow(cat.by_type.get(args["type"], set()))
+    if "creator" in args:
+        c = args["creator"].lower()
+        narrow({d["_i"] for d in designs if c in d["_creator_lower"]})
+    unknown = []
+    for t in args.get("tags", []):
+        ids = cat.by_tag.get(t.lower())
+        if ids is None:
+            unknown.append(t)
+        else:
+            narrow(ids)
     if unknown:
         notes.append(f"Unknown tags ignored: {unknown}. list_filters shows valid tags.")
-    for t in tags:
-        tl = t.lower()
-        items = [d for d in items if tl in d["_tags_lower"]]
-    for t in args.get("exclude_tags") or []:
-        tl = t.strip().lower()
-        items = [d for d in items if tl not in d["_tags_lower"]]
-    ranked, partial = rank(
-        items,
-        args.get("query"),
-        [("title", 4), ("tags", 4), ("category", 3), ("creator", 2), ("description", 1.5)],
-        tiebreak=lambda d: d.get("published") or "",
-    )
-    if partial:
-        notes.append("No design matched every word of the query; these match some of them.")
+    for t in args.get("exclude_tags", []):
+        ids = cat.by_tag.get(t.lower())
+        if ids:
+            allowed = (allowed if allowed is not None else set(range(len(designs)))) - ids
+
+    terms = query_terms(args.get("query"))
+    if terms:
+        ids, matched, score, partial = cat.design_index.search(terms, allowed)
+        qn = norm(args.get("query"))
+
+        def key(i):
+            d = designs[i]
+            bonus = 20 if d["_title_norm"] == qn else 0
+            if d["_title_tok"]:
+                bonus += 2 * sum(t in d["_title_tok"] for t in terms) / len(d["_title_tok"])
+            return (matched[i], score[i] + bonus, d.get("published") or "")
+
+        ids.sort(key=key, reverse=True)
+        if partial:
+            notes.append("No design matched every word of the query; these match some of them.")
+    else:
+        ids = sorted(allowed) if allowed is not None else range(len(designs))  # file order: newest first
+    ranked = [designs[i] for i in ids]
     page, meta = _page(ranked, args)
     out = {**meta, "results": [cat.design_summary(d) for d in page]}
     if notes:
@@ -388,113 +558,107 @@ def tool_search_designs(cat, args):
 
 
 def tool_get_design(cat, args):
-    d = cat.get_design(args.get("id"))
+    d = cat.get_design(args["id"])
     out = cat.design_summary(d, full=True)
     images = []
-    if args.get("include_image", True):
-        rel = (d.get("media") or {}).get("poster") or (d.get("media") or {}).get("file")
-        images = [load_image(cat, rel)]
+    if args["include_image"]:
+        m = d.get("media") or {}
+        images = [load_image(cat, m.get("poster") or m.get("file"))]
     return out, images
 
 
 def tool_similar_designs(cat, args):
-    d = cat.get_design(args.get("id"))
-    base = d["_tags_lower"]
+    d = cat.get_design(args["id"])
+    base, nbase = d["_tagmask"], d["_ntags"]
+    sec, category = d.get("section"), d.get("category")
+    same_section = args["same_section"]
+    pop = _popcount
     scored = []
     for o in cat.designs:
-        if o is d:
+        inter = base & o["_tagmask"]
+        if not inter or o is d:
             continue
-        inter = len(base & o["_tags_lower"])
-        if not inter:
+        osec = o.get("section")
+        if same_section and osec != sec:
             continue
-        union = len(base | o["_tags_lower"]) or 1
-        s = inter / union
-        if o.get("category") and o.get("category") == d.get("category"):
+        n = pop(inter)
+        s = n / (nbase + o["_ntags"] - n)
+        if category and o.get("category") == category:
             s += 0.15
-        if o.get("section") == d.get("section"):
+        if osec == sec:
             s += 0.05
-        if args.get("same_section") and o.get("section") != d.get("section"):
-            continue
-        scored.append((s, o))
-    scored.sort(key=lambda x: x[0], reverse=True)
-    page, meta = _page([o for _, o in scored], args)
-    return {"like": {"id": d["id"], "title": d.get("title")}, **meta, "results": [cat.design_summary(o) for o in page]}
+        scored.append((-s, o["_i"]))
+    scored.sort()
+    page, meta = _page(scored, args)
+    return {"like": {"id": d["id"], "title": d.get("title")}, **meta, "results": [cat.design_summary(cat.designs[i]) for _, i in page]}
 
 
 def tool_search_screens(cat, args):
-    items = cat.screens if cat.apps else []
-    platform = (args.get("platform") or "").strip().lower()
-    if platform in ("web", "mobile"):
-        items = [s for s in items if s["platform"] == platform]
-    if args.get("app"):
-        apps = cat.find_apps(args["app"], platform or None)
-        if not apps:
-            raise ToolError(f"No app matches {args['app']!r}. Use list_apps to find one.")
-        ids = {a["id"] for a in apps}
-        items = [s for s in items if s["app_id"] in ids]
-    if not query_terms(args.get("query")):
-        raise ToolError("query is required: describe what the screen shows, e.g. 'checkout with apple pay'.")
-    ranked, partial = rank(items, args.get("query"), [("caption", 2), ("app", 1)])
-    if args.get("one_per_app", False):
+    apps = cat.apps
+    screens = cat.screens
+    platform = args.get("platform")
+    allowed = cat.screens_by_platform.get(platform, set()) if platform else None
+    if "app" in args:
+        hits = cat.find_apps(args["app"], platform)
+        if not hits:
+            raise ToolError(f"No app matches {args['app']!r}{' on ' + platform if platform else ''}. Use list_apps to find one.")
+        allowed = set().union(*(a["_range"] for a in hits))
+    terms = query_terms(args.get("query"))
+    if not terms:
+        raise ToolError("query must contain words: describe what the screen shows, e.g. 'checkout with apple pay'.")
+    ids, matched, score, partial = cat.screen_index.search(terms, allowed)
+    ids.sort(key=lambda i: (matched[i], score[i], -i), reverse=True)
+    if args["one_per_app"]:
         seen, uniq = set(), []
-        for s in ranked:
-            if s["app_id"] not in seen:
-                seen.add(s["app_id"])
-                uniq.append(s)
-        ranked = uniq
-    page, meta = _page(ranked, args, default=15)
-    out = {**meta, "results": [cat.screen_summary(s) for s in page]}
+        for i in ids:
+            a = screens[i]["app_id"]
+            if a not in seen:
+                seen.add(a)
+                uniq.append(i)
+        ids = uniq
+    page, meta = _page(ids, args)
+    out = {**meta, "results": [cat.screen_summary(screens[i]) for i in page]}
     if partial:
         out["notes"] = ["No screen matched every word of the query; these match some of them."]
     return out
 
 
 def tool_list_apps(cat, args):
-    items = cat.apps
-    platform = (args.get("platform") or "").strip().lower()
-    if platform in ("web", "mobile"):
-        items = [a for a in items if a["platform"] == platform]
-    ranked, _ = rank(items, args.get("query"), [("name", 3), ("topics", 1)])
-    page, meta = _page(ranked, args, default=50 if not args.get("query") else 10)
+    apps = cat.apps
+    ids = range(len(apps))
+    terms = query_terms(args.get("query"))
+    if terms:
+        ids, matched, score, _ = cat.app_index.search(terms)
+        ids.sort(key=lambda i: (matched[i], score[i], -i), reverse=True)
+    items = [apps[i] for i in ids if "platform" not in args or apps[i]["platform"] == args["platform"]]
+    page, meta = _page(items, args)
     return {**meta, "results": [cat.app_summary(a) for a in page]}
 
 
 def tool_get_app(cat, args):
-    apps = cat.find_apps(args.get("app"), (args.get("platform") or "").strip().lower() or None)
+    apps = cat.find_apps(args["app"], args.get("platform"))
     if not apps:
-        raise ToolError(f"No app matches {args.get('app')!r}. Use list_apps to find one.")
-    if len(apps) > 1 and len({a['name'] for a in apps}) > 1:
-        return {"ambiguous": True, "matches": [cat.app_summary(a) for a in apps[:20]], "hint": "Call again with the exact name or id (and platform if needed)."}
+        raise ToolError(f"No app matches {args['app']!r}{' on ' + args['platform'] if args.get('platform') else ''}. Use list_apps to find one.")
     if len(apps) > 1:
-        return {"ambiguous": True, "matches": [cat.app_summary(a) for a in apps], "hint": "This name exists on more than one platform; pass platform or the id."}
+        same = len({a["name"] for a in apps}) == 1
+        hint = "This name exists on more than one platform; pass platform or the id." if same else "Call again with the exact name or id (and platform if needed)."
+        return {"ambiguous": True, "matches": [cat.app_summary(a) for a in apps[:20]], "hint": hint}
     a = apps[0]
-    screens = a.get("screens") or []
-    page, meta = _page(screens, args, default=30)
+    page, meta = _page(a.get("screens") or [], args)
     return {**cat.app_summary(a), "screens": {**meta, "items": [{"position": s["position"], "caption": s.get("caption"), "path": s["file"]} for s in page]}}
 
 
 def tool_list_filters(cat, args):
-    sections = {}
-    for d in cat.designs:
-        sec = sections.setdefault(d.get("section"), {"total": 0, "categories": {}})
-        sec["total"] += 1
-        if d.get("category"):
-            sec["categories"][d["category"]] = sec["categories"].get(d["category"], 0) + 1
-    for sec in sections.values():
-        sec["categories"] = dict(sorted(sec["categories"].items(), key=lambda kv: -kv[1]))
-    counts = {}
-    for d in cat.designs:
-        for t in d.get("tags") or []:
-            counts[t] = counts.get(t, 0) + 1
-    tags = sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))
-    q = (args.get("tag_query") or "").strip().lower()
+    cat.designs
+    tags = cat.tag_counts
+    q = args.get("tag_query", "").lower()
     if q:
-        tags = [kv for kv in tags if q in kv[0].lower()]
+        tags = {t: n for t, n in tags.items() if q in t.lower()}
     return {
-        "sections": sections,
+        "sections": cat.sections,
         "types": ["image", "video"],
         "app_platforms": ["web", "mobile"],
-        "tags": {t: n for t, n in tags},
+        "tags": tags,
         "totals": {"designs": len(cat.designs), "apps": len(cat.apps), "screens": len(cat.screens)},
     }
 
@@ -512,44 +676,48 @@ def load_image(cat, rel):
     return {"type": "image", "data": base64.b64encode(data).decode("ascii"), "mimeType": IMAGE_MIME[ext]}
 
 
+def _resolve_ref(cat, ref):
+    """-> (label, path to load)"""
+    if ref.startswith("media/"):
+        label = {"path": ref}
+        d = cat.design_by_id.get(ref.split("/")[2]) if ref.startswith("media/designs/") and ref.count("/") >= 3 else None
+        s = cat.screen_by_file.get(ref) if ref.startswith("media/apps/") else None
+        if d:
+            label = {"id": d["id"], "title": d.get("title"), "creator": d.get("creator"), "source_url": d.get("source_url"), "path": ref}
+        elif s:
+            label = {"app": s["app"], "platform": s["platform"], "position": s["position"], "caption": s.get("caption"), "path": ref}
+        return label, ref
+    d = cat.get_design(ref)
+    m = d.get("media") or {}
+    rel = m.get("poster") or m.get("file")
+    label = {"id": d["id"], "title": d.get("title"), "type": d.get("type"), "creator": d.get("creator"), "source_url": d.get("source_url"), "path": rel}
+    if d.get("type") == "video":
+        label["note"] = "Poster frame of a video."
+        label["video_url"] = cat.src.url(m.get("file"))
+    return label, rel
+
+
 def tool_view_images(cat, args):
-    refs = args.get("items") or []
-    if isinstance(refs, str):
-        refs = [refs]
-    if not refs:
-        raise ToolError("items is required: design ids/slugs or media paths from search results.")
-    if len(refs) > MAX_IMAGES:
-        raise ToolError(f"At most {MAX_IMAGES} images per call.")
-    content = []
-    for ref in refs:
-        ref = str(ref).strip()
+    cat.designs, cat.apps
+    jobs = []
+    for ref in args["items"]:
         try:
-            if ref.startswith("media/"):
-                label = {"path": ref}
-                d = None
-                if ref.startswith("media/designs/"):
-                    cat.designs
-                    d = cat.design_by_id.get(ref.split("/")[2])
-                if d:
-                    label = {"id": d["id"], "title": d.get("title"), "creator": d.get("creator"), "source_url": d.get("source_url"), "path": ref}
-                else:
-                    s = cat.screen_by_file.get(ref) if ref.startswith("media/apps/") and cat.apps else None
-                    if s:
-                        label = {"app": s["app"], "platform": s["platform"], "position": s["position"], "caption": s.get("caption"), "path": ref}
-                rel = ref
-            else:
-                d = cat.get_design(ref)
-                m = d.get("media") or {}
-                rel = m.get("poster") or m.get("file")
-                label = {"id": d["id"], "title": d.get("title"), "type": d.get("type"), "creator": d.get("creator"), "source_url": d.get("source_url"), "path": rel}
-                if d.get("type") == "video":
-                    label["note"] = "Poster frame of a video."
-                    label["video_url"] = cat.src.url(m.get("file"))
-            img = load_image(cat, rel)
-            content.append({"type": "text", "text": json.dumps(label, ensure_ascii=False)})
-            content.append(img)
+            label, rel = _resolve_ref(cat, ref)
+            jobs.append((ref, label, IO_POOL.submit(load_image, cat, rel)))
         except ToolError as e:
-            content.append({"type": "text", "text": json.dumps({"ref": ref, "error": str(e)})})
+            jobs.append((ref, {"ref": ref, "error": str(e)}, None))
+    content = []
+    for ref, label, fut in jobs:
+        if fut is None:
+            content.append({"type": "text", "text": dumps(label)})
+            continue
+        try:
+            img = fut.result()
+        except ToolError as e:
+            content.append({"type": "text", "text": dumps({"ref": ref, "error": str(e)})})
+            continue
+        content.append({"type": "text", "text": dumps(label)})
+        content.append(img)
     return content
 
 
@@ -557,14 +725,16 @@ def _str(desc, **kw):
     return {"type": "string", "description": desc, **kw}
 
 
-def _int(desc, default, maximum=MAX_LIMIT):
-    return {"type": "integer", "description": desc, "default": default, "minimum": 0 if "offset" in desc.lower() else 1, "maximum": maximum}
+def _int(desc, default, minimum=1, maximum=MAX_LIMIT):
+    return {"type": "integer", "description": desc, "default": default, "minimum": minimum, "maximum": maximum}
 
 
-PAGING = {
-    "limit": _int("Results per page.", 10),
-    "offset": _int("Offset for paging; use next_offset from the previous call.", 0, 100000),
-}
+def _paging(default=10, maximum=MAX_LIMIT):
+    return {
+        "limit": _int("Results per page.", default, 1, maximum),
+        "offset": _int("Offset for paging; use next_offset from the previous call.", 0, 0, 1_000_000),
+    }
+
 
 TOOLS = [
     {
@@ -577,11 +747,11 @@ TOOLS = [
                 "query": _str("Free-text query, e.g. 'fintech dashboard', 'hover effect cards'. Optional when filters are given."),
                 "section": _str("Exact section name.", enum=["Apps & Screenshots", "Sites", "UI Elements", "Motion", "Graphic", "Ads"]),
                 "category": _str("Category within a section, e.g. 'Buttons', 'Pricing', 'Fintech'. See list_filters."),
-                "tags": {"type": "array", "items": {"type": "string"}, "description": "Designs must have every one of these tags (case-insensitive), e.g. ['Dark mode', 'Saas']. See list_filters."},
-                "exclude_tags": {"type": "array", "items": {"type": "string"}, "description": "Drop designs with any of these tags."},
+                "tags": {"type": "array", "items": {"type": "string"}, "maxItems": 20, "description": "Designs must have every one of these tags (case-insensitive), e.g. ['Dark mode', 'Saas']. See list_filters."},
+                "exclude_tags": {"type": "array", "items": {"type": "string"}, "maxItems": 20, "description": "Drop designs with any of these tags."},
                 "type": _str("Media type.", enum=["image", "video"]),
                 "creator": _str("Part of a creator's name."),
-                **PAGING,
+                **_paging(),
             },
             "additionalProperties": False,
         },
@@ -603,7 +773,7 @@ TOOLS = [
         "description": "Designs that share the most tags (and the category) with a given design. Use it to widen a set of references from one good example.",
         "inputSchema": {
             "type": "object",
-            "properties": {"id": _str("Design id or slug."), "same_section": {"type": "boolean", "default": False, "description": "Only return designs in the same section."}, **PAGING},
+            "properties": {"id": _str("Design id or slug."), "same_section": {"type": "boolean", "default": False, "description": "Only return designs in the same section."}, **_paging()},
             "required": ["id"],
             "additionalProperties": False,
         },
@@ -619,8 +789,7 @@ TOOLS = [
                 "app": _str("App name, slug or id to search within."),
                 "platform": _str("Platform.", enum=["web", "mobile"]),
                 "one_per_app": {"type": "boolean", "default": False, "description": "Keep only the best screen per app, for comparing how different apps solve the same screen."},
-                **PAGING,
-                "limit": _int("Results per page.", 15),
+                **_paging(15),
             },
             "required": ["query"],
             "additionalProperties": False,
@@ -632,7 +801,7 @@ TOOLS = [
         "description": "List the 192 apps (name, platform, screen count, main flows covered). Optional query matches app names and flow topics (e.g. 'banking', 'checkout').",
         "inputSchema": {
             "type": "object",
-            "properties": {"query": _str("App name or flow topic."), "platform": _str("Platform.", enum=["web", "mobile"]), **PAGING, "limit": _int("Results per page.", 50, 200)},
+            "properties": {"query": _str("App name or flow topic."), "platform": _str("Platform.", enum=["web", "mobile"]), **_paging(50, 200)},
             "additionalProperties": False,
         },
     },
@@ -645,8 +814,7 @@ TOOLS = [
             "properties": {
                 "app": _str("App name, slug or id."),
                 "platform": _str("Platform, when an app exists on both.", enum=["web", "mobile"]),
-                **PAGING,
-                "limit": _int("Screens per page.", 30, 200),
+                **_paging(30, 200),
             },
             "required": ["app"],
             "additionalProperties": False,
@@ -658,7 +826,7 @@ TOOLS = [
         "description": f"Return up to {MAX_IMAGES} images so you can look at them: design ids/slugs (videos give their poster frame) and/or media paths from search_screens, get_app or get_design. Each image comes with its credit.",
         "inputSchema": {
             "type": "object",
-            "properties": {"items": {"type": "array", "items": {"type": "string"}, "maxItems": MAX_IMAGES, "description": "Design ids/slugs or 'media/...' paths."}},
+            "properties": {"items": {"type": "array", "items": {"type": "string"}, "minItems": 1, "maxItems": MAX_IMAGES, "description": "Design ids/slugs or 'media/...' paths."}},
             "required": ["items"],
             "additionalProperties": False,
         },
@@ -678,6 +846,8 @@ TOOLS = [
 for t in TOOLS:
     t["annotations"] = {"readOnlyHint": True, "openWorldHint": False}
 
+TOOLS_BY_NAME = {t["name"]: t for t in TOOLS}
+
 HANDLERS = {
     "search_designs": tool_search_designs,
     "get_design": tool_get_design,
@@ -693,46 +863,66 @@ HANDLERS = {
 def call_tool(cat, name, args):
     handler = HANDLERS.get(name)
     if not handler:
-        return {"content": [{"type": "text", "text": f"Unknown tool: {name}"}], "isError": True}
+        return {"content": [{"type": "text", "text": f"Unknown tool: {name}. Available: {', '.join(HANDLERS)}"}], "isError": True}
     try:
-        result = handler(cat, args or {})
+        result = handler(cat, validate(TOOLS_BY_NAME[name], args))
     except ToolError as e:
         return {"content": [{"type": "text", "text": str(e)}], "isError": True}
     except Exception as e:  # keep the server alive
         log(f"tool {name} failed: {e!r}")
-        return {"content": [{"type": "text", "text": f"{name} failed: {e}"}], "isError": True}
+        return {"content": [{"type": "text", "text": f"internal error in {name}: {e!r}"}], "isError": True}
     if isinstance(result, list):
         return {"content": result}
     images = []
     if isinstance(result, tuple):
         result, images = result
-    return {"content": [{"type": "text", "text": json.dumps(result, ensure_ascii=False)}] + images}
+    return {"content": [{"type": "text", "text": dumps(result)}] + images}
 
 
 # ---------------------------------------------------------------- JSON-RPC
 
 class Server:
-    def __init__(self):
+    def __init__(self, workers=4):
         self.cat = Catalogue(Source())
         self.out_lock = threading.Lock()
+        # tools/call runs here, so a slow call (say, images over the network)
+        # doesn't hold up pings or other calls.
+        self.pool = ThreadPoolExecutor(max_workers=workers, thread_name_prefix="tool")
 
     def send(self, msg):
-        data = json.dumps(msg, ensure_ascii=False, separators=(",", ":"))
+        data = dumps(msg) + "\n"
         with self.out_lock:
-            sys.stdout.write(data + "\n")
+            sys.stdout.write(data)
             sys.stdout.flush()
 
-    def handle(self, msg):
-        method = msg.get("method")
+    def error(self, mid, code, message):
+        self.send({"jsonrpc": "2.0", "id": mid, "error": {"code": code, "message": message}})
+
+    def dispatch(self, msg):
+        if not isinstance(msg, dict):
+            return self.error(None, -32600, "Invalid Request: expected a JSON object")
         mid = msg.get("id")
-        params = msg.get("params") or {}
-        if method is None:
-            return  # a response to something we never send
+        method = msg.get("method")
+        if not isinstance(method, str):
+            if "result" in msg or "error" in msg:
+                return  # a response; we never send requests
+            return self.error(mid, -32600, "Invalid Request: missing method")
+        params = msg.get("params")
+        if params is None:
+            params = {}
+        if not isinstance(params, dict):
+            if mid is not None:
+                self.error(mid, -32602, "Invalid params: expected an object")
+            return
+        if method == "tools/call":
+            if mid is not None:
+                self.pool.submit(self._tools_call, mid, params)
+            return
         try:
             if method == "initialize":
                 requested = params.get("protocolVersion")
                 version = requested if requested in PROTOCOL_VERSIONS else PROTOCOL_VERSIONS[0]
-                # Warm the indexes in the background so the first call is fast.
+                # Load the indexes in the background so the first call is fast.
                 threading.Thread(target=self._warm, daemon=True).start()
                 result = {
                     "protocolVersion": version,
@@ -744,21 +934,27 @@ class Server:
                 result = {}
             elif method == "tools/list":
                 result = {"tools": TOOLS}
-            elif method == "tools/call":
-                result = call_tool(self.cat, params.get("name"), params.get("arguments"))
             elif method.startswith("notifications/"):
                 return
             else:
                 if mid is not None:
-                    self.send({"jsonrpc": "2.0", "id": mid, "error": {"code": -32601, "message": f"Method not found: {method}"}})
+                    self.error(mid, -32601, f"Method not found: {method}")
                 return
         except Exception as e:
             log(f"{method} failed: {e!r}")
             if mid is not None:
-                self.send({"jsonrpc": "2.0", "id": mid, "error": {"code": -32603, "message": str(e)}})
+                self.error(mid, -32603, str(e))
             return
         if mid is not None:
             self.send({"jsonrpc": "2.0", "id": mid, "result": result})
+
+    def _tools_call(self, mid, params):
+        try:
+            result = call_tool(self.cat, params.get("name"), params.get("arguments"))
+            self.send({"jsonrpc": "2.0", "id": mid, "result": result})
+        except Exception as e:
+            log(f"tools/call failed: {e!r}")
+            self.error(mid, -32603, str(e))
 
     def _warm(self):
         try:
@@ -769,18 +965,24 @@ class Server:
 
     def serve(self):
         log(f"serving over stdio ({self.cat.src.mode}: {self.cat.src.root or RAW_BASE})")
-        for line in sys.stdin:
-            line = line.strip()
+        stdin = sys.stdin.buffer
+        for raw in stdin:
+            line = raw.strip()
             if not line:
                 continue
             try:
                 msg = json.loads(line)
-            except json.JSONDecodeError:
-                self.send({"jsonrpc": "2.0", "id": None, "error": {"code": -32700, "message": "Parse error"}})
+            except (json.JSONDecodeError, UnicodeDecodeError):
+                self.error(None, -32700, "Parse error")
                 continue
-            for m in msg if isinstance(msg, list) else [msg]:
-                if isinstance(m, dict):
-                    self.handle(m)
+            if isinstance(msg, list):
+                if not msg:
+                    self.error(None, -32600, "Invalid Request: empty batch")
+                for m in msg:
+                    self.dispatch(m)
+            else:
+                self.dispatch(msg)
+        self.pool.shutdown(wait=True)  # answer everything in flight before exiting
 
 
 def main(argv):
