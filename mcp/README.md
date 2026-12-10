@@ -1,11 +1,142 @@
 # MCP server
 
-An [MCP](https://modelcontextprotocol.io) server that lets Claude, Cursor, Codex and other agents search this catalogue and look at the designs, in the spirit of the Mobbin MCP. It is one Python file with no dependencies (Python 3.9+), and it runs over stdio.
+An [MCP](https://modelcontextprotocol.io) server that lets Claude, Cursor, Codex and other agents search this catalogue in plain language and look at the designs, in the spirit of the Mobbin MCP. It's free and needs no account, no API key and no installs beyond Python.
 
-It works with or without a clone:
+- **5,627 designs** (sites, UI elements, motion, graphics, ads) and **66,846 screens from 192 real apps**, each labelled with its screen type.
+- **Search the way you'd ask:** *"a screen where the user picks a subscription plan"*, *"Spotify onboarding on iOS"*, *"2fa code entry"*.
+- **Whole flows**, not just single screens: onboarding, checkout, cancelling a subscription.
+- **The agent sees the images**, so it can compare and describe them, and credits each one.
+- **One Python file** (3.9+, standard library only) that runs on your machine over stdio. No clone needed: it downloads about 18 MB of indexes once and fetches images as they're viewed.
 
-- **In a clone** (full or sparse), it reads `data/` and `media/` from disk. Images a sparse clone left out are fetched from GitHub.
-- **Without a clone**, it downloads the two indexes it needs (about 18 MB) once to `~/.cache/ui-catalogue-mcp` and fetches images from GitHub when they are viewed.
+## Quick start
+
+You need Python 3.9 or later (`python3 --version`). Using Claude Code:
+
+```bash
+mkdir -p ~/.local/share/ui-catalogue-mcp
+curl -fsSLo ~/.local/share/ui-catalogue-mcp/server.py https://raw.githubusercontent.com/Danil0v3s/ui-catalogue/main/mcp/server.py
+claude mcp add --scope user ui-catalogue -- python3 ~/.local/share/ui-catalogue-mcp/server.py
+```
+
+Then start a new session and ask: *"Use ui-catalogue to show me three paywall screens from different apps."*
+
+For other clients, see [Install](#install) below. Inside a clone of this repo you don't need any of this: the repo's [`.mcp.json`](../.mcp.json) registers the server, and Claude Code asks you to approve it the first time.
+
+## Install
+
+### 1. Get the server
+
+Pick one:
+
+- **Download the file (no clone).** One 70 KB file:
+
+  ```bash
+  mkdir -p ~/.local/share/ui-catalogue-mcp
+  curl -fsSLo ~/.local/share/ui-catalogue-mcp/server.py https://raw.githubusercontent.com/Danil0v3s/ui-catalogue/main/mcp/server.py
+  ```
+
+  On Windows (PowerShell):
+
+  ```powershell
+  mkdir -Force "$env:LOCALAPPDATA\ui-catalogue-mcp"
+  iwr https://raw.githubusercontent.com/Danil0v3s/ui-catalogue/main/mcp/server.py -OutFile "$env:LOCALAPPDATA\ui-catalogue-mcp\server.py"
+  ```
+
+  The first search downloads the indexes to `~/.cache/ui-catalogue-mcp` (a few seconds), then images are fetched from GitHub as they're viewed.
+
+- **Use a clone.** Point your client at `mcp/server.py` inside it. It reads `data/` and `media/` from disk, which is fastest and works offline. A [sparse clone without videos](../README.md#local-gallery) (about 1 GB) works too: images it left out are fetched from GitHub.
+
+Check that it loads: `python3 /path/to/server.py --check` prints the counts and exits.
+
+### 2. Add it to your client
+
+Every client needs the same two things: the command `python3` and the **absolute** path to `server.py`.
+
+**Claude Code**
+
+```bash
+claude mcp add --scope user ui-catalogue -- python3 /absolute/path/to/server.py
+```
+
+`--scope user` makes it available in every project. Use `--scope project` to share it through the project's `.mcp.json` instead.
+
+**Claude Desktop.** Settings → Developer → Edit Config opens `claude_desktop_config.json` (on macOS in `~/Library/Application Support/Claude/`, on Windows in `%APPDATA%\Claude\`). Add the server and restart Claude Desktop:
+
+```json
+{
+  "mcpServers": {
+    "ui-catalogue": {
+      "command": "python3",
+      "args": ["/absolute/path/to/server.py"]
+    }
+  }
+}
+```
+
+**Cursor.** The same JSON in `~/.cursor/mcp.json` (every project) or `.cursor/mcp.json` (one project).
+
+**Windsurf.** The same JSON in `~/.codeium/windsurf/mcp_config.json`.
+
+**VS Code (Copilot agent mode).** In `.vscode/mcp.json`, note the `servers` key:
+
+```json
+{
+  "servers": {
+    "ui-catalogue": {
+      "type": "stdio",
+      "command": "python3",
+      "args": ["/absolute/path/to/server.py"]
+    }
+  }
+}
+```
+
+**Codex**
+
+```toml
+# ~/.codex/config.toml
+[mcp_servers.ui-catalogue]
+command = "python3"
+args = ["/absolute/path/to/server.py"]
+```
+
+**Windows.** Use `"command": "py"` and `"args": ["-3", "C:\\Users\\you\\AppData\\Local\\ui-catalogue-mcp\\server.py"]`, as `python3` usually isn't on the PATH there.
+
+### 3. Check it's connected
+
+- In Claude Code, run `/mcp` (or `claude mcp list` in a terminal): `ui-catalogue` should show as connected, with its tools.
+- In other clients, look for `ui-catalogue` in the MCP or tools settings, then ask the agent to use it.
+
+### Update
+
+- **No clone:** run the `curl` line again. Cached indexes aren't refreshed on their own, so also delete `~/.cache/ui-catalogue-mcp` to pick up new data.
+- **Clone:** `git pull`.
+
+### Troubleshooting
+
+| Problem | Fix |
+|---|---|
+| The client says the server failed to start | Run the client's command yourself, e.g. `python3 /absolute/path/to/server.py --check`. If that works, the client probably can't find `python3`: use its full path (`which python3`, e.g. `/usr/bin/python3` or `/opt/homebrew/bin/python3`). GUI apps like Claude Desktop don't see your shell's PATH. |
+| `python3: command not found` on Windows | Use `py -3` (see above) or the full path to `python.exe`. |
+| Python is older than 3.9 | Install a newer Python and point the client at it. |
+| The first search is slow | It's downloading the indexes once (about 18 MB). Later searches take milliseconds. |
+| Images don't load without a clone | The server needs to reach `raw.githubusercontent.com`. Behind a strict proxy, use a clone instead. |
+| Results look out of date | Delete `~/.cache/ui-catalogue-mcp` (see Update). |
+
+Server logs go to stderr, prefixed `[ui-catalogue]`, so they appear in the client's MCP logs.
+
+## Try it
+
+Ask your agent things like:
+
+- *"Find dark-mode fintech dashboards and show me the best three."*
+- *"How do Duolingo, Headspace and Cal AI design their paywalls? Show me one screen from each."*
+- *"Walk me through Airbnb's checkout flow."*
+- *"Show me three different ways apps handle cancelling a subscription."*
+- *"I like this card hover effect, find more like it."*
+- *"I'm designing a settings page for a fintech app. Find references and tell me what they have in common."*
+
+The agent searches, then calls `view_images` to look at the results before it answers. Name the catalogue (*"use ui-catalogue…"*) if it doesn't pick the tools up on its own.
 
 ## Tools
 
@@ -41,58 +172,6 @@ Each result says how the query was read (`interpreted`) and adds notes when it f
 Clients that support [MCP Apps](https://modelcontextprotocol.io/docs/extensions/apps) (the `io.modelcontextprotocol/ui` extension) show search results as an interactive gallery instead of JSON: a grid of screens or designs, flows as numbered strips, a lightbox with *More like this* and *Whole app*, and *Load more*. Picking screens shares them with the agent, and *Ask about picks* sends them as a message. Other clients get the same results as text, unchanged.
 
 The view is [`gallery.html`](gallery.html), one file with no dependencies, served as `ui://ui-catalogue/gallery.html`. It has only been tested against a mock host, so report anything that looks off in a real client. `UI_CATALOGUE_UI=1` turns the view on for clients that don't announce the extension.
-
-## Set it up
-
-### Claude Code
-
-Inside a clone, nothing to do: the repo's [`.mcp.json`](../.mcp.json) registers the server, and Claude Code asks you to approve it the first time.
-
-To use it from any project:
-
-```bash
-# with a clone
-claude mcp add --scope user ui-catalogue -- python3 /path/to/ui-catalogue/mcp/server.py
-
-# without a clone
-mkdir -p ~/.local/share/ui-catalogue-mcp
-curl -fsSLo ~/.local/share/ui-catalogue-mcp/server.py https://raw.githubusercontent.com/Danil0v3s/ui-catalogue/main/mcp/server.py
-claude mcp add --scope user ui-catalogue -- python3 ~/.local/share/ui-catalogue-mcp/server.py
-```
-
-### Claude Desktop, Cursor, Windsurf and others
-
-Add this to the client's MCP config (`claude_desktop_config.json`, `~/.cursor/mcp.json`, …), with the absolute path to `server.py`:
-
-```json
-{
-  "mcpServers": {
-    "ui-catalogue": {
-      "command": "python3",
-      "args": ["/absolute/path/to/server.py"]
-    }
-  }
-}
-```
-
-### Codex
-
-```toml
-# ~/.codex/config.toml
-[mcp_servers.ui-catalogue]
-command = "python3"
-args = ["/absolute/path/to/server.py"]
-```
-
-## Try it
-
-Ask your agent things like:
-
-- *"Find dark-mode fintech dashboards and show me the best three."*
-- *"How do Duolingo, Headspace and Cal AI design their paywalls? Show me one screen from each."*
-- *"Walk me through Airbnb's checkout flow."*
-- *"Show me three different ways apps handle cancelling a subscription."*
-- *"I like this card hover effect, find more like it."*
 
 ## Settings
 
