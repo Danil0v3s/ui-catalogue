@@ -14,747 +14,1482 @@
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pprjwapfkhzdt130wf-lg-cc86f6f0.webp",
    "position": 1,
-   "caption": "App icon with a Sign in button at the bottom."
+   "caption": "App icon with a Sign in button at the bottom.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppmkrs3rahsmcanj78-lg-5f4b0a8c.webp",
    "position": 2,
-   "caption": "System alert requesting permission to use Google accounts to sign in."
+   "caption": "System alert requesting permission to use Google accounts to sign in.",
+   "types": [
+    "Permission"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppeeedstek97pb2vva-lg-8dbf6824.webp",
    "position": 3,
-   "caption": "Google account sign-in page with an email or phone text field."
+   "caption": "Google account sign-in page with an email or phone text field.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppnw3ygj94d4av9wet-lg-ebd4224c.webp",
    "position": 4,
-   "caption": "Google account sign-in with an email address entered in the input field."
+   "caption": "Google account sign-in with an email address entered in the input field.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppndazpwh3exfq30ph-lg-6e088d1a.webp",
    "position": 5,
-   "caption": "Google account sign-in showing a loading progress bar along the top."
+   "caption": "Google account sign-in showing a loading progress bar along the top.",
+   "types": [
+    "Login",
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppswynfbfkm9xxskp2-lg-ffabd66d.webp",
    "position": 6,
-   "caption": "Password entry screen displaying the user's email and a password field."
+   "caption": "Password entry screen displaying the user's email and a password field.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppm07xg8502xxpke9s-lg-ca33a597.webp",
    "position": 7,
-   "caption": "Password entry screen with a masked password entered in the text field."
+   "caption": "Password entry screen with a masked password entered in the text field.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppyq29d7gnqdvx48wm-lg-93f5adba.webp",
    "position": 8,
-   "caption": "Monthly calendar view with month filter chips and a floating action button."
+   "caption": "Monthly calendar view with month filter chips and a floating action button.",
+   "types": [
+    "Home",
+    "Calendar"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pp6ebppp3ajw51vhrx-lg-51de2188.webp",
    "position": 9,
-   "caption": "Monthly calendar grid view with month selector chips at the top and scheduled events marked on dates."
+   "caption": "Monthly calendar grid view with month selector chips at the top and scheduled events marked on dates.",
+   "types": [
+    "Home",
+    "Calendar"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pptar4n7gzwv3tk7zt-lg-8c1a7bec.webp",
    "position": 10,
-   "caption": "Full-screen monthly calendar grid displaying scheduled appointments and an add floating action button."
+   "caption": "Full-screen monthly calendar grid displaying scheduled appointments and an add floating action button.",
+   "types": [
+    "Home",
+    "Calendar"
+   ],
+   "elements": [
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppjtay8yqtjv834r1b-lg-f75dd243.webp",
    "position": 11,
-   "caption": "Expanded floating action menu with options to create a birthday, task, or event over a blurred calendar."
+   "caption": "Expanded floating action menu with options to create a birthday, task, or event over a blurred calendar.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pphncg4876t61g6bmz-lg-be4dbbf4.webp",
    "position": 12,
-   "caption": "Birthday creation form with an active text input field, type selector, and keyboard open."
+   "caption": "Birthday creation form with an active text input field, type selector, and keyboard open.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppcnaskg0v2qwv01dj-lg-bd4f5da5.webp",
    "position": 13,
-   "caption": "Birthday reminder form with name entered, category pill selected, and notification options listed."
+   "caption": "Birthday reminder form with name entered, category pill selected, and notification options listed.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppj5k0kk53w7zq0t5v-lg-ede7c5fc.webp",
    "position": 14,
-   "caption": "Birthday form showing an expanded date picker wheel with month and day columns and an include year toggle."
+   "caption": "Birthday form showing an expanded date picker wheel with month and day columns and an include year toggle.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppjbds8m4gj51ezs2n-lg-c80abd21.webp",
    "position": 15,
-   "caption": "Birthday form with include year toggle turned on and a three-column date picker wheel for month, day, year."
+   "caption": "Birthday form with include year toggle turned on and a three-column date picker wheel for month, day, year.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pphngx7cp8126417r1-lg-29ab2ff3.webp",
    "position": 16,
-   "caption": "Dropdown menu for selecting notification timing on a birthday reminder form."
+   "caption": "Dropdown menu for selecting notification timing on a birthday reminder form.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pp8acmkeqdqs1vyj38-lg-838a603e.webp",
    "position": 17,
-   "caption": "Birthday entry form with updated notification preferences and expanded birth date fields."
+   "caption": "Birthday entry form with updated notification preferences and expanded birth date fields.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppr42dgch4thvegct0-lg-8c254010.webp",
    "position": 18,
-   "caption": "Color picker dropdown menu displaying named color swatches for the birthday reminder."
+   "caption": "Color picker dropdown menu displaying named color swatches for the birthday reminder.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Color Picker",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pprwy99nesnxkev6c8-lg-565aea5e.webp",
    "position": 19,
-   "caption": "Birthday creation sheet with a date picker wheel, notification settings, and color selection."
+   "caption": "Birthday creation sheet with a date picker wheel, notification settings, and color selection.",
+   "types": [],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppy2gqby7vw25y7668-lg-9451e691.webp",
    "position": 20,
-   "caption": "Monthly calendar grid displaying scheduled events and a floating add button."
+   "caption": "Monthly calendar grid displaying scheduled events and a floating add button.",
+   "types": [
+    "Home",
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pp3vab99e82g5fy26q-sm-a4410f26.webp",
    "position": 21,
-   "caption": "Task creation sheet with title field, type switcher, details input, and on-screen keyboard."
+   "caption": "Task creation sheet with title field, type switcher, details input, and on-screen keyboard.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pp54xwxx2ved009cg9-sm-ee87a8a8.webp",
    "position": 22,
-   "caption": "Task creation form with title entered, date toggle, repeat options, and list assignment."
+   "caption": "Task creation form with title entered, date toggle, repeat options, and list assignment.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pp3g69f0tdrv1zkscd-sm-e8787246.webp",
    "position": 23,
-   "caption": "Task creation form with title and description filled in."
+   "caption": "Task creation form with title and description filled in.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppbtfk7twsa3zeczpg-sm-67e81e80.webp",
    "position": 24,
-   "caption": "Task creation form with an expanded calendar grid date picker for selecting the due date."
+   "caption": "Task creation form with an expanded calendar grid date picker for selecting the due date.",
+   "types": [
+    "Calendar",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppg6614sg7qqzcw3e0-sm-a70792e0.webp",
    "position": 25,
-   "caption": "Task creation form showing the updated date of Sunday, Aug 30."
+   "caption": "Task creation form showing the updated date of Sunday, Aug 30.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pp9g4wjnr5yksa2923-sm-754bc12c.webp",
    "position": 26,
-   "caption": "Monthly calendar view with scheduled events and a snackbar confirming task creation."
+   "caption": "Monthly calendar view with scheduled events and a snackbar confirming task creation.",
+   "types": [
+    "Acknowledgement and Success",
+    "Loading",
+    "Calendar"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppk8f2c1k6n2q968z0-sm-26aa979d.webp",
    "position": 27,
-   "caption": "Monthly calendar view with events and a floating action button for adding new entries."
+   "caption": "Monthly calendar view with events and a floating action button for adding new entries.",
+   "types": [
+    "Home",
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pptgs4gd5e16vh69yg-sm-e83249c1.webp",
    "position": 28,
-   "caption": "Daily timeline view showing an all-day task for Sunday cleaning and hourly slots."
+   "caption": "Daily timeline view showing an all-day task for Sunday cleaning and hourly slots.",
+   "types": [
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppz91qfaye8v40mm8h-sm-2ea2b522.webp",
    "position": 29,
-   "caption": "Task creation sheet with calendar grid open for selecting a due date."
+   "caption": "Task creation sheet with calendar grid open for selecting a due date.",
+   "types": [
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppvfj4ymyxqtss01aw-sm-1fa1b708.webp",
    "position": 30,
-   "caption": "Task creation sheet with task details, recurring options, and due date set."
+   "caption": "Task creation sheet with task details, recurring options, and due date set.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pphcnbjk4g4yn23298-sm-c313fdf0.webp",
    "position": 31,
-   "caption": "Task form with a dropdown menu to select or add a new task list."
+   "caption": "Task form with a dropdown menu to select or add a new task list.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pp8cfwj3zek8hw89xw-sm-c4cbf3ea.webp",
    "position": 32,
-   "caption": "Dialog prompt with empty text field and keyboard for adding a new task list."
+   "caption": "Dialog prompt with empty text field and keyboard for adding a new task list.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppq7wgvkqp08hw967e-sm-a329b04e.webp",
    "position": 33,
-   "caption": "Dialog prompt with keyboard and entered name for a new task list."
+   "caption": "Dialog prompt with keyboard and entered name for a new task list.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppjjbmqnm3y6c95bzj-sm-2a5f18dc.webp",
    "position": 34,
-   "caption": "Task creation sheet with updated task list category displayed."
+   "caption": "Task creation sheet with updated task list category displayed.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppk7t5m5dkdq69e5kv-sm-dee338f6.webp",
    "position": 35,
-   "caption": "Task details view with action to mark as completed and options to edit."
+   "caption": "Task details view with action to mark as completed and options to edit.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppfjw10sgm95j877es-sm-8628a67f.webp",
    "position": 36,
-   "caption": "Calendar day view with a completed task snackbar and an informational dialog about hiding completed tasks."
+   "caption": "Calendar day view with a completed task snackbar and an informational dialog about hiding completed tasks.",
+   "types": [
+    "Acknowledgement and Success",
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppzxkfwgt98wfw5md8-sm-ed0d5a6a.webp",
    "position": 37,
-   "caption": "Daily calendar schedule showing a completed task at the top and a floating action button."
+   "caption": "Daily calendar schedule showing a completed task at the top and a floating action button.",
+   "types": [
+    "Home",
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppard3g6mpfjywpjrw-sm-23508adc.webp",
    "position": 38,
-   "caption": "Task detail screen with options menu opened showing a delete action."
+   "caption": "Task detail screen with options menu opened showing a delete action.",
+   "types": [
+    "Action Option",
+    "Goal and Task"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppaaba7hy7nn5qr73q-sm-e0556327.webp",
    "position": 39,
-   "caption": "Confirmation dialog overlay for deleting a repeating task with scope options."
+   "caption": "Confirmation dialog overlay for deleting a repeating task with scope options.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppvcqw3nnxgp2kprjy-sm-0c02f8db.webp",
    "position": 40,
-   "caption": "Empty daily calendar schedule indicating nothing planned for the day."
+   "caption": "Empty daily calendar schedule indicating nothing planned for the day.",
+   "types": [
+    "Empty State",
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pph0qnmz254219wa66-sm-ac8976fa.webp",
    "position": 41,
-   "caption": "Event creation form with title input, event type selectors, date-time settings, and open keyboard."
+   "caption": "Event creation form with title input, event type selectors, date-time settings, and open keyboard.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppshqxfeqgqe24f975-sm-cf19a72f.webp",
    "position": 42,
-   "caption": "Calendar day view showing an event time block with a bottom sheet to add title and guests."
+   "caption": "Calendar day view showing an event time block with a bottom sheet to add title and guests.",
+   "types": [
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pp73z9smx87hdwv6y1-sm-0bf35647.webp",
    "position": 43,
-   "caption": "Event creation details form with title, date, time, notifications, and guest options."
+   "caption": "Event creation details form with title, date, time, notifications, and guest options.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppnxefzp02jbevy9wk-sm-3d44d2dc.webp",
    "position": 44,
-   "caption": "Event creation form with an expanded wheel time picker set to 12:00 PM."
+   "caption": "Event creation form with an expanded wheel time picker set to 12:00 PM.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppv1hehdk1ev6v8km3-sm-3771abd7.webp",
    "position": 45,
-   "caption": "Event creation form showing an expanded wheel time picker adjusted to 3:00 PM."
+   "caption": "Event creation form showing an expanded wheel time picker adjusted to 3:00 PM.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pp4frg4wb0ymg0mrtd-sm-81665b3a.webp",
    "position": 46,
-   "caption": "Event creation form displaying updated event time, timezone info, and recurrence settings."
+   "caption": "Event creation form displaying updated event time, timezone info, and recurrence settings.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppfbkntbp009dh1rm0-sm-6627696a.webp",
    "position": 47,
-   "caption": "Event creation form configured with recurring schedule, invited guests, and Google Meet integration."
+   "caption": "Event creation form configured with recurring schedule, invited guests, and Google Meet integration.",
+   "types": [],
+   "elements": [
+    "Text Field",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppxwpps6ehakv8yk6c-sm-91cc5ea1.webp",
    "position": 48,
-   "caption": "Guest permission toggle switches and notification options in the event creation form."
+   "caption": "Guest permission toggle switches and notification options in the event creation form.",
+   "types": [],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppsdg2smp2m51davgv-sm-0fbd29f3.webp",
    "position": 49,
-   "caption": "Event creation form with notification, description, and conferencing settings."
+   "caption": "Event creation form with notification, description, and conferencing settings.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppves89gcsxda72m31-sm-ae18e77a.webp",
    "position": 50,
-   "caption": "Event creation details with location, notification settings, and an attached document."
+   "caption": "Event creation details with location, notification settings, and an attached document.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppd50e79s5gmrw5r79-sm-af8b6961.webp",
    "position": 51,
-   "caption": "Monthly calendar view showing scheduled events across multiple weeks."
+   "caption": "Monthly calendar view showing scheduled events across multiple weeks.",
+   "types": [
+    "Home",
+    "Calendar"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppx5waenmnxycxfp88-sm-6f7c7e58.webp",
    "position": 52,
-   "caption": "Single-day calendar timeline showing hourly slots and an early morning event."
+   "caption": "Single-day calendar timeline showing hourly slots and an early morning event.",
+   "types": [
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pps6sfm3wmzgmy8brt-sm-340fa73a.webp",
    "position": 53,
-   "caption": "Time zone selection list with a search bar and global time zone options."
+   "caption": "Time zone selection list with a search bar and global time zone options.",
+   "types": [
+    "Select",
+    "Date and Time"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppphn574sja09a98kz-sm-9b0dc89f.webp",
    "position": 54,
-   "caption": "Search results for United States time zones with GMT offsets listed."
+   "caption": "Search results for United States time zones with GMT offsets listed.",
+   "types": [
+    "Search",
+    "Select",
+    "Date and Time"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppe4pavkmk8knrn1r3-sm-0bbd4a05.webp",
    "position": 55,
-   "caption": "Event creation screen with title, date, time, and timezone options."
+   "caption": "Event creation screen with title, date, time, and timezone options.",
+   "types": [],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppa2geswpd79cxth1t-sm-b6d17d29.webp",
    "position": 56,
-   "caption": "Event creation form with an open recurrence dropdown menu displaying repeat intervals."
+   "caption": "Event creation form with an open recurrence dropdown menu displaying repeat intervals.",
+   "types": [],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pp6xtb2tx2vhkkdqpb-sm-7f5b106b.webp",
    "position": 57,
-   "caption": "Custom recurrence configuration view with scroll wheels to set the repeat interval and unit."
+   "caption": "Custom recurrence configuration view with scroll wheels to set the repeat interval and unit.",
+   "types": [
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppm6tmz0yw1fqdnvs5-sm-9198ddad.webp",
    "position": 58,
-   "caption": "Custom recurrence settings showing every two weeks repeat frequency and weekday selection."
+   "caption": "Custom recurrence settings showing every two weeks repeat frequency and weekday selection.",
+   "types": [
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pp1crye5rkmfyw8wwa-sm-694a3430.webp",
    "position": 59,
-   "caption": "Recurrence end options list allowing selection between never ending, on a date, or after occurrences."
+   "caption": "Recurrence end options list allowing selection between never ending, on a date, or after occurrences.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppbmqy9725qhqr48gb-sm-9b57295f.webp",
    "position": 60,
-   "caption": "Recurrence end setting with an empty occurrences input field and numeric keypad displayed."
+   "caption": "Recurrence end setting with an empty occurrences input field and numeric keypad displayed.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pp14rsmzkpqvzqvgsv-sm-10d78a9e.webp",
    "position": 61,
-   "caption": "Recurrence end setting showing five occurrences entered via the on-screen numeric keypad."
+   "caption": "Recurrence end setting showing five occurrences entered via the on-screen numeric keypad.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppn30pgvpqp36tb1xh-sm-28f9a3d1.webp",
    "position": 62,
-   "caption": "Event detail form updated with a custom recurrence summary rule and save action button."
+   "caption": "Event detail form updated with a custom recurrence summary rule and save action button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pppyrjmnzk2dcp3vap-sm-5eff7464.webp",
    "position": 63,
-   "caption": "Suggested guests list overlay with a search input at the bottom."
+   "caption": "Suggested guests list overlay with a search input at the bottom.",
+   "types": [
+    "Invite Teammates"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppw9mn80n6vsthesvp-sm-2fa1a058.webp",
    "position": 64,
-   "caption": "Typing a contact name into the search bar with auto-complete suggestions."
+   "caption": "Typing a contact name into the search bar with auto-complete suggestions.",
+   "types": [
+    "Invite Teammates",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pp722jsqznar87pmcw-sm-66c0080d.webp",
    "position": 65,
-   "caption": "List of added event guests with options to remove or modify roles."
+   "caption": "List of added event guests with options to remove or modify roles.",
+   "types": [
+    "Invite Teammates"
+   ],
+   "elements": [
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppkqmqjkgk9bdxvkve-sm-85b3ef6c.webp",
    "position": 66,
-   "caption": "Added event guests list displaying an attendee marked as optional."
+   "caption": "Added event guests list displaying an attendee marked as optional.",
+   "types": [
+    "Invite Teammates"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pptn1qbsde7cg9fa79-sm-b1b934a5.webp",
    "position": 67,
-   "caption": "Location search screen with an active search field and open keyboard."
+   "caption": "Location search screen with an active search field and open keyboard.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppn5gvbkdv2yt0t2ss-sm-3aec5074.webp",
    "position": 68,
-   "caption": "Location search results with address suggestions and an open keyboard."
+   "caption": "Location search results with address suggestions and an open keyboard.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppcc4w5b1nxqts1dft-sm-7d3823f0.webp",
    "position": 69,
-   "caption": "Event creation details form with selected location and notification settings."
+   "caption": "Event creation details form with selected location and notification settings.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppt242wcfm5bt9w9a0-sm-2a81bcab.webp",
    "position": 70,
-   "caption": "Event creation details form displaying a filled-in description."
+   "caption": "Event creation details form displaying a filled-in description.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppdnc6d4jd3eav40qb-sm-665b38a3.webp",
    "position": 71,
-   "caption": "File selection list showing recent Google Drive documents with search and grid view options."
+   "caption": "File selection list showing recent Google Drive documents with search and grid view options.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppmvn0p8qt0n6n6mpn-sm-0142a588.webp",
    "position": 72,
-   "caption": "Document preview of an Idea Brief note with a select button in the top navigation bar."
+   "caption": "Document preview of an Idea Brief note with a select button in the top navigation bar.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppgdp7r61tarzb43gt-sm-2f64860b.webp",
    "position": 73,
-   "caption": "Sharing permission dialog prompting to update Google Drive settings for attached files."
+   "caption": "Sharing permission dialog prompting to update Google Drive settings for attached files.",
+   "types": [
+    "Confirmation",
+    "Permission"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pptcr3jdn6cq7srmcr-sm-6a8a8236.webp",
    "position": 74,
-   "caption": "Monthly calendar view with scheduled events and a confirmation toast notification at the bottom."
+   "caption": "Monthly calendar view with scheduled events and a confirmation toast notification at the bottom.",
+   "types": [
+    "Acknowledgement and Success",
+    "Home",
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppn7ntj1ffn3v2mwdt-sm-a9aacea5.webp",
    "position": 75,
-   "caption": "Event details screen for a recurring meeting with video conferencing link, guests, and RSVP controls."
+   "caption": "Event details screen for a recurring meeting with video conferencing link, guests, and RSVP controls.",
+   "types": [],
+   "elements": [
+    "Badge",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppayy0pq1chan17747-sm-bf80f332.webp",
    "position": 76,
-   "caption": "Event details screen with expanded RSVP actions including proposing a new time and adding a note."
+   "caption": "Event details screen with expanded RSVP actions including proposing a new time and adding a note.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppmqsw71pwfbgt2h42-sm-2a4cdb2e.webp",
    "position": 77,
-   "caption": "Event detail screen for an appointment featuring an illustrated header banner and location details."
+   "caption": "Event detail screen for an appointment featuring an illustrated header banner and location details.",
+   "types": [],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppbcwsf8afnh38e2x7-sm-7b05e1e7.webp",
    "position": 78,
-   "caption": "Event details screen displaying meeting description, video call link, location, and an attached file."
+   "caption": "Event details screen displaying meeting description, video call link, location, and an attached file.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppf7zwvtjypggh1zh7-sm-c81b4966.webp",
    "position": 79,
-   "caption": "Proposing a new meeting time with an hourly schedule grid and selected time details."
+   "caption": "Proposing a new meeting time with an hourly schedule grid and selected time details.",
+   "types": [
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppsg6cmb773663hgfr-sm-5cbfe6dc.webp",
    "position": 80,
-   "caption": "Proposing a new time with an expanded monthly calendar date picker."
+   "caption": "Proposing a new time with an expanded monthly calendar date picker.",
+   "types": [
+    "Calendar",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pprrd9q3md6r4w2hqa-sm-e2742b9f.webp",
    "position": 81,
-   "caption": "Proposing a new time with an inline scrolling time picker wheel."
+   "caption": "Proposing a new time with an inline scrolling time picker wheel.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pp0wgw0tdt3q5ecamp-sm-92706837.webp",
    "position": 82,
-   "caption": "Proposing a new time with the selected 3 PM slot highlighted on the day schedule."
+   "caption": "Proposing a new time with the selected 3 PM slot highlighted on the day schedule.",
+   "types": [
+    "Other Action",
+    "Calendar"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppjg5hzt0q25hbg5k4-sm-d8ddb60a.webp",
    "position": 83,
-   "caption": "Bottom sheet prompt to propose a new time along with an RSVP response."
+   "caption": "Bottom sheet prompt to propose a new time along with an RSVP response.",
+   "types": [
+    "Action Option",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pp2jhf8e2z1zrbh98d-sm-cc6dfd23.webp",
    "position": 84,
-   "caption": "Calendar day view displaying a toast confirming the new time proposal has been sent."
+   "caption": "Calendar day view displaying a toast confirming the new time proposal has been sent.",
+   "types": [
+    "Acknowledgement and Success",
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppxnr9rz921wzxvjjf-sm-a7514ac0.webp",
    "position": 85,
-   "caption": "Event detail view showing meeting info, video link, guest list, and proposed new time."
+   "caption": "Event detail view showing meeting info, video link, guest list, and proposed new time.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppbpr09494wpwdjjpf-sm-a8b1778e.webp",
    "position": 86,
-   "caption": "Contact details card showing email options, birthday, and communication shortcuts."
+   "caption": "Contact details card showing email options, birthday, and communication shortcuts.",
+   "types": [
+    "My Account and Profile",
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppgwqn8rr43he2cf3w-sm-a5bef589.webp",
    "position": 87,
-   "caption": "Contact details card scrolled down to reveal past email interaction history."
+   "caption": "Contact details card scrolled down to reveal past email interaction history.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppwkdss3mc226g9hz7-sm-a6ba3291.webp",
    "position": 88,
-   "caption": "Calendar event details view with an open overflow menu showing event actions."
+   "caption": "Calendar event details view with an open overflow menu showing event actions.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppx21p25g700xdhgya-sm-ccf251ad.webp",
    "position": 89,
-   "caption": "Calendar event details with an expanded submenu listing target calendars for copying."
+   "caption": "Calendar event details with an expanded submenu listing target calendars for copying.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppmde64wxxvqb6015w-sm-0443f1c8.webp",
    "position": 90,
-   "caption": "Event editing form with title, time settings, calendar chips, and an active keyboard."
+   "caption": "Event editing form with title, time settings, calendar chips, and an active keyboard.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppn1vska7h2e5et90t-sm-d83c06ef.webp",
    "position": 91,
-   "caption": "Event editing form displaying an inline time picker wheel for selecting start time."
+   "caption": "Event editing form displaying an inline time picker wheel for selecting start time.",
+   "types": [
+    "Edit",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppwywdmqz2pw50cnb5-sm-06e031d7.webp",
    "position": 92,
-   "caption": "Daily calendar timetable view with a scheduled block and a floating action button."
+   "caption": "Daily calendar timetable view with a scheduled block and a floating action button.",
+   "types": [
+    "Home",
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppnhtjdfqpxb5g5679-sm-4c746503.webp",
    "position": 93,
-   "caption": "Navigation drawer open over calendar showing view options and visible account calendars."
+   "caption": "Navigation drawer open over calendar showing view options and visible account calendars.",
+   "types": [
+    "Select",
+    "Calendar"
+   ],
+   "elements": [
+    "Checkbox",
+    "Divider",
+    "Side Navigation",
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pp992mdx5vw940sw85-sm-de695dd9.webp",
    "position": 94,
-   "caption": "Schedule agenda view displaying upcoming events grouped by date with seasonal illustrations."
+   "caption": "Schedule agenda view displaying upcoming events grouped by date with seasonal illustrations.",
+   "types": [
+    "Calendar",
+    "Date and Time"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pprab8tfzm5jyccrfv-sm-52deda75.webp",
    "position": 95,
-   "caption": "Single day calendar view showing hourly time slots and current time indicator."
+   "caption": "Single day calendar view showing hourly time slots and current time indicator.",
+   "types": [
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppm6rza20b1vqgppxy-sm-eb2629f1.webp",
    "position": 96,
-   "caption": "Three-day calendar view displaying daily columns and hourly horizontal grid lines."
+   "caption": "Three-day calendar view displaying daily columns and hourly horizontal grid lines.",
+   "types": [
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pprh45sm3des6qweya-sm-3a8eeb85.webp",
    "position": 97,
-   "caption": "Weekly calendar view showing 7-day columns alongside an hourly schedule breakdown."
+   "caption": "Weekly calendar view showing 7-day columns alongside an hourly schedule breakdown.",
+   "types": [
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppsynnz190q6s855nv-sm-a056c001.webp",
    "position": 98,
-   "caption": "Send feedback bottom sheet overlay on top of the month calendar view."
+   "caption": "Send feedback bottom sheet overlay on top of the month calendar view.",
+   "types": [
+    "Feedback",
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppxrx10khns7jesvw2-sm-2cf0cfd9.webp",
    "position": 99,
-   "caption": "Navigation drawer open over calendar showing view modes, calendar toggles, and help link."
+   "caption": "Navigation drawer open over calendar showing view modes, calendar toggles, and help link.",
+   "types": [
+    "Action Option",
+    "Calendar"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppvg7vnae6dzx71r6p-sm-d80fe353.webp",
    "position": 100,
-   "caption": "Help center screen displaying popular support articles and a search bar."
+   "caption": "Help center screen displaying popular support articles and a search bar.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pp386ecm06mgesdgef-sm-2fc82e53.webp",
    "position": 101,
-   "caption": "Support article page detailing how to respond to event invitations."
+   "caption": "Support article page detailing how to respond to event invitations.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppw9yvaq2z1gvrevz0-sm-84c49239.webp",
    "position": 102,
-   "caption": "Calendar search page with an empty input field and an active software keyboard."
+   "caption": "Calendar search page with an empty input field and an active software keyboard.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppvc8g0smdppj3fc47-sm-b2e7cd3f.webp",
    "position": 103,
-   "caption": "Calendar search page with the query 'weekly' entered in the field and keyboard visible."
+   "caption": "Calendar search page with the query 'weekly' entered in the field and keyboard visible.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppnkkbpamt1ret1v6h-sm-3928846f.webp",
    "position": 104,
-   "caption": "Search results list displaying recurring Weekly Retro calendar entries across multiple dates."
+   "caption": "Search results list displaying recurring Weekly Retro calendar entries across multiple dates.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pp39mc4rkrg8eqm4xz-sm-fad5ecbe.webp",
    "position": 105,
-   "caption": "Account sheet displaying user profile, account switching, and device account management options."
+   "caption": "Account sheet displaying user profile, account switching, and device account management options.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pp6ygddq94ceh9mvt6-sm-64867747.webp",
    "position": 106,
-   "caption": "Account management view displaying connected account with a switch toggle and removal link."
+   "caption": "Account management view displaying connected account with a switch toggle and removal link.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pp5w5c112sx8205f2a-sm-8cad8c30.webp",
    "position": 107,
-   "caption": "Confirmation dialog prompting the user to remove an account from the device."
+   "caption": "Confirmation dialog prompting the user to remove an account from the device.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Button",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppe3yss15ag97a33e5-sm-2b647908.webp",
    "position": 108,
-   "caption": "Signing out alert dialog stating an account requirement, accompanied by a removal toast."
+   "caption": "Signing out alert dialog stating an account requirement, accompanied by a removal toast.",
+   "types": [
+    "Acknowledgement and Success",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppt0hkpazxk1gmcc7n-sm-680cb0cf.webp",
    "position": 109,
-   "caption": "Empty accounts screen with a single action button to add an account."
+   "caption": "Empty accounts screen with a single action button to add an account.",
+   "types": [
+    "Settings and Preferences",
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppah872nxnypc3q7pn-sm-af0fd58c.webp",
    "position": 110,
-   "caption": "Account dashboard displaying account info, security, password, and privacy settings options."
+   "caption": "Account dashboard displaying account info, security, password, and privacy settings options.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pp3gpmqkj8zmgeygfr-sm-e99237b3.webp",
    "position": 111,
-   "caption": "Lower section of account management settings with legal links and privacy notice."
+   "caption": "Lower section of account management settings with legal links and privacy notice.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppr2wvwfgdkegsz9z3-sm-fcc85e59.webp",
    "position": 112,
-   "caption": "Personal info settings list showing profile picture, name, gender, contact details, and address."
+   "caption": "Personal info settings list showing profile picture, name, gender, contact details, and address.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppayezx4ace6pm3vr5-sm-7f197591.webp",
    "position": 113,
-   "caption": "Lower personal info list with home address, work address, password, and help links."
+   "caption": "Lower personal info list with home address, work address, password, and help links.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pp93jxf7pzbyp3gt6b-sm-dbd88821.webp",
    "position": 114,
-   "caption": "Account security and sign-in settings showing recommendations and recent activity."
+   "caption": "Account security and sign-in settings showing recommendations and recent activity.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppdbn3egnparajccyv-sm-80c22e7f.webp",
    "position": 115,
-   "caption": "List of Google sign-in options, recovery methods, and authentication settings."
+   "caption": "List of Google sign-in options, recovery methods, and authentication settings.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppqk2h8dadf7b77s0s-sm-8ac2f625.webp",
    "position": 116,
-   "caption": "Device management and linked applications listed within account security settings."
+   "caption": "Device management and linked applications listed within account security settings.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pp0y2jed27ztzzyhj7-sm-38cf9259.webp",
    "position": 117,
-   "caption": "Safe browsing and password manager settings with footer links."
+   "caption": "Safe browsing and password manager settings with footer links.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pp6c9aa84x6sx0tnsk-sm-6be720f9.webp",
    "position": 118,
-   "caption": "Searchable list of linked third-party applications with filter chips."
+   "caption": "Searchable list of linked third-party applications with filter chips.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppjexjm4psthsrdrgp-sm-8ec9c385.webp",
    "position": 119,
-   "caption": "Data and privacy settings menu with personalization and ad controls."
+   "caption": "Data and privacy settings menu with personalization and ad controls.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppnm7bh9mw7ncw9crr-sm-f5893670.webp",
    "position": 120,
-   "caption": "Data and privacy options including personalized ads and third-party app connections."
+   "caption": "Data and privacy options including personalized ads and third-party app connections.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppf7g459jct59q0nce-sm-b432dbac.webp",
    "position": 121,
-   "caption": "Privacy settings for connected services, voice match, emails, and Google Dashboard."
+   "caption": "Privacy settings for connected services, voice match, emails, and Google Dashboard.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pprg9a9j9sazjwzb8e-sm-7d853a23.webp",
    "position": 122,
-   "caption": "Data management options to download data, remove search results, or delete account."
+   "caption": "Data management options to download data, remove search results, or delete account.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppv6xx6k9hhtg55v00-sm-c0f818ec.webp",
    "position": 123,
-   "caption": "People and sharing settings with contact sync, interaction saving, and location sharing."
+   "caption": "People and sharing settings with contact sync, interaction saving, and location sharing.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppzeeyzgb54q4mv9rb-sm-14672730.webp",
    "position": 124,
-   "caption": "Sharing settings for public profile visibility and business personalization options."
+   "caption": "Sharing settings for public profile visibility and business personalization options.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppfbtyq186zvas2ffj-sm-36260983.webp",
    "position": 125,
-   "caption": "Business features and shared endorsements settings for ads and recommendations."
+   "caption": "Business features and shared endorsements settings for ads and recommendations.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppt0z4ky7k7shn1176-sm-bc374c5c.webp",
    "position": 126,
-   "caption": "Google One storage breakdown with usage bar and subscription upgrade offer."
+   "caption": "Google One storage breakdown with usage bar and subscription upgrade offer.",
+   "types": [
+    "Settings and Preferences",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppw6zn12vzma3zztt3-sm-4e71d514.webp",
    "position": 127,
-   "caption": "Settings menu listing general options, accounts, and special calendars."
+   "caption": "Settings menu listing general options, accounts, and special calendars.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pp8ybsd8psxacshskh-sm-803bfac7.webp",
    "position": 128,
-   "caption": "Scrolled settings menu showing general options and calendar categories."
+   "caption": "Scrolled settings menu showing general options and calendar categories.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppyjkznjdfwzssebkq-sm-a24894d1.webp",
    "position": 129,
-   "caption": "General settings screen with options for start of week, time zone, and display toggles."
+   "caption": "General settings screen with options for start of week, time zone, and display toggles.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppc85dt66emvvbvhke-sm-320c16ac.webp",
    "position": 130,
-   "caption": "General settings screen showing event duration and video conferencing preferences."
+   "caption": "General settings screen showing event duration and video conferencing preferences.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppq0cxg30eex5dn0ng-sm-c62222bc.webp",
    "position": 131,
-   "caption": "General settings with an open dropdown menu to select the start day of the week."
+   "caption": "General settings with an open dropdown menu to select the start day of the week.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppx8ftcj5trbrqtz8g-sm-d4808736.webp",
    "position": 132,
-   "caption": "General settings screen showing Monday selected as the start of the week."
+   "caption": "General settings screen showing Monday selected as the start of the week.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pp3pj0csbba5by5p6c-sm-182fb93d.webp",
    "position": 133,
-   "caption": "Default event duration selection list with sixty minutes currently checked."
+   "caption": "Default event duration selection list with sixty minutes currently checked.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pp75h80asnreec36ys-sm-27bf7538.webp",
    "position": 134,
-   "caption": "Default event duration selection list with thirty minutes selected."
+   "caption": "Default event duration selection list with thirty minutes selected.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppjv6j1e86k85etyey-sm-6f303932.webp",
    "position": 135,
-   "caption": "Adding invitations settings with option to add invitations and a toggle to let others view."
+   "caption": "Adding invitations settings with option to add invitations and a toggle to let others view.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppb6pth0rm8ycjcwnq-sm-eaed32aa.webp",
    "position": 136,
-   "caption": "Events from Gmail settings with a toggle to show events and an email privacy option."
+   "caption": "Events from Gmail settings with a toggle to show events and an email privacy option.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppg81fnre9ws5gv684-sm-29472308.webp",
    "position": 137,
-   "caption": "Default apps settings list for opening links and recommended Google apps with install buttons."
+   "caption": "Default apps settings list for opening links and recommended Google apps with install buttons.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pp0cw40wncdtjtd6xn-sm-2bd1475e.webp",
    "position": 138,
-   "caption": "Scrolled default apps settings list showing Google Usage ID navigation row."
+   "caption": "Scrolled default apps settings list showing Google Usage ID navigation row.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppa7v81w6c34yvmssr-sm-b4113673.webp",
    "position": 139,
-   "caption": "Edit calendar settings displaying name, color, shared members, and notification settings."
+   "caption": "Edit calendar settings displaying name, color, shared members, and notification settings.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pp06zj9sj3bh727ese-sm-d60f4c3e.webp",
    "position": 140,
-   "caption": "Color selection list showing named color swatches with Peacock selected."
+   "caption": "Color selection list showing named color swatches with Peacock selected.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Color Picker"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppg5vcsgn2adgtwzey-sm-99ec9a99.webp",
    "position": 141,
-   "caption": "Color selection list showing named color swatches with Citron selected."
+   "caption": "Color selection list showing named color swatches with Citron selected.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Color Picker"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pph1yz8ckstaxhvh9g-sm-cc17e7c2.webp",
    "position": 142,
-   "caption": "Edit calendar screen updated with Citron color selected."
+   "caption": "Edit calendar screen updated with Citron color selected.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppmwr941fqpzk30gd6-sm-8acff3e8.webp",
    "position": 143,
-   "caption": "Shared calendar member list with access permission levels and an input to add people or groups."
+   "caption": "Shared calendar member list with access permission levels and an input to add people or groups.",
+   "types": [
+    "Settings and Preferences",
+    "Share"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppbdzs743mdfdj1vb6-sm-5d7399b7.webp",
    "position": 144,
-   "caption": "Calendar settings with color tag, shared members, notifications, and an option to unsubscribe."
+   "caption": "Calendar settings with color tag, shared members, notifications, and an option to unsubscribe.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppka0hh69351a6hank-sm-d18b6607.webp",
    "position": 145,
-   "caption": "Confirmation dialog warning that access will be lost before unsubscribing from a calendar."
+   "caption": "Confirmation dialog warning that access will be lost before unsubscribing from a calendar.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppfwghna7pv6h774t9-sm-8a9e7d1d.webp",
    "position": 146,
-   "caption": "Calendar settings menu displaying a snackbar confirming unsubscription with an undo button."
+   "caption": "Calendar settings menu displaying a snackbar confirming unsubscription with an undo button.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pp42gxc1zmme36d3v4-sm-16fb9a87.webp",
    "position": 147,
-   "caption": "About screen listing the app version, open source licenses, and Google usage ID."
+   "caption": "About screen listing the app version, open source licenses, and Google usage ID.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/ppzg8cz2zyjzt8f6e2-sm-5a062e63.webp",
    "position": 148,
-   "caption": "Loading state with the app icon and a status message while setting up the calendar."
+   "caption": "Loading state with the app icon and a status message while setting up the calendar.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator",
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M8836KR1FVMMAC735XTSCR1S/pp2hztr6kttntbt4c9-sm-3ad9b776.webp",
    "position": 149,
-   "caption": "Preview of home screen widgets in small, medium, and large sizes showing schedule items."
+   "caption": "Preview of home screen widgets in small, medium, and large sizes showing schedule items.",
+   "types": [],
+   "elements": []
   }
  ]
 }

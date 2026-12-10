@@ -14,2282 +14,4515 @@
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppm1ytrxar4qpwbyzm-lg-16849146.webp",
    "position": 1,
-   "caption": "Sign-up options with a centered logo and buttons for Apple, Google, email and single sign-on."
+   "caption": "Sign-up options with a centered logo and buttons for Apple, Google, email and single sign-on.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Button",
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppt43544cz1k572bc5-lg-bf358ac2.webp",
    "position": 2,
-   "caption": "Empty email field with a disabled Continue button above the keyboard."
+   "caption": "Empty email field with a disabled Continue button above the keyboard.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pptsb0130gj74btem5-lg-6ef5d646.webp",
    "position": 3,
-   "caption": "Email field filled in with an active teal Continue button above the keyboard."
+   "caption": "Email field filled in with an active teal Continue button above the keyboard.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppkhsjz2mk7s9g89s9-lg-c4499387.webp",
    "position": 4,
-   "caption": "Check your email message saying a temporary login link was sent, with an option to enter a code."
+   "caption": "Check your email message saying a temporary login link was sent, with an option to enter a code.",
+   "types": [
+    "Verification"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppxvs7w4f2x092s4m5-lg-8bf06f8b.webp",
    "position": 5,
-   "caption": "Verification code field with a disabled Continue button and a number pad below."
+   "caption": "Verification code field with a disabled Continue button and a number pad below.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppqgxqd084x0qz8cwf-lg-9f5c28d6.webp",
    "position": 6,
-   "caption": "Entered six-digit code with a loading spinner while the code is checked."
+   "caption": "Entered six-digit code with a loading spinner while the code is checked.",
+   "types": [
+    "Verification",
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppmryy1s0cbd9r2n3c-lg-3a5a2b9c.webp",
    "position": 7,
-   "caption": "Pro plan paywall with a Free vs Pro feature table, Pro and Max toggle, and yearly or monthly prices."
+   "caption": "Pro plan paywall with a Free vs Pro feature table, Pro and Max toggle, and yearly or monthly prices.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Tile",
+    "Full-Screen Overlay",
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppb5rr1p096s9s5rf7-lg-e341c0cd.webp",
    "position": 8,
-   "caption": "Home with Search and Computer tabs, an intro to the Computer feature, and an Ask anything input bar."
+   "caption": "Home with Search and Computer tabs, an intro to the Computer feature, and an Ask anything input bar.",
+   "types": [
+    "Feature Info",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp9fa8pmdatk1pdz0e-lg-df4c7823.webp",
    "position": 9,
-   "caption": "Pro plan paywall with a Free vs Pro feature table, Pro/Max toggle, and yearly or monthly price cards."
+   "caption": "Pro plan paywall with a Free vs Pro feature table, Pro/Max toggle, and yearly or monthly price cards.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp2dsb7nkzf7fqqr4p-lg-c066be9e.webp",
    "position": 10,
-   "caption": "Pro paywall with a processing message in place of the price cards while the purchase goes through."
+   "caption": "Pro paywall with a processing message in place of the price cards while the purchase goes through.",
+   "types": [
+    "Loading",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp6j1sb09w0qg8dygj-lg-fc6346aa.webp",
    "position": 11,
-   "caption": "Purchase success dialog saying \"You're all set\" with an OK button over the dimmed Pro paywall."
+   "caption": "Purchase success dialog saying \"You're all set\" with an OK button over the dimmed Pro paywall.",
+   "types": [
+    "Acknowledgement and Success",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppcg27eqbn6njpfvma-lg-70cf0cf7.webp",
    "position": 12,
-   "caption": "Empty Computer mode with a centered icon, Search/Computer toggle, and a session prompt input at the bottom."
+   "caption": "Empty Computer mode with a centered icon, Search/Computer toggle, and a session prompt input at the bottom.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppy6xnpzwtcp32ry29-lg-2350075c.webp",
    "position": 13,
-   "caption": "Out of credits message with an Add credits button above the session prompt input in Computer mode."
+   "caption": "Out of credits message with an Add credits button above the session prompt input in Computer mode.",
+   "types": [
+    "Empty State",
+    "Error"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppp6gs5p4arxt5y5c1-lg-3d562295.webp",
    "position": 14,
-   "caption": "AI search home with a centered wordmark, Search and Computer toggle, and an Ask anything prompt box."
+   "caption": "AI search home with a centered wordmark, Search and Computer toggle, and an Ask anything prompt box.",
+   "types": [
+    "Empty State",
+    "Home"
+   ],
+   "elements": [
+    "Text Field",
+    "Top Navigation Bar",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp1gfqbpvpqrjdq09g-lg-6541534f.webp",
    "position": 15,
-   "caption": "AI search home showing a pro wordmark, a completed matcha latte recipe task, and a prompt input box."
+   "caption": "AI search home showing a pro wordmark, a completed matcha latte recipe task, and a prompt input box.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pptepdbcew01exme9e-lg-8761c566.webp",
    "position": 16,
-   "caption": "Computer mode intro explaining multi-step automated workflows with an Upgrade to Pro button."
+   "caption": "Computer mode intro explaining multi-step automated workflows with an Upgrade to Pro button.",
+   "types": [
+    "Feature Info",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppfh4pvph79wysgq0m-lg-42e18617.webp",
    "position": 17,
-   "caption": "Computer mode loading with an animated laptop icon in the center and a Start a session input below."
+   "caption": "Computer mode loading with an animated laptop icon in the center and a Start a session input below.",
+   "types": [
+    "Loading",
+    "Home"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppwqk0vykh34vgffap-lg-4a430808.webp",
    "position": 18,
-   "caption": "Query typed into a prompt box with autocomplete search suggestions above the keyboard."
+   "caption": "Query typed into a prompt box with autocomplete search suggestions above the keyboard.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Search"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pptzybj5cmfnfvqned-lg-1cf6177a.webp",
    "position": 19,
-   "caption": "Sent question bubble with a Thinking indicator while the AI answer loads."
+   "caption": "Sent question bubble with a Thinking indicator while the AI answer loads.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppjm0n7de4848yb449-lg-b471fce2.webp",
    "position": 20,
-   "caption": "AI answer with recipe ingredients and steps beneath a row of video thumbnails."
+   "caption": "AI answer with recipe ingredients and steps beneath a row of video thumbnails.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppjvndy9cw6mv8cdc2-sm-2a80283b.webp",
    "position": 21,
-   "caption": "AI answer with an expanded step status showing a Searching the web row above video results."
+   "caption": "AI answer with an expanded step status showing a Searching the web row above video results.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp79gkvtwn5j1yasx4-sm-c5ce26c2.webp",
    "position": 22,
-   "caption": "Expanded web search step listing source pages above video thumbnails in an AI answer."
+   "caption": "Expanded web search step listing source pages above video thumbnails in an AI answer.",
+   "types": [],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp1awaymmv978051wg-sm-9cc46140.webp",
    "position": 23,
-   "caption": "Full list of searched web sources with a Show less link above video thumbnails."
+   "caption": "Full list of searched web sources with a Show less link above video thumbnails.",
+   "types": [],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppms7f3drxc0kwd86s-sm-b5e4d4b1.webp",
    "position": 24,
-   "caption": "End of an AI answer with cited tips, share and copy actions, and suggested follow-up questions."
+   "caption": "End of an AI answer with cited tips, share and copy actions, and suggested follow-up questions.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp9bes0s8ss8bjnmt6-sm-29c49357.webp",
    "position": 25,
-   "caption": "Numbered list of web source results with a dismissible browser promo banner at the top."
+   "caption": "Numbered list of web source results with a dismissible browser promo banner at the top.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppxvqtcsxh2hc7sa0n-sm-d3670b50.webp",
    "position": 26,
-   "caption": "Masonry grid of matcha latte photos showing image results for a search query."
+   "caption": "Masonry grid of matcha latte photos showing image results for a search query.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppd5f7tadvgcr6xfeb-sm-1e60f715.webp",
    "position": 27,
-   "caption": "Two-column grid of video thumbnails for matcha latte recipe tutorials."
+   "caption": "Two-column grid of video thumbnails for matcha latte recipe tutorials.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp52yzwzqmvx0zr38y-sm-9d5ca85a.webp",
    "position": 28,
-   "caption": "AI answer with selected text and an edit menu offering Ask follow up, Copy and Select All."
+   "caption": "AI answer with selected text and an edit menu offering Ask follow up, Copy and Select All.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppv28ydjeq5acagwar-sm-b7a8964a.webp",
    "position": 29,
-   "caption": "Context menu over an AI answer with Ask follow up, Copy, Look Up, Translate, Search Web and Share."
+   "caption": "Context menu over an AI answer with Ask follow up, Copy, Look Up, Translate, Search Web and Share.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp6qb5zyxh3z9rd7hj-sm-cd5a4693.webp",
    "position": 30,
-   "caption": "Follow-up composer quoting selected text, with model picker, mic and keyboard open."
+   "caption": "Follow-up composer quoting selected text, with model picker, mic and keyboard open.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp9e5pp6g7wq5bqp9p-sm-f324ee55.webp",
    "position": 31,
-   "caption": "Follow-up question typed in a composer that quotes the selected phrase, ready to send."
+   "caption": "Follow-up question typed in a composer that quotes the selected phrase, ready to send.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppygzktz4rc8vjbcwm-sm-e7523043.webp",
    "position": 32,
-   "caption": "AI chat reply with a café-style matcha latte recipe below the user's quoted follow-up."
+   "caption": "AI chat reply with a café-style matcha latte recipe below the user's quoted follow-up.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pphqttcn5qhkxpte81-sm-6dce9304.webp",
    "position": 33,
-   "caption": "Completed AI answer with iced matcha recipe steps and share, download, rewrite and copy actions."
+   "caption": "Completed AI answer with iced matcha recipe steps and share, download, rewrite and copy actions.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp6k55x9bzwxdcp6rp-sm-e01f5e2c.webp",
    "position": 34,
-   "caption": "Rewrite sheet listing AI models, with Best selected and a locked Deep research option at the top."
+   "caption": "Rewrite sheet listing AI models, with Best selected and a locked Deep research option at the top.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppb69dxejdg38jc9t5-sm-f2b3288b.webp",
    "position": 35,
-   "caption": "AI model list for rewriting an answer, with no model selected and the rewrite button disabled."
+   "caption": "AI model list for rewriting an answer, with no model selected and the rewrite button disabled.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppjk0hfhgpejacm9vg-sm-ba86e5a2.webp",
    "position": 36,
-   "caption": "GPT-5.4 selected in an AI model list, showing a description and an off With thinking toggle."
+   "caption": "GPT-5.4 selected in an AI model list, showing a description and an off With thinking toggle.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pph626zqr3q5d633bt-sm-f78d979b.webp",
    "position": 37,
-   "caption": "GPT-5.4 chosen from an AI model list with the With thinking toggle switched on before rewriting."
+   "caption": "GPT-5.4 chosen from an AI model list with the With thinking toggle switched on before rewriting.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp2kb1q4eh1vp1qqfj-sm-06d019c8.webp",
    "position": 38,
-   "caption": "AI chat generating a reply to a matcha latte recipe question, with a looking-up status line."
+   "caption": "AI chat generating a reply to a matcha latte recipe question, with a looking-up status line.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppacqe6a29zbszgaev-sm-9b310c75.webp",
    "position": 39,
-   "caption": "AI answer with a matcha latte recipe, ingredient list and source citation chips."
+   "caption": "AI answer with a matcha latte recipe, ingredient list and source citation chips.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppr13vj9yexbghz0fv-sm-76f9f4a3.webp",
    "position": 40,
-   "caption": "End of an AI answer with share, download, rewrite and copy actions, sources and suggested follow-ups."
+   "caption": "End of an AI answer with share, download, rewrite and copy actions, sources and suggested follow-ups.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppmtz7vzknysv984dw-sm-e92950b7.webp",
    "position": 41,
-   "caption": "AI answer with a Text copied to clipboard toast above the follow-up input field."
+   "caption": "AI answer with a Text copied to clipboard toast above the follow-up input field.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pph20xd3q5cs7dx7ys-sm-520d0a6e.webp",
    "position": 42,
-   "caption": "Numbered list of web sources for an AI answer, each with a title, snippet and site name, plus a browser promo."
+   "caption": "Numbered list of web sources for an AI answer, each with a title, snippet and site name, plus a browser promo.",
+   "types": [
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppjvjaftb0jc689nqb-sm-d4a09cf5.webp",
    "position": 43,
-   "caption": "Scrolled list of numbered citation sources with titles, snippets and site icons for an AI answer."
+   "caption": "Scrolled list of numbered citation sources with titles, snippets and site icons for an AI answer.",
+   "types": [
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pphb129ekk9bzb6vp9-sm-48150251.webp",
    "position": 44,
-   "caption": "AI answer with a context menu offering edit, unhelpful, delete and read aloud options over follow-up suggestions."
+   "caption": "AI answer with a context menu offering edit, unhelpful, delete and read aloud options over follow-up suggestions.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp73eh9qf9qbbq4qxv-sm-6bc75e31.webp",
    "position": 45,
-   "caption": "Query editing sheet showing the original question text with Cancel, a confirm checkmark and a keyboard."
+   "caption": "Query editing sheet showing the original question text with Cancel, a confirm checkmark and a keyboard.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppd0s7n3ps65gsf9er-sm-ce559bd0.webp",
    "position": 46,
-   "caption": "Query editing sheet with the question rewritten to add hojicha, ready to confirm with a checkmark."
+   "caption": "Query editing sheet with the question rewritten to add hojicha, ready to confirm with a checkmark.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp9q3rr53ypmm2s55j-sm-5ae74c54.webp",
    "position": 47,
-   "caption": "AI assistant generating a new answer with recipe steps for the edited matcha and hojicha question."
+   "caption": "AI assistant generating a new answer with recipe steps for the edited matcha and hojicha question.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppn5cmn8eeyrv115r3-sm-b79f36a0.webp",
    "position": 48,
-   "caption": "End of an AI answer with share, download and copy actions, source count and suggested follow-up questions."
+   "caption": "End of an AI answer with share, download and copy actions, source count and suggested follow-up questions.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppz6n6ykp8s8drevcj-sm-e0a2672b.webp",
    "position": 49,
-   "caption": "Answer feedback form with an empty text box, a list of issue options and a Submit button."
+   "caption": "Answer feedback form with an empty text box, a list of issue options and a Submit button.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Checkbox",
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pptewc9pcym4435jkv-sm-eec1ada9.webp",
    "position": 50,
-   "caption": "Feedback form with a typed suggestion in the text box and the keyboard open below."
+   "caption": "Feedback form with a typed suggestion in the text box and the keyboard open below.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppzbbrbgt7dyq7f0jc-sm-372398f8.webp",
    "position": 51,
-   "caption": "Feedback form with written comments and the Too short option checked, ready to submit."
+   "caption": "Feedback form with written comments and the Too short option checked, ready to submit.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Checkbox",
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppegc2qzepwz9v5g9a-sm-5e2ba020.webp",
    "position": 52,
-   "caption": "Delete session confirmation dialog with Cancel and red Delete buttons over a dimmed answer."
+   "caption": "Delete session confirmation dialog with Cancel and red Delete buttons over a dimmed answer.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp792rjdd5se3c1kr7-sm-fadfed36.webp",
    "position": 53,
-   "caption": "AI answer with recipe tips, related follow-ups and a 'Something went wrong' error toast."
+   "caption": "AI answer with recipe tips, related follow-ups and a 'Something went wrong' error toast.",
+   "types": [
+    "Error"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppa717bm4bghfdzvge-sm-9908d8a3.webp",
    "position": 54,
-   "caption": "AI answer being read aloud, with a dark mini player showing a dotted waveform and pause button."
+   "caption": "AI answer being read aloud, with a dark mini player showing a dotted waveform and pause button.",
+   "types": [],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppxwar6zrx27wsyas2-sm-1d0ec2fb.webp",
    "position": 55,
-   "caption": "Full-screen dark audio player reading the matcha latte answer, with a dotted waveform and pause."
+   "caption": "Full-screen dark audio player reading the matcha latte answer, with a dotted waveform and pause.",
+   "types": [],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pprpahz9exad3my1ep-sm-b2151c9a.webp",
    "position": 56,
-   "caption": "Paused full-screen audio player with a matcha latte recipe title, flat waveform and play button."
+   "caption": "Paused full-screen audio player with a matcha latte recipe title, flat waveform and play button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppjn07k7c4ze6aykq0-sm-f85722ab.webp",
    "position": 57,
-   "caption": "Full-screen image viewer showing a matcha latte photo with source name, close button and page dots."
+   "caption": "Full-screen image viewer showing a matcha latte photo with source name, close button and page dots.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp13xkrxn9avgxm0x3-sm-46327c3b.webp",
    "position": 58,
-   "caption": "AI answer thread with an overflow menu offering share, add to project, rename, export and delete session."
+   "caption": "AI answer thread with an overflow menu offering share, add to project, rename, export and delete session.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp5mtwq4dr16pg1wjk-sm-9dd1aa2f.webp",
    "position": 59,
-   "caption": "Expanded share submenu with Private and Anyone with the link visibility options over an AI answer."
+   "caption": "Expanded share submenu with Private and Anyone with the link visibility options over an AI answer.",
+   "types": [
+    "Share"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pphqxetsefyp97w139-sm-25a8a888.webp",
    "position": 60,
-   "caption": "AI recipe answer with follow-up suggestions and a toast confirming privacy is set to private."
+   "caption": "AI recipe answer with follow-up suggestions and a toast confirming privacy is set to private.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp4fnvsq0er0kjgbm2-sm-874077d6.webp",
    "position": 61,
-   "caption": "Project picker sheet with Choose Existing and Create New tabs, a search field and a no-matches message."
+   "caption": "Project picker sheet with Choose Existing and Create New tabs, a search field and a no-matches message.",
+   "types": [
+    "Empty State",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppza4r0a20bh5gpgxt-sm-079fb108.webp",
    "position": 62,
-   "caption": "Project picker listing one Recipe project with an unselected radio button below a search field."
+   "caption": "Project picker listing one Recipe project with an unselected radio button below a search field.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp8dpekdeszesnq7sj-sm-813e494b.webp",
    "position": 63,
-   "caption": "Project picker with the Recipe project selected by radio button and the Add button now active."
+   "caption": "Project picker with the Recipe project selected by radio button and the Add button now active.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppt99724d2q8k3krjr-sm-f74c3eaf.webp",
    "position": 64,
-   "caption": "AI answer with latte tips, source tags and follow-up suggestions, plus a Saved to Recipe toast."
+   "caption": "AI answer with latte tips, source tags and follow-up suggestions, plus a Saved to Recipe toast.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppfv1pkwpx74gpbgw8-sm-2f6ed2b9.webp",
    "position": 65,
-   "caption": "AI answer for a matcha latte recipe with video thumbnails, ingredients list and a Saved in Recipe label."
+   "caption": "AI answer for a matcha latte recipe with video thumbnails, ingredients list and a Saved in Recipe label.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppxrwrcs8hnk3gj2jc-sm-3f8f5b43.webp",
    "position": 66,
-   "caption": "Rename session dialog with the current title in a text field, Cancel and Rename buttons and a keyboard."
+   "caption": "Rename session dialog with the current title in a text field, Cancel and Rename buttons and a keyboard.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppz83qwznxkjbdts8e-sm-f8a585d1.webp",
    "position": 67,
-   "caption": "Rename session dialog with a matcha emoji added to the title above the keyboard."
+   "caption": "Rename session dialog with a matcha emoji added to the title above the keyboard.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppthms47vepedp58kd-sm-09974ac6.webp",
    "position": 68,
-   "caption": "Menu with Artifacts, Connectors and Projects links above an inbox of recent chats and a New button."
+   "caption": "Menu with Artifacts, Connectors and Projects links above an inbox of recent chats and a New button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppfmsh6s5bfg7gz85b-sm-f09036fc.webp",
    "position": 69,
-   "caption": "Options bottom sheet with image, camera, file and connector tiles plus search and deep research modes."
+   "caption": "Options bottom sheet with image, camera, file and connector tiles plus search and deep research modes.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Button",
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppctpnd1v0kbrhrj13-sm-02136846.webp",
    "position": 70,
-   "caption": "AI prompt composer with an attached image still loading above the ask anything field."
+   "caption": "AI prompt composer with an attached image still loading above the ask anything field.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Text Field",
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppw570qgxyb1xnhmvr-sm-ea3ad70e.webp",
    "position": 71,
-   "caption": "AI prompt composer with a cupcake photo attached and the send button ready."
+   "caption": "AI prompt composer with a cupcake photo attached and the send button ready.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppmevnb0s0kg97r552-sm-dcd0bf54.webp",
    "position": 72,
-   "caption": "Typing a question about an attached cupcake photo with query suggestions above and the keyboard open."
+   "caption": "Typing a question about an attached cupcake photo with query suggestions above and the keyboard open.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp34f9m2be5bs6550f-sm-2fa36460.webp",
    "position": 73,
-   "caption": "AI answer identifying cupcakes from a photo and listing a recipe with ingredients and a follow-up field."
+   "caption": "AI answer identifying cupcakes from a photo and listing a recipe with ingredients and a follow-up field.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp73657ns4xhbpdza3-sm-ee51fe20.webp",
    "position": 74,
-   "caption": "AI search home with an attached PDF file chip in the prompt box above an empty canvas."
+   "caption": "AI search home with an attached PDF file chip in the prompt box above an empty canvas.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppfjad1mc9jx8qd4zh-sm-738bb50e.webp",
    "position": 75,
-   "caption": "Prompt box with an attached PDF and typed summarize request, a suggestion above and keyboard open."
+   "caption": "Prompt box with an attached PDF and typed summarize request, a suggestion above and keyboard open.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppa9ms0y9m36etd0pq-sm-e5c4e43c.webp",
    "position": 76,
-   "caption": "AI answer summarizing an attached resume with headings, attachment citations and a follow-up field."
+   "caption": "AI answer summarizing an attached resume with headings, attachment citations and a follow-up field.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppxtds2cxg9saxe0qq-sm-18fde448.webp",
    "position": 77,
-   "caption": "End of an AI file summary with a follow-up question, share and copy actions and a source count."
+   "caption": "End of an AI file summary with a follow-up question, share and copy actions and a source count.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp1g5fkcxy8zcjqdzv-sm-97378819.webp",
    "position": 78,
-   "caption": "Bottom sheet listing the attached resume PDF as the answer's source over a dimmed AI response."
+   "caption": "Bottom sheet listing the attached resume PDF as the answer's source over a dimmed AI response.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pprx8r3cz5f55nyrhd-sm-cba17b5b.webp",
    "position": 79,
-   "caption": "Connectors bottom sheet listing search sources with toggles, only Web switched on."
+   "caption": "Connectors bottom sheet listing search sources with toggles, only Web switched on.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppfmc6nrcyc1kpg0dj-sm-61610c00.webp",
    "position": 80,
-   "caption": "Connectors bottom sheet with all search sources like Academic, Wiley and Statista toggled on."
+   "caption": "Connectors bottom sheet with all search sources like Academic, Wiley and Statista toggled on.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp77ts3t5eeqbkga4e-sm-81aef2ad.webp",
    "position": 81,
-   "caption": "Options bottom sheet with image, camera, file and connector tiles plus search mode choices."
+   "caption": "Options bottom sheet with image, camera, file and connector tiles plus search mode choices.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppvwvy45e9enfmvng8-sm-44c4b83d.webp",
    "position": 82,
-   "caption": "Empty AI search home with a faded logo and an Ask anything prompt bar with model and voice buttons."
+   "caption": "Empty AI search home with a faded logo and an Ask anything prompt bar with model and voice buttons.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppctedjzn2veygmxrw-sm-fdf34bc8.webp",
    "position": 83,
-   "caption": "AI search home with a centered wordmark, Search and Computer toggle, and a research prompt bar."
+   "caption": "AI search home with a centered wordmark, Search and Computer toggle, and a research prompt bar.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp2626cmtqfcnh95xa-sm-66c75e48.webp",
    "position": 84,
-   "caption": "Long research prompt typed into the AI input field above the keyboard with a send button."
+   "caption": "Long research prompt typed into the AI input field above the keyboard with a send button.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppk3nfq5vy1x5kvng2-sm-87a4c8ad.webp",
    "position": 85,
-   "caption": "AI working on a research query with progress steps and a card suggesting running it as a Computer task."
+   "caption": "AI working on a research query with progress steps and a card suggesting running it as a Computer task.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppxsf7nwbsz0yhp0hk-sm-e288364e.webp",
    "position": 86,
-   "caption": "List of AI research steps showing searches and insights with a follow-up suggestion chip."
+   "caption": "List of AI research steps showing searches and insights with a follow-up suggestion chip.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp5g3ega7szm77pgm8-sm-6be4eea2.webp",
    "position": 87,
-   "caption": "Deep research answer with a linked markdown report, sources count and article-style summary."
+   "caption": "Deep research answer with a linked markdown report, sources count and article-style summary.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppqx5ht2tkw0ddbet1-sm-d15195fe.webp",
    "position": 88,
-   "caption": "Research answer with a sideways row of generated chart cards above the summary text."
+   "caption": "Research answer with a sideways row of generated chart cards above the summary text.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp5xf9zyxx0d7fqbq6-sm-37f08b6c.webp",
    "position": 89,
-   "caption": "AI research answer with bullet-point data, citation tags and line and bar charts of sugar trends."
+   "caption": "AI research answer with bullet-point data, citation tags and line and bar charts of sugar trends.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppyyxbt8kej05pysmz-sm-6eca0013.webp",
    "position": 90,
-   "caption": "Research answer ending with a regional forecast table, sources count and share, download and copy actions."
+   "caption": "Research answer ending with a regional forecast table, sources count and share, download and copy actions.",
+   "types": [],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppvkc0a0zxfd6zr53q-sm-f6a4522f.webp",
    "position": 91,
-   "caption": "Bottom sheet listing deep research steps such as searching, insights and chart creation over a chat thread."
+   "caption": "Bottom sheet listing deep research steps such as searching, insights and chart creation over a chat thread.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppq2zxgcga6b7q3zqd-sm-ab6de843.webp",
    "position": 92,
-   "caption": "Expanded deep research sheet with an Insights step opened to show three finding cards."
+   "caption": "Expanded deep research sheet with an Insights step opened to show three finding cards.",
+   "types": [],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppxjxqac21wk09fh3f-sm-f4c96b19.webp",
    "position": 93,
-   "caption": "Deep research step list expanded to show a script file chip and a generated line chart thumbnail."
+   "caption": "Deep research step list expanded to show a script file chip and a generated line chart thumbnail.",
+   "types": [
+    "Charts"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppz4w2jtv8zffbeajt-sm-af03a68e.webp",
    "position": 94,
-   "caption": "Completed deep research step list with a report file card at the bottom."
+   "caption": "Completed deep research step list with a report file card at the bottom.",
+   "types": [],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppm4gv2dewj7q0bdy6-sm-caa1327b.webp",
    "position": 95,
-   "caption": "Python script viewer showing syntax-highlighted plotting code with share and copy buttons."
+   "caption": "Python script viewer showing syntax-highlighted plotting code with share and copy buttons.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppg3jwtse9x8p1q9sj-sm-ecd05660.webp",
    "position": 96,
-   "caption": "Deep research report with a title, executive summary paragraph and source citation chip."
+   "caption": "Deep research report with a title, executive summary paragraph and source citation chip.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppgxjkfs6nxj9be5km-sm-c3599457.webp",
    "position": 97,
-   "caption": "Report section with a table comparing daily sugar intake by country against the WHO limit."
+   "caption": "Report section with a table comparing daily sugar intake by country against the WHO limit.",
+   "types": [],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp6vqcmet534ex7vn3-sm-68c1c2e9.webp",
    "position": 98,
-   "caption": "Numbered reference list of linked sources at the end of a research report."
+   "caption": "Numbered reference list of linked sources at the end of a research report.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppw6h3cgy2qx2q5r9v-sm-17ada96b.webp",
    "position": 99,
-   "caption": "Full-screen dark chart viewer showing a line graph of sugar consumption with projected values."
+   "caption": "Full-screen dark chart viewer showing a line graph of sugar consumption with projected values.",
+   "types": [
+    "Charts"
+   ],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppk159zfp4yhqq576e-sm-ebea6dea.webp",
    "position": 100,
-   "caption": "Models bottom sheet listing AI models with Best selected and badges marking max and new options."
+   "caption": "Models bottom sheet listing AI models with Best selected and badges marking max and new options.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppx0w8150xf49e8ghe-sm-7839ced3.webp",
    "position": 101,
-   "caption": "Model picker sheet with GPT-5.4 selected and a thinking toggle switched off below it."
+   "caption": "Model picker sheet with GPT-5.4 selected and a thinking toggle switched off below it.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppz4km3rmw9r0j444d-sm-fad9265a.webp",
    "position": 102,
-   "caption": "Model picker sheet with GPT-5.4 selected and the thinking toggle switched on."
+   "caption": "Model picker sheet with GPT-5.4 selected and the thinking toggle switched on.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppfgjawz86dscy9n0a-sm-d58084f1.webp",
    "position": 103,
-   "caption": "Home with a faded pro wordmark and an ask anything input showing the thinking model selected."
+   "caption": "Home with a faded pro wordmark and an ask anything input showing the thinking model selected.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppq917ehakd5pxb6ar-sm-deb5611f.webp",
    "position": 104,
-   "caption": "Incognito mode home explaining activity won't be saved, with an ask anything input below."
+   "caption": "Incognito mode home explaining activity won't be saved, with an ask anything input below.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp9n89jcre3y9r7bt8-sm-cbbfced2.webp",
    "position": 105,
-   "caption": "Home with the input bar turned into a voice recording state with a glowing border and stop button."
+   "caption": "Home with the input bar turned into a voice recording state with a glowing border and stop button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp7jjy1622yqqah7mh-sm-19e7b2b1.webp",
    "position": 106,
-   "caption": "Ask input filled with dictated text asking for a café latte recipe, ready to send."
+   "caption": "Ask input filled with dictated text asking for a café latte recipe, ready to send.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp7q147cyc2ckq91rh-sm-34df44d6.webp",
    "position": 107,
-   "caption": "Voice assistant intro card with collage of media, map and capability chips like Play Apple Music."
+   "caption": "Voice assistant intro card with collage of media, map and capability chips like Play Apple Music.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppykx844yan1ver0g9-sm-53563447.webp",
    "position": 108,
-   "caption": "Voice assistant listening with a large particle sphere and a Say something prompt."
+   "caption": "Voice assistant listening with a large particle sphere and a Say something prompt.",
+   "types": [],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppkjpj2hhf1tzjkedn-sm-e85c248e.webp",
    "position": 109,
-   "caption": "AI voice reply transcript asking what to create, with a small animated orb at the bottom."
+   "caption": "AI voice reply transcript asking what to create, with a small animated orb at the bottom.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppc9tknyw8wzk589zv-sm-5802cb0a.webp",
    "position": 110,
-   "caption": "AI reply transcript with a Say something prompt above the orb, waiting for the user to speak."
+   "caption": "AI reply transcript with a Say something prompt above the orb, waiting for the user to speak.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp253v85t07qm5m1pk-sm-5ccd7d14.webp",
    "position": 111,
-   "caption": "Reminder card created by the voice assistant above a transcript confirming the reminder."
+   "caption": "Reminder card created by the voice assistant above a transcript confirming the reminder.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppdcf7hfsx7y5wmh2p-sm-a7e8c35a.webp",
    "position": 112,
-   "caption": "Voice chat with a reminder card, 9 sources header and the user's spoken query UI/UX design."
+   "caption": "Voice chat with a reminder card, 9 sources header and the user's spoken query UI/UX design.",
+   "types": [],
+   "elements": [
+    "Banner",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppmr76rzw5x2j4j4ct-sm-bbd7c7af.webp",
    "position": 113,
-   "caption": "Voice assistant answer about UI/UX design shown as large text under a reminder card and sources."
+   "caption": "Voice assistant answer about UI/UX design shown as large text under a reminder card and sources.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppn0qtkvkwc6xmba58-sm-3433e6b6.webp",
    "position": 114,
-   "caption": "Voice chat answer with the microphone muted, shown by a red mic-off button."
+   "caption": "Voice chat answer with the microphone muted, shown by a red mic-off button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppja2pc89reh0etqh0-sm-8b7fc216.webp",
    "position": 115,
-   "caption": "Voice settings sheet listing AI voices with play buttons, a subtitles toggle and a speaking rate slider."
+   "caption": "Voice settings sheet listing AI voices with play buttons, a subtitles toggle and a speaking rate slider.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppy365fk9smcy5fem4-sm-d7b86612.webp",
    "position": 116,
-   "caption": "Voice settings with a different voice checked in the list and a Save button appearing below."
+   "caption": "Voice settings with a different voice checked in the list and a Save button appearing below.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppt880k6wce0vn1wcf-sm-fc8e76cb.webp",
    "position": 117,
-   "caption": "Scrolled voice settings showing the subtitles toggle, AI speaking rate slider at 1.1x and Save button."
+   "caption": "Scrolled voice settings showing the subtitles toggle, AI speaking rate slider at 1.1x and Save button.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppf4yb63p50q7c4y5v-sm-4826d369.webp",
    "position": 118,
-   "caption": "AI speaking rate slider being dragged to 1.0x with a value label above the thumb."
+   "caption": "AI speaking rate slider being dragged to 1.0x with a value label above the thumb.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppjmkar5e7wf0bjm5d-sm-51a64317.webp",
    "position": 119,
-   "caption": "Voice settings with the speaking rate slider set to 1.0x and a Save button at the bottom."
+   "caption": "Voice settings with the speaking rate slider set to 1.0x and a Save button at the bottom.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppfm668tnm0jsrr1fv-sm-ddb5b422.webp",
    "position": 120,
-   "caption": "Dialog warning that changing the setting starts a new voice session, with Cancel and Continue buttons."
+   "caption": "Dialog warning that changing the setting starts a new voice session, with Cancel and Continue buttons.",
+   "types": [
+    "Settings and Preferences",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp42421rwh63zrwjqd-sm-24c8f9f3.webp",
    "position": 121,
-   "caption": "Voice settings list with a pause icon on the selected voice while its sample plays."
+   "caption": "Voice settings list with a pause icon on the selected voice while its sample plays.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppnarmj44cpe1t8exg-sm-3bfb6479.webp",
    "position": 122,
-   "caption": "AI search home with a context menu over a recent task offering Pin, Dismiss and Delete options."
+   "caption": "AI search home with a context menu over a recent task offering Pin, Dismiss and Delete options.",
+   "types": [
+    "Action Option",
+    "Home"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp1mqe1f04cyajrtnm-sm-65c13d9a.webp",
    "position": 123,
-   "caption": "AI search home with a pinned recent task above the ask-anything input bar."
+   "caption": "AI search home with a pinned recent task above the ask-anything input bar.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppy39hrg9fh7anhc4g-sm-69fed202.webp",
    "position": 124,
-   "caption": "Confirmation dialog asking to dismiss a task from home, noting it stays in history."
+   "caption": "Confirmation dialog asking to dismiss a task from home, noting it stays in history.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppfgy9qw5vcs7yg508-sm-d301cbcf.webp",
    "position": 125,
-   "caption": "Empty AI search home with a faint wordmark in the centre and an ask-anything input bar."
+   "caption": "Empty AI search home with a faint wordmark in the centre and an ask-anything input bar.",
+   "types": [
+    "Home",
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp831frkt9p97psm7w-sm-fd74db0e.webp",
    "position": 126,
-   "caption": "AI prompt composer with a long research request typed, mode chip, mic and send buttons above the keyboard."
+   "caption": "AI prompt composer with a long research request typed, mode chip, mic and send buttons above the keyboard.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pperjapbmmx0tf3aht-sm-679b2142.webp",
    "position": 127,
-   "caption": "Submitted AI research prompt with a toast saying the request disconnected and to try again later."
+   "caption": "Submitted AI research prompt with a toast saying the request disconnected and to try again later.",
+   "types": [
+    "Error"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppsgnn8a4tg7eszny1-sm-66d480e7.webp",
    "position": 128,
-   "caption": "AI agent working on a research task, listing parallel steps like planning, web searches and PDF generation."
+   "caption": "AI agent working on a research task, listing parallel steps like planning, web searches and PDF generation.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppkmpxf7v5sa502vhf-sm-24ecc31f.webp",
    "position": 129,
-   "caption": "AI answer summarizing a report's sections with source chip and a generated PDF file preview card."
+   "caption": "AI answer summarizing a report's sections with source chip and a generated PDF file preview card.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp04s00gy3byfnjwyp-sm-467bc140.webp",
    "position": 130,
-   "caption": "Generated PDF report preview followed by a list of suggested follow-up questions and a follow-up input."
+   "caption": "Generated PDF report preview followed by a list of suggested follow-up questions and a follow-up input.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp4w37yxk1nf9nsgy4-sm-996e238a.webp",
    "position": 131,
-   "caption": "AI session detail with the original prompt and an expanded list of agent steps, including loaded skills."
+   "caption": "AI session detail with the original prompt and an expanded list of agent steps, including loaded skills.",
+   "types": [],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppydkcckg7rnmnqj6a-sm-cdf7831a.webp",
    "position": 132,
-   "caption": "AI agent steps expanded to show terminal output blocks from running a script to generate a PDF."
+   "caption": "AI agent steps expanded to show terminal output blocks from running a script to generate a PDF.",
+   "types": [],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppc65at4gnxvkheaj8-sm-e6fb3f99.webp",
    "position": 133,
-   "caption": "Session overflow menu showing credits used and time worked, with share, rename, pin, archive and delete options."
+   "caption": "Session overflow menu showing credits used and time worked, with share, rename, pin, archive and delete options.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pppy0nmkq07s11jypn-sm-13d91048.webp",
    "position": 134,
-   "caption": "Usage and credits page with available credit totals, auto-refill option and usage cards by media type."
+   "caption": "Usage and credits page with available credit totals, auto-refill option and usage cards by media type.",
+   "types": [
+    "Wallet and Balance",
+    "Dashboard",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppcjx4t8bf0g6wes7a-sm-b5e3ba24.webp",
    "position": 135,
-   "caption": "Scrolled usage and credits page listing credit totals, usage cards and per-session credit history."
+   "caption": "Scrolled usage and credits page listing credit totals, usage cards and per-session credit history.",
+   "types": [
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppwbxacacqnaaadx1p-sm-85911b87.webp",
    "position": 136,
-   "caption": "Add credits bottom sheet with a grid of dollar amounts, credit total and a purchase button."
+   "caption": "Add credits bottom sheet with a grid of dollar amounts, credit total and a purchase button.",
+   "types": [
+    "Pricing",
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppfqwdny0nyf66g4q3-sm-f6aef1db.webp",
    "position": 137,
-   "caption": "Usage and credits page with a tooltip explaining when Pro plan credits will be received."
+   "caption": "Usage and credits page with a tooltip explaining when Pro plan credits will be received.",
+   "types": [
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp5j7hwfnwhb5rrgnx-sm-52a30bcb.webp",
    "position": 138,
-   "caption": "Side menu inbox with a pinned session section above recent AI conversations and a search bar."
+   "caption": "Side menu inbox with a pinned session section above recent AI conversations and a search bar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppqewemqah2nc16r1f-sm-12394dc5.webp",
    "position": 139,
-   "caption": "AI chat thread with a PDF report preview and an empty follow-up input above the keyboard."
+   "caption": "AI chat thread with a PDF report preview and an empty follow-up input above the keyboard.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppbt4gckah8mjqat4k-sm-de7c3e1b.webp",
    "position": 140,
-   "caption": "Follow-up prompt \"Create an infographic\" typed into the AI chat input, with a send button showing."
+   "caption": "Follow-up prompt \"Create an infographic\" typed into the AI chat input, with a send button showing.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp43z4xyzvhm8m5fda-sm-1d3e8ff6.webp",
    "position": 141,
-   "caption": "AI conversation after a follow-up request is sent, showing parallel tasks running and a stop button."
+   "caption": "AI conversation after a follow-up request is sent, showing parallel tasks running and a stop button.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp3errpkh8x33qre6v-sm-556d11bd.webp",
    "position": 142,
-   "caption": "AI reply asking clarifying questions about the infographic, with answer chips plus Skip and Continue."
+   "caption": "AI reply asking clarifying questions about the infographic, with answer chips plus Skip and Continue.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppv096em11p5jwxcet-sm-b2710bdf.webp",
    "position": 143,
-   "caption": "AI clarifying questions with the trends overview and vertical format chips selected, ready to continue."
+   "caption": "AI clarifying questions with the trends overview and vertical format chips selected, ready to continue.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppsf0xc2df71593ta7-sm-51563da8.webp",
    "position": 144,
-   "caption": "Selected answers being sent to the AI, with greyed-out choice chips and a sending spinner."
+   "caption": "Selected answers being sent to the AI, with greyed-out choice chips and a sending spinner.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppaxvdsy46s0cvfnay-sm-28ef6656.webp",
    "position": 145,
-   "caption": "AI agent progress log listing steps such as reading the PDF and downloading fonts for an infographic."
+   "caption": "AI agent progress log listing steps such as reading the PDF and downloading fonts for an infographic.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppj7yy5pdb0dnr0yke-sm-6f23007b.webp",
    "position": 146,
-   "caption": "AI answer summarizing the infographic's sections, with the generated infographic PDF attached below."
+   "caption": "AI answer summarizing the infographic's sections, with the generated infographic PDF attached below.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppqf72kchdbvxwxbxt-sm-af729b6d.webp",
    "position": 147,
-   "caption": "Sidebar with Artifacts, Connectors and Projects links above an inbox list of past threads and a search bar."
+   "caption": "Sidebar with Artifacts, Connectors and Projects links above an inbox list of past threads and a search bar.",
+   "types": [
+    "Home",
+    "Date and Time"
+   ],
+   "elements": [
+    "Search Bar",
+    "Divider",
+    "Stacked List",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppd8g08j0j20kq8mx0-sm-cbe40794.webp",
    "position": 148,
-   "caption": "Search results for \"Matcha\" listing two matching threads with a clear button and close icon."
+   "caption": "Search results for \"Matcha\" listing two matching threads with a clear button and close icon.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppmh9ysg0hmfnb1j3b-sm-6582f6f6.webp",
    "position": 149,
-   "caption": "Sidebar menu above a dark card with a glass sphere image inviting the user to start a new session."
+   "caption": "Sidebar menu above a dark card with a glass sphere image inviting the user to start a new session.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Banner",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppbx4c1jcgr7zyxkg6-sm-63080d6f.webp",
    "position": 150,
-   "caption": "Empty artifacts page with Your artifacts and Shared with you tabs and a no artifacts yet message."
+   "caption": "Empty artifacts page with Your artifacts and Shared with you tabs and a no artifacts yet message.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppxydxdzewrgwvhb92-sm-fc55f295.webp",
    "position": 151,
-   "caption": "Artifacts list of generated PDFs and a research report with thumbnails, grouped under Yesterday."
+   "caption": "Artifacts list of generated PDFs and a research report with thumbnails, grouped under Yesterday.",
+   "types": [],
+   "elements": [
+    "Card",
+    "Chip",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppfyp3tkw8dkzwzna6-sm-8cb3ffd3.webp",
    "position": 152,
-   "caption": "Shared with you tab showing one pinned generated app artifact with a dark dashboard thumbnail."
+   "caption": "Shared with you tab showing one pinned generated app artifact with a dark dashboard thumbnail.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp6s80wqashfa74t91-sm-48e3f91c.webp",
    "position": 153,
-   "caption": "Context menu over an artifact with options to open in Computer, open, pin or delete the artifact."
+   "caption": "Context menu over an artifact with options to open in Computer, open, pin or delete the artifact.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppfx34a0g3er8y4gem-sm-0101967f.webp",
    "position": 154,
-   "caption": "Artifacts list with the infographic PDF moved to a new Pinned section above Yesterday items."
+   "caption": "Artifacts list with the infographic PDF moved to a new Pinned section above Yesterday items.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppdg6n3pk53p977tfs-sm-6dbc6aa6.webp",
    "position": 155,
-   "caption": "Artifacts list behind a dropdown of file type filters, all types checked, with a search bar at the bottom."
+   "caption": "Artifacts list behind a dropdown of file type filters, all types checked, with a search bar at the bottom.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppnzw181jgybp1w64q-sm-709da3ac.webp",
    "position": 156,
-   "caption": "Artifact type filter dropdown with some types unchecked and the list behind narrowed to one report."
+   "caption": "Artifact type filter dropdown with some types unchecked and the list behind narrowed to one report.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppj0tgdfjr61dgja6z-sm-a1496785.webp",
    "position": 157,
-   "caption": "Filtered artifacts list showing one deep research report, with owner tabs and a search bar."
+   "caption": "Filtered artifacts list showing one deep research report, with owner tabs and a search bar.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppcfdtdfvdw7hwtanw-sm-8c38ca0c.webp",
    "position": 158,
-   "caption": "List of app connectors like Google Drive and Gmail with category filter chips and a search bar."
+   "caption": "List of app connectors like Google Drive and Gmail with category filter chips and a search bar.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Chip",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppnsc2gjfgfyk4enhn-sm-21edf057.webp",
    "position": 159,
-   "caption": "Connectors page with the Connected filter selected and a plain message saying no sources are connected."
+   "caption": "Connectors page with the Connected filter selected and a plain message saying no sources are connected.",
+   "types": [
+    "Empty State",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp6bwavr695amc46ac-sm-27148504.webp",
    "position": 160,
-   "caption": "Connected connectors list showing Google Drive and Apple Health with more option buttons."
+   "caption": "Connected connectors list showing Google Drive and Apple Health with more option buttons.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppeya7af99zkkd1aam-sm-d46291ff.webp",
    "position": 161,
-   "caption": "Health feature intro with a cloud of health app icons, a tagline and a Get started button."
+   "caption": "Health feature intro with a cloud of health app icons, a tagline and a Get started button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppdgh04dn4hg1t7c6b-sm-f38c85bf.webp",
    "position": 162,
-   "caption": "Health data privacy consent with a shield icon, privacy promises list and an I consent button."
+   "caption": "Health data privacy consent with a shield icon, privacy promises list and an I consent button.",
+   "types": [
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppx2y91we2scww2hrg-sm-011a84e9.webp",
    "position": 163,
-   "caption": "Apple Health connector details with an overview list, website and support links and a remove button."
+   "caption": "Apple Health connector details with an overview list, website and support links and a remove button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppk8cmenjy4cqw1rbg-sm-4c91244f.webp",
    "position": 164,
-   "caption": "Side menu with Artifacts, Connectors and Projects links above an inbox list of recent threads."
+   "caption": "Side menu with Artifacts, Connectors and Projects links above an inbox list of recent threads.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppkw9m53zwsjkbqht0-sm-f6bb2c3e.webp",
    "position": 165,
-   "caption": "Empty projects page with a short prompt, a New project button and a search projects bar."
+   "caption": "Empty projects page with a short prompt, a New project button and a search projects bar.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppvr8351gq49fh7g24-sm-ad99cb99.webp",
    "position": 166,
-   "caption": "Projects list with a pinned section showing two private projects with emoji icons and a search bar."
+   "caption": "Projects list with a pinned section showing two private projects with emoji icons and a search bar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp01j9n90vb796sb22-sm-d62ebaeb.webp",
    "position": 167,
-   "caption": "New project form with icon picker, name, description and instructions fields above the keyboard."
+   "caption": "New project form with icon picker, name, description and instructions fields above the keyboard.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp8hkx2dhhpv9vzdqn-sm-4856d82d.webp",
    "position": 168,
-   "caption": "Emoji grid popover open over the new project form for choosing a project icon."
+   "caption": "Emoji grid popover open over the new project form for choosing a project icon.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp63887tfh5837anwk-sm-5114d15f.webp",
    "position": 169,
-   "caption": "New project form showing a chosen emoji icon and the cursor in the project name field."
+   "caption": "New project form showing a chosen emoji icon and the cursor in the project name field.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pphxwkn1qyarwwzwpy-sm-d220b3b4.webp",
    "position": 170,
-   "caption": "Filled new project form with name, description and instructions and an active Create button."
+   "caption": "Filled new project form with name, description and instructions and an active Create button.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppn006991279ek4paa-sm-45508b51.webp",
    "position": 171,
-   "caption": "Projects list showing a newly created private project with an emoji icon and a search field."
+   "caption": "Projects list showing a newly created private project with an emoji icon and a search field.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppw7z0tqe95acgzfg7-sm-1078606b.webp",
    "position": 172,
-   "caption": "Side menu with artifacts, connectors and projects list above an inbox of recent AI threads."
+   "caption": "Side menu with artifacts, connectors and projects list above an inbox of recent AI threads.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppqg242k0xysqje4g6-sm-a43b4f34.webp",
    "position": 173,
-   "caption": "Project page loading with skeleton placeholders for the header and a spinner in the center."
+   "caption": "Project page loading with skeleton placeholders for the header and a spinner in the center.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator",
+    "Skeleton"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppq53hp99ds9c1hsg2-sm-20fd1ee8.webp",
    "position": 174,
-   "caption": "Project page with an emoji icon, Sessions and Customize tabs, a list of chat threads and a prompt box."
+   "caption": "Project page with an emoji icon, Sessions and Customize tabs, a list of chat threads and a prompt box.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppv144n8ejy7yxj6r7-sm-93144f85.webp",
    "position": 175,
-   "caption": "Project customize tab with fields for instructions, reference files, website links and skills."
+   "caption": "Project customize tab with fields for instructions, reference files, website links and skills.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp45r3qdayzhpb5h2t-sm-603dbcbb.webp",
    "position": 176,
-   "caption": "Customize tab scrolled down to show the files, links and add skill fields for an AI project."
+   "caption": "Customize tab scrolled down to show the files, links and add skill fields for an AI project.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppwkpcj33086yazpg1-sm-215612ab.webp",
    "position": 177,
-   "caption": "Popover menu under a project's emoji icon with options to replace or remove the icon."
+   "caption": "Popover menu under a project's emoji icon with options to replace or remove the icon.",
+   "types": [
+    "Action Option",
+    "Edit"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp6641h7m2gt4219nb-sm-624d0752.webp",
    "position": 178,
-   "caption": "Emoji picker popover with a grid of smiley faces for choosing a new project icon."
+   "caption": "Emoji picker popover with a grid of smiley faces for choosing a new project icon.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp1zze3gxft6wjybcm-sm-fc39ed9b.webp",
    "position": 179,
-   "caption": "Emoji picker popover scrolled to people and job emojis for picking a project icon."
+   "caption": "Emoji picker popover scrolled to people and job emojis for picking a project icon.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pps2wnkreqyrffw8gb-sm-504e3c90.webp",
    "position": 180,
-   "caption": "Project page showing the updated chef emoji icon above the name, with sessions listed below."
+   "caption": "Project page showing the updated chef emoji icon above the name, with sessions listed below.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppmqsratszfvhn5x0t-sm-7deb2a1b.webp",
    "position": 181,
-   "caption": "Project sharing panel with view access dropdown, email invite field, member list and copy link button."
+   "caption": "Project sharing panel with view access dropdown, email invite field, member list and copy link button.",
+   "types": [
+    "Invite Teammates",
+    "Share"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp0k6q5q0hp8hpf3y5-sm-cc700e48.webp",
    "position": 182,
-   "caption": "Project sharing panel with an email typed into the invite field and the keyboard open."
+   "caption": "Project sharing panel with an email typed into the invite field and the keyboard open.",
+   "types": [
+    "Invite Teammates",
+    "Share"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppxymn9t3v6arqdf66-sm-08e643bc.webp",
    "position": 183,
-   "caption": "Project sharing panel listing two members, the new one set to Can edit, with invites remaining count."
+   "caption": "Project sharing panel listing two members, the new one set to Can edit, with invites remaining count.",
+   "types": [
+    "Invite Teammates"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp4vera2jpwfrb4kyt-sm-25367564.webp",
    "position": 184,
-   "caption": "Member access menu open on a project share panel with Can view and Remove member options."
+   "caption": "Member access menu open on a project share panel with Can view and Remove member options.",
+   "types": [
+    "Action Option",
+    "Invite Teammates",
+    "Share"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp0a0b8m6ye2yvak9a-sm-a511ffb9.webp",
    "position": 185,
-   "caption": "Project sharing panel with the invited member's access changed to Can view."
+   "caption": "Project sharing panel with the invited member's access changed to Can view.",
+   "types": [
+    "Invite Teammates",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppvt8kvrvr98n9dg8y-sm-94540b0c.webp",
    "position": 186,
-   "caption": "Project session list with a context menu offering pin, swap project, make private and delete options."
+   "caption": "Project session list with a context menu offering pin, swap project, make private and delete options.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pprdtk0pwgcjtbpsat-sm-6b489f17.webp",
    "position": 187,
-   "caption": "Project page with emoji icon, Sessions tab listing threads, one pinned, and an Ask anything input."
+   "caption": "Project page with emoji icon, Sessions tab listing threads, one pinned, and an Ask anything input.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pppasa0xg2vzjp4z69-sm-638e92e2.webp",
    "position": 188,
-   "caption": "Confirmation dialog asking to make a project session private, with Cancel and Make private buttons."
+   "caption": "Confirmation dialog asking to make a project session private, with Cancel and Make private buttons.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pps2wnkreqyrffw8gb-sm-504e3c90.webp",
    "position": 189,
-   "caption": "Project page with emoji icon, Sessions and Customize tabs, a list of sessions and an ask bar."
+   "caption": "Project page with emoji icon, Sessions and Customize tabs, a list of sessions and an ask bar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp0086dfwsye2sm9xe-sm-4c72d9e2.webp",
    "position": 190,
-   "caption": "Session search with an empty search field, Cancel link and a list of project sessions below."
+   "caption": "Session search with an empty search field, Cancel link and a list of project sessions below.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppvc92hqpcc6btmdxv-sm-ad032f56.webp",
    "position": 191,
-   "caption": "Session search results filtered by the query \"matcha\", showing one matching session."
+   "caption": "Session search results filtered by the query \"matcha\", showing one matching session.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp3ae04g408fc81ry8-sm-964807dd.webp",
    "position": 192,
-   "caption": "Instructions editor sheet with a text area, character counter, disabled Save button and keyboard."
+   "caption": "Instructions editor sheet with a text area, character counter, disabled Save button and keyboard.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppn6n4pdxrwzwgav77-sm-6bbfa894.webp",
    "position": 193,
-   "caption": "Instructions editor with updated text, enabled Save button, character counter and keyboard open."
+   "caption": "Instructions editor with updated text, enabled Save button, character counter and keyboard open.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp4htrcc4fdf7kw52n-sm-6a5e87e6.webp",
    "position": 194,
-   "caption": "Project Customize tab with saved instructions and fields to add files, website links and skills."
+   "caption": "Project Customize tab with saved instructions and fields to add files, website links and skills.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp45dbwv06p3mcb6y9-sm-10cf8038.webp",
    "position": 195,
-   "caption": "Project customize tab with instructions, a file uploading with a spinner, links and skills sections."
+   "caption": "Project customize tab with instructions, a file uploading with a spinner, links and skills sections.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppb6bzbppwgcr42the-sm-e6ba457d.webp",
    "position": 196,
-   "caption": "Project customize tab showing an uploaded PDF in the files section with an option to add more files."
+   "caption": "Project customize tab showing an uploaded PDF in the files section with an option to add more files.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppnr4bwbm3k7rfvg3k-sm-46e7f834.webp",
    "position": 197,
-   "caption": "Project customize tab with an added file, a saved website link and an empty skills section."
+   "caption": "Project customize tab with an added file, a saved website link and an empty skills section.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppe0swhzfdsqngjffd-sm-cc21c8ae.webp",
    "position": 198,
-   "caption": "Add skills page with file requirements and an empty dashed drop zone to select files, 0 of 5."
+   "caption": "Add skills page with file requirements and an empty dashed drop zone to select files, 0 of 5.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp861j3vqv924jap2z-sm-efcbb5a8.webp",
    "position": 199,
-   "caption": "Add skills page listing two zip files, one failed with an error message and one uploaded successfully."
+   "caption": "Add skills page listing two zip files, one failed with an error message and one uploaded successfully.",
+   "types": [
+    "Error"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppc7jhhbrt41257f6p-sm-239724bb.webp",
    "position": 200,
-   "caption": "Project customize tab with an added file, a link and a newly added design skill in the skills list."
+   "caption": "Project customize tab with an added file, a link and a newly added design skill in the skills list.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppppm3wcxpxhbsftqg-sm-f5564d93.webp",
    "position": 201,
-   "caption": "Projects list with a pop-up menu offering Manage Memory, Unpin Project and Delete Project."
+   "caption": "Projects list with a pop-up menu offering Manage Memory, Unpin Project and Delete Project.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppksgak2gsdzw7k5vx-sm-ac445f95.webp",
    "position": 202,
-   "caption": "Project Memory sheet with a switch, turned off, for referencing personal sessions in the project."
+   "caption": "Project Memory sheet with a switch, turned off, for referencing personal sessions in the project.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppemcs51kht4q5tcbz-sm-58efa397.webp",
    "position": 203,
-   "caption": "Project Memory sheet with the reference personal sessions switch turned on in green."
+   "caption": "Project Memory sheet with the reference personal sessions switch turned on in green.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppttcgqb71akthyc7y-sm-c3b40c91.webp",
    "position": 204,
-   "caption": "Projects list showing two pinned private projects with emoji icons and a search field at the bottom."
+   "caption": "Projects list showing two pinned private projects with emoji icons and a search field at the bottom.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pprywt6cn83m0whyrr-sm-7735da32.webp",
    "position": 205,
-   "caption": "Side menu inbox with a filter menu open showing All, Computer, Deep research, Model council and Archived."
+   "caption": "Side menu inbox with a filter menu open showing All, Computer, Deep research, Model council and Archived.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppsjfsxqfzzq63dakv-sm-1c06f1a0.webp",
    "position": 206,
-   "caption": "Inbox list filtered to Computer threads, with the filter chip, artifacts, connectors and projects links."
+   "caption": "Inbox list filtered to Computer threads, with the filter chip, artifacts, connectors and projects links.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp2rxgpzqws2zmzh91-sm-9508d735.webp",
    "position": 207,
-   "caption": "News discovery feed with category tabs and a large photo story card with listen and share actions."
+   "caption": "News discovery feed with category tabs and a large photo story card with listen and share actions.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Tab",
+    "Card",
+    "Stacked List",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppp9xncetmdmdf5x0m-sm-3012f0d1.webp",
    "position": 208,
-   "caption": "Discover news feed with category tabs scrolled to Arts & Culture, Sports and Entertainment."
+   "caption": "Discover news feed with category tabs scrolled to Arts & Culture, Sports and Entertainment.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp1kjjdatwt2xr14av-sm-d18eba22.webp",
    "position": 209,
-   "caption": "Entertainment news feed with photo story cards showing headlines, summaries and listen buttons."
+   "caption": "Entertainment news feed with photo story cards showing headlines, summaries and listen buttons.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppax4p2c0m6a7zcd5m-sm-8a9702c8.webp",
    "position": 210,
-   "caption": "News feed card with a starry sky image prompting the user to enable notifications for daily stories."
+   "caption": "News feed card with a starry sky image prompting the user to enable notifications for daily stories.",
+   "types": [
+    "Permission"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppcma1chyy5z4s2ah8-sm-8211ad95.webp",
    "position": 211,
-   "caption": "Sports news story summary with bullet points, source chips and Ask follow up and Full report buttons."
+   "caption": "Sports news story summary with bullet points, source chips and Ask follow up and Full report buttons.",
+   "types": [],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pphf1wpv44kevbbwa6-sm-b412f1b7.webp",
    "position": 212,
-   "caption": "Gaming news story expanded with bullet summary, source citation chips, stock change and follow-up buttons."
+   "caption": "Gaming news story expanded with bullet summary, source citation chips, stock change and follow-up buttons.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppdc5492e6e5mhxdrh-sm-e9eaf747.webp",
    "position": 213,
-   "caption": "News story detail with bullet summary and a bottom bar of listen, thumbs up, thumbs down and share icons."
+   "caption": "News story detail with bullet summary and a bottom bar of listen, thumbs up, thumbs down and share icons.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppmjbm5zz6yzbq0q1n-sm-5caa07d6.webp",
    "position": 214,
-   "caption": "Stock quote sheet over a news story with price, 1-day chart, key stats and a deep dive button."
+   "caption": "Stock quote sheet over a news story with price, 1-day chart, key stats and a deep dive button.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppy8aeeqdaem3fms40-sm-beda6857.webp",
    "position": 215,
-   "caption": "Stock quote sheet showing a 5-day price chart in green and red with market statistics."
+   "caption": "Stock quote sheet showing a 5-day price chart in green and red with market statistics.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pptc09stpcqmw7nahd-sm-d4dc1356.webp",
    "position": 216,
-   "caption": "Ticker overview page with price, after-hours quote, intraday chart and a grid of key stats."
+   "caption": "Ticker overview page with price, after-hours quote, intraday chart and a grid of key stats.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pptcphfd9q6vztfsa9-sm-de02600e.webp",
    "position": 217,
-   "caption": "Financials tab with a key stats table of market cap, enterprise value, revenue and margins."
+   "caption": "Financials tab with a key stats table of market cap, enterprise value, revenue and margins.",
+   "types": [],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppkk7ygj1tznpd32f1-sm-a9d90019.webp",
    "position": 218,
-   "caption": "Earnings tab with quarter chips, estimate vs actual results and AI-written call highlights."
+   "caption": "Earnings tab with quarter chips, estimate vs actual results and AI-written call highlights.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp4bymvbs44tttqthz-sm-a3356ca9.webp",
    "position": 219,
-   "caption": "Holders tab listing institutional investors with filing dates, shares, value and change."
+   "caption": "Holders tab listing institutional investors with filing dates, shares, value and change.",
+   "types": [],
+   "elements": [
+    "Search Bar",
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp6en31vszvcf7c0vw-sm-2f9882a0.webp",
    "position": 220,
-   "caption": "Predictions tab with prediction market cards showing yes/no odds and an AI summary."
+   "caption": "Predictions tab with prediction market cards showing yes/no odds and an AI summary.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppz2r4h8m2t2a28fwf-sm-e5e501f9.webp",
    "position": 221,
-   "caption": "Historical data tab with a table of weekly open, close and volume figures over five years."
+   "caption": "Historical data tab with a table of weekly open, close and volume figures over five years.",
+   "types": [],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppnm9y99r4s8nbw62b-sm-eb9ac7e8.webp",
    "position": 222,
-   "caption": "Stock analysis tab with analyst consensus counts, a 52-week price target range and firm ratings table."
+   "caption": "Stock analysis tab with analyst consensus counts, a 52-week price target range and firm ratings table.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppp8ndn7dssrr8vcyw-sm-150a4f45.webp",
    "position": 223,
-   "caption": "Stock quote sheet over a news story with price, intraday chart, key stats and a deep dive button."
+   "caption": "Stock quote sheet over a news story with price, intraday chart, key stats and a deep dive button.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp7wmvyjz53bb8zpgx-sm-a2f92cd8.webp",
    "position": 224,
-   "caption": "Ticker search dropdown listing a recent search chip and trending stocks with prices and percent changes."
+   "caption": "Ticker search dropdown listing a recent search chip and trending stocks with prices and percent changes.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp5k6f62vfgzg6s79r-sm-32490bc6.webp",
    "position": 225,
-   "caption": "Ticker search results for Apple listing three exchanges with prices and daily changes."
+   "caption": "Ticker search results for Apple listing three exchanges with prices and daily changes.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppjcnz76q5pb41j58v-sm-3aa6ab59.webp",
    "position": 226,
-   "caption": "Stock overview with closing and after-hours prices, an intraday line chart and a grid of key stats."
+   "caption": "Stock overview with closing and after-hours prices, an intraday line chart and a grid of key stats.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppyhsj8ccwmzdgym9j-sm-ac8b49a3.webp",
    "position": 227,
-   "caption": "Stock ticker overview with company header, tabs, intraday price chart tooltip and key stats grid."
+   "caption": "Stock ticker overview with company header, tabs, intraday price chart tooltip and key stats grid.",
+   "types": [
+    "Charts"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pph38a5zx066ay56g7-sm-1044a010.webp",
    "position": 228,
-   "caption": "Timeline of notable stock price movement with AI summary and a row of story cards below."
+   "caption": "Timeline of notable stock price movement with AI summary and a row of story cards below.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppnd9frcxzj3mrftqs-sm-e13a8a58.webp",
    "position": 229,
-   "caption": "Horizontal story cards with photos above a list of latest news headlines about a stock."
+   "caption": "Horizontal story cards with photos above a list of latest news headlines about a stock.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp61gh1b21ehxjd2nx-sm-1b86f035.webp",
    "position": 230,
-   "caption": "List of latest news headlines about a stock with source names and time posted."
+   "caption": "List of latest news headlines about a stock with source names and time posted.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pprtper9v8szbqvt78-sm-bdf7f244.webp",
    "position": 231,
-   "caption": "Expandable key issues section with bullish and bearish views on a stock and source chips."
+   "caption": "Expandable key issues section with bullish and bearish views on a stock and source chips.",
+   "types": [],
+   "elements": [
+    "Accordion",
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp6rr9kffpk5x25eaf-sm-cc973f50.webp",
    "position": 232,
-   "caption": "Collapsed key issue rows above a company profile table with symbol, CEO, sector and exchange."
+   "caption": "Collapsed key issue rows above a company profile table with symbol, CEO, sector and exchange.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pphrm69vtgwdb2x2cq-sm-4f6a2873.webp",
    "position": 233,
-   "caption": "Company profile table followed by an expanded long description of the business."
+   "caption": "Company profile table followed by an expanded long description of the business.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp5z9zkbs98aafcha6-sm-22d9bb80.webp",
    "position": 234,
-   "caption": "Analyst consensus rating with price target range and an earnings history dot chart."
+   "caption": "Analyst consensus rating with price target range and an earnings history dot chart.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp2ygwew8ek8h1zbwr-sm-c5eaeb09.webp",
    "position": 235,
-   "caption": "Stock analyst consensus with bullish rating bar, price targets and an earnings history dot chart."
+   "caption": "Stock analyst consensus with bullish rating bar, price targets and an earnings history dot chart.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Tab",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp5f882nsaq398ymg1-sm-0579e8c3.webp",
    "position": 236,
-   "caption": "Related prediction market odds and a list of peer company stocks with prices and daily changes."
+   "caption": "Related prediction market odds and a list of peer company stocks with prices and daily changes.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppe15h25hejxcbrb1s-sm-a99649b9.webp",
    "position": 237,
-   "caption": "Bottom sheet listing chart time periods from 1D to MAX over a stock ticker page."
+   "caption": "Bottom sheet listing chart time periods from 1D to MAX over a stock ticker page.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppmq05ervx3asz2t3e-sm-0669acbb.webp",
    "position": 238,
-   "caption": "Stock ticker overview with a one-month line price chart, chart tools and a grid of key statistics."
+   "caption": "Stock ticker overview with a one-month line price chart, chart tools and a grid of key statistics.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppqt1vdc7jcbst87as-sm-4209ac97.webp",
    "position": 239,
-   "caption": "Stock ticker overview showing a candlestick price chart above a grid of key market statistics."
+   "caption": "Stock ticker overview showing a candlestick price chart above a grid of key market statistics.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppd3bqzffxpf1jnj6n-sm-1dcf6dd4.webp",
    "position": 240,
-   "caption": "Dropdown with ticker search and suggested stocks to compare, shown over a price chart."
+   "caption": "Dropdown with ticker search and suggested stocks to compare, shown over a price chart.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppcv495v1q17a68k8p-sm-36a910df.webp",
    "position": 241,
-   "caption": "Price chart comparing two stocks with colored lines and a legend listing both tickers."
+   "caption": "Price chart comparing two stocks with colored lines and a legend listing both tickers.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppfw2pd97h4e6xwkwh-sm-19787311.webp",
    "position": 242,
-   "caption": "Share screenshot sheet with a stock price chart preview, ratio and theme toggles, and copy or download buttons."
+   "caption": "Share screenshot sheet with a stock price chart preview, ratio and theme toggles, and copy or download buttons.",
+   "types": [
+    "Charts",
+    "Share"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppem29evyvmv58s25t-sm-90dc26b2.webp",
    "position": 243,
-   "caption": "Copied to clipboard toast over a share screenshot sheet with a stock chart preview."
+   "caption": "Copied to clipboard toast over a share screenshot sheet with a stock chart preview.",
+   "types": [
+    "Acknowledgement and Success",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp2mvdrtc4138mnkt2-sm-2c1e25c5.webp",
    "position": 244,
-   "caption": "Stock chart share preview switched to a taller 3:4 ratio with copy and download image buttons."
+   "caption": "Stock chart share preview switched to a taller 3:4 ratio with copy and download image buttons.",
+   "types": [
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp7tg9dr04qtm2jtxb-sm-e726f6ec.webp",
    "position": 245,
-   "caption": "Share screenshot sheet with the stock chart preview switched to a dark theme."
+   "caption": "Share screenshot sheet with the stock chart preview switched to a dark theme.",
+   "types": [
+    "Share",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppgc6ce954cqa0j5h9-sm-e73731f4.webp",
    "position": 246,
-   "caption": "Chart settings dropdown with price interval and moving average options above a stock price chart."
+   "caption": "Chart settings dropdown with price interval and moving average options above a stock price chart.",
+   "types": [
+    "Filter and Sort",
+    "Charts"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp5jm689pej98wz57p-sm-0755bbb6.webp",
    "position": 247,
-   "caption": "Chart settings menu with 5 min interval and 10 moving average selected, chart updated with volume bars."
+   "caption": "Chart settings menu with 5 min interval and 10 moving average selected, chart updated with volume bars.",
+   "types": [
+    "Filter and Sort",
+    "Charts"
+   ],
+   "elements": [
+    "Drawer",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppcwtc789tnevrjt3e-sm-07786626.webp",
    "position": 248,
-   "caption": "Stock ticker overview with price, intraday chart with moving average line, and key stats grid."
+   "caption": "Stock ticker overview with price, intraday chart with moving average line, and key stats grid.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp50d3da86aq2xphdq-sm-a97b94be.webp",
    "position": 249,
-   "caption": "Daily stock price timeline with closing prices, percent changes, AI-written summaries and source chips."
+   "caption": "Daily stock price timeline with closing prices, percent changes, AI-written summaries and source chips.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp0vt6g2kg7ny4nar3-sm-5bae33fb.webp",
    "position": 250,
-   "caption": "Scrolled timeline of daily stock moves with price changes, analyst commentary and cited sources."
+   "caption": "Scrolled timeline of daily stock moves with price changes, analyst commentary and cited sources.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp4605xjmj3peect8y-sm-64b9dbc5.webp",
    "position": 251,
-   "caption": "List of newswire headlines about a stock's analyst price target changes and earnings, with timestamps."
+   "caption": "List of newswire headlines about a stock's analyst price target changes and earnings, with timestamps.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": [
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp20we2c1p8p59esn9-sm-35a34ddb.webp",
    "position": 252,
-   "caption": "Stock news headlines with pagination above a company profile table listing symbol, CEO, sector and exchange."
+   "caption": "Stock news headlines with pagination above a company profile table listing symbol, CEO, sector and exchange.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppr3kbddf2sedr4a3f-sm-b11ddff5.webp",
    "position": 253,
-   "caption": "AI-written summary of a gaming stock's peer companies with inline percentage gain tags under a ticker search."
+   "caption": "AI-written summary of a gaming stock's peer companies with inline percentage gain tags under a ticker search.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppztrr2dqhw3dy5a2w-sm-ec8c1336.webp",
    "position": 254,
-   "caption": "Rest of an AI peer analysis with a source count, followed by a table of peer stocks and daily gains."
+   "caption": "Rest of an AI peer analysis with a source count, followed by a table of peer stocks and daily gains.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppwbmsz6t2nwar9ka3-sm-c0dd0cae.webp",
    "position": 255,
-   "caption": "Table of peer gaming company stocks with logos, tickers and daily percentage changes, plus a load more option."
+   "caption": "Table of peer gaming company stocks with logos, tickers and daily percentage changes, plus a load more option.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp9dgrk5g8gzwm83rx-sm-6661edff.webp",
    "position": 256,
-   "caption": "Multi-line chart comparing top moving stocks over a day, with a removable legend list of prices and gains."
+   "caption": "Multi-line chart comparing top moving stocks over a day, with a removable legend list of prices and gains.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppbjgcrykfskn7th7a-sm-40ffb782.webp",
    "position": 257,
-   "caption": "Lists of popular cryptocurrency prices and fixed income assets with daily changes and data source credits."
+   "caption": "Lists of popular cryptocurrency prices and fixed income assets with daily changes and data source credits.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppecba4nkgdhf24pss-sm-26ad2e50.webp",
    "position": 258,
-   "caption": "US markets overview with futures sparkline cards, a sentiment label and an expandable market news summary."
+   "caption": "US markets overview with futures sparkline cards, a sentiment label and an expandable market news summary.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": [
+    "Accordion",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppcb25fc2cjnpx2bzf-sm-ecbb1653.webp",
    "position": 259,
-   "caption": "Crypto tab showing coin price cards with sparklines, bearish sentiment and an expandable market summary."
+   "caption": "Crypto tab showing coin price cards with sparklines, bearish sentiment and an expandable market summary.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": [
+    "Accordion",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp2n8vv8peq3q7qx0c-sm-ad49d8af.webp",
    "position": 260,
-   "caption": "Earnings calendar with a swipeable day selector and company cards listing call times and analyst notes."
+   "caption": "Earnings calendar with a swipeable day selector and company cards listing call times and analyst notes.",
+   "types": [
+    "Calendar"
+   ],
+   "elements": [
+    "Badge",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp9crvkg2wpsyhaq14-sm-275b129a.webp",
    "position": 261,
-   "caption": "Prediction markets tab with a search field, topic filter chips and market cards showing outcome odds."
+   "caption": "Prediction markets tab with a search field, topic filter chips and market cards showing outcome odds.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp8p0zzn2c895yfnb9-sm-43096e0a.webp",
    "position": 262,
-   "caption": "Stock screener tab with a natural-language query field, empty results area and a watchlist row."
+   "caption": "Stock screener tab with a natural-language query field, empty results area and a watchlist row.",
+   "types": [
+    "Filter and Sort",
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppygzhftx4yz4qr6xx-sm-dbe8fc2b.webp",
    "position": 263,
-   "caption": "Politician trading activity table listing recent stock transactions, tickers, dates and amount ranges."
+   "caption": "Politician trading activity table listing recent stock transactions, tickers, dates and amount ranges.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppaf6c3nhfa2g3qdc7-sm-6031306a.webp",
    "position": 264,
-   "caption": "Watchlist tab with an AI-written summary explaining a stock's daily move and analyst outlook."
+   "caption": "Watchlist tab with an AI-written summary explaining a stock's daily move and analyst outlook.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp2qwpk9k8aagr03b3-sm-bda025da.webp",
    "position": 265,
-   "caption": "App gallery of user-built finance dashboard apps shown as preview cards with a new task button."
+   "caption": "App gallery of user-built finance dashboard apps shown as preview cards with a new task button.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp58k2a3kts6w1r1j7-sm-9155f873.webp",
    "position": 266,
-   "caption": "Peer companies list sorted by daily percent change with period dropdown, sort toggle and load more."
+   "caption": "Peer companies list sorted by daily percent change with period dropdown, sort toggle and load more.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp1vw0p8j61khp1xx8-sm-8fa8cea7.webp",
    "position": 267,
-   "caption": "Finance market summary with expandable news headlines, one opened, and a source count chip."
+   "caption": "Finance market summary with expandable news headlines, one opened, and a source count chip.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp26h7wjyxbgw7vaa4-sm-2ddba8a6.webp",
    "position": 268,
-   "caption": "S&P 500 heatmap showing stock tickers grouped by sector and colored by daily gain or loss."
+   "caption": "S&P 500 heatmap showing stock tickers grouped by sector and colored by daily gain or loss.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp2s3tp8g3dcmykj6g-sm-1c10f0d1.webp",
    "position": 269,
-   "caption": "Swipeable finance news story cards above a standout stock card with an intraday price chart."
+   "caption": "Swipeable finance news story cards above a standout stock card with an intraday price chart.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppsrr1rs7asb61ddnt-sm-afa793b5.webp",
    "position": 270,
-   "caption": "News carousel moved to the next page of finance stories above a falling stock price chart."
+   "caption": "News carousel moved to the next page of finance stories above a falling stock price chart.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppt0ayfek5wxvg0cj5-sm-e179c5e0.webp",
    "position": 271,
-   "caption": "Standout stock card with intraday line chart, key stats like market cap, and an AI explanation of the drop."
+   "caption": "Standout stock card with intraday line chart, key stats like market cap, and an AI explanation of the drop.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppmmkdhz5bh8m5mfet-sm-2e231066.webp",
    "position": 272,
-   "caption": "Top gaining stocks list under Gainers, Losers and Active tabs, above equity sector performance."
+   "caption": "Top gaining stocks list under Gainers, Losers and Active tabs, above equity sector performance.",
+   "types": [
+    "Browse and Discover",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppcsb0gz36grbv31dy-sm-9ee4af9f.webp",
    "position": 273,
-   "caption": "Losers tab showing biggest falling stocks with red percentages, above equity sector prices."
+   "caption": "Losers tab showing biggest falling stocks with red percentages, above equity sector prices.",
+   "types": [
+    "Browse and Discover",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppmgzxtrjs6065nygs-sm-b8201e9a.webp",
    "position": 274,
-   "caption": "Equity sector prices with change badges and a list of popular cryptocurrencies with prices."
+   "caption": "Equity sector prices with change badges and a list of popular cryptocurrencies with prices.",
+   "types": [
+    "Browse and Discover",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppxf4st8c45y4n6x9z-sm-3a370518.webp",
    "position": 275,
-   "caption": "Market selector bottom sheet with US Markets checked over a finance overview of futures charts."
+   "caption": "Market selector bottom sheet with US Markets checked over a finance overview of futures charts.",
+   "types": [
+    "Select",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppks7k9jc8nx1vjs6n-sm-6f30360b.webp",
    "position": 276,
-   "caption": "Market picker sheet with India Markets checked, showing NIFTY 50 and Sensex charts behind it."
+   "caption": "Market picker sheet with India Markets checked, showing NIFTY 50 and Sensex charts behind it.",
+   "types": [
+    "Select",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppntcw51xhpt4pvq4w-sm-c0935336.webp",
    "position": 277,
-   "caption": "India markets overview with index chart cards and an expandable market summary of news headlines."
+   "caption": "India markets overview with index chart cards and an expandable market summary of news headlines.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp7hf1kygfpq72zfb8-sm-aa1cfeb5.webp",
    "position": 278,
-   "caption": "Finance news carousel with a toast saying liking articles personalizes the feed, above a stock chart."
+   "caption": "Finance news carousel with a toast saying liking articles personalizes the feed, above a stock chart.",
+   "types": [
+    "Like and Upvote"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppccq344exeatz1zym-sm-f793002c.webp",
    "position": 279,
-   "caption": "Crypto market summary with an expanded Bitcoin news story and a list of collapsible headlines."
+   "caption": "Crypto market summary with an expanded Bitcoin news story and a list of collapsible headlines.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppfex6wt1hk9a7zht1-sm-01a38968.webp",
    "position": 280,
-   "caption": "Crypto leaderboard table ranking coins by 24-hour Coinbase trading volume, with exchange filters."
+   "caption": "Crypto leaderboard table ranking coins by 24-hour Coinbase trading volume, with exchange filters.",
+   "types": [
+    "Dashboard",
+    "Leaderboard"
+   ],
+   "elements": [
+    "Chip",
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppngzkvxz8z298emhs-sm-7d6d36fd.webp",
    "position": 281,
-   "caption": "Coinbase 50 Index line chart with price change, timeframe dropdown and a standout coin chart below."
+   "caption": "Coinbase 50 Index line chart with price change, timeframe dropdown and a standout coin chart below.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppze3nbkxx71rav9wg-sm-a5ded98e.webp",
    "position": 282,
-   "caption": "Standout coin card with Maker USD price chart, volume and market cap stats, and a short news blurb."
+   "caption": "Standout coin card with Maker USD price chart, volume and market cap stats, and a short news blurb.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp37s1j3av2zhag4qk-sm-8e0cd0f7.webp",
    "position": 283,
-   "caption": "Earnings calendar with day cards showing call counts, an empty no-calls box and a stock watchlist below."
+   "caption": "Earnings calendar with day cards showing call counts, an empty no-calls box and a stock watchlist below.",
+   "types": [
+    "Empty State",
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppj6ra7g0wkyymdy5g-sm-16222378.webp",
    "position": 284,
-   "caption": "Bottom sheet listing company tickers with unchecked checkboxes to filter earnings calls."
+   "caption": "Bottom sheet listing company tickers with unchecked checkboxes to filter earnings calls.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp8v7zs4ykt5nadkv7-sm-7226da75.webp",
    "position": 285,
-   "caption": "Ticker filter sheet with two companies checked and a filter count badge on the calendar header."
+   "caption": "Ticker filter sheet with two companies checked and a filter count badge on the calendar header.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppxfz0xt62j0gvxbzy-sm-a5effc65.webp",
    "position": 286,
-   "caption": "Filtered earnings calendar showing no calls for selected companies, a watchlist and a prediction market card."
+   "caption": "Filtered earnings calendar showing no calls for selected companies, a watchlist and a prediction market card.",
+   "types": [
+    "Empty State",
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp4y00rhmd93hb16e6-sm-0ec3bf35.webp",
    "position": 287,
-   "caption": "Earnings calendar filtered to one company, showing its earnings call card with estimate highlights."
+   "caption": "Earnings calendar filtered to one company, showing its earnings call card with estimate highlights.",
+   "types": [
+    "Filter and Sort",
+    "Calendar"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp9vf7g20nnvkfsnh3-sm-268c8d05.webp",
    "position": 288,
-   "caption": "Earnings calendar with a date picker popover open over a list of upcoming earnings calls."
+   "caption": "Earnings calendar with a date picker popover open over a list of upcoming earnings calls.",
+   "types": [
+    "Filter and Sort",
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppkdn3m3tmb7j5s205-sm-fd17a015.webp",
    "position": 289,
-   "caption": "Date picker popover with July 4 selected and an active Apply button over an earnings calendar."
+   "caption": "Date picker popover with July 4 selected and an active Apply button over an earnings calendar.",
+   "types": [
+    "Filter and Sort",
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppkk4a1f5xrwpkd3q9-sm-1454dafb.webp",
    "position": 290,
-   "caption": "Earnings calendar filtered to July 4 showing no earnings calls, a watchlist stock and prediction markets."
+   "caption": "Earnings calendar filtered to July 4 showing no earnings calls, a watchlist stock and prediction markets.",
+   "types": [
+    "Empty State",
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp82qq8d1d6cvvsfh7-sm-5329b0f4.webp",
    "position": 291,
-   "caption": "Earnings calendar for July 1 to July 4 with collapsed day groups, watchlist and prediction market odds."
+   "caption": "Earnings calendar for July 1 to July 4 with collapsed day groups, watchlist and prediction market odds.",
+   "types": [
+    "Filter and Sort",
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppracy7z6jgvn80m2y-sm-672a0183.webp",
    "position": 292,
-   "caption": "Expanded July 1 earnings group listing companies, quarter times and AI summary bullet points."
+   "caption": "Expanded July 1 earnings group listing companies, quarter times and AI summary bullet points.",
+   "types": [
+    "Calendar"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pptn8e9kh5e0xgwd5r-sm-985df3e1.webp",
    "position": 293,
-   "caption": "Stock screener tab with a natural-language query field and an empty dotted results area."
+   "caption": "Stock screener tab with a natural-language query field and an empty dotted results area.",
+   "types": [
+    "Filter and Sort",
+    "Search"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppadn0bv042hxv7nfy-sm-bb2d182e.webp",
    "position": 294,
-   "caption": "Stock screener query running with a spinner and a 'Researching stocks' animated dot grid."
+   "caption": "Stock screener query running with a spinner and a 'Researching stocks' animated dot grid.",
+   "types": [
+    "Loading",
+    "Search"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pptb303s1cec5c0577-sm-da31bfe7.webp",
    "position": 295,
-   "caption": "Stock screener results table of nine tickers with company names, market caps and a download option."
+   "caption": "Stock screener results table of nine tickers with company names, market caps and a download option.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp6vs81xqhh57xhwdj-sm-5dec9463.webp",
    "position": 296,
-   "caption": "Politicians tab listing recent congressional stock trades with amount ranges and a tooltip about disclosures."
+   "caption": "Politicians tab listing recent congressional stock trades with amount ranges and a tooltip about disclosures.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Tooltip",
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppp95b02b6d5y27hhq-sm-59d6b59d.webp",
    "position": 297,
-   "caption": "Table of politicians' stock transactions with pagination controls and a watchlist stock card below."
+   "caption": "Table of politicians' stock transactions with pagination controls and a watchlist stock card below.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppszj0tpbt8btw0jwt-sm-878f54d0.webp",
    "position": 298,
-   "caption": "Second page of politicians' stock trades with party badges, ticker logos and amount ranges."
+   "caption": "Second page of politicians' stock trades with party badges, ticker logos and amount ranges.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pphksb7pdvgzbfq9bc-sm-ab430a28.webp",
    "position": 299,
-   "caption": "AI-written market summary about stock moves with source count and a watchlist performance table."
+   "caption": "AI-written market summary about stock moves with source count and a watchlist performance table.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp8wgbz7n7d5e8v3wf-sm-9f2981be.webp",
    "position": 300,
-   "caption": "Watchlist movers line chart for a stock with price change and a timeline of notable price movements."
+   "caption": "Watchlist movers line chart for a stock with price change and a timeline of notable price movements.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp4wgyqjn4q1n6dh25-sm-63408427.webp",
    "position": 301,
-   "caption": "Watchlist bottom sheet with a ticker search field, one added stock and a Done button."
+   "caption": "Watchlist bottom sheet with a ticker search field, one added stock and a Done button.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pphcqmx97f90n2hq3s-sm-35c9460e.webp",
    "position": 302,
-   "caption": "Ticker search typed as Apple with a dropdown of matching companies and the keyboard open."
+   "caption": "Ticker search typed as Apple with a dropdown of matching companies and the keyboard open.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppxjk6z75m2x5t9mze-sm-aeb776a9.webp",
    "position": 303,
-   "caption": "Watchlist bottom sheet listing two added stocks, AAPL and TTWO, each with a remove icon."
+   "caption": "Watchlist bottom sheet listing two added stocks, AAPL and TTWO, each with a remove icon.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppmn90zyewzk0gqw2v-sm-f20cdcfa.webp",
    "position": 304,
-   "caption": "Finance watchlist tab with an AI-written market summary of the saved stocks and their price moves."
+   "caption": "Finance watchlist tab with an AI-written market summary of the saved stocks and their price moves.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppxp3srm8p6c0rtvwx-sm-0c2d4c14.webp",
    "position": 305,
-   "caption": "Scrolled AI stock summary with highlighted figures, source count and a timeframe selector."
+   "caption": "Scrolled AI stock summary with highlighted figures, source count and a timeframe selector.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppj7advny11sc1dj7r-sm-490458d0.webp",
    "position": 306,
-   "caption": "Suggested stocks list with prices and daily changes above prediction market odds cards."
+   "caption": "Suggested stocks list with prices and daily changes above prediction market odds cards.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppb93v747hkzj7jn7c-sm-1f814a23.webp",
    "position": 307,
-   "caption": "Bottom sheet for a new finance task with an empty prompt field over a blurred app gallery."
+   "caption": "Bottom sheet for a new finance task with an empty prompt field over a blurred app gallery.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppds5mx6wfv886rsz7-sm-4050ebd2.webp",
    "position": 308,
-   "caption": "Bottom sheet with a typed prompt comparing Apple and Samsung margins and an active Start task button."
+   "caption": "Bottom sheet with a typed prompt comparing Apple and Samsung margins and an active Start task button.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp7pkhtgh0grgbzxsy-sm-85fd3e2b.webp",
    "position": 309,
-   "caption": "Dark promo for using the AI Computer agent on mobile, with a hero photo, three benefits and download button."
+   "caption": "Dark promo for using the AI Computer agent on mobile, with a hero photo, three benefits and download button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppxsd47je35g0mfcx7-sm-32461593.webp",
    "position": 310,
-   "caption": "AI search home with a Search/Computer toggle, recent task list with a running task, and an ask field."
+   "caption": "AI search home with a Search/Computer toggle, recent task list with a running task, and an ask field.",
+   "types": [
+    "Goal and Task",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppsv2hhcsch0t0bw56-sm-0f8a7a30.webp",
    "position": 311,
-   "caption": "Market dashboard app showing index cards for S&P 500, Nasdaq, Dow and Russell with sparkline charts."
+   "caption": "Market dashboard app showing index cards for S&P 500, Nasdaq, Dow and Russell with sparkline charts.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pphkh7gjhfsnrprj5q-sm-4901dc14.webp",
    "position": 312,
-   "caption": "Ranked list of most traded tickers with volume bars, data timestamp and a refresh button."
+   "caption": "Ranked list of most traded tickers with volume bars, data timestamp and a refresh button.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp7fzxkg52fyr38c6a-sm-d5a7ac56.webp",
    "position": 313,
-   "caption": "Toast confirming the link was copied to clipboard over a market index dashboard."
+   "caption": "Toast confirming the link was copied to clipboard over a market index dashboard.",
+   "types": [
+    "Acknowledgement and Success",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppqsejh8apvcshctvk-sm-c3d614fa.webp",
    "position": 314,
-   "caption": "Financials table with a bottom sheet for choosing display units in millions and a year dropdown."
+   "caption": "Financials table with a bottom sheet for choosing display units in millions and a year dropdown.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp6t5fg6c6b7wyv5tj-sm-163cd711.webp",
    "position": 315,
-   "caption": "Financial stats bottom sheet with thousands selected, updating the table values behind it."
+   "caption": "Financial stats bottom sheet with thousands selected, updating the table values behind it.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp1761fxvsjj33bjy5-sm-657a7647.webp",
    "position": 316,
-   "caption": "Tall sheet listing fiscal years from 2026 back to 2013 to choose for the financials table."
+   "caption": "Tall sheet listing fiscal years from 2026 back to 2013 to choose for the financials table.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppctsez7dr721qjx8j-sm-03c5c94f.webp",
    "position": 317,
-   "caption": "Company financials tab with a key stats table of market cap, revenue, profit and margins for 2025."
+   "caption": "Company financials tab with a key stats table of market cap, revenue, profit and margins for 2025.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp1nsy0qqczwek430z-sm-602194cb.webp",
    "position": 318,
-   "caption": "Earnings tab showing an upcoming quarterly earnings call with revenue and EPS estimates."
+   "caption": "Earnings tab showing an upcoming quarterly earnings call with revenue and EPS estimates.",
+   "types": [],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppr9cgh5tpwc047eb8-sm-c5372ae6.webp",
    "position": 319,
-   "caption": "Past earnings call with beat and miss results, AI highlights and a mini audio player at the bottom."
+   "caption": "Past earnings call with beat and miss results, AI highlights and a mini audio player at the bottom.",
+   "types": [],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppc92f3erzrzb98yay-sm-7c169e0c.webp",
    "position": 320,
-   "caption": "Playback speed bottom sheet over a stock earnings call page, with 1x selected."
+   "caption": "Playback speed bottom sheet over a stock earnings call page, with 1x selected.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppemsb4z7ap50m0fz9-sm-302991af.webp",
    "position": 321,
-   "caption": "Playback speed bottom sheet with 1.5x checked over an earnings call page for a stock."
+   "caption": "Playback speed bottom sheet with 1.5x checked over an earnings call page for a stock.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppvah3j6kr4q2j87d9-sm-ee65dd1f.webp",
    "position": 322,
-   "caption": "Stock earnings tab with revenue and EPS results, AI highlights and a mini audio player at 1.5x speed."
+   "caption": "Stock earnings tab with revenue and EPS results, AI highlights and a mini audio player at 1.5x speed.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppb1q45ptbejpv3v40-sm-9d79e4d6.webp",
    "position": 323,
-   "caption": "Bottom sheet to switch earnings content between highlights, transcript and documents."
+   "caption": "Bottom sheet to switch earnings content between highlights, transcript and documents.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp7551nadjyp6jpppg-sm-e5c0ab52.webp",
    "position": 324,
-   "caption": "Stock earnings tab showing call results and the start of the earnings call transcript."
+   "caption": "Stock earnings tab showing call results and the start of the earnings call transcript.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppdhcv5p0drcp9pg2e-sm-43a421eb.webp",
    "position": 325,
-   "caption": "Scrollable earnings call transcript with speaker timestamps above a company facts table."
+   "caption": "Scrollable earnings call transcript with speaker timestamps above a company facts table.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppgqy7wmsazefms1wd-sm-61b626d8.webp",
    "position": 326,
-   "caption": "End of an earnings call transcript with the closing remarks above a company details table."
+   "caption": "End of an earnings call transcript with the closing remarks above a company details table.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppg7cgkj1aervmp1ak-sm-432b7cd3.webp",
    "position": 327,
-   "caption": "Stock ticker earnings tab with quarter chips, revenue and EPS beat or miss, and a documents dropdown."
+   "caption": "Stock ticker earnings tab with quarter chips, revenue and EPS beat or miss, and a documents dropdown.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppyf8j3wq7p0rzkt9j-sm-88178ab0.webp",
    "position": 328,
-   "caption": "Earnings documents list with annual report, slides and earnings release, above a company facts table."
+   "caption": "Earnings documents list with annual report, slides and earnings release, above a company facts table.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppyvqbyn3crettj10p-sm-60584d70.webp",
    "position": 329,
-   "caption": "Earnings tab showing AI-written bullet highlights below revenue and EPS results, with a copy confirmation check."
+   "caption": "Earnings tab showing AI-written bullet highlights below revenue and EPS results, with a copy confirmation check.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppny0wp1es7r1sn161-sm-cc75843a.webp",
    "position": 330,
-   "caption": "Holders tab showing insider quarterly stats and a table of insider transactions for a stock."
+   "caption": "Holders tab showing insider quarterly stats and a table of insider transactions for a stock.",
+   "types": [],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppnwyk0n8624srzc35-sm-14ebbdb4.webp",
    "position": 331,
-   "caption": "Politician holders list with photos, party badges and min and max share holdings, plus a filter field."
+   "caption": "Politician holders list with photos, party badges and min and max share holdings, plus a filter field.",
+   "types": [],
+   "elements": [
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppver47sv2ry8kvkqz-sm-fe63f6cc.webp",
    "position": 332,
-   "caption": "Institutional holders table filtered by a 'New york' search, with filings count and a download button."
+   "caption": "Institutional holders table filtered by a 'New york' search, with filings count and a download button.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp1hnff1nxkf3fxmgg-sm-acc4e3e8.webp",
    "position": 333,
-   "caption": "Prediction market detail for a game delay question with a probability line chart and market details."
+   "caption": "Prediction market detail for a game delay question with a probability line chart and market details.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppqf0vwkm04d29brnr-sm-5c8afc6d.webp",
    "position": 334,
-   "caption": "Multi-outcome prediction market with a colored multi-line chart and a list of outcome odds and changes."
+   "caption": "Multi-outcome prediction market with a colored multi-line chart and a list of outcome odds and changes.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp2zbdbpgzf6kqdn6t-sm-d41127bc.webp",
    "position": 335,
-   "caption": "Market details table with an AI summary, source chips and a list of more prediction market cards."
+   "caption": "Market details table with an AI summary, source chips and a list of more prediction market cards.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppk24dxtah7zbks89e-sm-f06ba1a3.webp",
    "position": 336,
-   "caption": "More prediction markets list with odds and change badges, plus a watchlist stock row and data disclaimer."
+   "caption": "More prediction markets list with odds and change badges, plus a watchlist stock row and data disclaimer.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppve521zr0ea690eb2-sm-9b3a06c8.webp",
    "position": 337,
-   "caption": "Expanded prediction markets list with a see less button, a watchlist stock row and a data provider footer."
+   "caption": "Expanded prediction markets list with a see less button, a watchlist stock row and a data provider footer.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppmhp10xsfj2msabxc-sm-c528c166.webp",
    "position": 338,
-   "caption": "Analyst price target range bar above a table of firm ratings and dates for a stock."
+   "caption": "Analyst price target range bar above a table of firm ratings and dates for a stock.",
+   "types": [
+    "Charts"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppdbsy345adasxk4b8-sm-225a69d6.webp",
    "position": 339,
-   "caption": "Expanded table of analyst firm ratings with green rating tags and a See less link."
+   "caption": "Expanded table of analyst firm ratings with green rating tags and a See less link.",
+   "types": [],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp0v9ek7ftrwg969qr-sm-4059c8e8.webp",
    "position": 340,
-   "caption": "List of research report cards with headlines, author, date and a View button for each."
+   "caption": "List of research report cards with headlines, author, date and a View button for each.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp5casnmb3wcgdcv6r-sm-4827b6de.webp",
    "position": 341,
-   "caption": "Collapsed research report card with View Source button above an AI analyst ratings synthesis."
+   "caption": "Collapsed research report card with View Source button above an AI analyst ratings synthesis.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppm2mg9dx935jdz41w-sm-8b736cac.webp",
    "position": 342,
-   "caption": "Expanded research report card showing a serif summary of the report above an analyst synthesis."
+   "caption": "Expanded research report card showing a serif summary of the report above an analyst synthesis.",
+   "types": [],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp4njcwe7yxzrwqayw-sm-8a3b5eed.webp",
    "position": 343,
-   "caption": "End of analyst synthesis followed by a company profile table with symbol, CEO, sector and exchange."
+   "caption": "End of analyst synthesis followed by a company profile table with symbol, CEO, sector and exchange.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppf0bnj4nsvpqe8nqk-sm-67221a3c.webp",
    "position": 344,
-   "caption": "News story with a large hero image, headline and body text with source citation chips."
+   "caption": "News story with a large hero image, headline and body text with source citation chips.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pprpbxztfgjn1r14yy-sm-0b0e5131.webp",
    "position": 345,
-   "caption": "End of a news article with source chips, Ask follow up and Summary buttons, and a Listen action bar."
+   "caption": "End of a news article with source chips, Ask follow up and Summary buttons, and a Listen action bar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppn187mkxvkd56gqt5-sm-38d38270.webp",
    "position": 346,
-   "caption": "News story summary with bullet points, source chips, and a loading audio button in the bottom bar."
+   "caption": "News story summary with bullet points, source chips, and a loading audio button in the bottom bar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppm9fnvsjctp2fhs17-sm-a6dabbbe.webp",
    "position": 347,
-   "caption": "News story summary playing as audio, with a pause button beside like, dislike and share icons."
+   "caption": "News story summary playing as audio, with a pause button beside like, dislike and share icons.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppb6esrbzc60k4rjsb-sm-a762579b.webp",
    "position": 348,
-   "caption": "News story summary with a filled thumbs-up icon after the story was liked."
+   "caption": "News story summary with a filled thumbs-up icon after the story was liked.",
+   "types": [
+    "Feedback",
+    "Like and Upvote"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp7qtqsnds0ggeqzc5-sm-229c7c47.webp",
    "position": 349,
-   "caption": "News story with a toast saying that liking stories will help personalize the feed."
+   "caption": "News story with a toast saying that liking stories will help personalize the feed.",
+   "types": [
+    "Acknowledgement and Success",
+    "Like and Upvote"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppzsrhcbtjhsemw7yj-sm-d190d6ff.webp",
    "position": 350,
-   "caption": "Empty search field with an inline error message saying something went wrong and a try again link."
+   "caption": "Empty search field with an inline error message saying something went wrong and a try again link.",
+   "types": [
+    "Error",
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pptah8t85143dk6ym9-sm-a6c08708.webp",
    "position": 351,
-   "caption": "Search field with typed query showing a list of autocomplete suggestions above the keyboard."
+   "caption": "Search field with typed query showing a list of autocomplete suggestions above the keyboard.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp7175vw4c6mxfre8q-sm-b6f34c12.webp",
    "position": 352,
-   "caption": "Search in progress showing the query being searched and chips of 26 news sources being read."
+   "caption": "Search in progress showing the query being searched and chips of 26 news sources being read.",
+   "types": [
+    "Loading",
+    "Search"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppe7edxy4jqk34vjns-sm-bff981a6.webp",
    "position": 353,
-   "caption": "News story card with a large photo below a searching recent news loading banner."
+   "caption": "News story card with a large photo below a searching recent news loading banner.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppjcdh77vm17pg729c-sm-20ee1aff.webp",
    "position": 354,
-   "caption": "Search results listing recent news headlines with source icons and times above a photo story card."
+   "caption": "Search results listing recent news headlines with source icons and times above a photo story card.",
+   "types": [
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppqdy0zz4qd3hbc2c7-sm-75251644.webp",
    "position": 355,
-   "caption": "Refined search results with recent news headlines and a story card with a photo of a steaming cup."
+   "caption": "Refined search results with recent news headlines and a story card with a photo of a steaming cup.",
+   "types": [
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppd2j8x4mwanzesdt1-sm-35e5907d.webp",
    "position": 356,
-   "caption": "Scrolled news story summary with bullet points, source tags, full article link, and listen and share actions."
+   "caption": "Scrolled news story summary with bullet points, source tags, full article link, and listen and share actions.",
+   "types": [
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppw3ewxshawr6kdcrq-sm-a41d7875.webp",
    "position": 357,
-   "caption": "Feed tuning sheet with a custom topic field and grouped topic chips for politics and tech."
+   "caption": "Feed tuning sheet with a custom topic field and grouped topic chips for politics and tech.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppga5c8d6zfnf89s15-sm-0d0cc393.webp",
    "position": 358,
-   "caption": "Empty prompt field with character counter and send button over a blurred topic list, keyboard open."
+   "caption": "Empty prompt field with character counter and send button over a blurred topic list, keyboard open.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppvhvkf733mnv6chm0-sm-d1ee020c.webp",
    "position": 359,
-   "caption": "Custom topic field filled with \"News\" and a 4/250 counter above the keyboard, ready to submit."
+   "caption": "Custom topic field filled with \"News\" and a 4/250 counter above the keyboard, ready to submit.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp06b3r67sh5s0qznk-sm-27807c31.webp",
    "position": 360,
-   "caption": "Feed tuning sheet showing the saved custom topic \"News\" with an edit icon above topic chips."
+   "caption": "Feed tuning sheet showing the saved custom topic \"News\" with an edit icon above topic chips.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppx1s6171y34ppnamx-sm-c2881c0e.webp",
    "position": 361,
-   "caption": "Topic chips with World Affairs and Asia highlighted in teal to show more of them in the feed."
+   "caption": "Topic chips with World Affairs and Asia highlighted in teal to show more of them in the feed.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pps2m8sr5dyz4vqc8a-sm-ca3af6f1.webp",
    "position": 362,
-   "caption": "Scrolled topic list with Lifestyle, Entertainment and Arts & Culture chip groups."
+   "caption": "Scrolled topic list with Lifestyle, Entertainment and Arts & Culture chip groups.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppzz22q7jferq52bdq-sm-cf3cf934.webp",
    "position": 363,
-   "caption": "Arts & Culture chips with Arts, History, Photography and Architecture selected in teal."
+   "caption": "Arts & Culture chips with Arts, History, Photography and Architecture selected in teal.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp6y90vzg8m2b2szpz-sm-41945b40.webp",
    "position": 364,
-   "caption": "Topic chips with History marked in red to see less, beside teal chips marked to see more."
+   "caption": "Topic chips with History marked in red to see less, beside teal chips marked to see more.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppnj48d02y4kgamxry-sm-69f29742.webp",
    "position": 365,
-   "caption": "Discover news feed loading with skeleton placeholder cards below category tabs."
+   "caption": "Discover news feed loading with skeleton placeholder cards below category tabs.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Skeleton"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp6dpm3dbh160xds0r-sm-4f53f9b3.webp",
    "position": 366,
-   "caption": "News feed with a large story card and a toast saying the feed was refreshed."
+   "caption": "News feed with a large story card and a toast saying the feed was refreshed.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppxykbckgjnxa3s1dt-sm-dec859cb.webp",
    "position": 367,
-   "caption": "Discover feed of news story cards with photos, headlines, Listen and share actions, and topic tabs."
+   "caption": "Discover feed of news story cards with photos, headlines, Listen and share actions, and topic tabs.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppqy1n52x7nymqw3pn-sm-6934454f.webp",
    "position": 368,
-   "caption": "Settings list with profile row, illustrated Pro upgrade banner, incognito toggle and menu items."
+   "caption": "Settings list with profile row, illustrated Pro upgrade banner, incognito toggle and menu items.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppj7yaek4xwzz0rr8x-sm-902e9ad1.webp",
    "position": 369,
-   "caption": "Settings list with incognito toggle, Pro subscription status, orders, theme and model options."
+   "caption": "Settings list with incognito toggle, Pro subscription status, orders, theme and model options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp0dy2tvbe8zngz2c8-sm-64329f90.webp",
    "position": 370,
-   "caption": "Settings list with voice, two-factor authentication, notifications, map provider and help links."
+   "caption": "Settings list with voice, two-factor authentication, notifications, map provider and help links.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppxpgm2eqqee0na0ct-sm-e4a03009.webp",
    "position": 371,
-   "caption": "Bottom of settings with help, social links, privacy policy, terms, sign out and app version."
+   "caption": "Bottom of settings with help, social links, privacy policy, terms, sign out and app version.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppvbb2fj1ep37eqm9w-sm-72b368d1.webp",
    "position": 372,
-   "caption": "Settings page with an account switcher dropdown showing the current account and an Add account option."
+   "caption": "Settings page with an account switcher dropdown showing the current account and an Add account option.",
+   "types": [
+    "Settings and Preferences",
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp466pbmph28tw5fm3-sm-6aed5d81.webp",
    "position": 373,
-   "caption": "Sign-in sheet with logo and options to continue with Apple, Google, email or single sign-on."
+   "caption": "Sign-in sheet with logo and options to continue with Apple, Google, email or single sign-on.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pps7rabv0ayhgrgkp6-sm-4071ebc7.webp",
    "position": 374,
-   "caption": "Empty email sign-in form with a disabled Continue button and the keyboard open."
+   "caption": "Empty email sign-in form with a disabled Continue button and the keyboard open.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp0dqft0y4e1pmx6fr-sm-cd42ab04.webp",
    "position": 375,
-   "caption": "Email sign-in form with an entered address and an active Continue button above the keyboard."
+   "caption": "Email sign-in form with an entered address and an active Continue button above the keyboard.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppmf3hdtt6dzk8x0gf-sm-8903edce.webp",
    "position": 376,
-   "caption": "Check your email message saying a login link was sent, with an option to enter the code manually."
+   "caption": "Check your email message saying a login link was sent, with an option to enter the code manually.",
+   "types": [
+    "Verification"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppae11v04p438htfda-sm-176dd9b9.webp",
    "position": 377,
-   "caption": "Email verification code field with a disabled Continue button and a numeric keypad."
+   "caption": "Email verification code field with a disabled Continue button and a numeric keypad.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp9evpddxv711t402v-sm-98c8447e.webp",
    "position": 378,
-   "caption": "Entered verification code with a loading spinner while the code is being checked."
+   "caption": "Entered verification code with a loading spinner while the code is being checked.",
+   "types": [
+    "Verification",
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppgwt5xx981hwt8cgn-sm-84dd91d2.webp",
    "position": 379,
-   "caption": "Home with a Search and Computer toggle, a centered logo and an Ask anything input bar."
+   "caption": "Home with a Search and Computer toggle, a centered logo and an Ask anything input bar.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppzb5tydfccbxwfvb0-sm-328d2afe.webp",
    "position": 380,
-   "caption": "Settings list with an account switcher dropdown showing two accounts, a delete icon and an Add account option."
+   "caption": "Settings list with an account switcher dropdown showing two accounts, a delete icon and an Add account option.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp0kch09njk9cdt9ar-sm-126817c3.webp",
    "position": 381,
-   "caption": "Account page with letter avatar, username, email, subscription, AI data retention toggle and delete link."
+   "caption": "Account page with letter avatar, username, email, subscription, AI data retention toggle and delete link.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppdyp6ya0515j5gfcb-sm-0dc5d0dd.webp",
    "position": 382,
-   "caption": "Account page showing a newly added profile photo above username, email and data retention toggle."
+   "caption": "Account page showing a newly added profile photo above username, email and data retention toggle.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp3x1tw8ycny5yhvpf-sm-cff08ae1.webp",
    "position": 383,
-   "caption": "Username edit page with a single text field and a disabled Update button."
+   "caption": "Username edit page with a single text field and a disabled Update button.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppjj46wvrcxq697hhh-sm-61280b70.webp",
    "position": 384,
-   "caption": "Username field in focus with keyboard open and an active Update button."
+   "caption": "Username field in focus with keyboard open and an active Update button.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppktq1ty23wgxrz6zp-sm-269af962.webp",
    "position": 385,
-   "caption": "Username edit field with keyboard open and a small card sliding in from the left edge."
+   "caption": "Username edit field with keyboard open and a small card sliding in from the left edge.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppz87e0hpb6vvdr592-sm-c40a7292.webp",
    "position": 386,
-   "caption": "Username field with keyboard open after saving, Update button greyed out again."
+   "caption": "Username field with keyboard open after saving, Update button greyed out again.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppy7zy667beqj65yh7-sm-f0c04ee7.webp",
    "position": 387,
-   "caption": "Account page with profile photo and updated username, AI data retention toggle switched on."
+   "caption": "Account page with profile photo and updated username, AI data retention toggle switched on.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppx6qbgpkamqphw063-sm-132fbae1.webp",
    "position": 388,
-   "caption": "Account page with the AI data retention toggle turned off below username and email rows."
+   "caption": "Account page with the AI data retention toggle turned off below username and email rows.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp5zwn1vrzec1rxbg1-sm-723b3213.webp",
    "position": 389,
-   "caption": "Settings list with profile photo, incognito toggle, Pro subscription status and model options."
+   "caption": "Settings list with profile photo, incognito toggle, Pro subscription status and model options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp6dhf58jb5tgv3qpn-sm-f9669f2e.webp",
    "position": 390,
-   "caption": "Account page with a popover offering to pick from the photo library or take a photo for the avatar."
+   "caption": "Account page with a popover offering to pick from the photo library or take a photo for the avatar.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppxhfcyrpj2x4s3vp2-sm-5e063827.webp",
    "position": 391,
-   "caption": "Delete account warning listing data consequences with a username confirmation field and disabled button."
+   "caption": "Delete account warning listing data consequences with a username confirmation field and disabled button.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppdq7dnx1953zfahs9-sm-57aee03f.webp",
    "position": 392,
-   "caption": "Delete account confirmation with typed username, active red delete button and keyboard open."
+   "caption": "Delete account confirmation with typed username, active red delete button and keyboard open.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppzr56kj08jbxbjnhp-sm-68430460.webp",
    "position": 393,
-   "caption": "Signed-out home with a prompt to log in and save threads above an Ask anything input bar."
+   "caption": "Signed-out home with a prompt to log in and save threads above an Ask anything input bar.",
+   "types": [
+    "Login",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppzx2ywwy34m1ttdgt-sm-7c73a25c.webp",
    "position": 394,
-   "caption": "Bottom sheet explaining incognito mode is on, with an option to turn it off over settings."
+   "caption": "Bottom sheet explaining incognito mode is on, with an option to turn it off over settings.",
+   "types": [
+    "Settings and Preferences",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppb3vmpsba6131m1ex-sm-327c9416.webp",
    "position": 395,
-   "caption": "Settings list with incognito mode toggle switched on, plus Pro, orders and model options."
+   "caption": "Settings list with incognito mode toggle switched on, plus Pro, orders and model options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppypb92gcs0wmgzha6-sm-07915670.webp",
    "position": 396,
-   "caption": "Pro membership page listing Pro Support, Pro Discord and Manage subscription links."
+   "caption": "Pro membership page listing Pro Support, Pro Discord and Manage subscription links.",
+   "types": [
+    "Settings and Preferences",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppkx7saj0syv9v09cc-sm-ac2efef0.webp",
    "position": 397,
-   "caption": "Empty orders page with a box icon and a note that orders will show up here."
+   "caption": "Empty orders page with a box icon and a note that orders will show up here.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp98rk3dz3jz5hn33m-sm-8b762e50.webp",
    "position": 398,
-   "caption": "Empty reservations page with Current, Past and Canceled tabs and a building icon."
+   "caption": "Empty reservations page with Current, Past and Canceled tabs and a building icon.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppkegv5d5awkf46r2f-sm-d7c5034d.webp",
    "position": 399,
-   "caption": "Theme options for light, dark or system appearance above a grid of alternate app icons."
+   "caption": "Theme options for light, dark or system appearance above a grid of alternate app icons.",
+   "types": [
+    "Settings and Preferences",
+    "Select",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pph3kryv6pgw93pzh8-sm-fcdbcdd6.webp",
    "position": 400,
-   "caption": "Theme settings with Light, Dark and System cards, Dark selected, above a grid of alternate app icons."
+   "caption": "Theme settings with Light, Dark and System cards, Dark selected, above a grid of alternate app icons.",
+   "types": [
+    "Settings and Preferences",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp6hd700qht4kz2dd9-sm-c8e726b6.webp",
    "position": 401,
-   "caption": "Settings list with an account header, incognito toggle, Pro subscription, theme and language rows."
+   "caption": "Settings list with an account header, incognito toggle, Pro subscription, theme and language rows.",
+   "types": [
+    "Settings and Preferences",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp4d0rrg585tvyy41v-sm-8340f1f0.webp",
    "position": 402,
-   "caption": "Side menu with artifacts, connectors and projects above an inbox of recent search threads."
+   "caption": "Side menu with artifacts, connectors and projects above an inbox of recent search threads.",
+   "types": [
+    "Dark Mode"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppn6vmcvymgesbtgc4-sm-6ab4da79.webp",
    "position": 403,
-   "caption": "Empty AI prompt home with a faint wordmark, Search and Computer toggle and an Ask anything input bar."
+   "caption": "Empty AI prompt home with a faint wordmark, Search and Computer toggle and an Ask anything input bar.",
+   "types": [
+    "Home",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp0ezddt1chpthqfff-sm-22529020.webp",
    "position": 404,
-   "caption": "AI answer to a matcha latte recipe query with video thumbnails, ingredient list and follow-up field."
+   "caption": "AI answer to a matcha latte recipe query with video thumbnails, ingredient list and follow-up field.",
+   "types": [
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppcq11b8bmewqnrv91-sm-961cfb3a.webp",
    "position": 405,
-   "caption": "News discovery feed with category tabs and large story cards with listen and share actions."
+   "caption": "News discovery feed with category tabs and large story cards with listen and share actions.",
+   "types": [
+    "Browse and Discover",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppjnfrpfq0vykkftx9-sm-c2e19dcc.webp",
    "position": 406,
-   "caption": "System alert confirming the app icon was changed, over the light theme and icon grid."
+   "caption": "System alert confirming the app icon was changed, over the light theme and icon grid.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pppxp93gc700b6ptmx-sm-953f5f03.webp",
    "position": 407,
-   "caption": "Light theme settings with System appearance selected and a new app icon checked in the icon grid."
+   "caption": "Light theme settings with System appearance selected and a new app icon checked in the icon grid.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pphanyp3d77h0wpj2t-sm-fa7af7bb.webp",
    "position": 408,
-   "caption": "Language settings list with App Language and AI language rows, AI language set to autodetect."
+   "caption": "Language settings list with App Language and AI language rows, AI language set to autodetect.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppnj76qg30j2cnwy6h-sm-e69a11ad.webp",
    "position": 409,
-   "caption": "Language list with Default autodetect checked above English, Arabic, Bengali, French and more."
+   "caption": "Language list with Default autodetect checked above English, Arabic, Bengali, French and more.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp16vyzw3rj3vxn71t-sm-ff82d152.webp",
    "position": 410,
-   "caption": "Language settings with AI language now set to English (English)."
+   "caption": "Language settings with AI language now set to English (English).",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppejds95x3w67wkjfd-sm-228b0f7c.webp",
    "position": 411,
-   "caption": "Personalization settings with occupation and custom instruction fields, response options and memory toggles."
+   "caption": "Personalization settings with occupation and custom instruction fields, response options and memory toggles.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppmxb6xbg9rgq71pan-sm-3e455558.webp",
    "position": 412,
-   "caption": "Scrolled personalization settings showing memory toggles, edit memories and a Finance watchlist row."
+   "caption": "Scrolled personalization settings showing memory toggles, edit memories and a Finance watchlist row.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp4h1t0h8j22y0g4nn-sm-c5bac177.webp",
    "position": 413,
-   "caption": "Empty occupation entry sheet with placeholder text, Cancel and disabled Save buttons above a keyboard."
+   "caption": "Empty occupation entry sheet with placeholder text, Cancel and disabled Save buttons above a keyboard.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp41zk2ya2vpmh6rtt-sm-b9e51aa0.webp",
    "position": 414,
-   "caption": "Occupation sheet with Designer typed in and an enabled teal Save button above the keyboard."
+   "caption": "Occupation sheet with Designer typed in and an enabled teal Save button above the keyboard.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppe3j3z8v0b812eq5n-sm-373dc1b6.webp",
    "position": 415,
-   "caption": "Personalization settings with occupation filled in as Designer above response and memory options."
+   "caption": "Personalization settings with occupation filled in as Designer above response and memory options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppcq8a0m503cqxj7zm-sm-961396ce.webp",
    "position": 416,
-   "caption": "Empty memories page with a centered 'No memories yet' message under a back button and more menu."
+   "caption": "Empty memories page with a centered 'No memories yet' message under a back button and more menu.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp6q80j6t7kn334a0e-sm-012bc802.webp",
    "position": 417,
-   "caption": "List of saved AI memories with category labels, dates and a more menu on each entry."
+   "caption": "List of saved AI memories with category labels, dates and a more menu on each entry.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppkh0zfkjb5m2pkk13-sm-0bad5626.webp",
    "position": 418,
-   "caption": "Memory list with a small popup menu offering a red Delete option for one memory."
+   "caption": "Memory list with a small popup menu offering a red Delete option for one memory.",
+   "types": [
+    "Action Option",
+    "Delete"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppz51k3a6hdrrj0j53-sm-b9fefaa7.webp",
    "position": 419,
-   "caption": "Delete memory confirmation dialog with Cancel and red Delete buttons over a dimmed memory list."
+   "caption": "Delete memory confirmation dialog with Cancel and red Delete buttons over a dimmed memory list.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppzabctn188x2kbtky-sm-6a459756.webp",
    "position": 420,
-   "caption": "Updated memory list after deletion, now starting with the language preference entry."
+   "caption": "Updated memory list after deletion, now starting with the language preference entry.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppk0e7afe0tr9y2dtx-sm-2f4903d4.webp",
    "position": 421,
-   "caption": "Empty finance watchlist with a note that nothing is added yet and an Add more button."
+   "caption": "Empty finance watchlist with a note that nothing is added yet and an Add more button.",
+   "types": [
+    "Settings and Preferences",
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppresdngg0387j01rj-sm-34abd5b9.webp",
    "position": 422,
-   "caption": "Stock search sheet with an empty search field and suggested tickers, each with an add button."
+   "caption": "Stock search sheet with an empty search field and suggested tickers, each with an add button.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppnpqmfwfrh3636sqq-sm-18150aa3.webp",
    "position": 423,
-   "caption": "Stock search results for nvidia listing three NVIDIA tickers with add buttons."
+   "caption": "Stock search results for nvidia listing three NVIDIA tickers with add buttons.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppab6zacv6yv8q55h0-sm-1de6e6ff.webp",
    "position": 424,
-   "caption": "Stock search results for nvidia with the NVDA ticker added, shown by a remove icon."
+   "caption": "Stock search results for nvidia with the NVDA ticker added, shown by a remove icon.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp32psm32p4s5t1bt3-sm-a32bded1.webp",
    "position": 425,
-   "caption": "Finance watchlist listing Apple, NVIDIA and Take-Two stocks with remove icons and an Add more button."
+   "caption": "Finance watchlist listing Apple, NVIDIA and Take-Two stocks with remove icons and an Add more button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppcw2nfh3k3881nkpy-sm-a929a644.webp",
    "position": 426,
-   "caption": "Two-factor authentication setup with a QR code to scan, a manual key and a Next button."
+   "caption": "Two-factor authentication setup with a QR code to scan, a manual key and a Next button.",
+   "types": [
+    "Verification"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp8mc8n3zhtweyy5nt-sm-1bbab496.webp",
    "position": 427,
-   "caption": "Two-factor authentication status saying the account is protected, with a Disable button."
+   "caption": "Two-factor authentication status saying the account is protected, with a Disable button.",
+   "types": [
+    "Verification",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppv4g5rvbw2mza9489-sm-261aab0c.webp",
    "position": 428,
-   "caption": "Empty six-digit authenticator code field with a disabled Verify button and a number pad."
+   "caption": "Empty six-digit authenticator code field with a disabled Verify button and a number pad.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppp0c5z4dc8y81w58p-sm-a21ffaa2.webp",
    "position": 429,
-   "caption": "Six-digit authenticator code entered with an active Verify button above a number pad."
+   "caption": "Six-digit authenticator code entered with an active Verify button above a number pad.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp167b462q0srfe9hw-sm-81b19092.webp",
    "position": 430,
-   "caption": "Grid of ten backup codes with instructions and Copy codes and Done buttons."
+   "caption": "Grid of ten backup codes with instructions and Copy codes and Done buttons.",
+   "types": [
+    "Verification"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppnd7r7kx75xgrp158-sm-1917fdd5.webp",
    "position": 431,
-   "caption": "Task templates as cards for news digest, market forecast and entertainment, each with an add Task button."
+   "caption": "Task templates as cards for news digest, market forecast and entertainment, each with an add Task button.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppydezvnkymphst45c-sm-ac0581a1.webp",
    "position": 432,
-   "caption": "Tasks list showing one scheduled news prompt set to repeat weekly on Tuesday at 1:00 PM."
+   "caption": "Tasks list showing one scheduled news prompt set to repeat weekly on Tuesday at 1:00 PM.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pphqr68ykt48z7bdbd-sm-7a75b407.webp",
    "position": 433,
-   "caption": "New task form with instructions, daily schedule, time, notification and search mode dropdowns."
+   "caption": "New task form with instructions, daily schedule, time, notification and search mode dropdowns.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp40xbw7t4hbbmq07s-sm-37550d57.webp",
    "position": 434,
-   "caption": "Bottom sheet listing repeat options Daily, Weekly, Monthly, Yearly and Once over a new task form."
+   "caption": "Bottom sheet listing repeat options Daily, Weekly, Monthly, Yearly and Once over a new task form.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp43qgkg9jrzkht66d-sm-0cadd2b6.webp",
    "position": 435,
-   "caption": "New task form set to a weekly schedule on Monday at 11:42 AM with notification and search mode."
+   "caption": "New task form set to a weekly schedule on Monday at 11:42 AM with notification and search mode.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppfg6bsgb1nbwk55sw-sm-6babe889.webp",
    "position": 436,
-   "caption": "Bottom sheet with weekday chips and a scrolling time wheel set to 11:42 AM, with a Confirm button."
+   "caption": "Bottom sheet with weekday chips and a scrolling time wheel set to 11:42 AM, with a Confirm button.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppq06kkj43qfetbbyc-sm-2a23043e.webp",
    "position": 437,
-   "caption": "Day and time bottom sheet with Tuesday chip selected and a time wheel at 11:42 AM."
+   "caption": "Day and time bottom sheet with Tuesday chip selected and a time wheel at 11:42 AM.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pphhmpjk2g14hnrrd4-sm-01211bec.webp",
    "position": 438,
-   "caption": "Day and time bottom sheet with Tuesday selected and the time wheel scrolled to 1:00 PM."
+   "caption": "Day and time bottom sheet with Tuesday selected and the time wheel scrolled to 1:00 PM.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppnsvqhw6qhvff1rbt-sm-76715ea1.webp",
    "position": 439,
-   "caption": "New task form updated to a weekly schedule on Tuesday at 1:00 PM with Cancel and Save buttons."
+   "caption": "New task form updated to a weekly schedule on Tuesday at 1:00 PM with Cancel and Save buttons.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppp7d8t79f2hst7a2n-sm-91ee89d5.webp",
    "position": 440,
-   "caption": "Bottom sheet for choosing search mode between Search and Deep research over the new task form."
+   "caption": "Bottom sheet for choosing search mode between Search and Deep research over the new task form.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp4cexsgqr7fg1whsg-sm-1ce9a43d.webp",
    "position": 441,
-   "caption": "New task form with instructions, weekly schedule, notification and search mode dropdowns, and Save button."
+   "caption": "New task form with instructions, weekly schedule, notification and search mode dropdowns, and Save button.",
+   "types": [],
+   "elements": [
+    "Button",
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp2tk5ahsam4yx2j8c-sm-65b38fc7.webp",
    "position": 442,
-   "caption": "Task list with a bottom sheet offering Edit, Pause and Delete options for a scheduled task."
+   "caption": "Task list with a bottom sheet offering Edit, Pause and Delete options for a scheduled task.",
+   "types": [
+    "Action Option",
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppypcbk1ee20xawrjs-sm-5f067b16.webp",
    "position": 443,
-   "caption": "Tasks list showing a scheduled weekly news task grouped under a Paused section."
+   "caption": "Tasks list showing a scheduled weekly news task grouped under a Paused section.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp8v7c2xzsh4ynw6cy-sm-7506f22e.webp",
    "position": 444,
-   "caption": "Notification settings list with toggles all on for activity, tasks, sharing, discover, usage and updates."
+   "caption": "Notification settings list with toggles all on for activity, tasks, sharing, discover, usage and updates.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppnc8zmv239nk107gt-sm-09ce299c.webp",
    "position": 445,
-   "caption": "Notification settings with the first three toggles switched off and the rest still on."
+   "caption": "Notification settings with the first three toggles switched off and the rest still on.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppwcbth0rj07gze4vp-sm-d93f08c4.webp",
    "position": 446,
-   "caption": "Sign out confirmation dialog over the settings list, with Cancel and red Sign out buttons."
+   "caption": "Sign out confirmation dialog over the settings list, with Cancel and red Sign out buttons.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pppck8x3hafp9788q7-sm-94e4cfa3.webp",
    "position": 447,
-   "caption": "Sign-in sheet with logo and buttons to continue with Apple, Google, email or single sign-on."
+   "caption": "Sign-in sheet with logo and buttons to continue with Apple, Google, email or single sign-on.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppan7yzydz11wtbm5q-sm-535a40a3.webp",
    "position": 448,
-   "caption": "Empty email field under a sign-in heading, with a disabled continue button at the bottom."
+   "caption": "Empty email field under a sign-in heading, with a disabled continue button at the bottom.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp0n3zs8zde7d2nz7y-sm-ec5461d7.webp",
    "position": 449,
-   "caption": "Email sign-in form with a filled email field, active continue button and keyboard open."
+   "caption": "Email sign-in form with a filled email field, active continue button and keyboard open.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppbyed1nggvpstg1vt-sm-6d2ffc35.webp",
    "position": 450,
-   "caption": "Check your email message saying a temporary login link was sent, with an enter code manually link."
+   "caption": "Check your email message saying a temporary login link was sent, with an enter code manually link.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppgph7xh8gtq47nnw5-sm-c10d81e7.webp",
    "position": 451,
-   "caption": "Code entry field under a check your email message, with a numeric keypad and continue button."
+   "caption": "Code entry field under a check your email message, with a numeric keypad and continue button.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppnps60ztgwn7d1gkq-sm-e2c008ac.webp",
    "position": 452,
-   "caption": "Six-digit login code entered with a loading spinner shown while the code is checked."
+   "caption": "Six-digit login code entered with a loading spinner shown while the code is checked.",
+   "types": [
+    "Verification",
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppn974200w68f84gfs-sm-15f0511d.webp",
    "position": 453,
-   "caption": "Signed-in home with Search and Computer tabs, a completed task notice and an ask anything input bar."
+   "caption": "Signed-in home with Search and Computer tabs, a completed task notice and an ask anything input bar.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp5sdt4nva6njrqena-sm-8d5f3dd7.webp",
    "position": 454,
-   "caption": "Home screen widgets in medium and small sizes with an Ask anything field and quick action shortcuts."
+   "caption": "Home screen widgets in medium and small sizes with an Ask anything field and quick action shortcuts.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/ppdj9665b8yyzz5yhn-sm-ad77c9e9.webp",
    "position": 455,
-   "caption": "Large and medium widgets asking what you want to get done, with Search and Computer buttons."
+   "caption": "Large and medium widgets asking what you want to get done, with Search and Computer buttons.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6248B807QSTHAKY6TV29J9Q/pp2g4vjjx64qjevpv5-sm-f6306e71.webp",
    "position": 456,
-   "caption": "Large and medium widgets listing completed and running AI tasks above Search and Computer buttons."
+   "caption": "Large and medium widgets listing completed and running AI tasks above Search and Computer buttons.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   }
  ]
 }

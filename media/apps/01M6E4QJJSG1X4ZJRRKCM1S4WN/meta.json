@@ -14,2242 +14,4468 @@
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppc7dg0qkhfsw4w95a-lg-4f582ffb.webp",
    "position": 1,
-   "caption": "Dark marketing landing page with a large headline, sign up button and a product preview of an issue tracker."
+   "caption": "Dark marketing landing page with a large headline, sign up button and a product preview of an issue tracker.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppb5mst6g54cb6prw5-lg-bf31d0da.webp",
    "position": 2,
-   "caption": "Workspace signup with Google, email and SAML SSO options plus a log in link."
+   "caption": "Workspace signup with Google, email and SAML SSO options plus a log in link.",
+   "types": [
+    "Signup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppghkbdeg7w8c8ba64-lg-5042a76c.webp",
    "position": 3,
-   "caption": "Email address entry with an empty field, continue button and back to login link."
+   "caption": "Email address entry with an empty field, continue button and back to login link.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp7v29w013by5xh0c8-lg-6b07d5e5.webp",
    "position": 4,
-   "caption": "Email address field filled in with a hidden address above a continue with email button."
+   "caption": "Email address field filled in with a hidden address above a continue with email button.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppvxyapgzepqn6fm4g-lg-d480df25.webp",
    "position": 5,
-   "caption": "Check your email message saying a temporary login link was sent, with an enter code manually button."
+   "caption": "Check your email message saying a temporary login link was sent, with an enter code manually button.",
+   "types": [
+    "Verification"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppvfw5azfc2p1ck24b-lg-d9613a43.webp",
    "position": 6,
-   "caption": "Login code entry with an empty code field and a continue with login code button."
+   "caption": "Login code entry with an empty code field and a continue with login code button.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp7pa9d7kdqg2rvdpj-lg-bbd8c9b7.webp",
    "position": 7,
-   "caption": "Login code field filled with a ten-character code above a continue with login code button."
+   "caption": "Login code field filled with a ten-character code above a continue with login code button.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppa28pgqck2k5btzaf-lg-7e36eb01.webp",
    "position": 8,
-   "caption": "Create a new workspace form with name and URL fields, hosting region dropdown and a required error."
+   "caption": "Create a new workspace form with name and URL fields, hosting region dropdown and a required error.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppy5dm8cspnj89v1c2-lg-451dbb38.webp",
    "position": 9,
-   "caption": "Workspace creation form with name and URL fields, a hosting region dropdown and a create button."
+   "caption": "Workspace creation form with name and URL fields, a hosting region dropdown and a create button.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Button",
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppgs2bjgcnw2fw2c0h-lg-cb719d61.webp",
    "position": 10,
-   "caption": "Welcome message with the app icon, short product tagline, get started button and step dots."
+   "caption": "Welcome message with the app icon, short product tagline, get started button and step dots.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Button",
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppqd2nkkxf3j890pkx-lg-ff32b294.webp",
    "position": 11,
-   "caption": "Theme choice between light and dark previews with a continue button and step dots."
+   "caption": "Theme choice between light and dark previews with a continue button and step dots.",
+   "types": [
+    "Account Setup",
+    "Select",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppjw056k0b0mwgnjd0-lg-85d39958.webp",
    "position": 12,
-   "caption": "Command menu intro prompting a Command plus K shortcut shown as keyboard keys."
+   "caption": "Command menu intro prompting a Command plus K shortcut shown as keyboard keys.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp61fxa7j8dfszxzfq-lg-a004b72e.webp",
    "position": 13,
-   "caption": "GitHub integration prompt listing three benefits with an authenticate button and skip link."
+   "caption": "GitHub integration prompt listing three benefits with an authenticate button and skip link.",
+   "types": [
+    "Feature Info",
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pptz3nke34k7sayayn-lg-fe9189fd.webp",
    "position": 14,
-   "caption": "Invite co-workers form with an email field, send invites button and skip options."
+   "caption": "Invite co-workers form with an email field, send invites button and skip options.",
+   "types": [
+    "Invite Teammates"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppgm0vpzezbsjd14zk-lg-7123c4f6.webp",
    "position": 15,
-   "caption": "Subscribe to updates step with changelog and marketing email toggles off and a follow on X button."
+   "caption": "Subscribe to updates step with changelog and marketing email toggles off and a follow on X button.",
+   "types": [
+    "Account Setup",
+    "Follow and Subscribe"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp70xb9e6tpz47zv2x-lg-04d9c384.webp",
    "position": 16,
-   "caption": "Subscribe to updates step with both email toggles switched on and an active continue button."
+   "caption": "Subscribe to updates step with both email toggles switched on and an active continue button.",
+   "types": [
+    "Account Setup",
+    "Follow and Subscribe"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pprw2b9gk13sh3w76e-lg-790de91e.webp",
    "position": 17,
-   "caption": "Onboarding completion message with three tip cards for inviting the team, integrations and keyboard shortcuts."
+   "caption": "Onboarding completion message with three tip cards for inviting the team, integrations and keyboard shortcuts.",
+   "types": [
+    "Account Setup",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp4k71c6xcrj446pty-lg-006d7954.webp",
    "position": 18,
-   "caption": "AI assistant start page with an empty prompt box, skills menu and example prompt cards beside a sidebar."
+   "caption": "AI assistant start page with an empty prompt box, skills menu and example prompt cards beside a sidebar.",
+   "types": [
+    "Empty State",
+    "Suggestions and Similar Items",
+    "Home"
+   ],
+   "elements": [
+    "Text Field",
+    "Side Navigation"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppgecwyvzadrn91qw8-lg-ef387c37.webp",
    "position": 19,
-   "caption": "AI prompt box filled with a question asking which tasks need to be completed, ready to send."
+   "caption": "AI prompt box filled with a question asking which tasks need to be completed, ready to send.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppppd0qwfxdxw08vjn-lg-31b5d703.webp",
    "position": 20,
-   "caption": "AI chat thread showing the user's question and a thinking status while the assistant checks assigned issues."
+   "caption": "AI chat thread showing the user's question and a thinking status while the assistant checks assigned issues.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppkjrj1c7rqsb7221f-sm-0e3e314b.webp",
    "position": 21,
-   "caption": "AI chat reply listing three open assigned issues with status icons, a due date and progress summary."
+   "caption": "AI chat reply listing three open assigned issues with status icons, a due date and progress summary.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppdbc1ehrp7ybr4cfg-sm-f08aa074.webp",
    "position": 22,
-   "caption": "AI prompt box with an open skills dropdown listing a saved skill and a manage skills option."
+   "caption": "AI prompt box with an open skills dropdown listing a saved skill and a manage skills option.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp5f70p0nz3tzyhf8h-sm-570149da.webp",
    "position": 23,
-   "caption": "AI prompt box with a selected skill inserted as a tag, ready to send."
+   "caption": "AI prompt box with a selected skill inserted as a tag, ready to send.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pptpermz8k7kpejxjn-sm-40e31aba.webp",
    "position": 24,
-   "caption": "AI assistant welcome panel with a long prompt typed into the message box and a sidebar of workspace links."
+   "caption": "AI assistant welcome panel with a long prompt typed into the message box and a sidebar of workspace links.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppamm2cx4869p4e41f-sm-04f05d2a.webp",
    "position": 25,
-   "caption": "AI prompt box with an attached mobile banking design image preview below the typed text."
+   "caption": "AI prompt box with an attached mobile banking design image preview below the typed text.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppcctqqahqdgsrvzne-sm-0e90c693.webp",
    "position": 26,
-   "caption": "AI chat thread with the sent prompt and image while the assistant shows a thinking status."
+   "caption": "AI chat thread with the sent prompt and image while the assistant shows a thinking status.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp33q76y7ge2q9kj81-sm-0136326c.webp",
    "position": 27,
-   "caption": "AI chat reply starting to list frontend tasks generated from an uploaded design, with a jump-to-latest pill."
+   "caption": "AI chat reply starting to list frontend tasks generated from an uploaded design, with a jump-to-latest pill.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppmqzvpjg9fz1m9m3t-sm-d60878d4.webp",
    "position": 28,
-   "caption": "Completed AI reply listing issues with acceptance criteria, priority, labels and suggested next steps."
+   "caption": "Completed AI reply listing issues with acceptance criteria, priority, labels and suggested next steps.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp1x05yfgfeegv4js2-sm-b11ba303.webp",
    "position": 29,
-   "caption": "AI chat reply with a toast in the corner confirming the message was copied to the clipboard."
+   "caption": "AI chat reply with a toast in the corner confirming the message was copied to the clipboard.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppy8y6dcykjbpnhp9g-sm-a595b01e.webp",
    "position": 30,
-   "caption": "AI chat thread with a dropdown menu open offering copy as markdown and delete options."
+   "caption": "AI chat thread with a dropdown menu open offering copy as markdown and delete options.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppt5hhfyagcpy23yq0-sm-48ce5109.webp",
    "position": 31,
-   "caption": "Empty AI assistant start page with a toast confirming the chat was deleted and an undo option."
+   "caption": "Empty AI assistant start page with a toast confirming the chat was deleted and an undo option.",
+   "types": [
+    "Delete"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppcr00tm8ppwtang7r-sm-f04f21b5.webp",
    "position": 32,
-   "caption": "Empty inbox with a sidebar menu and an outlined tray icon reading No notifications."
+   "caption": "Empty inbox with a sidebar menu and an outlined tray icon reading No notifications.",
+   "types": [
+    "Empty State",
+    "Notifications"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppjy4375bdvszk5q8w-sm-f921159a.webp",
    "position": 33,
-   "caption": "Inbox list of project and initiative update reminders beside a panel showing 7 unread notifications."
+   "caption": "Inbox list of project and initiative update reminders beside a panel showing 7 unread notifications.",
+   "types": [
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp3q1rspfz90xt1892-sm-3dd184d0.webp",
    "position": 34,
-   "caption": "Inbox with an overdue issue notification opened, showing issue details, activity log and properties."
+   "caption": "Inbox with an overdue issue notification opened, showing issue details, activity log and properties.",
+   "types": [
+    "Notifications",
+    "Goal and Task",
+    "Date and Time",
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppt7tpfcq2c388scva-sm-f951a7f8.webp",
    "position": 35,
-   "caption": "Snooze popover over an issue notification with times like an hour from now, tomorrow and next week."
+   "caption": "Snooze popover over an issue notification with times like an hour from now, tomorrow and next week.",
+   "types": [
+    "Notifications"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppg1gfg97jg4pw5h9c-sm-2fbddc05.webp",
    "position": 36,
-   "caption": "Inbox after snoozing, with an initiative update reminder open and an empty update composer."
+   "caption": "Inbox after snoozing, with an initiative update reminder open and an empty update composer.",
+   "types": [
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppnga5th67kmpgwy88-sm-977fb19d.webp",
    "position": 37,
-   "caption": "Inbox with a Notification deleted toast and undo button after removing a notification."
+   "caption": "Inbox with a Notification deleted toast and undo button after removing a notification.",
+   "types": [
+    "Notifications",
+    "Delete"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppd9ab384whq0p8b6v-sm-e5599538.webp",
    "position": 38,
-   "caption": "Empty My issues list with an outline illustration, assigned/created tabs and a create new issue button."
+   "caption": "Empty My issues list with an outline illustration, assigned/created tabs and a create new issue button.",
+   "types": [
+    "Empty State",
+    "Goal and Task"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppyzy0kx2wj6730tex-sm-b6c7c629.webp",
    "position": 39,
-   "caption": "Assigned issues list grouped by status with label chips, project tags and due dates."
+   "caption": "Assigned issues list grouped by status with label chips, project tags and due dates.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppvt3raxkbqwfc4wnn-sm-0ce26b02.webp",
    "position": 40,
-   "caption": "Long list of created issues with status icons, parent issues, labels, projects and dates."
+   "caption": "Long list of created issues with status icons, parent issues, labels, projects and dates.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppxb2qgxxkf85tq3nz-sm-de6004d8.webp",
    "position": 41,
-   "caption": "AI assistant prompt box with skills menu and example suggestion cards for projects and research."
+   "caption": "AI assistant prompt box with skills menu and example suggestion cards for projects and research.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppdwvehjj507mz76hb-sm-e6978e62.webp",
    "position": 42,
-   "caption": "Empty project updates feed with an outline illustration, feed filter tabs and a new update button."
+   "caption": "Empty project updates feed with an outline illustration, feed filter tabs and a new update button.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pphqy877g5fjtxfrh5-sm-2c511d83.webp",
    "position": 43,
-   "caption": "Project update post showing on-track status, written progress, a status change and a reply field."
+   "caption": "Project update post showing on-track status, written progress, a status change and a reply field.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppxtk8ry42vjk56q96-sm-2b1640a5.webp",
    "position": 44,
-   "caption": "Empty project update composer dialog with on-track status chip over an empty Pulse feed."
+   "caption": "Empty project update composer dialog with on-track status chip over an empty Pulse feed.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp8nj71tzqq9mj2b24-sm-466afd8a.webp",
    "position": 45,
-   "caption": "Project update dialog filled with a progress note, status change and Post update button."
+   "caption": "Project update dialog filled with a progress note, status change and Post update button.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppa5py80mx636m8xkr-sm-4cc6de64.webp",
    "position": 46,
-   "caption": "Project activity page showing the posted update, reply field, properties panel and milestones."
+   "caption": "Project activity page showing the posted update, reply field, properties panel and milestones.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppqtkahe6z8tqyb0bb-sm-827ab1a2.webp",
    "position": 47,
-   "caption": "Project update in Pulse feed with an options menu open offering subscribe, copy link and more."
+   "caption": "Project update in Pulse feed with an options menu open offering subscribe, copy link and more.",
+   "types": [
+    "Action Option",
+    "Follow and Subscribe"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppytaqxnfakzb6vkpf-sm-5a1b48ae.webp",
    "position": 48,
-   "caption": "Project update in Pulse feed with a toast confirming the user subscribed to the project."
+   "caption": "Project update in Pulse feed with a toast confirming the user subscribed to the project.",
+   "types": [
+    "Acknowledgement and Success",
+    "Follow and Subscribe"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppa00fep074xjets83-sm-c76cc54a.webp",
    "position": 49,
-   "caption": "Empty projects page with a line-drawn cube icon, short explanation and a create new project button."
+   "caption": "Empty projects page with a line-drawn cube icon, short explanation and a create new project button.",
+   "types": [
+    "Empty State",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp3ndgjej73j4sq8zq-sm-b5a2c2c5.webp",
    "position": 50,
-   "caption": "Projects table listing three projects with health, priority, lead, target date and progress status columns."
+   "caption": "Projects table listing three projects with health, priority, lead, target date and progress status columns.",
+   "types": [
+    "Goal and Task",
+    "Dashboard"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppg1b63p21zsf405vk-sm-c89740de.webp",
    "position": 51,
-   "caption": "Projects table with a side panel open on a Health tab counting projects on track or missing updates."
+   "caption": "Projects table with a side panel open on a Health tab counting projects on track or missing updates.",
+   "types": [
+    "Filter and Sort",
+    "Dashboard"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp38ypf64mz86d0yg5-sm-e406003b.webp",
    "position": 52,
-   "caption": "Projects table with a side panel on the Leads tab showing project counts per lead and no lead."
+   "caption": "Projects table with a side panel on the Leads tab showing project counts per lead and no lead.",
+   "types": [
+    "Filter and Sort",
+    "Dashboard"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp50nmzq2qqwvvp26p-sm-33191804.webp",
    "position": 53,
-   "caption": "Empty views page with a stacked layers icon, explanation of custom filtered views and a create button."
+   "caption": "Empty views page with a stacked layers icon, explanation of custom filtered views and a create button.",
+   "types": [
+    "Empty State",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp9smp6p7q011y2mzm-sm-e7000205.webp",
    "position": 54,
-   "caption": "Saved issue views list grouped into personal and team sections with owner column."
+   "caption": "Saved issue views list grouped into personal and team sections with owner column.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp77tgkjjc3t4tq4hw-sm-b3760c50.webp",
    "position": 55,
-   "caption": "Projects tab of saved views showing a personal On Track Projects view with its owner."
+   "caption": "Projects tab of saved views showing a personal On Track Projects view with its owner.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppa360he6w3xvk5hgv-sm-b493d131.webp",
    "position": 56,
-   "caption": "New view editor with empty name and description fields above a grouped list of all workspace issues."
+   "caption": "New view editor with empty name and description fields above a grouped list of all workspace issues.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppje45swp7te3epppw-sm-1c8ae7fa.webp",
    "position": 57,
-   "caption": "View editor filled in with the name High Priority Tasks and a description above the issue list."
+   "caption": "View editor filled in with the name High Priority Tasks and a description above the issue list.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp8nn0m8h9wrk5gqhy-sm-fd788167.webp",
    "position": 58,
-   "caption": "Filter menu open on the view editor, listing issue properties such as status, assignee, priority and labels."
+   "caption": "Filter menu open on the view editor, listing issue properties such as status, assignee, priority and labels.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppnkx2z1gstjzsqeth-sm-abcd5762.webp",
    "position": 59,
-   "caption": "Nested filter submenu showing priority levels with issue counts, opened from the filter menu."
+   "caption": "Nested filter submenu showing priority levels with issue counts, opened from the filter menu.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppxykeem0g8rh1538t-sm-234b4546.webp",
    "position": 60,
-   "caption": "View editor with a Priority is High filter chip applied and issues grouped by In Progress, Todo and Done."
+   "caption": "View editor with a Priority is High filter chip applied and issues grouped by In Progress, Todo and Done.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp9vfm5zvxbjgdqh8w-sm-35450c70.webp",
    "position": 61,
-   "caption": "View editor with save location switched to Workspace, ready to save the filtered high priority view."
+   "caption": "View editor with save location switched to Workspace, ready to save the filtered high priority view.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppr0jnf7pcz8v82qdj-sm-cc60fbfb.webp",
    "position": 62,
-   "caption": "Saved view showing filtered issues, a details panel with assignee breakdown and a success toast."
+   "caption": "Saved view showing filtered issues, a details panel with assignee breakdown and a success toast.",
+   "types": [
+    "Acknowledgement and Success",
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppy1sx7fs72697as18-sm-6aaac090.webp",
    "position": 63,
-   "caption": "AI assistant welcome prompt with a sidebar 'More' menu open listing Drafts, Initiatives, Members and Teams."
+   "caption": "AI assistant welcome prompt with a sidebar 'More' menu open listing Drafts, Initiatives, Members and Teams.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppkctsytdk5tc3fys6-sm-2d2bd64a.webp",
    "position": 64,
-   "caption": "Empty drafts page with a line drawing of stacked notes and a pencil and the message 'No active drafts'."
+   "caption": "Empty drafts page with a line drawing of stacked notes and a pencil and the message 'No active drafts'.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp27skzscd3w1vd1ys-sm-60ef524a.webp",
    "position": 65,
-   "caption": "Drafts page showing two unsent project update cards with titles, timestamps and text previews."
+   "caption": "Drafts page showing two unsent project update cards with titles, timestamps and text previews.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppakfyptxgmj6n0y9s-sm-083a65b2.webp",
    "position": 66,
-   "caption": "Initiatives intro with a small illustration, explanation text and a Create new initiative button."
+   "caption": "Initiatives intro with a small illustration, explanation text and a Create new initiative button.",
+   "types": [
+    "Empty State",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp506pkqwbn2z1m65y-sm-1dadeacb.webp",
    "position": 67,
-   "caption": "Active initiatives table listing five initiatives with owner, Q2 2026 target, projects and health columns."
+   "caption": "Active initiatives table listing five initiatives with owner, Q2 2026 target, projects and health columns.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppvyhkcvev84rjmz20-sm-fb6e54bc.webp",
    "position": 68,
-   "caption": "Initiatives page with an empty inline form for a new initiative, a summary, a target date and an owner."
+   "caption": "Initiatives page with an empty inline form for a new initiative, a summary, a target date and an owner.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppqjkn4e621gfartvf-sm-98ec4775.webp",
    "position": 69,
-   "caption": "Inline new initiative form filled in with a title and a summary, ready to create."
+   "caption": "Inline new initiative form filled in with a title and a summary, ready to create.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppt5dgjg6s6j7e3vsw-sm-ae48711e.webp",
    "position": 70,
-   "caption": "Target date popover with a calendar grid, a text input and Day, Month, Quarter, Half-year, Year options."
+   "caption": "Target date popover with a calendar grid, a text input and Day, Month, Quarter, Half-year, Year options.",
+   "types": [
+    "Calendar",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pppwa8kk5xb1xnn7y7-sm-431e0dd6.webp",
    "position": 71,
-   "caption": "Target date popover in quarter mode with Q1 to Q4 choices for 2026, 2027 and 2028."
+   "caption": "Target date popover in quarter mode with Q1 to Q4 choices for 2026, 2027 and 2028.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp43vnc8jg4rktkgzc-sm-29813c95.webp",
    "position": 72,
-   "caption": "New initiative form with the target date set to Q2 2026 and an owner still to pick."
+   "caption": "New initiative form with the target date set to Q2 2026 and an owner still to pick.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp0yn3hazdbzsqh3mf-sm-21de2a53.webp",
    "position": 73,
-   "caption": "New initiative form with the Q2 2026 target date and an owner assigned, before creating."
+   "caption": "New initiative form with the Q2 2026 target date and an owner assigned, before creating.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp56abwfsz146r33ad-sm-2ae90041.webp",
    "position": 74,
-   "caption": "Active initiatives table listing the new initiative with its owner, Q2 2026 target, projects and health."
+   "caption": "Active initiatives table listing the new initiative with its owner, Q2 2026 target, projects and health.",
+   "types": [
+    "Goal and Task",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppn9gff37pk70vmmz3-sm-fcdc1554.webp",
    "position": 75,
-   "caption": "Initiative overview page with properties, description and a table of linked projects with health and status."
+   "caption": "Initiative overview page with properties, description and a table of linked projects with health and status.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppsmpm6szvc1n8t9h7-sm-e906a902.webp",
    "position": 76,
-   "caption": "Initiative overview showing the latest posted update marked on track above the description."
+   "caption": "Initiative overview showing the latest posted update marked on track above the description.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp2scr70d5m788v9r7-sm-923ad25b.webp",
    "position": 77,
-   "caption": "Initiative overview with a right panel of properties, a progress area chart, health tabs and recent activity."
+   "caption": "Initiative overview with a right panel of properties, a progress area chart, health tabs and recent activity.",
+   "types": [
+    "Charts",
+    "Multi-Column Layout"
+   ],
+   "elements": [
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppcy3vprwzakmk8g4j-sm-fb0ac4d1.webp",
    "position": 78,
-   "caption": "Initiative overview with a hover tooltip on the progress chart showing a linked project's details."
+   "caption": "Initiative overview with a hover tooltip on the progress chart showing a linked project's details.",
+   "types": [
+    "Charts",
+    "Multi-Column Layout"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp4nz41p5ff4zgn28h-sm-6f54240e.webp",
    "position": 79,
-   "caption": "Initiative activity tab with a comment composer, posted status update and creation log beside a progress panel."
+   "caption": "Initiative activity tab with a comment composer, posted status update and creation log beside a progress panel.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp0n9s0pyxgvnqpkyk-sm-20e29405.webp",
    "position": 80,
-   "caption": "Initiative projects tab with a yearly timeline showing two projects as bars along months."
+   "caption": "Initiative projects tab with a yearly timeline showing two projects as bars along months.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp1m2619ykr6e9bxbq-sm-5c654ba2.webp",
    "position": 81,
-   "caption": "Project timeline with a side panel showing a selected project's properties, dates and milestones."
+   "caption": "Project timeline with a side panel showing a selected project's properties, dates and milestones.",
+   "types": [
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pph9hka3d1wm7tbjtv-sm-7b30f0c4.webp",
    "position": 82,
-   "caption": "Project side panel scrolled to milestones, a scope progress chart and an activity log beside a timeline."
+   "caption": "Project side panel scrolled to milestones, a scope progress chart and an activity log beside a timeline.",
+   "types": [
+    "Charts",
+    "Progress",
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp1p4kd6wgz0r6579t-sm-9c913593.webp",
    "position": 83,
-   "caption": "Project timeline in a year view with a tooltip reading \"Drag to add dependency\" over a project bar."
+   "caption": "Project timeline in a year view with a tooltip reading \"Drag to add dependency\" over a project bar.",
+   "types": [],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppk32stt75y9jnmjcr-sm-30d82229.webp",
    "position": 84,
-   "caption": "Project roadmap timeline with a dotted red line linking two projects as a dependency."
+   "caption": "Project roadmap timeline with a dotted red line linking two projects as a dependency.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp1sfpeae0xc8w8f2f-sm-8bacfd84.webp",
    "position": 85,
-   "caption": "Project timeline with a popover showing a blocking dependency and an option to remove it."
+   "caption": "Project timeline with a popover showing a blocking dependency and an option to remove it.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pppvrc4bcaf05frmnr-sm-9924bd97.webp",
    "position": 86,
-   "caption": "Workspace members table listing names, status, join date, teams and last seen."
+   "caption": "Workspace members table listing names, status, join date, teams and last seen.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Badge",
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp1s470kcfb6k5yws6-sm-86af71f0.webp",
    "position": 87,
-   "caption": "Invite to workspace dialog with an empty email field, team selector and Send invites button."
+   "caption": "Invite to workspace dialog with an empty email field, team selector and Send invites button.",
+   "types": [
+    "Invite Teammates"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppsef5p2a87pwtyvwv-sm-b0253b83.webp",
    "position": 88,
-   "caption": "Invite dialog filled with several email addresses and a team selected, ready to send invites."
+   "caption": "Invite dialog filled with several email addresses and a team selected, ready to send invites.",
+   "types": [
+    "Invite Teammates"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp33bhwy05ya8xmdsm-sm-1248682c.webp",
    "position": 89,
-   "caption": "Members table with three newly invited admins and a toast confirming 3 invites sent."
+   "caption": "Members table with three newly invited admins and a toast confirming 3 invites sent.",
+   "types": [
+    "Acknowledgement and Success",
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pprw35zzxdedqew2ac-sm-0d0b2026.webp",
    "position": 90,
-   "caption": "Workspace members table showing invited members with pending admin status and assigned teams."
+   "caption": "Workspace members table showing invited members with pending admin status and assigned teams.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp0t0ze6wfw5x5cz0h-sm-f9c2a0af.webp",
    "position": 91,
-   "caption": "Member detail page listing two completed issues assigned to the person, with labels and due dates."
+   "caption": "Member detail page listing two completed issues assigned to the person, with labels and due dates.",
+   "types": [
+    "User / Group Profile",
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp6vm3zc674crxav70-sm-ff644467.webp",
    "position": 92,
-   "caption": "Member detail page on the Created tab, showing a long list of issues with status icons and labels."
+   "caption": "Member detail page on the Created tab, showing a long list of issues with status icons and labels.",
+   "types": [
+    "User / Group Profile",
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppwvyt66hba5mbmrn2-sm-e434348b.webp",
    "position": 93,
-   "caption": "Empty customers page with an outline illustration, explanation text and a create new customer button."
+   "caption": "Empty customers page with an outline illustration, explanation text and a create new customer button.",
+   "types": [
+    "Empty State",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppqdgxkxv8xmcgazxn-sm-0081284a.webp",
    "position": 94,
-   "caption": "Customers table with one company row showing annual revenue, size, prospect status and owner."
+   "caption": "Customers table with one company row showing annual revenue, size, prospect status and owner.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppv16n14wnqb97rjsn-sm-ca32d99e.webp",
    "position": 95,
-   "caption": "Create customer dialog with logo upload, name, owner, status, tier, revenue, size and domain fields."
+   "caption": "Create customer dialog with logo upload, name, owner, status, tier, revenue, size and domain fields.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppf83yd7y2f7b6jw0w-sm-48f5cd3b.webp",
    "position": 96,
-   "caption": "Filled create customer dialog with an uploaded logo, name, prospect status, revenue and size."
+   "caption": "Filled create customer dialog with an uploaded logo, name, prospect status, revenue and size.",
+   "types": [],
+   "elements": [
+    "Button",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp3v2azgx4rgrs27c9-sm-43131545.webp",
    "position": 97,
-   "caption": "Customers table with the new company listed and a customer created toast in the corner."
+   "caption": "Customers table with the new company listed and a customer created toast in the corner.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp9pd44rttgmc7k8vg-sm-f1aa3a56.webp",
    "position": 98,
-   "caption": "Customer profile with status, revenue and size, and an empty requests section with an illustration."
+   "caption": "Customer profile with status, revenue and size, and an empty requests section with an illustration.",
+   "types": [
+    "Empty State",
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp4794j5yakza0wmsx-sm-1951f78e.webp",
    "position": 99,
-   "caption": "Customer profile listing one newly added feature request under the requests section."
+   "caption": "Customer profile listing one newly added feature request under the requests section.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppsjkmv7mmg98sfvtv-sm-a125f761.webp",
    "position": 100,
-   "caption": "Customer profile with one request listed and a toast confirming the request was added to an issue."
+   "caption": "Customer profile with one request listed and a toast confirming the request was added to an issue.",
+   "types": [
+    "Acknowledgement and Success",
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp341bmw45e2awfb8k-sm-b065817c.webp",
    "position": 101,
-   "caption": "Inline composer for a new customer request with source link, cancel and add buttons above an empty state."
+   "caption": "Inline composer for a new customer request with source link, cancel and add buttons above an empty state.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppf3jgjqw3cnmhfbqf-sm-e9d45ce0.webp",
    "position": 102,
-   "caption": "Customer request composer filled with a feature idea, set to create a new issue with a matching title."
+   "caption": "Customer request composer filled with a feature idea, set to create a new issue with a matching title.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp63gr40kkv7yqmwvt-sm-69968024.webp",
    "position": 103,
-   "caption": "Request composer with a small popover field for pasting a source link."
+   "caption": "Request composer with a small popover field for pasting a source link.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppa11584yyheexznc1-sm-01febd21.webp",
    "position": 104,
-   "caption": "Request composer with an expanded blurred source link field beside the linked new issue."
+   "caption": "Request composer with an expanded blurred source link field beside the linked new issue.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp6rcngx4pspc9zyka-sm-81a79cb3.webp",
    "position": 105,
-   "caption": "Completed customer request composer with source attached, ready to add to a new issue."
+   "caption": "Completed customer request composer with source attached, ready to add to a new issue.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppj69gqyspjm3r51er-sm-6f82c1cc.webp",
    "position": 106,
-   "caption": "Teams list table with membership status, member avatars and active project count beside a sidebar."
+   "caption": "Teams list table with membership status, member avatars and active project count beside a sidebar.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp4bbesb9gke9bbhkv-sm-0701c27c.webp",
    "position": 107,
-   "caption": "Team issues list filtered to active, showing four onboarding todo issues with due dates."
+   "caption": "Team issues list filtered to active, showing four onboarding todo issues with due dates.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppj8kp214cgfar5jpx-sm-dba6fab1.webp",
    "position": 108,
-   "caption": "All team issues grouped by In Progress, Todo and Backlog with labels, project tags and due dates."
+   "caption": "All team issues grouped by In Progress, Todo and Backlog with labels, project tags and due dates.",
+   "types": [
+    "Goal and Task",
+    "Date and Time"
+   ],
+   "elements": [
+    "Chip",
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp7bkbhbvgatbtkefy-sm-b6cb6f48.webp",
    "position": 109,
-   "caption": "Empty projects page with a cube illustration, explanation text and a create new project button."
+   "caption": "Empty projects page with a cube illustration, explanation text and a create new project button.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppt361mq6r07sm3fgx-sm-3239929d.webp",
    "position": 110,
-   "caption": "Team projects table listing health, priority, lead, target date and completion percentage."
+   "caption": "Team projects table listing health, priority, lead, target date and completion percentage.",
+   "types": [
+    "Goal and Task",
+    "Progress"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pphxzmwgwfccpsk119-sm-8698023e.webp",
    "position": 111,
-   "caption": "Team saved views list with To Do and UX Issues views, descriptions and owners, under Issues and Projects tabs."
+   "caption": "Team saved views list with To Do and UX Issues views, descriptions and owners, under Issues and Projects tabs.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp4wfvh02hax6k5gbx-sm-1b10830c.webp",
    "position": 112,
-   "caption": "Empty new issue dialog with title and description fields and property chips over an issue list."
+   "caption": "Empty new issue dialog with title and description fields and property chips over an issue list.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppvcjasc1sze4fcgdf-sm-1e45ef24.webp",
    "position": 113,
-   "caption": "New issue dialog filled in with a dark mode toggle title and description, plus a save as draft option."
+   "caption": "New issue dialog filled in with a dark mode toggle title and description, plus a save as draft option.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp1p9h064stzdbppax-sm-d47b19b3.webp",
    "position": 114,
-   "caption": "Issue list showing the newly added issue, with an \"Issue created\" toast in the bottom right corner."
+   "caption": "Issue list showing the newly added issue, with an \"Issue created\" toast in the bottom right corner.",
+   "types": [
+    "Acknowledgement and Success",
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppya5x75tk8psftchc-sm-ec6b7408.webp",
    "position": 115,
-   "caption": "Team issue list grouped under Todo, showing IDs, titles, assignee icons and due dates."
+   "caption": "Team issue list grouped under Todo, showing IDs, titles, assignee icons and due dates.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pptsft24cdwcktp38q-sm-2bb028ec.webp",
    "position": 116,
-   "caption": "Issue detail page with title, description, activity feed, comment box and a properties sidebar."
+   "caption": "Issue detail page with title, description, activity feed, comment box and a properties sidebar.",
+   "types": [
+    "Goal and Task",
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp87r3nh75f1x6bc8x-sm-2360d5e8.webp",
    "position": 117,
-   "caption": "Issue detail with a reaction, a list of sub-issues with labels and a comment containing an image."
+   "caption": "Issue detail with a reaction, a list of sub-issues with labels and a comment containing an image.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp02364w3des6x6zv6-sm-e33f286b.webp",
    "position": 118,
-   "caption": "Emoji picker popover with a search field opened from the reaction button on an issue detail page."
+   "caption": "Emoji picker popover with a search field opened from the reaction button on an issue detail page.",
+   "types": [
+    "Like and Upvote",
+    "Select"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppsbm2njafzdhxbcvz-sm-8c6364b5.webp",
    "position": 119,
-   "caption": "Issue detail page with a checkmark emoji reaction added below the description."
+   "caption": "Issue detail page with a checkmark emoji reaction added below the description.",
+   "types": [
+    "Goal and Task",
+    "Like and Upvote"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp2e3hq9j3yxxkwwbt-sm-8658716a.webp",
    "position": 120,
-   "caption": "Issue detail page with an empty inline sub-issue form showing title, description and property chips."
+   "caption": "Issue detail page with an empty inline sub-issue form showing title, description and property chips.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppm9pz6ryfzs8gjej3-sm-c943dc6b.webp",
    "position": 121,
-   "caption": "Issue detail with a filled sub-issue form including title, description, priority, assignee and label."
+   "caption": "Issue detail with a filled sub-issue form including title, description, priority, assignee and label.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppwkp9nsawkq659wkm-sm-31a8b4b0.webp",
    "position": 122,
-   "caption": "Issue detail showing one created sub-issue in a list and a new blank sub-issue form below it."
+   "caption": "Issue detail showing one created sub-issue in a list and a new blank sub-issue form below it.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp51dg9993fer7bqb8-sm-61129cb4.webp",
    "position": 123,
-   "caption": "Issue detail with a list of four sub-issues tagged with labels, estimates and assignees."
+   "caption": "Issue detail with a list of four sub-issues tagged with labels, estimates and assignees.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp6egh6yqjgpna0fma-sm-62347bf0.webp",
    "position": 124,
-   "caption": "Issue detail with a toast confirming the user unsubscribed from issue updates."
+   "caption": "Issue detail with a toast confirming the user unsubscribed from issue updates.",
+   "types": [
+    "Acknowledgement and Success",
+    "Follow and Subscribe"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp4rptbwv8f1s7z4zk-sm-ea1ce050.webp",
    "position": 125,
-   "caption": "Issue detail with a comment typed into the activity comment box ready to send."
+   "caption": "Issue detail with a comment typed into the activity comment box ready to send.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp0zmh97qmf1pbq8tg-sm-42b44fd7.webp",
    "position": 126,
-   "caption": "Comment draft on an issue with an attached logo image before sending."
+   "caption": "Comment draft on an issue with an attached logo image before sending.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppbhd838arrdzra18t-sm-bd5cce2a.webp",
    "position": 127,
-   "caption": "Posted comment with an attached image in the issue activity, with reply and new comment fields."
+   "caption": "Posted comment with an attached image in the issue activity, with reply and new comment fields.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppwkd85pwqxsvz9a8b-sm-a7f1777f.webp",
    "position": 128,
-   "caption": "Empty new project dialog with name and summary fields, property chips and a description area."
+   "caption": "Empty new project dialog with name and summary fields, property chips and a description area.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppjxd1b3b0k9h5c586-sm-80e3e8e4.webp",
    "position": 129,
-   "caption": "New project dialog filled with a project name and a short summary above property chips."
+   "caption": "New project dialog filled with a project name and a short summary above property chips.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppgs529df6bj5qcv1t-sm-63769b10.webp",
    "position": 130,
-   "caption": "New project dialog with name and summary entered and a changed document icon for the project."
+   "caption": "New project dialog with name and summary entered and a changed document icon for the project.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppbcqvgy5bxmht1f9z-sm-86770414.webp",
    "position": 131,
-   "caption": "New project dialog with a formatted project brief containing background, goal and target users sections."
+   "caption": "New project dialog with a formatted project brief containing background, goal and target users sections.",
+   "types": [],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pptrbza909cqrnb0b0-sm-1bcc639f.webp",
    "position": 132,
-   "caption": "Projects table listing the new project with health, priority and status, plus a project created toast."
+   "caption": "Projects table listing the new project with health, priority and status, plus a project created toast.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp4p0ex5cq5cek4tg9-sm-834c0fcc.webp",
    "position": 133,
-   "caption": "Project overview with title, brief and a right panel of properties, milestones and activity."
+   "caption": "Project overview with title, brief and a right panel of properties, milestones and activity.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp5ajczy96cyt9jkqh-sm-e85e9749.webp",
    "position": 134,
-   "caption": "New project dialog with an icon picker popover showing color swatches, icon search and a grid of icons."
+   "caption": "New project dialog with an icon picker popover showing color swatches, icon search and a grid of icons.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Color Picker",
+    "Tab",
+    "Tile",
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppmq82xfzxs7ycnkzq-sm-82df0f65.webp",
    "position": 135,
-   "caption": "Emoji picker popover in a new project dialog with search, frequently used and smileys sections."
+   "caption": "Emoji picker popover in a new project dialog with search, frequently used and smileys sections.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp20b0psv5mcyn9thp-sm-34e81296.webp",
    "position": 136,
-   "caption": "Emoji picker popover filtered by the search term \"book\", showing book emoji results."
+   "caption": "Emoji picker popover filtered by the search term \"book\", showing book emoji results.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp8esgxkhqx1cs2cwd-sm-ffae741d.webp",
    "position": 137,
-   "caption": "Project overview with properties, latest status update, milestones list and a progress panel in a sidebar."
+   "caption": "Project overview with properties, latest status update, milestones list and a progress panel in a sidebar.",
+   "types": [
+    "Goal and Task",
+    "Dashboard",
+    "Multi-Column Layout"
+   ],
+   "elements": [
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppxct34hr4fyc6s66q-sm-561eb887.webp",
    "position": 138,
-   "caption": "Project overview scrolled sidebar with a progress burn-up chart, assignee breakdown and activity log."
+   "caption": "Project overview scrolled sidebar with a progress burn-up chart, assignee breakdown and activity log.",
+   "types": [
+    "Charts",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppzpjj12yd43jwh2p6-sm-f4165a5a.webp",
    "position": 139,
-   "caption": "Project progress chart with a hovered data point showing the completed count for a date."
+   "caption": "Project progress chart with a hovered data point showing the completed count for a date.",
+   "types": [
+    "Charts",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppcmagxzn9qjtgw8p5-sm-83336a30.webp",
    "position": 140,
-   "caption": "Project updates tab with a field to write a status update above earlier update posts."
+   "caption": "Project updates tab with a field to write a status update above earlier update posts.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppvc27g4vrvx8pby94-sm-d10c1b5c.webp",
    "position": 141,
-   "caption": "Project issues list grouped by In Progress, Todo and Done, filtered by a selected milestone."
+   "caption": "Project issues list grouped by In Progress, Todo and Done, filtered by a selected milestone.",
+   "types": [
+    "Goal and Task",
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppv5gk4cs46rdpk98w-sm-a7ac1bdc.webp",
    "position": 142,
-   "caption": "Project overview with status, priority, lead and dates, a milestones list and a progress panel."
+   "caption": "Project overview with status, priority, lead and dates, a milestones list and a progress panel.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppr304227v3aeev006-sm-78acc89d.webp",
    "position": 143,
-   "caption": "Project page with a status dropdown listing Backlog, Planned, In Progress, Completed and Canceled."
+   "caption": "Project page with a status dropdown listing Backlog, Planned, In Progress, Completed and Canceled.",
+   "types": [
+    "Edit",
+    "Select",
+    "Set"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppa93rt6h0zwj4vyx1-sm-1ef49cf7.webp",
    "position": 144,
-   "caption": "Project overview showing the status updated to In Progress and a start date set in the properties row."
+   "caption": "Project overview showing the status updated to In Progress and a start date set in the properties row.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp2ge4cqhn1xn6vjrn-sm-8fce0ac9.webp",
    "position": 145,
-   "caption": "Project page with a priority dropdown offering No priority, Urgent, High, Medium and Low."
+   "caption": "Project page with a priority dropdown offering No priority, Urgent, High, Medium and Low.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pptbymjstxmy90fk5f-sm-fb5b6813.webp",
    "position": 146,
-   "caption": "Project overview with priority now set to Urgent in the properties row and sidebar panel."
+   "caption": "Project overview with priority now set to Urgent in the properties row and sidebar panel.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppf84g8hj1qjdvndxg-sm-ad08bd72.webp",
    "position": 147,
-   "caption": "Project page with a lead dropdown listing team members and an invite-and-add option."
+   "caption": "Project page with a lead dropdown listing team members and an invite-and-add option.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppdx6tx38vk7st6vb2-sm-89c7b872.webp",
    "position": 148,
-   "caption": "Project overview with a lead assigned, shown as an avatar in the properties row and panel."
+   "caption": "Project overview with a lead assigned, shown as an avatar in the properties row and panel.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp1z2cx2k586s52ptf-sm-9cd5e543.webp",
    "position": 149,
-   "caption": "Project overview page with a target date calendar popover showing March 2026 and day to year range options."
+   "caption": "Project overview page with a target date calendar popover showing March 2026 and day to year range options.",
+   "types": [
+    "Edit",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp4gwxtm5btb90yq8z-sm-94305167.webp",
    "position": 150,
-   "caption": "Project overview with brief, properties sidebar, date range set, milestones list and progress chart."
+   "caption": "Project overview with brief, properties sidebar, date range set, milestones list and progress chart.",
+   "types": [
+    "Dashboard",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppstf1sqjj1x0rw4wj-sm-379729d3.webp",
    "position": 151,
-   "caption": "Project page with a more-options menu open listing Members, Labels and Create Slack channel."
+   "caption": "Project page with a more-options menu open listing Members, Labels and Create Slack channel.",
+   "types": [
+    "Action Option",
+    "Edit"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppq4wrsnbdt0vhyj9z-sm-24808e0c.webp",
    "position": 152,
-   "caption": "Labels submenu with an empty search field prompting to type to create a new label on a project."
+   "caption": "Labels submenu with an empty search field prompting to type to create a new label on a project.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp1s2tkqtet7dzxtge-sm-c9514a9a.webp",
    "position": 153,
-   "caption": "Labels submenu with \"User Research\" typed and an option to create it as a new label."
+   "caption": "Labels submenu with \"User Research\" typed and an option to create it as a new label.",
+   "types": [],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp4njg7025h1kcsyb2-sm-a4aac466.webp",
    "position": 154,
-   "caption": "Label color menu listing grey, purple, teal, green, yellow, orange, pink and red options."
+   "caption": "Label color menu listing grey, purple, teal, green, yellow, orange, pink and red options.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Color Picker",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppxhdsw1t51rb4f9a6-sm-4c1fc9b0.webp",
    "position": 155,
-   "caption": "Project overview showing a new green User Research label in the properties and sidebar."
+   "caption": "Project overview showing a new green User Research label in the properties and sidebar.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp8h6r63zjze80azk3-sm-4a76746f.webp",
    "position": 156,
-   "caption": "Slack app permission request for Linear with workspace and webhook channel dropdowns, Allow disabled."
+   "caption": "Slack app permission request for Linear with workspace and webhook channel dropdowns, Allow disabled.",
+   "types": [
+    "Permission",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppg0r7zxn8sq1bd7tg-sm-9f3dd9b7.webp",
    "position": 157,
-   "caption": "Slack authorization page with a channel chosen for the webhook and an active Allow button."
+   "caption": "Slack authorization page with a channel chosen for the webhook and an active Allow button.",
+   "types": [
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppx32s3y5p6kncwtbs-sm-e56f5fb0.webp",
    "position": 158,
-   "caption": "Project overview page with an open menu to create a new document or add a link under Resources."
+   "caption": "Project overview page with an open menu to create a new document or add a link under Resources.",
+   "types": [],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppk2xp4pa0z9kn7998-sm-7b838cf0.webp",
    "position": 159,
-   "caption": "Blank new document editor with a title placeholder and Start writing prompt inside a project."
+   "caption": "Blank new document editor with a title placeholder and Start writing prompt inside a project.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppv7s55pcked1b0gay-sm-c1e21589.webp",
    "position": 160,
-   "caption": "Product requirements document with overview, problem statement and objective sections in a project."
+   "caption": "Product requirements document with overview, problem statement and objective sections in a project.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppz3ajc7g8dwwa35jq-sm-825c1a66.webp",
    "position": 161,
-   "caption": "Product document starred, with the document now listed under Favorites in the sidebar."
+   "caption": "Product document starred, with the document now listed under Favorites in the sidebar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp6yaf6tcstk9wz1y9-sm-8644bcda.webp",
    "position": 162,
-   "caption": "Product document page with an open more-actions menu listing move, duplicate, rename, favorite and delete."
+   "caption": "Product document page with an open more-actions menu listing move, duplicate, rename, favorite and delete.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp00tbaxrj07km7mtb-sm-3e497777.webp",
    "position": 163,
-   "caption": "Document actions menu with a Move to submenu listing projects and initiatives under a filter field."
+   "caption": "Document actions menu with a Move to submenu listing projects and initiatives under a filter field.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppm3w7znj1qq8vcmye-sm-aa68603c.webp",
    "position": 164,
-   "caption": "Product document with a toast confirming it was moved to another project and a view project link."
+   "caption": "Product document with a toast confirming it was moved to another project and a view project link.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppyf8ny66c71szw22c-sm-5070da25.webp",
    "position": 165,
-   "caption": "Project overview with properties, linked document resource, description, milestones and progress panel."
+   "caption": "Project overview with properties, linked document resource, description, milestones and progress panel.",
+   "types": [
+    "Goal and Task",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp63xnhbd8rcps3x3a-sm-32cc6c56.webp",
    "position": 166,
-   "caption": "Duplicated product document titled with (copy) and a toast confirming the duplication."
+   "caption": "Duplicated product document titled with (copy) and a toast confirming the duplication.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pph5hfmncc66dbae9m-sm-49606c91.webp",
    "position": 167,
-   "caption": "Rename popover over a document with the current title selected and a rename or cancel option."
+   "caption": "Rename popover over a document with the current title selected and a rename or cancel option.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppxpza95qf0y2886fn-sm-fd9c32f5.webp",
    "position": 168,
-   "caption": "Rename popover with a new document title typed in and a rename document to option."
+   "caption": "Rename popover with a new document title typed in and a rename document to option.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppc76tbxrafep898vw-sm-01b69e2b.webp",
    "position": 169,
-   "caption": "Product document showing its new title in the heading and breadcrumb after renaming."
+   "caption": "Product document showing its new title in the heading and breadcrumb after renaming.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pph796n99b0zq32aep-sm-35e7a7f2.webp",
    "position": 170,
-   "caption": "Document page with a more-actions menu open and a submenu to save a new template to the workspace."
+   "caption": "Document page with a more-actions menu open and a submenu to save a new template to the workspace.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppp7nzqhktj3mjdbx6-sm-b22a12b3.webp",
    "position": 171,
-   "caption": "Document actions menu with a template submenu offering an existing template or creating a new one."
+   "caption": "Document actions menu with a template submenu offering an existing template or creating a new one.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp04as5cbb1ghh1pbq-sm-c827cf2e.webp",
    "position": 172,
-   "caption": "Product document page with a toast confirming the template was created and a link to view templates."
+   "caption": "Product document page with a toast confirming the template was created and a link to view templates.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppnqfwgh9dr41svwdk-sm-68e559c3.webp",
    "position": 173,
-   "caption": "Document actions menu with a remind-me submenu listing quick reminder times and a custom option."
+   "caption": "Document actions menu with a remind-me submenu listing quick reminder times and a custom option.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppv0jg8556r7rjybw5-sm-036ed6af.webp",
    "position": 174,
-   "caption": "Dialog with a two-month calendar for choosing the date to be reminded about a document."
+   "caption": "Dialog with a two-month calendar for choosing the date to be reminded about a document.",
+   "types": [
+    "Calendar"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp62p9em5t1h406g93-sm-f86e801a.webp",
    "position": 175,
-   "caption": "Reminder date dialog with April 16 selected on a two-month calendar, plus Cancel and Apply buttons."
+   "caption": "Reminder date dialog with April 16 selected on a two-month calendar, plus Cancel and Apply buttons.",
+   "types": [
+    "Calendar"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppex99h55a19shhkpd-sm-a7cf0711.webp",
    "position": 176,
-   "caption": "Document page with a reminder-set toast and a header badge showing the reminder is in 16 days."
+   "caption": "Document page with a reminder-set toast and a header badge showing the reminder is in 16 days.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppma1wpfwjdb1r6e7p-sm-303733c7.webp",
    "position": 177,
-   "caption": "Document version history dialog with tracked text changes, a version list and a highlight changes toggle."
+   "caption": "Document version history dialog with tracked text changes, a version list and a highlight changes toggle.",
+   "types": [],
+   "elements": [
+    "Tab",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pptc9wxwzfr3s0wdsg-sm-f87cb372.webp",
    "position": 178,
-   "caption": "Version history dialog previewing an older document version with a restore version button."
+   "caption": "Version history dialog previewing an older document version with a restore version button.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppf1qh6ffpmg5nhhpk-sm-9463ad36.webp",
    "position": 179,
-   "caption": "Product document page with a toast confirming content was restored and an undo option."
+   "caption": "Product document page with a toast confirming content was restored and an undo option.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp8wr1a6jyq396rzx0-sm-b78f05e9.webp",
    "position": 180,
-   "caption": "Confirmation dialog asking to delete a product document, noting it stays recently deleted for 30 days."
+   "caption": "Confirmation dialog asking to delete a product document, noting it stays recently deleted for 30 days.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppjt5evcra8sb77tgf-sm-13d0c195.webp",
    "position": 181,
-   "caption": "Document page with a subscribers dropdown listing a checked member and an unchecked agent user."
+   "caption": "Document page with a subscribers dropdown listing a checked member and an unchecked agent user.",
+   "types": [
+    "Notifications",
+    "Follow and Subscribe"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppw19fycw7k06smck3-sm-806f1593.webp",
    "position": 182,
-   "caption": "Subscribers dropdown on a document with both a member and the agent user checked."
+   "caption": "Subscribers dropdown on a document with both a member and the agent user checked.",
+   "types": [
+    "Select",
+    "Follow and Subscribe"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp699131hmp0x6dnd6-sm-569e928f.webp",
    "position": 183,
-   "caption": "Empty project update dialog with an On track status, property change summary and milestone progress."
+   "caption": "Empty project update dialog with an On track status, property change summary and milestone progress.",
+   "types": [
+    "Progress"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppdqsdwmhmq82j1ysq-sm-f47e1277.webp",
    "position": 184,
-   "caption": "Project update dialog with a written message, Save as draft option and milestone progress summary."
+   "caption": "Project update dialog with a written message, Save as draft option and milestone progress summary.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppax47cxkvznsbw75b-sm-82f41c39.webp",
    "position": 185,
-   "caption": "Project overview showing the latest posted update, properties panel, milestones and progress chart."
+   "caption": "Project overview showing the latest posted update, properties panel, milestones and progress chart.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppf5s128d4wbgkqprx-sm-b0b2a6ee.webp",
    "position": 186,
-   "caption": "New project overview with backlog status, empty properties panel and a Write first project update prompt."
+   "caption": "New project overview with backlog status, empty properties panel and a Write first project update prompt.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppqxykg0129kzrpche-sm-e24e8f1f.webp",
    "position": 187,
-   "caption": "Slash command menu in a project description listing headings, lists, checklist, media and code block."
+   "caption": "Slash command menu in a project description listing headings, lists, checklist, media and code block.",
+   "types": [],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp17wbfey533jddb6x-sm-a1973ecf.webp",
    "position": 188,
-   "caption": "Project description with a new empty checklist item inserted above the project brief."
+   "caption": "Project description with a new empty checklist item inserted above the project brief.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp0ztqac90snqrnnra-sm-ee5071d6.webp",
    "position": 189,
-   "caption": "Project description with a first checklist item named Research & Discovery."
+   "caption": "Project description with a first checklist item named Research & Discovery.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppfy4mj64cwcw1n5rb-sm-7c8e1745.webp",
    "position": 190,
-   "caption": "Project description with a five-item checklist of project phases above the project brief."
+   "caption": "Project description with a five-item checklist of project phases above the project brief.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pphs6stc1ytwz5jsf6-sm-36415248.webp",
    "position": 191,
-   "caption": "Project overview with a description checklist, two items checked, and a properties panel on the right."
+   "caption": "Project overview with a description checklist, two items checked, and a properties panel on the right.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp70jh5a3xxdnjna38-sm-08dc22b7.webp",
    "position": 192,
-   "caption": "Project description with an embedded image and an \"Image copied to clipboard\" toast at the bottom right."
+   "caption": "Project description with an embedded image and an \"Image copied to clipboard\" toast at the bottom right.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp029bd06r6fdd6a6k-sm-2463608f.webp",
    "position": 193,
-   "caption": "Selected image in a project description with a hover toolbar for expand, download, copy, link and delete."
+   "caption": "Selected image in a project description with a hover toolbar for expand, download, copy, link and delete.",
+   "types": [
+    "Action Option",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppwbka7dte1n4twbf3-sm-338e02d2.webp",
    "position": 194,
-   "caption": "Fullscreen image viewer showing a logo with zoom level, download, copy, link and close controls."
+   "caption": "Fullscreen image viewer showing a logo with zoom level, download, copy, link and close controls.",
+   "types": [],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppxpqyck72pv5hrae2-sm-7cdf0c3f.webp",
    "position": 195,
-   "caption": "Project page with an embedded logo image and a toast confirming the image was copied to clipboard."
+   "caption": "Project page with an embedded logo image and a toast confirming the image was copied to clipboard.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp2391kmy21v9s4ky1-sm-d3b0e14e.webp",
    "position": 196,
-   "caption": "Empty comment box popover above an image in a project description, ready for input."
+   "caption": "Empty comment box popover above an image in a project description, ready for input.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppjnkkk7q7h1egr360-sm-fc2a981d.webp",
    "position": 197,
-   "caption": "Comment popover above an image with typed text and an active send button."
+   "caption": "Comment popover above an image with typed text and an active send button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp5mjs5z81xt5n3yar-sm-88556de1.webp",
    "position": 198,
-   "caption": "Posted comment thread on an image with a reply field and options menu in a popover."
+   "caption": "Posted comment thread on an image with a reply field and options menu in a popover.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppqpj1z5sh4pay0zv0-sm-25d0cae9.webp",
    "position": 199,
-   "caption": "Project page with a comment popover over an embedded image, where a reply is being typed."
+   "caption": "Project page with a comment popover over an embedded image, where a reply is being typed.",
+   "types": [],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppw703q794k6ds1ma9-sm-3aa0ff07.webp",
    "position": 200,
-   "caption": "Comment thread popover on a project image showing the posted reply and an empty reply field."
+   "caption": "Comment thread popover on a project image showing the posted reply and an empty reply field.",
+   "types": [],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp3t4gjx2zx34p9e48-sm-9af8b714.webp",
    "position": 201,
-   "caption": "Emoji picker with search and frequently used emojis open from a comment on a project image."
+   "caption": "Emoji picker with search and frequently used emojis open from a comment on a project image.",
+   "types": [
+    "Like and Upvote"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppgttkhxd244nd01qv-sm-7c20a3d6.webp",
    "position": 202,
-   "caption": "Comment popover on a project image showing a checkmark emoji reaction with a count of one."
+   "caption": "Comment popover on a project image showing a checkmark emoji reaction with a count of one.",
+   "types": [
+    "Like and Upvote"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppfqxm4jzqkkfp8vmt-sm-3379f7d9.webp",
    "position": 203,
-   "caption": "Project page with a comment thread on an image and an open menu offering edit, subscribe, resolve and delete."
+   "caption": "Project page with a comment thread on an image and an open menu offering edit, subscribe, resolve and delete.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp7wc75ryeb06ybwmz-sm-df0dcde9.webp",
    "position": 204,
-   "caption": "Comment popover on a project image switched into edit mode with cancel and save buttons."
+   "caption": "Comment popover on a project image switched into edit mode with cancel and save buttons.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppna8ncz8dtz6bage9-sm-2a53abbc.webp",
    "position": 205,
-   "caption": "Image comment being edited with new text typed in and save and cancel buttons below."
+   "caption": "Image comment being edited with new text typed in and save and cancel buttons below.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp63yn36xjgefej0gg-sm-333c5642.webp",
    "position": 206,
-   "caption": "Comment thread on a project image with an attachment uploading below the comment text."
+   "caption": "Comment thread on a project image with an attachment uploading below the comment text.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp17kb5gpn8hcs8a63-sm-0861af75.webp",
    "position": 207,
-   "caption": "Edited comment scrolled to its attachment preview with cancel and save buttons on a project image."
+   "caption": "Edited comment scrolled to its attachment preview with cancel and save buttons on a project image.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppm716wc42w4s5x902-sm-c1d8fb2e.webp",
    "position": 208,
-   "caption": "Saved comment marked edited with an attached image, shown above a logo in a project description."
+   "caption": "Saved comment marked edited with an attached image, shown above a logo in a project description.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppdd60a6sma0vwtnj9-sm-0c31e058.webp",
    "position": 209,
-   "caption": "Project page with an image comment thread and a toast confirming a subscription to thread notifications."
+   "caption": "Project page with an image comment thread and a toast confirming a subscription to thread notifications.",
+   "types": [
+    "Acknowledgement and Success",
+    "Follow and Subscribe"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp6dtbh06q1nkcvq76-sm-c3dabd14.webp",
    "position": 210,
-   "caption": "Project overview with a logo image, project brief, properties panel and progress stats after a thread is resolved."
+   "caption": "Project overview with a logo image, project brief, properties panel and progress stats after a thread is resolved.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppet6pytw2y26kqvxw-sm-77448d90.webp",
    "position": 211,
-   "caption": "New issue dialog over a project page, with a title, property chips and a Create issue button."
+   "caption": "New issue dialog over a project page, with a title, property chips and a Create issue button.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp1n1nccf5devkfkrg-sm-41ef48e0.webp",
    "position": 212,
-   "caption": "New issue dialog with Todo status, High priority and a New label set, ready to create."
+   "caption": "New issue dialog with Todo status, High priority and a New label set, ready to create.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp7xfanf2nf2nnv4ns-sm-0f0b2194.webp",
    "position": 213,
-   "caption": "Project page with an image comment thread and an Issue created toast in the bottom corner."
+   "caption": "Project page with an image comment thread and an Issue created toast in the bottom corner.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppnqxb2egjb144xc0y-sm-5d15ad67.webp",
    "position": 214,
-   "caption": "GIF picker popover with a search field and a masonry grid of trending GIFs over a project doc."
+   "caption": "GIF picker popover with a search field and a masonry grid of trending GIFs over a project doc.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppaw0b3yn3jv41572c-sm-3ddfaed1.webp",
    "position": 215,
-   "caption": "GIF picker showing search results for meeting in a masonry grid above a project brief."
+   "caption": "GIF picker showing search results for meeting in a masonry grid above a project brief.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppnd08nvkx9v38gp41-sm-ed38856d.webp",
    "position": 216,
-   "caption": "Project overview with an inserted GIF in the description and a properties sidebar on the right."
+   "caption": "Project overview with an inserted GIF in the description and a properties sidebar on the right.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppz9m1d71xvyvn20m7-sm-1070ed09.webp",
    "position": 217,
-   "caption": "Project brief document with feature bullet lists and an attached CSV file block at the end."
+   "caption": "Project brief document with feature bullet lists and an attached CSV file block at the end.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp6rjtgsy5hqfef5ww-sm-31f02414.webp",
    "position": 218,
-   "caption": "Project overview page with an empty description block, project brief text and a properties side panel."
+   "caption": "Project overview page with an empty description block, project brief text and a properties side panel.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pprs42qh4ck5jb6q2z-sm-70676fc9.webp",
    "position": 219,
-   "caption": "Project description with a monospaced code block holding a markdown project summary and a language picker."
+   "caption": "Project description with a monospaced code block holding a markdown project summary and a language picker.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppx9gvare09mc9ma39-sm-9fcc9134.webp",
    "position": 220,
-   "caption": "Project description with an empty collapsible section showing title and content placeholders."
+   "caption": "Project description with an empty collapsible section showing title and content placeholders.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp7jdq9dhmyb1bmsft-sm-02699f65.webp",
    "position": 221,
-   "caption": "Project description with an expanded collapsible Success Metrics section listing bullet points."
+   "caption": "Project description with an expanded collapsible Success Metrics section listing bullet points.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppwzytwats2gyf3msh-sm-230d9fa8.webp",
    "position": 222,
-   "caption": "Project description with the Success Metrics collapsible section folded closed above the project brief."
+   "caption": "Project description with the Success Metrics collapsible section folded closed above the project brief.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp602tkj1ykx2c0ccf-sm-9452598c.webp",
    "position": 223,
-   "caption": "Project description with an empty blockquote line inserted above the project brief."
+   "caption": "Project description with an empty blockquote line inserted above the project brief.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp70y5f1dxxw81z0pw-sm-35522cbe.webp",
    "position": 224,
-   "caption": "Project description with a blockquote reading a reminder to prioritize key features and success metrics."
+   "caption": "Project description with a blockquote reading a reminder to prioritize key features and success metrics.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppps85rk7qns324jqh-sm-d1f64663.webp",
    "position": 225,
-   "caption": "Project description editor with a paragraph highlighted and a floating text formatting toolbar above it."
+   "caption": "Project description editor with a paragraph highlighted and a floating text formatting toolbar above it.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppr8fnvzc4v49h5cp1-sm-3666edaa.webp",
    "position": 226,
-   "caption": "Text style dropdown listing regular text and heading levels with keyboard shortcuts over selected text."
+   "caption": "Text style dropdown listing regular text and heading levels with keyboard shortcuts over selected text.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pphrq4s0racqcgn4k8-sm-79fc9410.webp",
    "position": 227,
-   "caption": "Project brief description with a paragraph now styled as a large heading beneath the project properties."
+   "caption": "Project brief description with a paragraph now styled as a large heading beneath the project properties.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppntmbd9smndnf1bm7-sm-5a19334a.webp",
    "position": 228,
-   "caption": "Selected phrase in a project description with a floating toolbar for bold, italic, link and code formatting."
+   "caption": "Selected phrase in a project description with a floating toolbar for bold, italic, link and code formatting.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp2r0cfqk5zf9aj60q-sm-31b785c3.webp",
    "position": 229,
-   "caption": "Project description with a phrase formatted in bold italic inside the background section."
+   "caption": "Project description with a phrase formatted in bold italic inside the background section.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pppdwhr34yqmsx8vdr-sm-9ccd2b1c.webp",
    "position": 230,
-   "caption": "Inline link popover with an empty URL field over a project description paragraph."
+   "caption": "Inline link popover with an empty URL field over a project description paragraph.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp90vr0vm1xgt823yx-sm-d3139439.webp",
    "position": 231,
-   "caption": "Link popover showing an entered URL with open, edit and delete actions above the description text."
+   "caption": "Link popover showing an entered URL with open, edit and delete actions above the description text.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppjh941qffxfxv0hgj-sm-ac2b1c55.webp",
    "position": 232,
-   "caption": "Project description with a phrase turned into a blue hyperlink in the background section."
+   "caption": "Project description with a phrase turned into a blue hyperlink in the background section.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppwdag2v5sgw6wjxhv-sm-68b0ac73.webp",
    "position": 233,
-   "caption": "Project overview with a title, brief, a section outline popover and a properties sidebar."
+   "caption": "Project overview with a title, brief, a section outline popover and a properties sidebar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppzrav1p88tfsdcs4h-sm-1ef5be02.webp",
    "position": 234,
-   "caption": "Project document scrolled to goal, target users and key features, beside a properties sidebar."
+   "caption": "Project document scrolled to goal, target users and key features, beside a properties sidebar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppv1q0g01drw089svr-sm-00598feb.webp",
    "position": 235,
-   "caption": "Project overview page with a new empty milestone name field and a properties sidebar."
+   "caption": "Project overview page with a new empty milestone name field and a properties sidebar.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppvvcdrbntk4rtttsz-sm-2bed7fb0.webp",
    "position": 236,
-   "caption": "Project overview with a newly named Discovery & Alignment milestone in the list and sidebar."
+   "caption": "Project overview with a newly named Discovery & Alignment milestone in the list and sidebar.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppb4aqdpsrzhgxfyq1-sm-51c44f07.webp",
    "position": 237,
-   "caption": "Milestone with a written goal, timeline, included tasks and deliverables in the project overview."
+   "caption": "Milestone with a written goal, timeline, included tasks and deliverables in the project overview.",
+   "types": [
+    "Goal and Task",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp49e0y05m2844a7hn-sm-1d32a996.webp",
    "position": 238,
-   "caption": "Calendar popover for picking a milestone target date in March 2026 beside the milestone row."
+   "caption": "Calendar popover for picking a milestone target date in March 2026 beside the milestone row.",
+   "types": [
+    "Set",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppsfpydxe91khypnn6-sm-96070e4b.webp",
    "position": 239,
-   "caption": "Milestone showing an April 8 target date in both the overview list and the milestones sidebar."
+   "caption": "Milestone showing an April 8 target date in both the overview list and the milestones sidebar.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppbdtqwzbdr3ap0psn-sm-5c2b1feb.webp",
    "position": 240,
-   "caption": "Project overview with the milestone collapsed and an add milestone option below it."
+   "caption": "Project overview with the milestone collapsed and an add milestone option below it.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp27bv40rfhk57w55q-sm-60b7a832.webp",
    "position": 241,
-   "caption": "Project overview listing five dated milestones with progress, mirrored in the right sidebar."
+   "caption": "Project overview listing five dated milestones with progress, mirrored in the right sidebar.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp8rgbfv6fhm7r4pe9-sm-eea93999.webp",
    "position": 242,
-   "caption": "Project issues tab with an empty milestone state, a create issue button and a sidebar of project properties."
+   "caption": "Project issues tab with an empty milestone state, a create issue button and a sidebar of project properties.",
+   "types": [
+    "Empty State",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pph9cekeg7fyca2nkc-sm-daec71f8.webp",
    "position": 243,
-   "caption": "Blank new issue modal with title and description fields and property chips above a project page."
+   "caption": "Blank new issue modal with title and description fields and property chips above a project page.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pprn9nxzkr4rn1mttg-sm-c0dc7497.webp",
    "position": 244,
-   "caption": "New issue modal filled with a title, description, status, priority, milestone and label chips."
+   "caption": "New issue modal filled with a title, description, status, priority, milestone and label chips.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppf05nj3wxm0c2enpw-sm-2ad52462.webp",
    "position": 245,
-   "caption": "Project issue list with one new todo issue and an issue created toast in the bottom corner."
+   "caption": "Project issue list with one new todo issue and an issue created toast in the bottom corner.",
+   "types": [
+    "Acknowledgement and Success",
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp9x7bcn3k10gxz3zx-sm-908d4da2.webp",
    "position": 246,
-   "caption": "Todo issues list for a milestone with colored labels, due dates and a project properties panel."
+   "caption": "Todo issues list for a milestone with colored labels, due dates and a project properties panel.",
+   "types": [
+    "Goal and Task",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppqjt5yk4vdddrhsy4-sm-17b1b22f.webp",
    "position": 247,
-   "caption": "Grouped project issue list with a filter dropdown showing AI filter, advanced filter and property options."
+   "caption": "Grouped project issue list with a filter dropdown showing AI filter, advanced filter and property options.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppmrgv6rx058v7vttq-sm-cb88c14c.webp",
    "position": 248,
-   "caption": "AI filter popover with suggested natural-language queries over a grouped issue list."
+   "caption": "AI filter popover with suggested natural-language queries over a grouped issue list.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pps991e4a2tgctqf15-sm-748a14a8.webp",
    "position": 249,
-   "caption": "Done issues list filtered by completed date within the last month, with a filter bar and save option."
+   "caption": "Done issues list filtered by completed date within the last month, with a filter bar and save option.",
+   "types": [
+    "Goal and Task",
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppvpd9d5mpjm3akwt3-sm-b017b02e.webp",
    "position": 250,
-   "caption": "Project issue list grouped by status with a filter menu open and a status submenu of checkbox options."
+   "caption": "Project issue list grouped by status with a filter menu open and a status submenu of checkbox options.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp5ba1bpm1d0canee8-sm-dda9eaf6.webp",
    "position": 251,
-   "caption": "Issue list narrowed to In Progress items with a status filter chip and the status submenu still open."
+   "caption": "Issue list narrowed to In Progress items with a status filter chip and the status submenu still open.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp2qrp45qjtkmdgrn3-sm-5534444d.webp",
    "position": 252,
-   "caption": "Filter menu with a priority submenu listing urgent, high, medium and low options over a filtered issue list."
+   "caption": "Filter menu with a priority submenu listing urgent, high, medium and low options over a filtered issue list.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp0npaxnvspd3as396-sm-23490a3a.webp",
    "position": 253,
-   "caption": "Empty result for status and priority filters with an illustration and the priority submenu open."
+   "caption": "Empty result for status and priority filters with an illustration and the priority submenu open.",
+   "types": [
+    "Empty State",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppt9tkgwfm7d5dewxn-sm-a11c586e.webp",
    "position": 254,
-   "caption": "Project issues view showing no matching issues under two filters, with project properties and milestones panel."
+   "caption": "Project issues view showing no matching issues under two filters, with project properties and milestones panel.",
+   "types": [
+    "Empty State",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp6q6hzj0rtj1tzjh5-sm-b35cefa7.webp",
    "position": 255,
-   "caption": "Display options popover with List and Board toggle, grouping and ordering selects, and property chips."
+   "caption": "Display options popover with List and Board toggle, grouping and ordering selects, and property chips.",
+   "types": [
+    "Settings and Preferences",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Switch",
+    "Chip",
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppk6wvqqefnc76rbem-sm-cac12b91.webp",
    "position": 256,
-   "caption": "Project issues shown as a kanban board with Todo, In Progress and Done columns beside a properties panel."
+   "caption": "Project issues shown as a kanban board with Todo, In Progress and Done columns beside a properties panel.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp0ey13d90dqtk2nqv-sm-7fe50489.webp",
    "position": 257,
-   "caption": "Full-width kanban board of issue cards by status, with a hidden columns list for backlog and canceled."
+   "caption": "Full-width kanban board of issue cards by status, with a hidden columns list for backlog and canceled.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppqpzwxw9gey6xvx57-sm-90ca3a6b.webp",
    "position": 258,
-   "caption": "Kanban board of project issues with a card being dragged from Done into the In Progress column."
+   "caption": "Kanban board of project issues with a card being dragged from Done into the In Progress column.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppryhs9m4ktwmbway6-sm-92ffe26c.webp",
    "position": 259,
-   "caption": "Project issues board with the moved issue now listed in the In Progress column alongside Todo and Done."
+   "caption": "Project issues board with the moved issue now listed in the In Progress column alongside Todo and Done.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppxyqj8j1ax064xx2z-sm-24a299bc.webp",
    "position": 260,
-   "caption": "Issue list grouped by status with a view options popover for layout, grouping, ordering and display properties."
+   "caption": "Issue list grouped by status with a view options popover for layout, grouping, ordering and display properties.",
+   "types": [
+    "Settings and Preferences",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppanhgyt36xg3nhf8n-sm-15da0fa9.webp",
    "position": 261,
-   "caption": "Compact issue list grouped by In Progress, Todo and Done with all issue properties hidden."
+   "caption": "Compact issue list grouped by In Progress, Todo and Done with all issue properties hidden.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppcr5v0dzwp33qt9vx-sm-5be824a5.webp",
    "position": 262,
-   "caption": "Team issue list with an inbox notification popover of unchecked event checkboxes and a Slack connect option."
+   "caption": "Team issue list with an inbox notification popover of unchecked event checkboxes and a Slack connect option.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp346j5my1re5ffhrq-sm-ee3a8f31.webp",
    "position": 263,
-   "caption": "Inbox notification popover with all five team event checkboxes now checked over the issue list."
+   "caption": "Inbox notification popover with all five team event checkboxes now checked over the issue list.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppze7d1fvqxqn7kqh6-sm-4418966a.webp",
    "position": 264,
-   "caption": "Team issue list grouped by In Progress, Todo and Backlog with labels, dates and a bulk selection bar."
+   "caption": "Team issue list grouped by In Progress, Todo and Backlog with labels, dates and a bulk selection bar.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp7phrrb0vqcdja82v-sm-96501da9.webp",
    "position": 265,
-   "caption": "Team issue list grouped by In Progress, Todo and Backlog, with labels, due dates and a selection action bar."
+   "caption": "Team issue list grouped by In Progress, Todo and Backlog, with labels, due dates and a selection action bar.",
+   "types": [
+    "Goal and Task",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp3g7njj1m5gt2eq3m-sm-e40b22e3.webp",
    "position": 266,
-   "caption": "Team options menu opened from the sidebar with team settings, copy link, open archive and subscribe items."
+   "caption": "Team options menu opened from the sidebar with team settings, copy link, open archive and subscribe items.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppfq9n33rqyfx78dsa-sm-259d5737.webp",
    "position": 267,
-   "caption": "Empty archived issues page with filter tabs for issues, projects, cycles and recently deleted items."
+   "caption": "Empty archived issues page with filter tabs for issues, projects, cycles and recently deleted items.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppwpc7yzxfgkcwxhz7-sm-cf05c92f.webp",
    "position": 268,
-   "caption": "Recently deleted documents list in the archive, showing three documents and their parent project."
+   "caption": "Recently deleted documents list in the archive, showing three documents and their parent project.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp7gqyqen29rrp78ky-sm-283eaed9.webp",
    "position": 269,
-   "caption": "Empty new team form with icon, name and identifier fields, team hierarchy and copy settings options."
+   "caption": "Empty new team form with icon, name and identifier fields, team hierarchy and copy settings options.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppkw6xgjnbs27471wj-sm-4f981dfe.webp",
    "position": 270,
-   "caption": "New team form filled in with an icon, the name Engineering Team and the identifier ENG."
+   "caption": "New team form filled in with an icon, the name Engineering Team and the identifier ENG.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppp939tqxt9r7xm244-sm-53ce5829.webp",
    "position": 271,
-   "caption": "Lower part of the new team form with copy settings, timezone, private team option and a Create team button."
+   "caption": "Lower part of the new team form with copy settings, timezone, private team option and a Create team button.",
+   "types": [
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pptznc2bk9xvjq8ct1-sm-d4fd7642.webp",
    "position": 272,
-   "caption": "New team form with an existing team chosen to copy settings from, plus timezone and a Create team button."
+   "caption": "New team form with an existing team chosen to copy settings from, plus timezone and a Create team button.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp2q8883cx9cks27ay-sm-2d6452ad.webp",
    "position": 273,
-   "caption": "Settings page for a new Engineering Team, with grouped rows for members, labels, templates and workflow."
+   "caption": "Settings page for a new Engineering Team, with grouped rows for members, labels, templates and workflow.",
+   "types": [
+    "Settings and Preferences",
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppm5cpvw4vy0220per-sm-dee09357.webp",
    "position": 274,
-   "caption": "Teams table listing two teams with membership status, member avatars and active project counts."
+   "caption": "Teams table listing two teams with membership status, member avatars and active project counts.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp3w8wsbm7cn5ttwqf-sm-bdc4a4ce.webp",
    "position": 275,
-   "caption": "Customize sidebar dialog listing personal and workspace items, each with a visibility dropdown and drag handle."
+   "caption": "Customize sidebar dialog listing personal and workspace items, each with a visibility dropdown and drag handle.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppa3yh3k24ckq7ezk0-sm-dd086ff2.webp",
    "position": 276,
-   "caption": "Customize sidebar dialog with the badge style dropdown open, offering Count or Dot options."
+   "caption": "Customize sidebar dialog with the badge style dropdown open, offering Count or Dot options.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Dialog",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppbk8ymc2gj0n56w2x-sm-df8de77d.webp",
    "position": 277,
-   "caption": "Customize sidebar dialog with the default badge style switched to Dot."
+   "caption": "Customize sidebar dialog with the default badge style switched to Dot.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppvn8k8qq9jjzr0vva-sm-31b76455.webp",
    "position": 278,
-   "caption": "Customize sidebar dialog with Drafts dragged to the top of the personal items list."
+   "caption": "Customize sidebar dialog with Drafts dragged to the top of the personal items list.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppd916dj8y7r59h1bh-sm-e33ac727.webp",
    "position": 279,
-   "caption": "Customize sidebar dialog with workspace Projects and Views hidden and the sidebar updated behind it."
+   "caption": "Customize sidebar dialog with workspace Projects and Views hidden and the sidebar updated behind it.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppk0nd7rrr26f0gr18-sm-bd792a31.webp",
    "position": 280,
-   "caption": "Backlog issue list with a simplified sidebar showing Drafts, Inbox and My issues at the top."
+   "caption": "Backlog issue list with a simplified sidebar showing Drafts, Inbox and My issues at the top.",
+   "types": [
+    "Goal and Task",
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppmbcxsk0z6jw21wg4-sm-7a21f7c6.webp",
    "position": 281,
-   "caption": "Workspace menu dropdown with settings, invite members, download app, switch workspace and log out options."
+   "caption": "Workspace menu dropdown with settings, invite members, download app, switch workspace and log out options.",
+   "types": [
+    "Action Option",
+    "Home"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pphn4ekg3r5jekdkry-sm-37aa421f.webp",
    "position": 282,
-   "caption": "Nested submenu listing workspaces with a checkmark on the current one plus create workspace and add account."
+   "caption": "Nested submenu listing workspaces with a checkmark on the current one plus create workspace and add account.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppv8bsvvh2ak3xjjtd-sm-bbf7f4af.webp",
    "position": 283,
-   "caption": "Home view of a newly switched workspace with sidebar navigation, AI prompt box and a what's new card."
+   "caption": "Home view of a newly switched workspace with sidebar navigation, AI prompt box and a what's new card.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp62exkwm26yp64pgt-sm-b4c66bb8.webp",
    "position": 284,
-   "caption": "Empty search panel with a query field and filter chips for all, issues, projects and documents."
+   "caption": "Empty search panel with a query field and filter chips for all, issues, projects and documents.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppnhjefs1chj91g87m-sm-311c8985.webp",
    "position": 285,
-   "caption": "Search with a misspelled query showing a centred no results found message and filter chips."
+   "caption": "Search with a misspelled query showing a centred no results found message and filter chips.",
+   "types": [
+    "Empty State",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp0v35qxmy41bj2b7g-sm-c50a1baf.webp",
    "position": 286,
-   "caption": "Search results list mixing initiatives, projects, issues and documents with matched terms in bold."
+   "caption": "Search results list mixing initiatives, projects, issues and documents with matched terms in bold.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppmyjw5002fyh0w1ma-sm-1b1a30e9.webp",
    "position": 287,
-   "caption": "Dark marketing homepage with a large headline, log in and sign up buttons and a product preview."
+   "caption": "Dark marketing homepage with a large headline, log in and sign up buttons and a product preview.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp1p8g3cavpcen6cmx-sm-c879a6ab.webp",
    "position": 288,
-   "caption": "AI assistant welcome prompt with an Ask field and a chat history popover listing past conversations."
+   "caption": "AI assistant welcome prompt with an Ask field and a chat history popover listing past conversations.",
+   "types": [],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppkpm04gqw7vrfcf6b-sm-08599460.webp",
    "position": 289,
-   "caption": "Floating AI chat panel showing a bulleted answer explaining a project's purpose with a reply field."
+   "caption": "Floating AI chat panel showing a bulleted answer explaining a project's purpose with a reply field.",
+   "types": [],
+   "elements": [
+    "Drawer",
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp5em82fdxffymsg5v-sm-9ab707ab.webp",
    "position": 290,
-   "caption": "Expanded AI chat conversation with a project summary response and a reply box at the bottom."
+   "caption": "Expanded AI chat conversation with a project summary response and a reply box at the bottom.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppd5adga1x5h9hzfwp-sm-4de5a33c.webp",
    "position": 291,
-   "caption": "Team settings overview with grouped rows for general, access, members, labels, templates and workflows."
+   "caption": "Team settings overview with grouped rows for general, access, members, labels, templates and workflows.",
+   "types": [
+    "Settings and Preferences",
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp8v7enyszqa94vsxz-sm-edbc529c.webp",
    "position": 292,
-   "caption": "Team general settings with name and identifier fields, timezone dropdown and estimate toggles."
+   "caption": "Team general settings with name and identifier fields, timezone dropdown and estimate toggles.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppx9tryj55rfevc9wr-sm-8cb5543c.webp",
    "position": 293,
-   "caption": "Team general settings after editing the identifier, with a 'Team identifier updated' toast."
+   "caption": "Team general settings after editing the identifier, with a 'Team identifier updated' toast.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppvnqq839z9qyx73e0-sm-2ee6aaa0.webp",
    "position": 294,
-   "caption": "Estimates settings with a linear 1–5 point scale and toggles for zero, extended and unestimated issues."
+   "caption": "Estimates settings with a linear 1–5 point scale and toggles for zero, extended and unestimated issues.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pparr2fjgrfkxkjymx-sm-b01a866e.webp",
    "position": 295,
-   "caption": "Estimates settings with extended scale enabled, showing a linear 1–7 point scale and toggles."
+   "caption": "Estimates settings with extended scale enabled, showing a linear 1–7 point scale and toggles.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppph87v3bn6sk257kn-sm-97031970.webp",
    "position": 296,
-   "caption": "Team access and permissions settings with a visibility option and role dropdowns for team actions."
+   "caption": "Team access and permissions settings with a visibility option and role dropdowns for team actions.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pppne89mdsan6xr8g8-sm-a7fd9a0f.webp",
    "position": 297,
-   "caption": "Dialog asking to confirm making a team private, warning the change cannot be undone."
+   "caption": "Dialog asking to confirm making a team private, warning the change cannot be undone.",
+   "types": [
+    "Settings and Preferences",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppkcyve6nz0x5a0jat-sm-ebccb78f.webp",
    "position": 298,
-   "caption": "Access and permissions settings for a now-private team, with a Make public option and invite-only joining."
+   "caption": "Access and permissions settings for a now-private team, with a Make public option and invite-only joining.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppy2g12c2aeb9phefv-sm-34ed9fda.webp",
    "position": 299,
-   "caption": "Team settings page listing workflow options like issue statuses, triage and cycles, plus AI and danger zone."
+   "caption": "Team settings page listing workflow options like issue statuses, triage and cycles, plus AI and danger zone.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Side Navigation"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppf7jmf2bbv2ds9w11-sm-45df497e.webp",
    "position": 300,
-   "caption": "Cycles settings page with an off toggle to enable cycles and greyed-out automation options."
+   "caption": "Cycles settings page with an off toggle to enable cycles and greyed-out automation options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppw8g2v42c6st9dnqp-sm-db03c8da.webp",
    "position": 301,
-   "caption": "Cycles enabled with duration, cooldown and start day settings and a success toast in the corner."
+   "caption": "Cycles enabled with duration, cooldown and start day settings and a success toast in the corner.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppt38bybmgqsqwdyat-sm-4fe77d42.webp",
    "position": 302,
-   "caption": "Cycle settings set to four-week duration and one-week cooldown, with automation toggles below."
+   "caption": "Cycle settings set to four-week duration and one-week cooldown, with automation toggles below.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppzw6e93vax2vcvngt-sm-1dd3eb0d.webp",
    "position": 303,
-   "caption": "Dialog with a two-month calendar to change the next cycle's start date, with Cancel and Apply."
+   "caption": "Dialog with a two-month calendar to change the next cycle's start date, with Cancel and Apply.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp8zewd7dnnb65jfaq-sm-4306ffd1.webp",
    "position": 304,
-   "caption": "Start date dialog with April 17 picked in the two-month calendar before applying."
+   "caption": "Start date dialog with April 17 picked in the two-month calendar before applying.",
+   "types": [
+    "Calendar",
+    "Date and Time"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppkwh9g2w1bbcc8b10-sm-1e00432d.webp",
    "position": 305,
-   "caption": "Updated cycle settings showing Friday start with the next cycle beginning April 17."
+   "caption": "Updated cycle settings showing Friday start with the next cycle beginning April 17.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppdvf7djpfhyk199m9-sm-5e8963c4.webp",
    "position": 306,
-   "caption": "Team settings page with a parent team dropdown open listing other teams above a danger zone section."
+   "caption": "Team settings page with a parent team dropdown open listing other teams above a danger zone section.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp6yp06jshnhervneb-sm-d8eecc94.webp",
    "position": 307,
-   "caption": "Set parent team confirmation listing inherited statuses, labels and members with a toggle and submit button."
+   "caption": "Set parent team confirmation listing inherited statuses, labels and members with a toggle and submit button.",
+   "types": [
+    "Settings and Preferences",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppe1s08t18htbgq482-sm-5141e41d.webp",
    "position": 308,
-   "caption": "Team settings with a parent team now set under team hierarchy and danger zone actions below."
+   "caption": "Team settings with a parent team now set under team hierarchy and danger zone actions below.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppvcs39r0yd70axnsy-sm-7a515666.webp",
    "position": 309,
-   "caption": "Team settings scrolled to team hierarchy and danger zone with leave, retire and delete team options."
+   "caption": "Team settings scrolled to team hierarchy and danger zone with leave, retire and delete team options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppd2f6s2vpha1f21j9-sm-d7a7e5b0.webp",
    "position": 310,
-   "caption": "Retire team confirmation listing canceled issues, read-only projects and disabled cycles with a red button."
+   "caption": "Retire team confirmation listing canceled issues, read-only projects and disabled cycles with a red button.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppvtrew8w30fs5dwz6-sm-39c25858.webp",
    "position": 311,
-   "caption": "Retired team settings page with a Retired label and a toast confirming 5 issues were canceled."
+   "caption": "Retired team settings page with a Retired label and a toast confirming 5 issues were canceled.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp8zex421fw7a97xgc-sm-ad8c10fb.webp",
    "position": 312,
-   "caption": "Delete team confirmation dialog listing affected issues and projects, with an empty type-to-confirm field."
+   "caption": "Delete team confirmation dialog listing affected issues and projects, with an empty type-to-confirm field.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppy4t0nagvh4nq4z6h-sm-c81739fe.webp",
    "position": 313,
-   "caption": "Delete team dialog with the team name typed in and the red Delete team button now enabled."
+   "caption": "Delete team dialog with the team name typed in and the red Delete team button now enabled.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp1tgxvj0xdaqay6c0-sm-361cfc94.webp",
    "position": 314,
-   "caption": "Teams table in workspace settings with a toast confirming the team was successfully deleted."
+   "caption": "Teams table in workspace settings with a toast confirming the team was successfully deleted.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppx21cc4gtzhjvwhhw-sm-7765a5e1.webp",
    "position": 315,
-   "caption": "Preferences page with dropdowns for home view, display names and theme, plus toggles in a settings sidebar."
+   "caption": "Preferences page with dropdowns for home view, display names and theme, plus toggles in a settings sidebar.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Side Navigation"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pppfs08a8m7106kc3r-sm-3a5b21d4.webp",
    "position": 316,
-   "caption": "Profile settings with profile picture, email, full name and username fields, and a leave workspace link."
+   "caption": "Profile settings with profile picture, email, full name and username fields, and a leave workspace link.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppeg58qb346ej99k6x-sm-34870230.webp",
    "position": 317,
-   "caption": "Notification settings listing desktop, mobile, email and Slack channels with changelog and marketing toggles."
+   "caption": "Notification settings listing desktop, mobile, email and Slack channels with changelog and marketing toggles.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppapkd61gjsnk3cz3s-sm-9e2e603b.webp",
    "position": 318,
-   "caption": "Security settings showing active sessions, passkeys, personal API keys and authorized applications."
+   "caption": "Security settings showing active sessions, passkeys, personal API keys and authorized applications.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp62ew73ekp76wgj2f-sm-08793967.webp",
    "position": 319,
-   "caption": "Connected accounts list with Slack, GitHub, Google Calendar and Notion integrations and connect buttons."
+   "caption": "Connected accounts list with Slack, GitHub, Google Calendar and Notion integrations and connect buttons.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppa2b56e1bzghtggk4-sm-79e2911b.webp",
    "position": 320,
-   "caption": "AI agent personalization with a guidance text area and an empty skills section with a create skill button."
+   "caption": "AI agent personalization with a guidance text area and an empty skills section with a create skill button.",
+   "types": [
+    "Settings and Preferences",
+    "Empty State"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pprj6q3x9pe9dxac65-sm-0a1027b7.webp",
    "position": 321,
-   "caption": "Issue labels table with colored dots, filter field, scope dropdown and new group and new label buttons."
+   "caption": "Issue labels table with colored dots, filter field, scope dropdown and new group and new label buttons.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppcbstgh2wzd7m6705-sm-52394ba1.webp",
    "position": 322,
-   "caption": "Issue templates settings page with a short explanation, docs link and an empty list with a new template button."
+   "caption": "Issue templates settings page with a short explanation, docs link and an empty list with a new template button.",
+   "types": [
+    "Settings and Preferences",
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp5aq4yc38gvq8rx2d-sm-d79d6874.webp",
    "position": 323,
-   "caption": "Workspace issue templates settings page listing one design request template with an add button."
+   "caption": "Workspace issue templates settings page listing one design request template with an add button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Side Navigation"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppt85pxmekhcx8a5gp-sm-9f57572d.webp",
    "position": 324,
-   "caption": "SLA settings with an enable toggle and priority-based automation rules adding or removing deadlines."
+   "caption": "SLA settings with an enable toggle and priority-based automation rules adding or removing deadlines.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppm90fndg853gtjpr3-sm-a83fabc2.webp",
    "position": 325,
-   "caption": "Project statuses settings grouped into backlog, planned, in progress, completed and canceled sections."
+   "caption": "Project statuses settings grouped into backlog, planned, in progress, completed and canceled sections.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp8jq5fyrkmfnjg5ad-sm-2791cae5.webp",
    "position": 326,
-   "caption": "Project updates settings with an update schedule option and a Slack channel connect button."
+   "caption": "Project updates settings with an update schedule option and a Slack channel connect button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppcex61ckcetnj9xha-sm-dbd4d8b3.webp",
    "position": 327,
-   "caption": "AI and agents settings with a usage feedback toggle, agent features list and integrations."
+   "caption": "AI and agents settings with a usage feedback toggle, agent features list and integrations.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp837t36vw286bvbs3-sm-11d369a9.webp",
    "position": 328,
-   "caption": "Initiatives settings with a disabled enable toggle and greyed-out update schedule and Slack options."
+   "caption": "Initiatives settings with a disabled enable toggle and greyed-out update schedule and Slack options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp8g7e1nta0qfq003f-sm-33cce7b8.webp",
    "position": 329,
-   "caption": "Document templates settings showing no templates yet and a new template button."
+   "caption": "Document templates settings showing no templates yet and a new template button.",
+   "types": [
+    "Settings and Preferences",
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp0j9rn6xxevdz7ff2-sm-d4b6dd6e.webp",
    "position": 330,
-   "caption": "Customer requests settings with an enable toggle, team routing select and a list of customer statuses."
+   "caption": "Customer requests settings with an enable toggle, team routing select and a list of customer statuses.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppc1kxq4g7az04m5k6-sm-8a7a368e.webp",
    "position": 331,
-   "caption": "Pulse settings page with an enable toggle and disabled summary notification schedule dropdowns."
+   "caption": "Pulse settings page with an enable toggle and disabled summary notification schedule dropdowns.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppemzpvdteckhznaxm-sm-4264c2c0.webp",
    "position": 332,
-   "caption": "Asks settings with empty Slack workspace and email address sections, each with an add button."
+   "caption": "Asks settings with empty Slack workspace and email address sections, each with an add button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppr9a4tmcatfq6ezqy-sm-02e5500d.webp",
    "position": 333,
-   "caption": "Asks settings listing two configured intake email addresses below an empty Slack section."
+   "caption": "Asks settings listing two configured intake email addresses below an empty Slack section.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp0xd34q21nj71aaae-sm-0e80893a.webp",
    "position": 334,
-   "caption": "Empty custom emoji library with a filter field, upload button and a smiley illustration."
+   "caption": "Empty custom emoji library with a filter field, upload button and a smiley illustration.",
+   "types": [
+    "Settings and Preferences",
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppxh2gxths0q4f4tev-sm-bf034367.webp",
    "position": 335,
-   "caption": "Integrations directory with a search field, featured Slack banner, app tabs and integration cards."
+   "caption": "Integrations directory with a search field, featured Slack banner, app tabs and integration cards.",
+   "types": [
+    "Settings and Preferences",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Tab",
+    "Badge",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppbkzv1jje9k48j8mm-sm-059b4456.webp",
    "position": 336,
-   "caption": "Workspace settings with logo, name and URL fields, fiscal year dropdown and a delete workspace option."
+   "caption": "Workspace settings with logo, name and URL fields, fiscal year dropdown and a delete workspace option.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppntdd0nr99rrahvx7-sm-2dae643a.webp",
    "position": 337,
-   "caption": "Security settings with toggles for invite links, Google and passkey authentication, and admin bypass."
+   "caption": "Security settings with toggles for invite links, Google and passkey authentication, and admin bypass.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppkk5ha492k8feta0w-sm-4840d905.webp",
    "position": 338,
-   "caption": "API settings with OAuth apps, webhooks, API key creation permissions and a list of one API key."
+   "caption": "API settings with OAuth apps, webhooks, API key creation permissions and a list of one API key.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppznjzey86txew0yns-sm-0123b27a.webp",
    "position": 339,
-   "caption": "Billing settings showing the current free plan, a business plan upgrade card with features, and no invoices."
+   "caption": "Billing settings showing the current free plan, a business plan upgrade card with features, and no invoices.",
+   "types": [
+    "Billing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp4vq9d4tasdw2r7gt-sm-39a6fe99.webp",
    "position": 340,
-   "caption": "Import and export settings listing import sources like Asana, Jira and GitHub, a CLI importer and CSV export."
+   "caption": "Import and export settings listing import sources like Asana, Jira and GitHub, a CLI importer and CSV export.",
+   "types": [
+    "Settings and Preferences",
+    "Import and Export"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppypd8b4cvjt4gsgvm-sm-9aa81de3.webp",
    "position": 341,
-   "caption": "Interface and theme preferences with font size, theme dropdowns and toggles for desktop app and pointer cursors."
+   "caption": "Interface and theme preferences with font size, theme dropdowns and toggles for desktop app and pointer cursors.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppynhpyr70qnjv297f-sm-e867ea88.webp",
    "position": 342,
-   "caption": "Interface preferences with the font size set to Larger, enlarging text across the settings page."
+   "caption": "Interface preferences with the font size set to Larger, enlarging text across the settings page.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppwd24kszz55ba34p5-sm-0fefb25c.webp",
    "position": 343,
-   "caption": "Interface and theme settings with an open theme dropdown listing light, dark and custom options."
+   "caption": "Interface and theme settings with an open theme dropdown listing light, dark and custom options.",
+   "types": [
+    "Settings and Preferences",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp8c89p1qh0mgy15cn-sm-f1b6a234.webp",
    "position": 344,
-   "caption": "Preferences page in dark theme showing interface theme set to Dark, plus desktop and automation toggles."
+   "caption": "Preferences page in dark theme showing interface theme set to Dark, plus desktop and automation toggles.",
+   "types": [
+    "Settings and Preferences",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppy806k8wpvvrt9fvr-sm-03b03bd4.webp",
    "position": 345,
-   "caption": "Dark-themed issue list grouped by status with labels, project tags, assignees and due dates."
+   "caption": "Dark-themed issue list grouped by status with labels, project tags, assignees and due dates.",
+   "types": [
+    "Goal and Task",
+    "Home",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppwyfnq9epjffgc437-sm-af37abab.webp",
    "position": 346,
-   "caption": "Dark project overview with properties, latest status update and milestone progress list."
+   "caption": "Dark project overview with properties, latest status update and milestone progress list.",
+   "types": [
+    "Progress",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp440734h1f60c06jr-sm-7f36ab40.webp",
    "position": 347,
-   "caption": "Dark kanban board of issue cards in Todo and In Progress columns with labels and creation dates."
+   "caption": "Dark kanban board of issue cards in Todo and In Progress columns with labels and creation dates.",
+   "types": [
+    "Goal and Task",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp1bj9f0qs2kmj8egb-sm-aa8b15ab.webp",
    "position": 348,
-   "caption": "Preferences page scrolled to desktop app, coding tools and automation settings with toggles."
+   "caption": "Preferences page scrolled to desktop app, coding tools and automation settings with toggles.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pprm9az8rkamzy4x5d-sm-5897f5c6.webp",
    "position": 349,
-   "caption": "Coding tools settings listing AI coding integrations, each with an off toggle and short description."
+   "caption": "Coding tools settings listing AI coding integrations, each with an off toggle and short description.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp0x4v7pcf023p31kb-sm-6415a5ca.webp",
    "position": 350,
-   "caption": "Coding tools list with Amp, Claude Code and Codex desktop toggled on and the rest off."
+   "caption": "Coding tools list with Amp, Claude Code and Codex desktop toggled on and the rest off.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppyqzj142dmwsrbxe2-sm-8269b9d4.webp",
    "position": 351,
-   "caption": "Avatar crop dialog with a square image preview and a zoom slider over profile settings."
+   "caption": "Avatar crop dialog with a square image preview and a zoom slider over profile settings.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp8h56w5mmb0pft014-sm-52c13198.webp",
    "position": 352,
-   "caption": "Avatar adjust dialog with the image zoomed in using a slider, with Cancel and Save buttons."
+   "caption": "Avatar adjust dialog with the image zoomed in using a slider, with Cancel and Save buttons.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppnhe20tkvvpsxfqav-sm-8ea8843f.webp",
    "position": 353,
-   "caption": "Profile settings with new picture, email, name and username fields and a Profile updated toast."
+   "caption": "Profile settings with new picture, email, name and username fields and a Profile updated toast.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pptw8r0tsfe53fs0ja-sm-6103e28a.webp",
    "position": 354,
-   "caption": "Profile settings with the full name field being edited and a Profile updated confirmation toast."
+   "caption": "Profile settings with the full name field being edited and a Profile updated confirmation toast.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppx9n29arrpehybcjs-sm-3c646245.webp",
    "position": 355,
-   "caption": "Email notification settings with a list of enabled toggles and a digest format dropdown."
+   "caption": "Email notification settings with a list of enabled toggles and a digest format dropdown.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppckhh1h30n04x4dbq-sm-6298a0dd.webp",
    "position": 356,
-   "caption": "Email notification settings with the main toggle switched off and the remaining options greyed out."
+   "caption": "Email notification settings with the main toggle switched off and the remaining options greyed out.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp9jxskr6rd1tj59pz-sm-f7cee749.webp",
    "position": 357,
-   "caption": "Notification settings listing desktop, mobile, email and Slack channels with status and update toggles."
+   "caption": "Notification settings listing desktop, mobile, email and Slack channels with status and update toggles.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppwgfrf44sbh1rtyhp-sm-68f4beb9.webp",
    "position": 358,
-   "caption": "Create API key form with an empty key name field and radio options for permissions and team access."
+   "caption": "Create API key form with an empty key name field and radio options for permissions and team access.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppf1teqnmkd49dfm72-sm-8fae078b.webp",
    "position": 359,
-   "caption": "Create API key form with a filled-in key name and default full access and all teams selected."
+   "caption": "Create API key form with a filled-in key name and default full access and all teams selected.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppjbesb469kq05exb0-sm-639e532c.webp",
    "position": 360,
-   "caption": "API key form with selected permissions expanded into checkboxes for read, write, issues, comments and admin."
+   "caption": "API key form with selected permissions expanded into checkboxes for read, write, issues, comments and admin.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Checkbox",
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppbq8skdtncctgkwr5-sm-f722e00d.webp",
    "position": 361,
-   "caption": "API key form with read and write permissions checked and dependent options greyed out."
+   "caption": "API key form with read and write permissions checked and dependent options greyed out.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Checkbox",
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppee95djwy5tqmfrxc-sm-c1f43f17.webp",
    "position": 362,
-   "caption": "API key form with only select teams chosen, revealing an empty team selector dropdown."
+   "caption": "API key form with only select teams chosen, revealing an empty team selector dropdown.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppbr60c5zz6ftqz5rf-sm-188e18e8.webp",
    "position": 363,
-   "caption": "API key form with read and write permissions and a team chosen in the team selector, ready to create."
+   "caption": "API key form with read and write permissions and a team chosen in the team selector, ready to create.",
+   "types": [
+    "Select",
+    "Set"
+   ],
+   "elements": [
+    "Checkbox",
+    "Radio Button",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp8p7x2kh0sbxvm2wv-sm-16b64d9c.webp",
    "position": 364,
-   "caption": "New API key details with the secret key, copy button, permissions and a copied-to-clipboard toast."
+   "caption": "New API key details with the secret key, copy button, permissions and a copied-to-clipboard toast.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp5ramspaazjf6b8tz-sm-35c165b0.webp",
    "position": 365,
-   "caption": "Agent personalization settings with written guidance rules for the AI agent and an empty skills section."
+   "caption": "Agent personalization settings with written guidance rules for the AI agent and an empty skills section.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp6fm1k01h4wh9r7vm-sm-4ffd6e03.webp",
    "position": 366,
-   "caption": "Scrolled agent guidance rules above an empty skills section with a create skill button."
+   "caption": "Scrolled agent guidance rules above an empty skills section with a create skill button.",
+   "types": [
+    "Settings and Preferences",
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pph171ngr7vytah636-sm-5478e29d.webp",
    "position": 367,
-   "caption": "Agent personalization settings showing guidance rules and a newly created skill in the skills list."
+   "caption": "Agent personalization settings showing guidance rules and a newly created skill in the skills list.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp6ya6d3q3k7am1ceb-sm-d946c897.webp",
    "position": 368,
-   "caption": "Blank skill form with a skill name field, instructions box, and cancel and create buttons."
+   "caption": "Blank skill form with a skill name field, instructions box, and cancel and create buttons.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp5636b8771q9kwamr-sm-9dbfe42b.webp",
    "position": 369,
-   "caption": "Skill form filled with a name and structured prompt instructions for an AI agent, ready to create."
+   "caption": "Skill form filled with a name and structured prompt instructions for an AI agent, ready to create.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp5z5cvcxvt701k79m-sm-60e494c4.webp",
    "position": 370,
-   "caption": "Issue labels table with an inline row for typing a new label group name."
+   "caption": "Issue labels table with an inline row for typing a new label group name.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppytpq2mg067qnsq0f-sm-efc24061.webp",
    "position": 371,
-   "caption": "Issue labels table showing a newly added UX Issues group above bug, feature and improvement labels."
+   "caption": "Issue labels table showing a newly added UX Issues group above bug, feature and improvement labels.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp2hzj24dn4c0k9ms6-sm-300e0794.webp",
    "position": 372,
-   "caption": "Issue labels table with a row actions menu open, offering edit, add label to group, archive and delete."
+   "caption": "Issue labels table with a row actions menu open, offering edit, add label to group, archive and delete.",
+   "types": [
+    "Settings and Preferences",
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppvbmg8ejvthj87qqj-sm-905c9827.webp",
    "position": 373,
-   "caption": "Issue labels table with an expanded label group and an inline field for naming a new child label."
+   "caption": "Issue labels table with an expanded label group and an inline field for naming a new child label.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppqx9j27jkeew66zdr-sm-41749369.webp",
    "position": 374,
-   "caption": "Label group with one new child label added and an inline field ready for the next label name."
+   "caption": "Label group with one new child label added and an inline field ready for the next label name.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppk1q8tzepb9bahkax-sm-e5e981c8.webp",
    "position": 375,
-   "caption": "Issue labels table showing a UX Issues group expanded with four nested child labels."
+   "caption": "Issue labels table showing a UX Issues group expanded with four nested child labels.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppxtj9j7m9a3614h8w-sm-e13761e4.webp",
    "position": 376,
-   "caption": "Dialog asking which template type to create, with previews for standard issue and web form options."
+   "caption": "Dialog asking which template type to create, with previews for standard issue and web form options.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Tile",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppddqv8z7syzjnqtk4-sm-22207008.webp",
    "position": 377,
-   "caption": "Empty issue template editor with name, title, description and default property chips plus Create button."
+   "caption": "Empty issue template editor with name, title, description and default property chips plus Create button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppbkcvv4q36wrw71fw-sm-6e630a2e.webp",
    "position": 378,
-   "caption": "Issue template editor filled with a design request title, sections and checklist items."
+   "caption": "Issue template editor filled with a design request title, sections and checklist items.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp6b30gp3vcmza26qb-sm-9a7f8667.webp",
    "position": 379,
-   "caption": "Filled issue template with default properties set for status, priority, project and a UX label."
+   "caption": "Filled issue template with default properties set for status, priority, project and a UX label.",
+   "types": [
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppf17rgg4sm6fcxac8-sm-6641aed2.webp",
    "position": 380,
-   "caption": "SLA settings page with an enable toggle, work week picker and a list of priority-based automation rules."
+   "caption": "SLA settings page with an enable toggle, work week picker and a list of priority-based automation rules.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp81dabp24e9v0r4bk-sm-6b2ddc4c.webp",
    "position": 381,
-   "caption": "New empty SLA automation rule with a filter condition, SLA duration selector and Cancel and Save buttons."
+   "caption": "New empty SLA automation rule with a filter condition, SLA duration selector and Cancel and Save buttons.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pppwnkmv84z0yk1jj3-sm-5642d4b3.webp",
    "position": 382,
-   "caption": "SLA rule being built with a Priority is Urgent condition and a 12-hour SLA duration."
+   "caption": "SLA rule being built with a Priority is Urgent condition and a 12-hour SLA duration.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp58pm4n63pr9wzjva-sm-d9c5a411.webp",
    "position": 383,
-   "caption": "SLA rule with two conditions, urgent priority and Todo status, and an Add SLA duration selector."
+   "caption": "SLA rule with two conditions, urgent priority and Todo status, and an Add SLA duration selector.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppr5t5ftcbwx5k2b0q-sm-b5248951.webp",
    "position": 384,
-   "caption": "Dropdown of SLA durations from 12 hours to 4 weeks with a Custom option inside a new automation rule."
+   "caption": "Dropdown of SLA durations from 12 hours to 4 weeks with a Custom option inside a new automation rule.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppx7wkzjhnbnjk8g4y-sm-441b4393.webp",
    "position": 385,
-   "caption": "Dialog to set a custom SLA duration with a number field, a unit selector and a save button."
+   "caption": "Dialog to set a custom SLA duration with a number field, a unit selector and a save button.",
+   "types": [
+    "Set",
+    "Date and Time"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pppd4vemz6n09h8wsr-sm-b6c93b4a.webp",
    "position": 386,
-   "caption": "Custom SLA duration dialog with 28 entered in hours, ready to save."
+   "caption": "Custom SLA duration dialog with 28 entered in hours, ready to save.",
+   "types": [
+    "Set",
+    "Date and Time"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pps032zgj69xxr95f6-sm-812cfb3a.webp",
    "position": 387,
-   "caption": "New SLA rule for urgent Todo issues with a custom 28-hour duration, ready to save."
+   "caption": "New SLA rule for urgent Todo issues with a custom 28-hour duration, ready to save.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp8jns043xwpsknkjm-sm-0c560901.webp",
    "position": 388,
-   "caption": "SLA settings with an enable toggle, work week dropdown and a list of priority-based automation rules."
+   "caption": "SLA settings with an enable toggle, work week dropdown and a list of priority-based automation rules.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppxw6j77pqq6ty8jfy-sm-7da19d77.webp",
    "position": 389,
-   "caption": "Project statuses list grouped by stage with an inline row for naming a new status."
+   "caption": "Project statuses list grouped by stage with an inline row for naming a new status.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp8dz1xmnct2gm491v-sm-2cced409.webp",
    "position": 390,
-   "caption": "Color picker popover with hex value and hue slider open over the new project status row."
+   "caption": "Color picker popover with hex value and hue slider open over the new project status row.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Color Picker"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppa7eqthkyevxg96f2-sm-94b90efa.webp",
    "position": 391,
-   "caption": "Project statuses list with an empty name and description row after picking a blue status color."
+   "caption": "Project statuses list with an empty name and description row after picking a blue status color.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp4608vbw145zn1qp3-sm-ebe410c0.webp",
    "position": 392,
-   "caption": "New project status row filled with the name Up Next and a description, ready to create."
+   "caption": "New project status row filled with the name Up Next and a description, ready to create.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppsr91k1kcs038rd0z-sm-bb8b1648.webp",
    "position": 393,
-   "caption": "Project statuses list showing the newly added Up Next status under the Planned group."
+   "caption": "Project statuses list showing the newly added Up Next status under the Planned group.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp5w57rqsysq1gkfhb-sm-103d9ccc.webp",
    "position": 394,
-   "caption": "Project updates settings with an update schedule dropdown and a Slack channel connect option."
+   "caption": "Project updates settings with an update schedule dropdown and a Slack channel connect option.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppdjyscmjwqgv23bwd-sm-80e3e9f1.webp",
    "position": 395,
-   "caption": "Update schedule dropdown open with frequency options from every week to every 8 weeks."
+   "caption": "Update schedule dropdown open with frequency options from every week to every 8 weeks.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppgq486rtm1feqjh30-sm-61d6bb2f.webp",
    "position": 396,
-   "caption": "Update schedule row set to every 2 weeks on Friday between 2PM and 3PM, with Cancel and Save buttons."
+   "caption": "Update schedule row set to every 2 weeks on Friday between 2PM and 3PM, with Cancel and Save buttons.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppd7z407gkn2ze3snx-sm-a7cecb33.webp",
    "position": 397,
-   "caption": "Project updates settings showing the saved schedule of every 2 weeks on Friday, 2PM to 3PM."
+   "caption": "Project updates settings showing the saved schedule of every 2 weeks on Friday, 2PM to 3PM.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppsje25h2k3f8zykgc-sm-92227489.webp",
    "position": 398,
-   "caption": "AI triage settings with a switch turned off and greyed-out rules for suggested issue properties."
+   "caption": "AI triage settings with a switch turned off and greyed-out rules for suggested issue properties.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp27bbdvc159h4shw4-sm-8f7e4aa5.webp",
    "position": 399,
-   "caption": "AI triage settings with the switch on, active suggestion rules and a workspace guidance field."
+   "caption": "AI triage settings with the switch on, active suggestion rules and a workspace guidance field.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppj3eej6th12aw2ff3-sm-c35d5d6f.webp",
    "position": 400,
-   "caption": "Initiatives settings page with an enable toggle, update schedule row and Slack channel connect option."
+   "caption": "Initiatives settings page with an enable toggle, update schedule row and Slack channel connect option.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppzaapqdxc061e98a6-sm-99dbb324.webp",
    "position": 401,
-   "caption": "Initiatives settings with the update schedule row in edit mode, showing a frequency dropdown and Save button."
+   "caption": "Initiatives settings with the update schedule row in edit mode, showing a frequency dropdown and Save button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp0b38ag2edyd8brfz-sm-b0c856b6.webp",
    "position": 402,
-   "caption": "Initiative update schedule set to every week on Friday between 2PM and 3PM with Cancel and Save buttons."
+   "caption": "Initiative update schedule set to every week on Friday between 2PM and 3PM with Cancel and Save buttons.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppn15watpkqz8t9z7x-sm-76f2aa9f.webp",
    "position": 403,
-   "caption": "Initiatives settings showing a saved weekly Friday 2PM–3PM update schedule with an Edit button."
+   "caption": "Initiatives settings showing a saved weekly Friday 2PM–3PM update schedule with an Edit button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pphvd0wzq5y25a9wzq-sm-a6a0b2a4.webp",
    "position": 404,
-   "caption": "Blank new document template editor with a template name field, writing area and Create button."
+   "caption": "Blank new document template editor with a template name field, writing area and Create button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pphxs5mh35s8pnjtvv-sm-3981f796.webp",
    "position": 405,
-   "caption": "Document template editor filled with a product requirements outline, headings, bullets and checklist."
+   "caption": "Document template editor filled with a product requirements outline, headings, bullets and checklist.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppzgswscdge1n8z77f-sm-40c5cf55.webp",
    "position": 406,
-   "caption": "Scrolled template editor showing requirements, scope and milestone sections above Cancel and Create buttons."
+   "caption": "Scrolled template editor showing requirements, scope and milestone sections above Cancel and Create buttons.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp2zfreb0ddtfqts9x-sm-02417e8f.webp",
    "position": 407,
-   "caption": "Documents settings page listing one newly created product requirements document template."
+   "caption": "Documents settings page listing one newly created product requirements document template.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppp70xxvannty8akbf-sm-cf853bed.webp",
    "position": 408,
-   "caption": "Customer requests settings with an enable toggle, default team selector and a list of customer statuses."
+   "caption": "Customer requests settings with an enable toggle, default team selector and a list of customer statuses.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppjattc7gmaxdmegxs-sm-5054e856.webp",
    "position": 409,
-   "caption": "Customer settings with empty customer tiers, revenue display dropdowns and a manual edits toggle."
+   "caption": "Customer settings with empty customer tiers, revenue display dropdowns and a manual edits toggle.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pph1jpsynw4qjtcb74-sm-faeababa.webp",
    "position": 410,
-   "caption": "Inline form for a new customer tier with empty name and description fields plus Cancel and Create buttons."
+   "caption": "Inline form for a new customer tier with empty name and description fields plus Cancel and Create buttons.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pps1ht690xdm57m510-sm-71367779.webp",
    "position": 411,
-   "caption": "Inline customer tier form filled in with the name Basic and a description, ready to create."
+   "caption": "Inline customer tier form filled in with the name Basic and a description, ready to create.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppq615wxntzad3aqk8-sm-fc99d1b8.webp",
    "position": 412,
-   "caption": "Customer tiers list showing Basic, Premium and Enterprise tiers with descriptions above display options."
+   "caption": "Customer tiers list showing Basic, Premium and Enterprise tiers with descriptions above display options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppsfawpaf9tx9xqmhn-sm-aa1b2d22.webp",
    "position": 413,
-   "caption": "Pulse settings with an enable toggle and dropdowns for workspace and personal summary schedules."
+   "caption": "Pulse settings with an enable toggle and dropdowns for workspace and personal summary schedules.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pph97r1tx731k5c0k5-sm-be3aab3c.webp",
    "position": 414,
-   "caption": "Pulse settings with a dropdown open offering Daily, Weekly or Never for the personal summary schedule."
+   "caption": "Pulse settings with a dropdown open offering Daily, Weekly or Never for the personal summary schedule.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp2cepk3vnchht6ge6-sm-69f195d2.webp",
    "position": 415,
-   "caption": "Pulse settings with the personal summary schedule now set to Weekly and the workspace default Daily."
+   "caption": "Pulse settings with the personal summary schedule now set to Weekly and the workspace default Daily.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppgj2hb9f3raz1vvmb-sm-475c2d8b.webp",
    "position": 416,
-   "caption": "Add email intake form with a step list, team select dropdown and disabled template picker beside a settings sidebar."
+   "caption": "Add email intake form with a step list, team select dropdown and disabled template picker beside a settings sidebar.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppzmn8960v05re40mx-sm-93973b37.webp",
    "position": 417,
-   "caption": "Email intake setup with a team chosen and the template dropdown now enabled before continuing."
+   "caption": "Email intake setup with a team chosen and the template dropdown now enabled before continuing.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppn9wj8nx9szmybzkw-sm-dc0b5858.webp",
    "position": 418,
-   "caption": "Second setup step showing intake address, sender name and custom address fields after the team step is done."
+   "caption": "Second setup step showing intake address, sender name and custom address fields after the team step is done.",
+   "types": [],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp1f51qeh33r3wx442-sm-17ce2b8c.webp",
    "position": 419,
-   "caption": "Email address step with the sender name and custom address filled in, ready to continue."
+   "caption": "Email address step with the sender name and custom address filled in, ready to continue.",
+   "types": [
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppy49fxbtef707vzjc-sm-31b4204c.webp",
    "position": 420,
-   "caption": "Optional email domain step with a table of DNS records, unverified status dots and Verify links."
+   "caption": "Optional email domain step with a table of DNS records, unverified status dots and Verify links.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppfnm0g412enqthrdp-sm-1e274048.webp",
    "position": 421,
-   "caption": "DNS records table with a toast saying DNS verification can take up to 72 hours."
+   "caption": "DNS records table with a toast saying DNS verification can take up to 72 hours.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp8mxe1vtb4t545gsa-sm-d2037929.webp",
    "position": 422,
-   "caption": "Created email intake settings with DNS status, team, template and toggles for reply handling and auto-replies."
+   "caption": "Created email intake settings with DNS status, team, template and toggles for reply handling and auto-replies.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp6sk4gknd052c6ch0-sm-5b8a6dda.webp",
    "position": 423,
-   "caption": "Add emoji dialog with an uploaded icon preview, name field, and Cancel and Save buttons over an emoji list."
+   "caption": "Add emoji dialog with an uploaded icon preview, name field, and Cancel and Save buttons over an emoji list.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppbgkvf96t7y6jmvqz-sm-ac3e9241.webp",
    "position": 424,
-   "caption": "Custom emojis settings page listing one uploaded emoji with its source user and date added."
+   "caption": "Custom emojis settings page listing one uploaded emoji with its source user and date added.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppy1hh401s3tez171g-sm-f370697e.webp",
    "position": 425,
-   "caption": "Integrations directory with a grid of app cards for GitHub, Slack, Figma and AI coding agents."
+   "caption": "Integrations directory with a grid of app cards for GitHub, Slack, Figma and AI coding agents.",
+   "types": [
+    "Settings and Preferences",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card",
+    "Grid List"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pps4fqvkr83tkchrq5-sm-a55cdee1.webp",
    "position": 426,
-   "caption": "Slack integration detail page with screenshots, overview text, an Enable button and connection settings."
+   "caption": "Slack integration detail page with screenshots, overview text, an Enable button and connection settings.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppttkye76vyx811x0h-sm-91b483e0.webp",
    "position": 427,
-   "caption": "Enabled Slack integration page showing a connected workspace status and linkback settings toggle."
+   "caption": "Enabled Slack integration page showing a connected workspace status and linkback settings toggle.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppx1pr98kf2hcngsaz-sm-fe2da6d8.webp",
    "position": 428,
-   "caption": "Workspace deletion verification dialog with a code field, acknowledgement checkbox and a code-sent toast."
+   "caption": "Workspace deletion verification dialog with a code field, acknowledgement checkbox and a code-sent toast.",
+   "types": [
+    "Verification",
+    "Delete and Deactivate Account"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppfrhwppw7pyfrhec7-sm-1913907a.webp",
    "position": 429,
-   "caption": "Workspace deletion dialog with a verification code typed in and the delete button still disabled."
+   "caption": "Workspace deletion dialog with a verification code typed in and the delete button still disabled.",
+   "types": [
+    "Verification",
+    "Delete and Deactivate Account"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pptsfqsp128bkrezzr-sm-824f595e.webp",
    "position": 430,
-   "caption": "Workspace deletion dialog with code entered, acknowledgement checked and a red delete button enabled."
+   "caption": "Workspace deletion dialog with code entered, acknowledgement checked and a red delete button enabled.",
+   "types": [
+    "Verification",
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppkvcze03g0h7x0qs4-sm-b1d6e6e3.webp",
    "position": 431,
-   "caption": "Workspace settings showing deletion scheduled in the danger zone with a cancel option and a warning toast."
+   "caption": "Workspace settings showing deletion scheduled in the danger zone with a cancel option and a warning toast.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppphc1h8qavbtyvhnm-sm-9b26a744.webp",
    "position": 432,
-   "caption": "Dark marketing homepage with a large headline and a product preview after logging out."
+   "caption": "Dark marketing homepage with a large headline and a product preview after logging out.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppz6vtkf7aaag61e1s-sm-f32b5284.webp",
    "position": 433,
-   "caption": "Security settings with an enabled invite link toggle, copy link field and authentication method switches."
+   "caption": "Security settings with an enabled invite link toggle, copy link field and authentication method switches.",
+   "types": [
+    "Settings and Preferences",
+    "Invite Teammates"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppebmmch7cnty62ay3-sm-46112d3a.webp",
    "position": 434,
-   "caption": "Security settings with invite links enabled and a toast confirming the link was copied."
+   "caption": "Security settings with invite links enabled and a toast confirming the link was copied.",
+   "types": [
+    "Settings and Preferences",
+    "Invite Teammates"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppcs4nch1ckqjq8djp-sm-bd670f42.webp",
    "position": 435,
-   "caption": "Plan comparison table with Free, Basic, Business and Enterprise tiers, prices and upgrade buttons."
+   "caption": "Plan comparison table with Free, Basic, Business and Enterprise tiers, prices and upgrade buttons.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pprk678w6ke0c779h9-sm-86136c9a.webp",
    "position": 436,
-   "caption": "Import assistant welcome step with a four-step progress tracker and a list of data types to be imported."
+   "caption": "Import assistant welcome step with a four-step progress tracker and a list of data types to be imported.",
+   "types": [
+    "Feature Info",
+    "Import and Export"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp32db7yeccec630s7-sm-ba1a0a3b.webp",
    "position": 437,
-   "caption": "Workspace selection step of an import wizard with a radio option and Back and Next buttons."
+   "caption": "Workspace selection step of an import wizard with a radio option and Back and Next buttons.",
+   "types": [
+    "Select",
+    "Import and Export"
+   ],
+   "elements": [
+    "Radio Button",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp4c19yyjbm5mb5sak-sm-4ca06355.webp",
    "position": 438,
-   "caption": "Import recap step summarizing counts of teams, users, initiatives, projects and issues before starting."
+   "caption": "Import recap step summarizing counts of teams, users, initiatives, projects and issues before starting.",
+   "types": [
+    "Confirmation",
+    "Import and Export"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp6xw95rc8zbr3wxmn-sm-f47238e6.webp",
    "position": 439,
-   "caption": "Import and export settings listing import sources, a CLI importer and a completed previous import."
+   "caption": "Import and export settings listing import sources, a CLI importer and a completed previous import.",
+   "types": [
+    "Settings and Preferences",
+    "Import and Export"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppgwg8jqjj23n927tx-sm-88ee5f41.webp",
    "position": 440,
-   "caption": "Import and export settings scrolled to the CSV export section with an Export action and private teams select."
+   "caption": "Import and export settings scrolled to the CSV export section with an Export action and private teams select.",
+   "types": [
+    "Settings and Preferences",
+    "Import and Export"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppde3xm76xwbvbzw3h-sm-e407cc36.webp",
    "position": 441,
-   "caption": "Export settings with a toast telling the user to check their email for the export download link."
+   "caption": "Export settings with a toast telling the user to check their email for the export download link.",
+   "types": [
+    "Acknowledgement and Success",
+    "Import and Export"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pphqn88pzd8y86a3tr-sm-869e3abc.webp",
    "position": 442,
-   "caption": "Login options with email, Google, SAML SSO and passkey buttons under a centered logo."
+   "caption": "Login options with email, Google, SAML SSO and passkey buttons under a centered logo.",
+   "types": [
+    "Login"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppxwszzb97dcsjsfcr-sm-704002a0.webp",
    "position": 443,
-   "caption": "Empty email address field with a continue button and a link back to login."
+   "caption": "Empty email address field with a continue button and a link back to login.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp8nzf3q2cymc3t3qk-sm-c6f1c626.webp",
    "position": 444,
-   "caption": "Email address field filled in with a blurred address above a continue button."
+   "caption": "Email address field filled in with a blurred address above a continue button.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppd0tkjsv2wzsza87f-sm-a403a04c.webp",
    "position": 445,
-   "caption": "Check your email message saying a temporary login link was sent, with an enter code manually option."
+   "caption": "Check your email message saying a temporary login link was sent, with an enter code manually option.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppv14t0qnq6hkj1fqt-sm-415147df.webp",
    "position": 446,
-   "caption": "Login code entry field under a check your email message with a continue button."
+   "caption": "Login code entry field under a check your email message with a continue button.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/pp88ck8a6x0k50dwnq-sm-436ab707.webp",
    "position": 447,
-   "caption": "Login code field filled with a code and a disabled continue button while submitting."
+   "caption": "Login code field filled with a code and a disabled continue button while submitting.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4QJJSG1X4ZJRRKCM1S4WN/ppw0rvk04nv41zc9gt-sm-650e4ee8.webp",
    "position": 448,
-   "caption": "Workspace home with a sidebar of teams and projects and a centered AI prompt box to ask anything."
+   "caption": "Workspace home with a sidebar of teams and projects and a centered AI prompt box to ask anything.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Text Field",
+    "Side Navigation"
+   ]
   }
  ]
 }

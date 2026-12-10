@@ -14,1117 +14,2249 @@
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp49dgy5s7e614j74e-lg-b63b2230.webp",
    "position": 1,
-   "caption": "Welcome screen with a blurred background photo and a get started button."
+   "caption": "Welcome screen with a blurred background photo and a get started button.",
+   "types": [],
+   "elements": [
+    "Button",
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp23msvrswyy15wps2-lg-f7dafe45.webp",
    "position": 2,
-   "caption": "Phone number entry prompt with terms agreement text and a next button."
+   "caption": "Phone number entry prompt with terms agreement text and a next button.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppa113w4kxfe79tzyx-lg-609094f1.webp",
    "position": 3,
-   "caption": "Phone number entry with active number pad and filled phone number."
+   "caption": "Phone number entry with active number pad and filled phone number.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppg13z786pw4e9wspd-lg-f90e39fe.webp",
    "position": 4,
-   "caption": "Phone number confirmation screen showing a dot loading indicator above the keypad."
+   "caption": "Phone number confirmation screen showing a dot loading indicator above the keypad.",
+   "types": [
+    "Signup",
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp0e1hptw44ngy45be-lg-45272668.webp",
    "position": 5,
-   "caption": "SMS verification code entry field with keypad and resend options."
+   "caption": "SMS verification code entry field with keypad and resend options.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp8vtr6257jrz9yy0x-lg-eb246b61.webp",
    "position": 6,
-   "caption": "SMS code submitted with a loading progress indicator underneath."
+   "caption": "SMS code submitted with a loading progress indicator underneath.",
+   "types": [
+    "Verification",
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pppmnf8sp3s5n50fa7-lg-c5c99711.webp",
    "position": 7,
-   "caption": "Name entry screen with first and last name text fields and software keyboard."
+   "caption": "Name entry screen with first and last name text fields and software keyboard.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppr7rg2ndmp9ebddb5-lg-ce6f727c.webp",
    "position": 8,
-   "caption": "Completed name input fields with active next button and keyboard visible."
+   "caption": "Completed name input fields with active next button and keyboard visible.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppz13vvex0m24knqy3-lg-5faffd25.webp",
    "position": 9,
-   "caption": "Username confirmation screen with an assigned handle and a next button."
+   "caption": "Username confirmation screen with an assigned handle and a next button.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppfhnnh0avryb3w8ka-lg-2709c33f.webp",
    "position": 10,
-   "caption": "Username editing screen with an open keyboard and suggested handles."
+   "caption": "Username editing screen with an open keyboard and suggested handles.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp0jc4j5e7xbg226qw-lg-a9e674f1.webp",
    "position": 11,
-   "caption": "Age entry screen with an empty input box and a numeric keypad."
+   "caption": "Age entry screen with an empty input box and a numeric keypad.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppdtqqw9dqwzhyzp0d-lg-dd87d3f4.webp",
    "position": 12,
-   "caption": "Age entry screen with entered age and an active next button."
+   "caption": "Age entry screen with entered age and an active next button.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppfz71ednkvh758g9g-lg-380ae3a6.webp",
    "position": 13,
-   "caption": "Profile photo setup screen with an add photo upload placeholder."
+   "caption": "Profile photo setup screen with an add photo upload placeholder.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppsv3z8pnkcqk5z498-lg-f956282b.webp",
    "position": 14,
-   "caption": "Profile photo setup screen displaying the selected user photo."
+   "caption": "Profile photo setup screen displaying the selected user photo.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppg30wcgsdp5rdnfqq-lg-78aaf32c.webp",
    "position": 15,
-   "caption": "Permissions screen listing contacts, mic, and notifications checkboxes."
+   "caption": "Permissions screen listing contacts, mic, and notifications checkboxes.",
+   "types": [
+    "Account Setup",
+    "Permission"
+   ],
+   "elements": [
+    "Checkbox",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pptb0z5dfy70d4tqp3-lg-1b2cc6bc.webp",
    "position": 16,
-   "caption": "Permissions screen showing all items checked with carousel indicators."
+   "caption": "Permissions screen showing all items checked with carousel indicators.",
+   "types": [
+    "Account Setup",
+    "Permission"
+   ],
+   "elements": [
+    "Checkbox",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppjn1xxhvawh5fdjd5-lg-984fa670.webp",
    "position": 17,
-   "caption": "Subscription paywall displaying plan options, features list, and a trial call-to-action button."
+   "caption": "Subscription paywall displaying plan options, features list, and a trial call-to-action button.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Tile",
+    "Badge",
+    "Full-Screen Overlay",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp11me7wtr3f2zhjp9-lg-8da76b25.webp",
    "position": 18,
-   "caption": "Centered loading spinner with 'almost there...' progress text."
+   "caption": "Centered loading spinner with 'almost there...' progress text.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppgkqnxy55qa1ekxqy-lg-09319cb4.webp",
    "position": 19,
-   "caption": "Feed of active audio rooms with host names, participant avatars, and a floating create button."
+   "caption": "Feed of active audio rooms with host names, participant avatars, and a floating create button.",
+   "types": [
+    "Home",
+    "Social Feed"
+   ],
+   "elements": [
+    "Card",
+    "Stacked List",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pped8skas1eq2rmt64-lg-c6c03f18.webp",
    "position": 20,
-   "caption": "Subscription plan selection showing monthly tier selected and free trial button."
+   "caption": "Subscription plan selection showing monthly tier selected and free trial button.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppz5zhhxbz06f7ge8b-sm-f1287a74.webp",
    "position": 21,
-   "caption": "Success confirmation dialog stating purchase was successful over subscription screen."
+   "caption": "Success confirmation dialog stating purchase was successful over subscription screen.",
+   "types": [
+    "Acknowledgement and Success",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppghprd2c9snstm57n-sm-473016f8.webp",
    "position": 22,
-   "caption": "Feed showing popular houses and clubs recommendations with join buttons."
+   "caption": "Feed showing popular houses and clubs recommendations with join buttons.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Switch",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppn51rsh5wyvww1wx3-sm-0f8f18a6.webp",
    "position": 23,
-   "caption": "Active audio feed showing ongoing rooms with a minimized floating room bar at the bottom."
+   "caption": "Active audio feed showing ongoing rooms with a minimized floating room bar at the bottom.",
+   "types": [
+    "Home",
+    "Social Feed"
+   ],
+   "elements": [
+    "Card",
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppsjbxygmd1v9ym0de-sm-414016b4.webp",
    "position": 24,
-   "caption": "Room audience selector dial showing public mode with a blue tap to go live button."
+   "caption": "Room audience selector dial showing public mode with a blue tap to go live button.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppa26ws277a3rkk7b7-sm-ee1ca76f.webp",
    "position": 25,
-   "caption": "Room audience selector dial scrolled to friends only option with a tap to go live button."
+   "caption": "Room audience selector dial scrolled to friends only option with a tap to go live button.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppkg1f2zmsf0mn9bdy-sm-a58638ae.webp",
    "position": 26,
-   "caption": "Live setup sheet with options for room audience, title, pinned link, and a go live button."
+   "caption": "Live setup sheet with options for room audience, title, pinned link, and a go live button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp80ry63dp0604hejt-sm-a8f857aa.webp",
    "position": 27,
-   "caption": "Live setup sheet with a filled room title field and a go live button."
+   "caption": "Live setup sheet with a filled room title field and a go live button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppvpzes0p5yftbpr40-sm-e65d5861.webp",
    "position": 28,
-   "caption": "Live setup sheet showing room title and a configured pinned link URL before starting."
+   "caption": "Live setup sheet showing room title and a configured pinned link URL before starting.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pppgkp3k3q1wtvxt33-sm-1b61e96f.webp",
    "position": 29,
-   "caption": "Active audio room screen displaying speaker avatar, pinned link banner, and bottom controls."
+   "caption": "Active audio room screen displaying speaker avatar, pinned link banner, and bottom controls.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppa1kzbyhw19k9h6ex-sm-6d27aa56.webp",
    "position": 30,
-   "caption": "Active live voice room with multiple speaker avatars, pinned link card, and mic status controls."
+   "caption": "Active live voice room with multiple speaker avatars, pinned link card, and mic status controls.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppgjwb54c88s2fr1vy-sm-aa880d14.webp",
    "position": 31,
-   "caption": "Active voice room with an interactive yellow poll banner above speaker avatars."
+   "caption": "Active voice room with an interactive yellow poll banner above speaker avatars.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppbsf9r7x7kabe7pkp-sm-c06cce3e.webp",
    "position": 32,
-   "caption": "Bottom sheet to enter and pin a link URL during a live room session."
+   "caption": "Bottom sheet to enter and pin a link URL during a live room session.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppqv8jdez3atxtyymn-sm-fe68118f.webp",
    "position": 33,
-   "caption": "Bottom sheet showing a typed URL link ready to be added to the live room."
+   "caption": "Bottom sheet showing a typed URL link ready to be added to the live room.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp82k74nj4xzcf0xm3-sm-478a0f35.webp",
    "position": 34,
-   "caption": "Live audio room showing participant avatars, a pinned link, and muted mic status."
+   "caption": "Live audio room showing participant avatars, a pinned link, and muted mic status.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppwat2fws6radx0py1-sm-70444bc3.webp",
    "position": 35,
-   "caption": "Bottom sheet grid displaying emoji reactions to react to a user in a live room."
+   "caption": "Bottom sheet grid displaying emoji reactions to react to a user in a live room.",
+   "types": [
+    "Action Option",
+    "Like and Upvote"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppb6vcpyxbpym7pfef-sm-6ddd7396.webp",
    "position": 36,
-   "caption": "Live audio room with floating emoji reactions visible over speaker avatars."
+   "caption": "Live audio room with floating emoji reactions visible over speaker avatars.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppyg6hyxjje954xek0-sm-62ab9873.webp",
    "position": 37,
-   "caption": "Action sheet with moderation options for a user including block, remove, and report."
+   "caption": "Action sheet with moderation options for a user including block, remove, and report.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppazptxpfp7kjmzjz9-sm-1d6c7be0.webp",
    "position": 38,
-   "caption": "Confirmation dialog asking to confirm removing a user from the audio room."
+   "caption": "Confirmation dialog asking to confirm removing a user from the audio room.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp2x2w63cdyrxwq1de-sm-fb0a41f2.webp",
    "position": 39,
-   "caption": "Report an issue sheet with reason selection options for reporting a user."
+   "caption": "Report an issue sheet with reason selection options for reporting a user.",
+   "types": [
+    "Flag and Report"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp94s0pqsz59083w8w-sm-b83f0df6.webp",
    "position": 40,
-   "caption": "Violation category list for reporting inappropriate speech."
+   "caption": "Violation category list for reporting inappropriate speech.",
+   "types": [
+    "Flag and Report"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppmm0ykq6h5zgdm3nm-sm-df9c03d2.webp",
    "position": 41,
-   "caption": "Subcategory selection list for reporting spam and platform misuse."
+   "caption": "Subcategory selection list for reporting spam and platform misuse.",
+   "types": [
+    "Flag and Report"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppkya3yhqy84w8jf2r-sm-2b6c3d38.webp",
    "position": 42,
-   "caption": "Incident report form with text area for details and visual evidence attachment."
+   "caption": "Incident report form with text area for details and visual evidence attachment.",
+   "types": [
+    "Flag and Report"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppk9763w7ah2kg4arp-sm-3b455cc8.webp",
    "position": 43,
-   "caption": "Confirmation sheet stating the incident has been successfully reported."
+   "caption": "Confirmation sheet stating the incident has been successfully reported.",
+   "types": [
+    "Acknowledgement and Success",
+    "Flag and Report"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppt1nev1z9cq35qntf-sm-96210898.webp",
    "position": 44,
-   "caption": "Live audio room showing participant avatars and a top banner confirming a new moderator."
+   "caption": "Live audio room showing participant avatars and a top banner confirming a new moderator.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppk2e86822qrhcap8y-sm-99a635e9.webp",
    "position": 45,
-   "caption": "Live audio room with a poll dialog presenting voting options."
+   "caption": "Live audio room with a poll dialog presenting voting options.",
+   "types": [
+    "Quiz"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppw24ngz7wr1hrfc3t-sm-27797b75.webp",
    "position": 46,
-   "caption": "Live audio room displaying active poll results with percentage bars."
+   "caption": "Live audio room displaying active poll results with percentage bars.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppbjgvd15rs7px1mb1-sm-574d5516.webp",
    "position": 47,
-   "caption": "Live audio room controls sheet with replay settings and an end room button."
+   "caption": "Live audio room controls sheet with replay settings and an end room button.",
+   "types": [
+    "Settings and Preferences",
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp80wykqeza8bhakdz-sm-d1f6d138.webp",
    "position": 48,
-   "caption": "Audio room options menu showing link sharing, music, and in-room chat toggle."
+   "caption": "Audio room options menu showing link sharing, music, and in-room chat toggle.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp2bxwhjgyy681hsgq-sm-a927336b.webp",
    "position": 49,
-   "caption": "Confirmation dialog asking to end the live room for all participants."
+   "caption": "Confirmation dialog asking to end the live room for all participants.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppmzz37kt6dkjthv4w-sm-568d59a4.webp",
    "position": 50,
-   "caption": "Feed of active audio rooms with a notification banner that the previous room ended."
+   "caption": "Feed of active audio rooms with a notification banner that the previous room ended.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pps89bd6vzvn71ms82-sm-941867af.webp",
    "position": 51,
-   "caption": "Form to create a poll with empty fields for a question and response choices."
+   "caption": "Form to create a poll with empty fields for a question and response choices.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp39ax9v0vteh1e8xs-sm-a4698830.webp",
    "position": 52,
-   "caption": "Poll creation form filled out with a question and two responses."
+   "caption": "Poll creation form filled out with a question and two responses.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp25g08zmvt6atr3y5-sm-061a677b.webp",
    "position": 53,
-   "caption": "Preview card for a new poll with publish and edit buttons."
+   "caption": "Preview card for a new poll with publish and edit buttons.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp2nrfs3acd1vb8dxx-sm-34446377.webp",
    "position": 54,
-   "caption": "Background music selection bottom sheet with audio controls and a track list."
+   "caption": "Background music selection bottom sheet with audio controls and a track list.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppk3bpgxphach96n43-sm-d197031c.webp",
    "position": 55,
-   "caption": "Background music sheet playing a selected track with a pause button."
+   "caption": "Background music sheet playing a selected track with a pause button.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppxf4pc8yteqfqsp72-sm-a5f114a1.webp",
    "position": 56,
-   "caption": "Live room details sheet with controls for polls, music, and permissions."
+   "caption": "Live room details sheet with controls for polls, music, and permissions.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppwj9p9pexd381d1fy-sm-663078c8.webp",
    "position": 57,
-   "caption": "Hand raising permission options open in a bottom sheet over live details."
+   "caption": "Hand raising permission options open in a bottom sheet over live details.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppxmhhnnz71zp1gfnn-sm-ca48bb04.webp",
    "position": 58,
-   "caption": "Selection modal with 'everyone can' checked for hand raising in a live room."
+   "caption": "Selection modal with 'everyone can' checked for hand raising in a live room.",
+   "types": [
+    "Settings and Preferences",
+    "Select",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp65v8k8x76y5hpgqe-sm-6c56b556.webp",
    "position": 59,
-   "caption": "Live details sheet showing updated hand raising setting and toggle for chat."
+   "caption": "Live details sheet showing updated hand raising setting and toggle for chat.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pphsatqk8cw8kaxnte-sm-3fbd82b2.webp",
    "position": 60,
-   "caption": "Live audio room showing speakers, muted listeners, and an anonymous listening indicator."
+   "caption": "Live audio room showing speakers, muted listeners, and an anonymous listening indicator.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppahd8kch8cgz8n6wq-sm-f2fedc97.webp",
    "position": 61,
-   "caption": "Live audio room with speaker avatars and an ask to speak action button."
+   "caption": "Live audio room with speaker avatars and an ask to speak action button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp38cxpthn8ajs9cbq-sm-702d365c.webp",
    "position": 62,
-   "caption": "Audio room showing floating heart reactions over speakers and audience members."
+   "caption": "Audio room showing floating heart reactions over speakers and audience members.",
+   "types": [],
+   "elements": [
+    "Badge",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pptx71zarm6qq2rbh2-sm-6997e284.webp",
    "position": 63,
-   "caption": "Scrolled view of audience members and listeners in an audio room."
+   "caption": "Scrolled view of audience members and listeners in an audio room.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pptyce38x7km6kqcyg-sm-a9050a5f.webp",
    "position": 64,
-   "caption": "Live room chat opened as a bottom sheet with message thread and text input."
+   "caption": "Live room chat opened as a bottom sheet with message thread and text input.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppzemm1kv5727ccscr-sm-f156e3da.webp",
    "position": 65,
-   "caption": "In-room chat sheet with a typed message ready to be sent."
+   "caption": "In-room chat sheet with a typed message ready to be sent.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp3t9c86yqv830e95d-sm-560e37cd.webp",
    "position": 66,
-   "caption": "In-room chat bottom sheet showing a newly posted message at the bottom."
+   "caption": "In-room chat bottom sheet showing a newly posted message at the bottom.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pprpm8eqhmaemfd1ap-sm-92e363b9.webp",
    "position": 67,
-   "caption": "Live audio room showing participants and an open share sheet with options to share, copy link, or invite."
+   "caption": "Live audio room showing participants and an open share sheet with options to share, copy link, or invite.",
+   "types": [
+    "Action Option",
+    "Share"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppbd3wth772w78rfqh-sm-cf2c1f50.webp",
    "position": 68,
-   "caption": "Live audio room showing speaker avatars with a top banner indicating the link was copied to clipboard."
+   "caption": "Live audio room showing speaker avatars with a top banner indicating the link was copied to clipboard.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppev8k43xkbfnr99v4-sm-47213ec3.webp",
    "position": 69,
-   "caption": "Confirmation dialog prompting to raise hand to speak in the live audio room."
+   "caption": "Confirmation dialog prompting to raise hand to speak in the live audio room.",
+   "types": [
+    "Action Option",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppxwx5k787x0bmtc0g-sm-cb8ebefa.webp",
    "position": 70,
-   "caption": "Audio room screen displaying a top banner confirming that the user has raised their hand."
+   "caption": "Audio room screen displaying a top banner confirming that the user has raised their hand.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppd3dtznw6na53v0w0-sm-553625ab.webp",
    "position": 71,
-   "caption": "Live voice room showing speaker avatars with a top prompt asking to join the conversation."
+   "caption": "Live voice room showing speaker avatars with a top prompt asking to join the conversation.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppgdx1h8hrysh2q42w-sm-33ada827.webp",
    "position": 72,
-   "caption": "Active audio room with participants on stage, pinned link card, and a mic toggle button at bottom."
+   "caption": "Active audio room with participants on stage, pinned link card, and a mic toggle button at bottom.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppbn2dcp6q3cvsqknj-sm-305b6d38.webp",
    "position": 73,
-   "caption": "Audio room showing speaker grid with a confirmation banner stating membership in the house."
+   "caption": "Audio room showing speaker grid with a confirmation banner stating membership in the house.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppp6ct0mevqr1b1j1q-sm-cadb5208.webp",
    "position": 74,
-   "caption": "Room details overlay with toggle for showing captions and options to search or report."
+   "caption": "Room details overlay with toggle for showing captions and options to search or report.",
+   "types": [
+    "Settings and Preferences",
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppj8249dhascgr8nqr-sm-da40b25f.webp",
    "position": 75,
-   "caption": "Room settings sheet with captions toggle switched on."
+   "caption": "Room settings sheet with captions toggle switched on.",
+   "types": [
+    "Settings and Preferences",
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp36xjphd5900a43sa-sm-2882d56a.webp",
    "position": 76,
-   "caption": "Live audio room showing speakers, listeners, live captions banner, and reaction options."
+   "caption": "Live audio room showing speakers, listeners, live captions banner, and reaction options.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp5ex9etgqsv8n7s5c-sm-5ed504c4.webp",
    "position": 77,
-   "caption": "Search screen showing a grid of profile avatars of people in the room."
+   "caption": "Search screen showing a grid of profile avatars of people in the room.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pptddqknz7hehy6wnj-sm-aeebd825.webp",
    "position": 78,
-   "caption": "Search field with filtered search result showing a single matching profile."
+   "caption": "Search field with filtered search result showing a single matching profile.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp4bypy7vkwtj6fj0f-sm-86883ba1.webp",
    "position": 79,
-   "caption": "Bottom sheet modal explaining anonymous listening mode with custom emoji avatar selection."
+   "caption": "Bottom sheet modal explaining anonymous listening mode with custom emoji avatar selection.",
+   "types": [
+    "Settings and Preferences",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppwv4n438vwts0f6ft-sm-0246ebb9.webp",
    "position": 80,
-   "caption": "Home feed displaying active audio chat rooms with toggle for anonymous status in top bar."
+   "caption": "Home feed displaying active audio chat rooms with toggle for anonymous status in top bar.",
+   "types": [
+    "Home",
+    "Social Feed"
+   ],
+   "elements": [
+    "Switch",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp5ycywenn6kh2h5we-sm-c8243314.webp",
    "position": 81,
-   "caption": "Custom emoji selector modal for anonymous browsing with an emoji keyboard."
+   "caption": "Custom emoji selector modal for anonymous browsing with an emoji keyboard.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp2mxzw9pnccxser8k-sm-8983f954.webp",
    "position": 82,
-   "caption": "Custom emoji bottom sheet with whale emoji selected and an active save button."
+   "caption": "Custom emoji bottom sheet with whale emoji selected and an active save button.",
+   "types": [
+    "Settings and Preferences",
+    "Edit",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppw6d6kjzdq8y4dgx8-sm-deab9f2f.webp",
    "position": 83,
-   "caption": "Confirmation sheet explaining anonymous mode with chosen emoji preview and a done button."
+   "caption": "Confirmation sheet explaining anonymous mode with chosen emoji preview and a done button.",
+   "types": [
+    "Acknowledgement and Success",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppbj8szy4wenhxhshh-sm-06e8df36.webp",
    "position": 84,
-   "caption": "Discover page featuring popular houses cards, search bar, and onboarding progress banner."
+   "caption": "Discover page featuring popular houses cards, search bar, and onboarding progress banner.",
+   "types": [
+    "Browse and Discover",
+    "Progress"
+   ],
+   "elements": [
+    "Search Bar",
+    "Banner",
+    "Card",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pphm4yaf50sv9dkgpp-sm-3ca18208.webp",
    "position": 85,
-   "caption": "Discover feed showing recommended houses to join in full-width cards."
+   "caption": "Discover feed showing recommended houses to join in full-width cards.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp6pxd4j6c25c9ctb2-sm-e4ae4eff.webp",
    "position": 86,
-   "caption": "Empty search view with an active search input field and software keyboard visible."
+   "caption": "Empty search view with an active search input field and software keyboard visible.",
+   "types": [
+    "Empty State",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppfq2z89re3zwf8cne-sm-4fd010cd.webp",
    "position": 87,
-   "caption": "Search screen showing recent searches with an item list and clear button."
+   "caption": "Search screen showing recent searches with an item list and clear button.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp227hcpt0rcc42dht-sm-a2b125b4.webp",
    "position": 88,
-   "caption": "Search results view showing top matches across people, rooms, and houses under category tabs."
+   "caption": "Search results view showing top matches across people, rooms, and houses under category tabs.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Button",
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppdnp6mz9aey4kxst2-sm-0ad8654e.webp",
    "position": 89,
-   "caption": "Search results filtered by people displaying user profiles with add buttons."
+   "caption": "Search results filtered by people displaying user profiles with add buttons.",
+   "types": [
+    "Search",
+    "Followers and Following"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppnyxg2nddj5ds2jd8-sm-1103a02e.webp",
    "position": 90,
-   "caption": "Search results filtered by active rooms showing live discussions and speaking participants."
+   "caption": "Search results filtered by active rooms showing live discussions and speaking participants.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp1gnab8k007nb7kp8-sm-6c9d24cd.webp",
    "position": 91,
-   "caption": "Search results filtered by houses with options to join or request membership."
+   "caption": "Search results filtered by houses with options to join or request membership.",
+   "types": [
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppqj3154117apptyea-sm-e104a437.webp",
    "position": 92,
-   "caption": "Account setup checklist sheet showing completed onboarding steps and remaining tasks."
+   "caption": "Account setup checklist sheet showing completed onboarding steps and remaining tasks.",
+   "types": [
+    "Account Setup",
+    "Guided Tour and Tutorial",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp2sxv4ny4ks9qe2b0-sm-f4283873.webp",
    "position": 93,
-   "caption": "Club profile sheet displaying description, member count, active live rooms, and chat preview."
+   "caption": "Club profile sheet displaying description, member count, active live rooms, and chat preview.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp2d8skjpadrjpmttq-sm-375ddcb4.webp",
    "position": 94,
-   "caption": "Expanded club profile description with links and rules over a full bottom sheet."
+   "caption": "Expanded club profile description with links and rules over a full bottom sheet.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppbk44ws4p8mzp39vx-sm-23167367.webp",
    "position": 95,
-   "caption": "Club profile scrolled down to show chat preview and active participants."
+   "caption": "Club profile scrolled down to show chat preview and active participants.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pphtp6vd4b87fv7g33-sm-175cd32e.webp",
    "position": 96,
-   "caption": "Upcoming events and recent replays listed within a club profile bottom sheet."
+   "caption": "Upcoming events and recent replays listed within a club profile bottom sheet.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppd579pp8bwbwe7pcd-sm-7bea82c2.webp",
    "position": 97,
-   "caption": "List of recent audio replays within a community house profile."
+   "caption": "List of recent audio replays within a community house profile.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pps9r83htwy1hhpmm8-sm-66258277.webp",
    "position": 98,
-   "caption": "Member view of a club profile showing live rooms and button to open house chat."
+   "caption": "Member view of a club profile showing live rooms and button to open house chat.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppqsznjnykcmaz7ddj-sm-dd0c3909.webp",
    "position": 99,
-   "caption": "Upcoming events view featuring scheduled audio rooms with reminder buttons."
+   "caption": "Upcoming events view featuring scheduled audio rooms with reminder buttons.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp9kd8tqkvnqqnxa7m-sm-539f1616.webp",
    "position": 100,
-   "caption": "Upcoming events view with confirmation state after setting a reminder."
+   "caption": "Upcoming events view with confirmation state after setting a reminder.",
+   "types": [
+    "Acknowledgement and Success",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Button",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppde9gyk598axgj4me-sm-0932c3dc.webp",
    "position": 101,
-   "caption": "Event details bottom sheet with reminder and share buttons over upcoming events."
+   "caption": "Event details bottom sheet with reminder and share buttons over upcoming events.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppfp45jy3ymajmr7jv-sm-c759755d.webp",
    "position": 102,
-   "caption": "List of recent audio replays showing speaker names, listener counts, and dates."
+   "caption": "List of recent audio replays showing speaker names, listener counts, and dates.",
+   "types": [
+    "Browse and Discover",
+    "Date and Time"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppcsxtmazjgbgxmwwx-sm-973103f7.webp",
    "position": 103,
-   "caption": "Live audio room replay screen with playback controls and attendee avatars."
+   "caption": "Live audio room replay screen with playback controls and attendee avatars.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppvj0cqaastdx8q22p-sm-20ef8d04.webp",
    "position": 104,
-   "caption": "Audio room replay showing a shared link card, speakers, and audience members."
+   "caption": "Audio room replay showing a shared link card, speakers, and audience members.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp7jf6gh69f8zj7chk-sm-769527f5.webp",
    "position": 105,
-   "caption": "Action sheet menu open during an audio replay with options to share, hide, or save."
+   "caption": "Action sheet menu open during an audio replay with options to share, hide, or save.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pphdtvk6xg309b56fv-sm-1fd7fb7f.webp",
    "position": 106,
-   "caption": "Confirmation dialog asking to confirm hiding user presence from the room audience."
+   "caption": "Confirmation dialog asking to confirm hiding user presence from the room audience.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppxhtpg29jgy4h3m1n-sm-ae48540d.webp",
    "position": 107,
-   "caption": "Success notification banner confirming the user has been removed from audience view."
+   "caption": "Success notification banner confirming the user has been removed from audience view.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp681seay4vpvp57gf-sm-7a6ea193.webp",
    "position": 108,
-   "caption": "Success banner confirming a room replay has been saved to bookmarks."
+   "caption": "Success banner confirming a room replay has been saved to bookmarks.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppmgzy1krnrfsdfs55-sm-7c7c0736.webp",
    "position": 109,
-   "caption": "House settings menu with options to share link, view archives, see members, and leave."
+   "caption": "House settings menu with options to share link, view archives, see members, and leave.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppxdcyq2spfgm46g50-sm-0f346acf.webp",
    "position": 110,
-   "caption": "Archived chats list displaying past discussion topics and participant avatars."
+   "caption": "Archived chats list displaying past discussion topics and participant avatars.",
+   "types": [],
+   "elements": [
+    "Card",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppywg8mj1ztwd06zrs-sm-bae7b2a1.webp",
    "position": 111,
-   "caption": "Members list for a house with an invite link card, search bar, and member rows with add buttons."
+   "caption": "Members list for a house with an invite link card, search bar, and member rows with add buttons.",
+   "types": [
+    "Followers and Following"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppp2j410aeq4t2ntma-sm-b7e3d9d1.webp",
    "position": 112,
-   "caption": "Confirmation dialog overlay asking to leave the English Language house."
+   "caption": "Confirmation dialog overlay asking to leave the English Language house.",
+   "types": [
+    "Settings and Preferences",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppgsprv65ev2qfzzf4-sm-655617a4.webp",
    "position": 113,
-   "caption": "House profile screen showing a success banner at the top confirming the user left the house."
+   "caption": "House profile screen showing a success banner at the top confirming the user left the house.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppa4a3mf6w5c14yd4r-sm-c182f078.webp",
    "position": 114,
-   "caption": "Make friends screen showing an empty state with no friend suggestions available."
+   "caption": "Make friends screen showing an empty state with no friend suggestions available.",
+   "types": [
+    "Empty State",
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp821p88dna8p5n4vv-sm-73413b8f.webp",
    "position": 115,
-   "caption": "Friend recommendation card with profile details and buttons to decline or add back."
+   "caption": "Friend recommendation card with profile details and buttons to decline or add back.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Followers and Following"
+   ],
+   "elements": [
+    "Button",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pppnkjb3tv4yrhht88-sm-b5ae4170.webp",
    "position": 116,
-   "caption": "Card stack showing user suggestions with swipe gestures to add back or dismiss."
+   "caption": "Card stack showing user suggestions with swipe gestures to add back or dismiss.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Followers and Following"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppnse3wpez83t4sz8w-sm-8e5e33a5.webp",
    "position": 117,
-   "caption": "User profile recommendation card with options to skip or add as friend."
+   "caption": "User profile recommendation card with options to skip or add as friend.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Followers and Following"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppscmd2pa5ms65at1r-sm-e810c64c.webp",
    "position": 118,
-   "caption": "Direct messages inbox with segmented tabs, a single welcome thread, and compose button."
+   "caption": "Direct messages inbox with segmented tabs, a single welcome thread, and compose button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppjxw6n0n7kjntkzj1-sm-1ec9bcf7.webp",
    "position": 119,
-   "caption": "Messages inbox showing active contacts at the top and a list of chat updates."
+   "caption": "Messages inbox showing active contacts at the top and a list of chat updates.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": [
+    "Badge",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pppq9ap8yn3k4xae6w-sm-3b1963e4.webp",
    "position": 120,
-   "caption": "New message overlay with recipient search and suggested friend list."
+   "caption": "New message overlay with recipient search and suggested friend list.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp9eeg4s5nyn7163h7-sm-dd77840f.webp",
    "position": 121,
-   "caption": "New message overlay with a selected friend as recipient."
+   "caption": "New message overlay with a selected friend as recipient.",
+   "types": [],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppn9retrsxm579r7s4-sm-26a2b9db.webp",
    "position": 122,
-   "caption": "Dialog explaining privacy and profile appearance for direct messaging."
+   "caption": "Dialog explaining privacy and profile appearance for direct messaging.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp4srbh1aqf6xsnn0b-sm-3fe9c858.webp",
    "position": 123,
-   "caption": "Empty direct message conversation view with input bar at the bottom."
+   "caption": "Empty direct message conversation view with input bar at the bottom.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pphqca7t4a121afs09-sm-c8d8e138.webp",
    "position": 124,
-   "caption": "Chat view with a drafted message entered into the input field."
+   "caption": "Chat view with a drafted message entered into the input field.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppqzjatn45wmrsjx10-sm-a39039a4.webp",
    "position": 125,
-   "caption": "Chat view showing a single sent outgoing text bubble."
+   "caption": "Chat view showing a single sent outgoing text bubble.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pphkwfdcyeexzbryf7-sm-e4d8a09f.webp",
    "position": 126,
-   "caption": "Chat conversation showing sent and received message bubbles."
+   "caption": "Chat conversation showing sent and received message bubbles.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppaf63k8kv32qrasak-sm-6a4de252.webp",
    "position": 127,
-   "caption": "Direct message chat recording a voice message with an audio waveform bar at the bottom."
+   "caption": "Direct message chat recording a voice message with an audio waveform bar at the bottom.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppx2g9c400zpj87tkp-sm-d3ccc681.webp",
    "position": 128,
-   "caption": "Conversation view displaying sent voice notes and an input bar with audio and image options."
+   "caption": "Conversation view displaying sent voice notes and an input bar with audio and image options.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp4qtyphsgpqc07frz-sm-f3b6dbce.webp",
    "position": 129,
-   "caption": "Chat thread showing a selected coffee photo preview attached to the message input bar."
+   "caption": "Chat thread showing a selected coffee photo preview attached to the message input bar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pps1bgd0ham2cbxz6m-sm-5658650c.webp",
    "position": 130,
-   "caption": "Chat input bar with an attached photo preview and text caption ready to send."
+   "caption": "Chat input bar with an attached photo preview and text caption ready to send.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppdnb377akej39qkaf-sm-c42fc346.webp",
    "position": 131,
-   "caption": "Direct message thread displaying a sent photo and caption alongside voice messages."
+   "caption": "Direct message thread displaying a sent photo and caption alongside voice messages.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppvhax1jjdppj4exg2-sm-4d2e3fa3.webp",
    "position": 132,
-   "caption": "Long-press context menu on a chat bubble with reaction and action options."
+   "caption": "Long-press context menu on a chat bubble with reaction and action options.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppgnwk8gqg4rv6wzc2-sm-925ce258.webp",
    "position": 133,
-   "caption": "Bottom sheet listing members who reacted with a heart to a message."
+   "caption": "Bottom sheet listing members who reacted with a heart to a message.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppwx0fa2jb8t7r7pbr-sm-fbc72a48.webp",
    "position": 134,
-   "caption": "Emoji reaction picker sheet over a private chat conversation."
+   "caption": "Emoji reaction picker sheet over a private chat conversation.",
+   "types": [
+    "Like and Upvote"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppkxetst1tmypnb41d-sm-58befe17.webp",
    "position": 135,
-   "caption": "Chat view showing message bubbles with an emoji reaction attached."
+   "caption": "Chat view showing message bubbles with an emoji reaction attached.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppwkp9ya3bq26nfzbx-sm-883ceb2a.webp",
    "position": 136,
-   "caption": "Action sheet menu with options to update title, delete chat, or unsubscribe."
+   "caption": "Action sheet menu with options to update title, delete chat, or unsubscribe.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp53x4bx9t1fgs9yb3-sm-2e334e2f.webp",
    "position": 137,
-   "caption": "Messages inbox displaying active chats, unread badges, and a direct message list."
+   "caption": "Messages inbox displaying active chats, unread badges, and a direct message list.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppwa6yw27tw459a5wf-sm-82282a1f.webp",
    "position": 138,
-   "caption": "Message requests list showing incoming message previews and senders."
+   "caption": "Message requests list showing incoming message previews and senders.",
+   "types": [
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pptfbhy3p2hs1qvwhn-sm-376dc05c.webp",
    "position": 139,
-   "caption": "Pending message request details with options to block, hide, or accept."
+   "caption": "Pending message request details with options to block, hide, or accept.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp331rref2a6vn27dk-sm-c062d453.webp",
    "position": 140,
-   "caption": "Confirmation banner indicating that a message request has been hidden."
+   "caption": "Confirmation banner indicating that a message request has been hidden.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppy3tezw8dyndmjzqd-sm-23324de5.webp",
    "position": 141,
-   "caption": "Invite friends modal sheet with search bar and link sharing option."
+   "caption": "Invite friends modal sheet with search bar and link sharing option.",
+   "types": [
+    "Invite and Refer Friends"
+   ],
+   "elements": [
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pprz1nkwehhrgjwnas-sm-b820896d.webp",
    "position": 142,
-   "caption": "Empty activity screen with an illustration and a prompt to start a room."
+   "caption": "Empty activity screen with an illustration and a prompt to start a room.",
+   "types": [
+    "Empty State",
+    "Notifications"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppzr1yk8hbcxx86t11-sm-54fd3217.webp",
    "position": 143,
-   "caption": "Activity feed listing friend requests and notifications with add back buttons."
+   "caption": "Activity feed listing friend requests and notifications with add back buttons.",
+   "types": [
+    "Notifications",
+    "Followers and Following"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppx4zxhzf4028etnsn-sm-cfa18b47.webp",
    "position": 144,
-   "caption": "Events activity tab displaying upcoming scheduled rooms and RSVP options."
+   "caption": "Events activity tab displaying upcoming scheduled rooms and RSVP options.",
+   "types": [
+    "Notifications",
+    "Browse and Discover",
+    "Date and Time"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppmefsax1x1mgkg98r-sm-173d9d02.webp",
    "position": 145,
-   "caption": "List of pending friend requests with options to accept or dismiss."
+   "caption": "List of pending friend requests with options to accept or dismiss.",
+   "types": [
+    "Notifications",
+    "Followers and Following"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppzxn5qrx3xe6b6bmj-sm-98188336.webp",
    "position": 146,
-   "caption": "User profile bottom sheet previewed over a friend requests list."
+   "caption": "User profile bottom sheet previewed over a friend requests list.",
+   "types": [
+    "User / Group Profile",
+    "Followers and Following"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppg1sxqbnfzqkvrbjq-sm-00ed3f41.webp",
    "position": 147,
-   "caption": "User profile modal with member details, action buttons, and joined houses."
+   "caption": "User profile modal with member details, action buttons, and joined houses.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppmyxhr4f21z41a6w7-sm-7266d767.webp",
    "position": 148,
-   "caption": "Action sheet with options to share profile, change notifications, block, or report."
+   "caption": "Action sheet with options to share profile, change notifications, block, or report.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppd92wfrskdwbw1my5-sm-f56a718f.webp",
    "position": 149,
-   "caption": "Confirmation alert asking to confirm blocking a user."
+   "caption": "Confirmation alert asking to confirm blocking a user.",
+   "types": [
+    "Confirmation",
+    "Ban and Block"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppz1z6yc9vfszj4nza-sm-a7bc6ffb.webp",
    "position": 150,
-   "caption": "Notification banner confirming the user has been added to the block list."
+   "caption": "Notification banner confirming the user has been added to the block list.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp0w3w9ghhaqz925y9-sm-bff4bf4c.webp",
    "position": 151,
-   "caption": "Activity feed showing friend requests with a user profile bottom sheet opened."
+   "caption": "Activity feed showing friend requests with a user profile bottom sheet opened.",
+   "types": [
+    "Notifications",
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp9v4jbzt5rc9jy4f7-sm-2087c754.webp",
    "position": 152,
-   "caption": "Profile bottom sheet showing the friend request accepted with an added status."
+   "caption": "Profile bottom sheet showing the friend request accepted with an added status.",
+   "types": [
+    "Acknowledgement and Success",
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp4w5abrfrskwss0vh-sm-50172c35.webp",
    "position": 153,
-   "caption": "Bottom sheet prompt encouraging sending a voice message to a newly added friend."
+   "caption": "Bottom sheet prompt encouraging sending a voice message to a newly added friend.",
+   "types": [
+    "Acknowledgement and Success",
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp6mhs4206cxdkb01e-sm-9279e823.webp",
    "position": 154,
-   "caption": "User profile with avatar, follower counts, add bio options, and joined houses."
+   "caption": "User profile with avatar, follower counts, add bio options, and joined houses.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp601ermstphxea7pm-sm-c08c4c02.webp",
    "position": 155,
-   "caption": "Profile page displaying updated bio text, link, and associated houses."
+   "caption": "Profile page displaying updated bio text, link, and associated houses.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pprad9nvq7zc6k60kw-sm-eacf69bb.webp",
    "position": 156,
-   "caption": "Profile screen showing joined houses with a create new house option."
+   "caption": "Profile screen showing joined houses with a create new house option.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppxrq50r9qsgbra90v-sm-77276f2a.webp",
    "position": 157,
-   "caption": "Profile scroll state showing empty states for hot takes and replays."
+   "caption": "Profile scroll state showing empty states for hot takes and replays.",
+   "types": [
+    "My Account and Profile",
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppae4gd6dcryrkn2db-sm-0e5a58f9.webp",
    "position": 158,
-   "caption": "Bottom sheet listing weekly profile viewers with avatars and names."
+   "caption": "Bottom sheet listing weekly profile viewers with avatars and names.",
+   "types": [
+    "Followers and Following"
+   ],
+   "elements": [
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppm22441qzy5v52nzz-sm-6dd0bd86.webp",
    "position": 159,
-   "caption": "User profile with an open bottom sheet offering an option to add external links."
+   "caption": "User profile with an open bottom sheet offering an option to add external links.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppta3gc7dt18mm84qb-sm-6a448c1d.webp",
    "position": 160,
-   "caption": "Add link form in a bottom sheet with fields for URL and title above a save button."
+   "caption": "Add link form in a bottom sheet with fields for URL and title above a save button.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppc0mc32hgevk9z8r7-sm-8500a6ea.webp",
    "position": 161,
-   "caption": "Filled link form within a bottom sheet displaying entered URL and title values."
+   "caption": "Filled link form within a bottom sheet displaying entered URL and title values.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppknwy7dc1yvxgzata-sm-e5526b84.webp",
    "position": 162,
-   "caption": "Profile screen with a green link saved banner and an open bottom sheet showing added link."
+   "caption": "Profile screen with a green link saved banner and an open bottom sheet showing added link.",
+   "types": [
+    "My Account and Profile",
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppgwce3v4fec0ywx8f-sm-6e1cadc7.webp",
    "position": 163,
-   "caption": "User profile screen showing bio options, added external link, recent chats, and clubs."
+   "caption": "User profile screen showing bio options, added external link, recent chats, and clubs.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp7w39xx81aqanzzqq-sm-416deb37.webp",
    "position": 164,
-   "caption": "Bio edit modal sheet with an empty text area, a done button, and an active software keyboard."
+   "caption": "Bio edit modal sheet with an empty text area, a done button, and an active software keyboard.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppf8b1kwhr8bjedvxn-sm-5de6b039.webp",
    "position": 165,
-   "caption": "Bio edit sheet with typed introductory text, a blue done button, and the on-screen keyboard."
+   "caption": "Bio edit sheet with typed introductory text, a blue done button, and the on-screen keyboard.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp1r02hh9y66yrk83t-sm-744223ca.webp",
    "position": 166,
-   "caption": "Creation modal prompting to choose a name for a new house."
+   "caption": "Creation modal prompting to choose a name for a new house.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppvzahsbqvxxsmc5y0-sm-0df883ec.webp",
    "position": 167,
-   "caption": "Naming modal with a house name entered into the text field."
+   "caption": "Naming modal with a house name entered into the text field.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp23jcsj3k16yjqjdn-sm-2cb6481c.webp",
    "position": 168,
-   "caption": "Invitation modal with member search bar and a list of friends to add."
+   "caption": "Invitation modal with member search bar and a list of friends to add.",
+   "types": [
+    "Invite and Refer Friends",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppvbxpe9mkxtpcvtvm-sm-c8fbb228.webp",
    "position": 169,
-   "caption": "Member invitation sheet showing a selected friend with a checkmark."
+   "caption": "Member invitation sheet showing a selected friend with a checkmark.",
+   "types": [
+    "Invite Teammates",
+    "Invite and Refer Friends",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppq94gh0wb2kvhzxk2-sm-aa1d3669.webp",
    "position": 170,
-   "caption": "Newly created house bottom sheet with options to start a room, open chat, or create an event."
+   "caption": "Newly created house bottom sheet with options to start a room, open chat, or create an event.",
+   "types": [
+    "Action Option",
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp0t7bat10d3knxr86-sm-ca801b13.webp",
    "position": 171,
-   "caption": "Event creation form with title, co-hosts, date, and replay toggle options."
+   "caption": "Event creation form with title, co-hosts, date, and replay toggle options.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppgsnqkmps1cvpg2yv-sm-b4ed6afa.webp",
    "position": 172,
-   "caption": "Event creation form showing a date picker wheel overlay at the bottom."
+   "caption": "Event creation form showing a date picker wheel overlay at the bottom.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pppp9qezrnsjr7z3y7-sm-78e29e93.webp",
    "position": 173,
-   "caption": "Completed event creation form with filled details ready to submit."
+   "caption": "Completed event creation form with filled details ready to submit.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp0snpxnnngfmb2fj6-sm-ef497022.webp",
    "position": 174,
-   "caption": "Event creation form with replay option toggled on."
+   "caption": "Event creation form with replay option toggled on.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppxsq6y8t5kn0fr2j3-sm-a866e3cf.webp",
    "position": 175,
-   "caption": "Invite modal with shareable link and list of contacts to invite."
+   "caption": "Invite modal with shareable link and list of contacts to invite.",
+   "types": [
+    "Invite and Refer Friends",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppa5d55zcbxq0m2gdk-sm-0d389560.webp",
    "position": 176,
-   "caption": "House dashboard showing upcoming events, start room button, and chat shortcuts."
+   "caption": "House dashboard showing upcoming events, start room button, and chat shortcuts.",
+   "types": [
+    "User / Group Profile",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp8v02ygxck23dat69-sm-1ea83dc2.webp",
    "position": 177,
-   "caption": "House settings menu with waitlist link, notification, and chat options."
+   "caption": "House settings menu with waitlist link, notification, and chat options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pptm0rj9w2wj64xy4z-sm-3001c1a0.webp",
    "position": 178,
-   "caption": "Scrolled house settings menu showing member permissions and delete options."
+   "caption": "Scrolled house settings menu showing member permissions and delete options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppr1eycs3ybe1v87tv-sm-4b314d3f.webp",
    "position": 179,
-   "caption": "House profile settings menu with a success banner confirming the photo update."
+   "caption": "House profile settings menu with a success banner confirming the photo update.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppnrz7rrjyxwvy7d2z-sm-4c9eb958.webp",
    "position": 180,
-   "caption": "House settings modal sheet displaying profile photo, description, and notification options."
+   "caption": "House settings modal sheet displaying profile photo, description, and notification options.",
+   "types": [
+    "Settings and Preferences",
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp2bq5attxkgtdq803-sm-9abdbb74.webp",
    "position": 181,
-   "caption": "Blank text input form with keyboard open for adding a house description."
+   "caption": "Blank text input form with keyboard open for adding a house description.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp7z6qzjr79yznwgf8-sm-b4ea7d5d.webp",
    "position": 182,
-   "caption": "Text field filled with a house description and an active save button."
+   "caption": "Text field filled with a house description and an active save button.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppkn8dpfxjv8fmvgzr-sm-72ee333c.webp",
    "position": 183,
-   "caption": "House settings page showing a top confirmation banner after saving the description."
+   "caption": "House settings page showing a top confirmation banner after saving the description.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppspjdfbb0yssnpnwx-sm-9a95cc47.webp",
    "position": 184,
-   "caption": "Notification settings page with message preferences and a toggle for personalized notifications."
+   "caption": "Notification settings page with message preferences and a toggle for personalized notifications.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppd0xfamq40ckgnhat-sm-f00619a5.webp",
    "position": 185,
-   "caption": "Confirmation dialog asking to receive all notifications when disabling personalized alerts."
+   "caption": "Confirmation dialog asking to receive all notifications when disabling personalized alerts.",
+   "types": [
+    "Settings and Preferences",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp79sv694wfwf2by7c-sm-d0bf0d02.webp",
    "position": 186,
-   "caption": "Notification preferences with the personalized notifications toggle switched off."
+   "caption": "Notification preferences with the personalized notifications toggle switched off.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp3qacpx529d7pdx38-sm-569ceb99.webp",
    "position": 187,
-   "caption": "Permissions list for house rooms and messaging with options selected for all members."
+   "caption": "Permissions list for house rooms and messaging with options selected for all members.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppfvf5yqgcn6j0g3py-sm-8a7bb680.webp",
    "position": 188,
-   "caption": "Permissions menu showing restricted access for room starting, speaking, and messaging."
+   "caption": "Permissions menu showing restricted access for room starting, speaking, and messaging.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pps42q3qykh7yqqknn-sm-79078c42.webp",
    "position": 189,
-   "caption": "Confirmation alert dialog prompting to type the house name to confirm deletion."
+   "caption": "Confirmation alert dialog prompting to type the house name to confirm deletion.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pptf5axp8db8qhh2hf-sm-3342a4b3.webp",
    "position": 190,
-   "caption": "Confirmation alert dialog with the house name typed in to enable the delete action."
+   "caption": "Confirmation alert dialog with the house name typed in to enable the delete action.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppxxfa2spahjkt5ezd-sm-c2748677.webp",
    "position": 191,
-   "caption": "App settings menu showing profile preview, notification toggles, and feature options."
+   "caption": "App settings menu showing profile preview, notification toggles, and feature options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp26we0aa85sfbrn2d-sm-1321cc20.webp",
    "position": 192,
-   "caption": "Bottom section of settings list with help links, legal policies, and a logout button."
+   "caption": "Bottom section of settings list with help links, legal policies, and a logout button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppbs6jx6pxwe36j4te-sm-dab660d5.webp",
    "position": 193,
-   "caption": "Account details and privacy options including contact sync and account deletion."
+   "caption": "Account details and privacy options including contact sync and account deletion.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppp665dkgbydfjz89s-sm-2655de4b.webp",
    "position": 194,
-   "caption": "Form to enter a display alias for public figures with guidance text and an add alias button."
+   "caption": "Form to enter a display alias for public figures with guidance text and an add alias button.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp1kk9ang23yt8c2s6-sm-d9cecbe9.webp",
    "position": 195,
-   "caption": "Alias input field filled with a name, showing an enabled add alias button."
+   "caption": "Alias input field filled with a name, showing an enabled add alias button.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppp07tpks67ttbtx7c-sm-965a8081.webp",
    "position": 196,
-   "caption": "Confirmation alert verifying the new alias update with cancel and looks good buttons."
+   "caption": "Confirmation alert verifying the new alias update with cancel and looks good buttons.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp59vv6485gehkjjew-sm-cdd69427.webp",
    "position": 197,
-   "caption": "Account settings screen displaying profile info and account preference toggles."
+   "caption": "Account settings screen displaying profile info and account preference toggles.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp1fxfg1wvy2mycp0h-sm-6d038510.webp",
    "position": 198,
-   "caption": "Top banner alert warning about disabling chatting visibility with action buttons."
+   "caption": "Top banner alert warning about disabling chatting visibility with action buttons.",
+   "types": [
+    "Settings and Preferences",
+    "Confirmation"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppt3k4sqx0rz4a3t9q-sm-4c980bb2.webp",
    "position": 199,
-   "caption": "Account settings with the hide recently chatting toggle switched on."
+   "caption": "Account settings with the hide recently chatting toggle switched on.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppxkb080m0rsem0efp-sm-569bfcc5.webp",
    "position": 200,
-   "caption": "Green banner prompt confirming removal of synced contacts from the account."
+   "caption": "Green banner prompt confirming removal of synced contacts from the account.",
+   "types": [
+    "Settings and Preferences",
+    "Confirmation"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppyt7tqjgamdzshh9g-sm-1acc2b38.webp",
    "position": 201,
-   "caption": "Confirmation banner indicating contact synchronization has been disabled."
+   "caption": "Confirmation banner indicating contact synchronization has been disabled.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppf2vqwfwfrxeq7469-sm-dd72541a.webp",
    "position": 202,
-   "caption": "Account deactivation terms and 30-day grace period notice with a delete button."
+   "caption": "Account deactivation terms and 30-day grace period notice with a delete button.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppbd60jbr3wmwcg19e-sm-1eea910c.webp",
    "position": 203,
-   "caption": "Feedback survey asking why the user deactivated their account, with unselected choices."
+   "caption": "Feedback survey asking why the user deactivated their account, with unselected choices.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Feedback"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppr3nm88fy8whm0698-sm-8e01bccd.webp",
    "position": 204,
-   "caption": "Feedback survey for deactivation with one reason selected and a submit button."
+   "caption": "Feedback survey for deactivation with one reason selected and a submit button.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Feedback"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp0370d8cyfvrdhz5h-sm-6d81b2dc.webp",
    "position": 205,
-   "caption": "Welcome screen displaying a green banner stating account has been deactivated."
+   "caption": "Welcome screen displaying a green banner stating account has been deactivated.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppcqvph3egzs8815yb-sm-5b46a71d.webp",
    "position": 206,
-   "caption": "Language selection list with English checked and other languages displayed."
+   "caption": "Language selection list with English checked and other languages displayed.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppg40hsaa06j2kmenc-sm-7dc0bd5a.webp",
    "position": 207,
-   "caption": "Language selection list with a top banner confirming language changes."
+   "caption": "Language selection list with a top banner confirming language changes.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp8t70hfqcpw7vjeec-sm-1a33da60.webp",
    "position": 208,
-   "caption": "Appearance preferences menu with light, dark, and system options."
+   "caption": "Appearance preferences menu with light, dark, and system options.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppnfe2dc1s42f8sgc0-sm-3de307ab.webp",
    "position": 209,
-   "caption": "Appearance settings with dark mode selected."
+   "caption": "Appearance settings with dark mode selected.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp9sqwmsbh5feqy5k5-sm-c630fc90.webp",
    "position": 210,
-   "caption": "User profile showing account details, friends count, recent chats, and joined houses."
+   "caption": "User profile showing account details, friends count, recent chats, and joined houses.",
+   "types": [
+    "My Account and Profile",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp5qpdbtsrfavmf9dr-sm-4947b2a5.webp",
    "position": 211,
-   "caption": "Hallway feed displaying active live audio rooms and navigation shortcuts."
+   "caption": "Hallway feed displaying active live audio rooms and navigation shortcuts.",
+   "types": [
+    "Home",
+    "Social Feed",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppb1v4v9mnvw19q21y-sm-dd73d58a.webp",
    "position": 212,
-   "caption": "Active audio room showing participants, speakers, and bottom interaction bar."
+   "caption": "Active audio room showing participants, speakers, and bottom interaction bar.",
+   "types": [
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppgcs5dhxqy84v0hvr-sm-62d34d9b.webp",
    "position": 213,
-   "caption": "Friend recommendation card displaying a user profile with add and skip buttons."
+   "caption": "Friend recommendation card displaying a user profile with add and skip buttons.",
+   "types": [
+    "Action Option",
+    "Suggestions and Similar Items",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppnhrjsenbr1b836ca-sm-5876eaf8.webp",
    "position": 214,
-   "caption": "Direct messages and group house chats inbox with stories row and active conversations."
+   "caption": "Direct messages and group house chats inbox with stories row and active conversations.",
+   "types": [
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp2k7d8e54kpa1jj7r-sm-cd9fc969.webp",
    "position": 215,
-   "caption": "Empty state for saved replays with an illustrative icon and instructions on how to save."
+   "caption": "Empty state for saved replays with an illustrative icon and instructions on how to save.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp9xwz9vmbq1dtq9q7-sm-c7ae4ac5.webp",
    "position": 216,
-   "caption": "Saved audio replay item displayed as an informative card in a collection list."
+   "caption": "Saved audio replay item displayed as an informative card in a collection list.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppz5jaatcpaxm858f6-sm-8a59118c.webp",
    "position": 217,
-   "caption": "Confirmation alert dialog asking to confirm logging out over the settings screen."
+   "caption": "Confirmation alert dialog asking to confirm logging out over the settings screen.",
+   "types": [
+    "Settings and Preferences",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/pp62vhdcrd8rn1em9s-sm-b2dd4d06.webp",
    "position": 218,
-   "caption": "Email input step with an on-screen keyboard."
+   "caption": "Email input step with an on-screen keyboard.",
+   "types": [
+    "Account Setup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppbpxme5avfa3j69cn-sm-01587e21.webp",
    "position": 219,
-   "caption": "Filled email address form with an active Next button."
+   "caption": "Filled email address form with an active Next button.",
+   "types": [
+    "Account Setup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppdbhcyssmhxnfewv9-sm-a2ee1681.webp",
    "position": 220,
-   "caption": "Verification code entry with an email badge icon and numeric keypad."
+   "caption": "Verification code entry with an email badge icon and numeric keypad.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppnkevdy8dk9gb2q1c-sm-66519862.webp",
    "position": 221,
-   "caption": "Entered verification code with a numeric keypad and active Next button."
+   "caption": "Entered verification code with a numeric keypad and active Next button.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppdzqt4ybvgrc67fb5-sm-c7af9b05.webp",
    "position": 222,
-   "caption": "Password creation prompt with character requirements and disabled button."
+   "caption": "Password creation prompt with character requirements and disabled button.",
+   "types": [
+    "Account Setup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY6YE3AYMY295Z4Y4FATPX/ppk3h98zfvk731hgpw-sm-26a487dd.webp",
    "position": 223,
-   "caption": "Password entry step with enabled Next button and character instructions."
+   "caption": "Password entry step with enabled Next button and character instructions.",
+   "types": [
+    "Account Setup",
+    "Login",
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   }
  ]
 }

@@ -14,782 +14,1551 @@
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppz07720js0xfegyg5-lg-9a9d2e8b.webp",
    "position": 1,
-   "caption": "White abstract logo mark centered on a solid black background."
+   "caption": "White abstract logo mark centered on a solid black background.",
+   "types": [],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pper778zsn74x07kk6-lg-5d93dc17.webp",
    "position": 2,
-   "caption": "Welcome page with rotating Earn, Spend, Invest words, blue gradient and Apple sign-in button."
+   "caption": "Welcome page with rotating Earn, Spend, Invest words, blue gradient and Apple sign-in button.",
+   "types": [
+    "Signup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppbn3yx1hgcp9sp948-lg-f05b9181.webp",
    "position": 3,
-   "caption": "Welcome page with rotating Invest, Spend, Pay words over a blue gradient and Continue with Apple button."
+   "caption": "Welcome page with rotating Invest, Spend, Pay words over a blue gradient and Continue with Apple button.",
+   "types": [
+    "Signup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp2aaxm4yxzg7tzy4b-lg-c699b0c9.webp",
    "position": 4,
-   "caption": "Wallet security step introducing a biometric Device Key with remaining 2FA and Recovery keys listed."
+   "caption": "Wallet security step introducing a biometric Device Key with remaining 2FA and Recovery keys listed.",
+   "types": [
+    "Account Setup",
+    "Feature Info"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppbw3z07cfbw0tb0zd-lg-b029139a.webp",
    "position": 5,
-   "caption": "Welcome page with scrolling Save, Earn, Spend, Invest words, blue gradient, and Apple sign-in button."
+   "caption": "Welcome page with scrolling Save, Earn, Spend, Invest words, blue gradient, and Apple sign-in button.",
+   "types": [
+    "Signup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pppj5p4zvnhp5gfw83-lg-6a90e88d.webp",
    "position": 6,
-   "caption": "Wallet security step for creating a 2FA Key stored in iCloud, with orange gradient header."
+   "caption": "Wallet security step for creating a 2FA Key stored in iCloud, with orange gradient header.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppcca9q182t90d0q33-lg-acfc7fc1.webp",
    "position": 7,
-   "caption": "Recovery Key step with an email entry field and keyboard open."
+   "caption": "Recovery Key step with an email entry field and keyboard open.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppr52qthvcrcs90dzh-lg-fd3f03b8.webp",
    "position": 8,
-   "caption": "Recovery Key step with purple gradient header after earlier Device and 2FA keys completed."
+   "caption": "Recovery Key step with purple gradient header after earlier Device and 2FA keys completed.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp6m5s6e76hh2ytadm-lg-f015f036.webp",
    "position": 9,
-   "caption": "Six-digit email code entry with empty boxes, resend timer and number pad."
+   "caption": "Six-digit email code entry with empty boxes, resend timer and number pad.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppza1gs5z6qk7gaz8v-lg-29e91548.webp",
    "position": 10,
-   "caption": "Six-digit code being entered with Gmail autofill suggestion above the number pad."
+   "caption": "Six-digit code being entered with Gmail autofill suggestion above the number pad.",
+   "types": [
+    "Verification",
+    "Timer and Clock"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppe6v5cazyyzhxfv25-lg-abbd9ced.webp",
    "position": 11,
-   "caption": "Recovery key step with a 6-digit email code filled in, resend timer, and purple gradient header."
+   "caption": "Recovery key step with a 6-digit email code filled in, resend timer, and purple gradient header.",
+   "types": [
+    "Account Setup",
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppx335xwxa0nw8x9z7-lg-eab32089.webp",
    "position": 12,
-   "caption": "Wallet setup checklist with device, 2FA and recovery keys done and a spinner on the final step."
+   "caption": "Wallet setup checklist with device, 2FA and recovery keys done and a spinner on the final step.",
+   "types": [
+    "Account Setup",
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp1y34gr0sp0wgznzt-lg-56227cf3.webp",
    "position": 13,
-   "caption": "Completed wallet setup checklist with a green check and a message that the wallet is ready."
+   "caption": "Completed wallet setup checklist with a green check and a message that the wallet is ready.",
+   "types": [
+    "Account Setup",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppkt4apetayys4sa9z-lg-769f25ac.webp",
    "position": 14,
-   "caption": "Bottom sheet saying five free transactions remain, with Got it and Get Fuse+ upgrade buttons."
+   "caption": "Bottom sheet saying five free transactions remain, with Got it and Get Fuse+ upgrade buttons.",
+   "types": [
+    "Promotions and Rewards",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppwbp4krhtnjg5gy15-lg-b10caf48.webp",
    "position": 15,
-   "caption": "Bottom sheet saying five free transactions remain, with Got it and Get Fuse Plus buttons over a blurred wallet."
+   "caption": "Bottom sheet saying five free transactions remain, with Got it and Get Fuse Plus buttons over a blurred wallet.",
+   "types": [
+    "Feature Info",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppqvtqtkmky1465yk9-lg-1cdab3c9.webp",
    "position": 16,
-   "caption": "Empty wallet home with $0.00 balance, receive button, product tiles and a membership promo banner."
+   "caption": "Empty wallet home with $0.00 balance, receive button, product tiles and a membership promo banner.",
+   "types": [
+    "Empty State",
+    "Wallet and Balance",
+    "Home"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppwexssekr7mey4rkg-lg-7a3def97.webp",
    "position": 17,
-   "caption": "Empty wallet home with $0.00 balance, Receive button, tiles for cash, investments, earn and card."
+   "caption": "Empty wallet home with $0.00 balance, Receive button, tiles for cash, investments, earn and card.",
+   "types": [
+    "Wallet and Balance",
+    "Home"
+   ],
+   "elements": [
+    "Button",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppr3c9qyjxhrfbgmpk-lg-082fd63a.webp",
    "position": 18,
-   "caption": "Bottom sheet for choosing a 2FA key to recover a wallet, listing a Ledger option."
+   "caption": "Bottom sheet for choosing a 2FA key to recover a wallet, listing a Ledger option.",
+   "types": [
+    "Login",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppp4vb7h3rv238qtrt-lg-f196a937.webp",
    "position": 19,
-   "caption": "Dark membership page listing free transaction and off-ramp benefits with a deposit-to-join button."
+   "caption": "Dark membership page listing free transaction and off-ramp benefits with a deposit-to-join button.",
+   "types": [
+    "Feature Info",
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Card",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppd9b3h3cmdjk8ymgs-lg-a9bfb13d.webp",
    "position": 20,
-   "caption": "Wallet home with total balance, time range chart, cash, investments, earn and card tiles, and a promo banner."
+   "caption": "Wallet home with total balance, time range chart, cash, investments, earn and card tiles, and a promo banner.",
+   "types": [
+    "Wallet and Balance",
+    "Home",
+    "Dashboard"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppkpwf167g888r9dmg-sm-fccb91d9.webp",
    "position": 21,
-   "caption": "Blurred home behind a quick action menu offering Receive, Send and Swap options."
+   "caption": "Blurred home behind a quick action menu offering Receive, Send and Swap options.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppzfb7dtz39nyjfgfx-sm-10dd4ed7.webp",
    "position": 22,
-   "caption": "Wallet home with total balance, time range chart, tiles for cash, investments, earn and card, and promo banner."
+   "caption": "Wallet home with total balance, time range chart, tiles for cash, investments, earn and card, and promo banner.",
+   "types": [
+    "Wallet and Balance",
+    "Home"
+   ],
+   "elements": [
+    "Tile",
+    "Banner",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp7cwft4a4abh1fm9b-sm-d9f25431.webp",
    "position": 23,
-   "caption": "Wallet home with scrubbed balance chart showing value at a past date and per-category balances in tiles."
+   "caption": "Wallet home with scrubbed balance chart showing value at a past date and per-category balances in tiles.",
+   "types": [
+    "Wallet and Balance",
+    "Charts"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppszqsjq4nwk7cet7p-sm-a53adc31.webp",
    "position": 24,
-   "caption": "Floating action menu with Receive, Send and Swap options over a blurred wallet home."
+   "caption": "Floating action menu with Receive, Send and Swap options over a blurred wallet home.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppkdjywg9pr9pm64b8-sm-ffe0f744.webp",
    "position": 25,
-   "caption": "Bottom sheet asking to receive via US bank account (fiat) or wallet address (crypto)."
+   "caption": "Bottom sheet asking to receive via US bank account (fiat) or wallet address (crypto).",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp3wyk6dxdde2kt8n6-sm-6dabfff4.webp",
    "position": 26,
-   "caption": "Send sheet offering a choice between sending to a bank account or to a crypto wallet."
+   "caption": "Send sheet offering a choice between sending to a bank account or to a crypto wallet.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppx9jq3nrqcytyxrp4-sm-05db7278.webp",
    "position": 27,
-   "caption": "Virtual US bank account offer with USD and EUR toggle, benefit list and a Create with Fuse Plus button."
+   "caption": "Virtual US bank account offer with USD and EUR toggle, benefit list and a Create with Fuse Plus button.",
+   "types": [
+    "Feature Info",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Divider"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pph7knmbrfvy1xmnre-sm-a2497cbb.webp",
    "position": 28,
-   "caption": "Send to bank sheet showing an empty state with no bank account and an Add bank account button."
+   "caption": "Send to bank sheet showing an empty state with no bank account and an Add bank account button.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppdvb0hv7xp94pxarp-sm-0fe3b82d.webp",
    "position": 29,
-   "caption": "Receive page with a wallet QR code, privacy toggle for hiding the wallet and a copy address button."
+   "caption": "Receive page with a wallet QR code, privacy toggle for hiding the wallet and a copy address button.",
+   "types": [
+    "Wallet and Balance",
+    "Share"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp5cncn3rh3y060kh3-sm-35106d0c.webp",
    "position": 30,
-   "caption": "Add bank account sheet asking to pick a currency, US Dollar or Euro, with flag icons."
+   "caption": "Add bank account sheet asking to pick a currency, US Dollar or Euro, with flag icons.",
+   "types": [
+    "Payment Method",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppd9kjjq9pk6mhw6qj-sm-faf73ea7.webp",
    "position": 31,
-   "caption": "Crypto receive page with a locked blue address card, a Hide My Wallet toggle switched on and an upgrade button."
+   "caption": "Crypto receive page with a locked blue address card, a Hide My Wallet toggle switched on and an upgrade button.",
+   "types": [
+    "Subscription and Paywall",
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppv3axps74h8ej36m6-sm-5ea39651.webp",
    "position": 32,
-   "caption": "Identity verification handoff to a partner with an email field, terms links and a Continue button."
+   "caption": "Identity verification handoff to a partner with an email field, terms links and a Continue button.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppg7h19rg3svkve11a-sm-cbc840fd.webp",
    "position": 33,
-   "caption": "Receive page with a wallet QR code, a Copied address toast, a privacy toggle and a Copy address button."
+   "caption": "Receive page with a wallet QR code, a Copied address toast, a privacy toggle and a Copy address button.",
+   "types": [
+    "Wallet and Balance",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppvzakmmtm1g7t96mb-sm-32f5962e.webp",
    "position": 34,
-   "caption": "Send options sheet offering transfer to a bank account or to a crypto wallet over a blurred wallet."
+   "caption": "Send options sheet offering transfer to a bank account or to a crypto wallet over a blurred wallet.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp5kthphw742nwm1m5-sm-3e92fed1.webp",
    "position": 35,
-   "caption": "Recipient picker with a Solana address field, paste button and an empty contacts message."
+   "caption": "Recipient picker with a Solana address field, paste button and an empty contacts message.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp9dsnxbwvfjzrpbtq-sm-b4c530d4.webp",
    "position": 36,
-   "caption": "Recipient picker with a Solana address field above a contacts list showing one saved contact."
+   "caption": "Recipient picker with a Solana address field above a contacts list showing one saved contact.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp864869xfv0ec4fc7-sm-ea8add91.webp",
    "position": 37,
-   "caption": "Pasted wallet address in the recipient field with a checking activity status and Continue button."
+   "caption": "Pasted wallet address in the recipient field with a checking activity status and Continue button.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppm04drrz6pa0bfand-sm-866d10cb.webp",
    "position": 38,
-   "caption": "Entered wallet address marked as a new address, ready to continue to the next step."
+   "caption": "Entered wallet address marked as a new address, ready to continue to the next step.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp1xaxsnbjjmfft9vt-sm-975ed53b.webp",
    "position": 39,
-   "caption": "Amount entry with a large zero, SOL coin selector, MAX button and a number pad."
+   "caption": "Amount entry with a large zero, SOL coin selector, MAX button and a number pad.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppydqyzap46emy0edv-sm-06e5e134.webp",
    "position": 40,
-   "caption": "Amount entry showing 1 with a pink insufficient balance warning button below the keypad."
+   "caption": "Amount entry showing 1 with a pink insufficient balance warning button below the keypad.",
+   "types": [
+    "Error"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppwjsexpqy1czrrpxc-sm-efc23510.webp",
    "position": 41,
-   "caption": "Coin picker listing Solana with its balance and dollar value, plus a search bar at the bottom."
+   "caption": "Coin picker listing Solana with its balance and dollar value, plus a search bar at the bottom.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp4hmra87qv2yr62g1-sm-890a943f.webp",
    "position": 42,
-   "caption": "Crypto amount entry showing 0 SOL with a coin selector, MAX button, number pad and a disabled Review button."
+   "caption": "Crypto amount entry showing 0 SOL with a coin selector, MAX button, number pad and a disabled Review button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp7yd5tdj9sgqte0ph-sm-5abff168.webp",
    "position": 43,
-   "caption": "Amount entry switched to dollars, showing $0 with a SOL conversion, number pad and disabled Review button."
+   "caption": "Amount entry switched to dollars, showing $0 with a SOL conversion, number pad and disabled Review button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppwh26610tf71h8m3a-sm-5a4bdfb9.webp",
    "position": 44,
-   "caption": "Amount entry with $1 typed, its 0.0084 SOL equivalent, number pad and an active Review button."
+   "caption": "Amount entry with $1 typed, its 0.0084 SOL equivalent, number pad and an active Review button.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppvdm98q0xc1krtwes-sm-94a23f11.webp",
    "position": 45,
-   "caption": "Send review summary with 0.0084 SOL amount, destination wallet, sponsored fees and a Send button."
+   "caption": "Send review summary with 0.0084 SOL amount, destination wallet, sponsored fees and a Send button.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppqkhjwq1n7yvk4yqz-sm-f152f1d4.webp",
    "position": 46,
-   "caption": "Wallet home with total balance, chart range tabs and feature cards, plus a Sending status pill at the top."
+   "caption": "Wallet home with total balance, chart range tabs and feature cards, plus a Sending status pill at the top.",
+   "types": [
+    "Loading",
+    "Wallet and Balance",
+    "Home"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppj1a2rv8sx0a91red-sm-7ddf095a.webp",
    "position": 47,
-   "caption": "Empty cash balance at $0.00 prompting to get USDC to start earning APY."
+   "caption": "Empty cash balance at $0.00 prompting to get USDC to start earning APY.",
+   "types": [
+    "Empty State",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp83gpb94pqb46c11q-sm-c3a64e7c.webp",
    "position": 48,
-   "caption": "Wallet home with total balance and feature cards, showing a green Sent confirmation pill at the top."
+   "caption": "Wallet home with total balance and feature cards, showing a green Sent confirmation pill at the top.",
+   "types": [
+    "Acknowledgement and Success",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppxfb4n5h6fwfjzkw3-sm-4d59e79a.webp",
    "position": 49,
-   "caption": "Dark QR code scanner sheet with white corner brackets framing the text \"Scan a QR code\"."
+   "caption": "Dark QR code scanner sheet with white corner brackets framing the text \"Scan a QR code\".",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp0jtg85vb6yqqd6k7-sm-e541f412.webp",
    "position": 50,
-   "caption": "Cash balance of $4.66 with a USDC card, earn APY link, and Swap and Send buttons."
+   "caption": "Cash balance of $4.66 with a USDC card, earn APY link, and Swap and Send buttons.",
+   "types": [
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppk6ncz8n9xmmv3c1c-sm-c337102e.webp",
    "position": 51,
-   "caption": "Empty crypto swap form with SOL to USDC token pickers, max balance and a number pad."
+   "caption": "Empty crypto swap form with SOL to USDC token pickers, max balance and a number pad.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp9cqqsasp75n1s60z-sm-483bc2f1.webp",
    "position": 52,
-   "caption": "Empty investments page with a zero balance, a placeholder graphic and a Get Assets button."
+   "caption": "Empty investments page with a zero balance, a placeholder graphic and a Get Assets button.",
+   "types": [
+    "Empty State",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppc2we3g0b9dy34fe2-sm-8f84f83b.webp",
    "position": 53,
-   "caption": "Swap form showing 5 SOL entered and an insufficient balance warning on the disabled button."
+   "caption": "Swap form showing 5 SOL entered and an insufficient balance warning on the disabled button.",
+   "types": [
+    "Error"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppnp0w9bqtwmh2kvab-sm-7c5c3310.webp",
    "position": 54,
-   "caption": "Investments balance with a single Solana holding row and floating Swap and Send buttons."
+   "caption": "Investments balance with a single Solana holding row and floating Swap and Send buttons.",
+   "types": [
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppsmfg6sfp2szpa5yz-sm-09cb3962.webp",
    "position": 55,
-   "caption": "Swap form with 0.043 SOL entered, USDC estimate with dollar value and an active Review button."
+   "caption": "Swap form with 0.043 SOL entered, USDC estimate with dollar value and an active Review button.",
+   "types": [],
+   "elements": [
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppkacpsh99a1jykk6f-sm-179ec98a.webp",
    "position": 56,
-   "caption": "Solana coin detail with balance overview, staked and earned totals, and a price line chart with time ranges."
+   "caption": "Solana coin detail with balance overview, staked and earned totals, and a price line chart with time ranges.",
+   "types": [
+    "Wallet and Balance",
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppawanswnpp307wa03-sm-6bf68e45.webp",
    "position": 57,
-   "caption": "Swap review summary with slippage, route, price impact, fees and a Face ID Confirm button."
+   "caption": "Swap review summary with slippage, route, price impact, fees and a Face ID Confirm button.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Divider"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppd88wvwpwk91gdz1f-sm-0614fbb3.webp",
    "position": 58,
-   "caption": "Scrolled coin detail with price chart, 24h volume, mint address and a list of recent transactions."
+   "caption": "Scrolled coin detail with price chart, 24h volume, mint address and a list of recent transactions.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp830d00sk7k8cdbrr-sm-10421d35.webp",
    "position": 59,
-   "caption": "Wallet home with total balance, cash and investment cards and a Done toast after the swap."
+   "caption": "Wallet home with total balance, cash and investment cards and a Done toast after the swap.",
+   "types": [
+    "Acknowledgement and Success",
+    "Wallet and Balance",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppjwdnebtfmd78psk6-sm-af9425cb.webp",
    "position": 60,
-   "caption": "Earn balance with lifetime and 7-day earnings cards, a Plus promo banner and yield product cards."
+   "caption": "Earn balance with lifetime and 7-day earnings cards, a Plus promo banner and yield product cards.",
+   "types": [
+    "Wallet and Balance",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pphw8a37d42hy91pmn-sm-f9ee51d4.webp",
    "position": 61,
-   "caption": "Token list sheet for choosing the coin to receive, with prices, addresses and a search bar."
+   "caption": "Token list sheet for choosing the coin to receive, with prices, addresses and a search bar.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppjphw5es20vazzm9y-sm-e098af0d.webp",
    "position": 62,
-   "caption": "Earn balance with a current lending position, a Plus promo banner and available yield product cards."
+   "caption": "Earn balance with a current lending position, a Plus promo banner and available yield product cards.",
+   "types": [
+    "Wallet and Balance",
+    "Dashboard"
+   ],
+   "elements": [
+    "Banner",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppk94dba2ybqjzrnk1-sm-586b1c77.webp",
    "position": 63,
-   "caption": "Token search results for \"HYPE\" with coin names, prices and contract addresses."
+   "caption": "Token search results for \"HYPE\" with coin names, prices and contract addresses.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp439zmpcanfhbbwhf-sm-6f1df11a.webp",
    "position": 64,
-   "caption": "Scrolled earn page with collapsed balance header, current position and yield product cards."
+   "caption": "Scrolled earn page with collapsed balance header, current position and yield product cards.",
+   "types": [
+    "Wallet and Balance",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp6afm88gvk3gmp8gg-sm-44dd0372.webp",
    "position": 65,
-   "caption": "Empty swap form with SOL to HYPE selected, max balance and a number pad."
+   "caption": "Empty swap form with SOL to HYPE selected, max balance and a number pad.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppw8fdtsqcvrat0gvv-sm-28811704.webp",
    "position": 66,
-   "caption": "Slippage settings sheet with Manual and Dynamic toggle, max slippage stepper at 1.0% and Save button."
+   "caption": "Slippage settings sheet with Manual and Dynamic toggle, max slippage stepper at 1.0% and Save button.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppcv0tg1c188pw170d-sm-80b78348.webp",
    "position": 67,
-   "caption": "Manual slippage sheet set to 0.5% with an orange warning that slippage is too low."
+   "caption": "Manual slippage sheet set to 0.5% with an orange warning that slippage is too low.",
+   "types": [
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppkgzyba3kyrt9pb3s-sm-540034f3.webp",
    "position": 68,
-   "caption": "Manual slippage sheet with fixed slippage stepper raised to 2.0% and a Save button."
+   "caption": "Manual slippage sheet with fixed slippage stepper raised to 2.0% and a Save button.",
+   "types": [
+    "Settings and Preferences",
+    "Edit",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppc6tmv77w5v4pz2fd-sm-84d7d211.webp",
    "position": 69,
-   "caption": "Swap review of SOL to USDC with 2.0% slippage, route, price impact, fees and Confirm button."
+   "caption": "Swap review of SOL to USDC with 2.0% slippage, route, price impact, fees and Confirm button.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppw8ytv4dvdbq920s6-sm-2bc7b9eb.webp",
    "position": 70,
-   "caption": "USDC withdrawal amount entry from a lending yield, with a percentage slider, MAX button and number pad."
+   "caption": "USDC withdrawal amount entry from a lending yield, with a percentage slider, MAX button and number pad.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppxng7sh0jegh9b9e4-sm-38417338.webp",
    "position": 71,
-   "caption": "Withdrawal amount of 2.55 USDC entered, with the slider at 50% and an active Withdraw button."
+   "caption": "Withdrawal amount of 2.55 USDC entered, with the slider at 50% and an active Withdraw button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppfpsj6c1g1j2snc92-sm-fc16a78d.webp",
    "position": 72,
-   "caption": "Earn balance overview with a Withdrawing status pill, current positions and available yield products."
+   "caption": "Earn balance overview with a Withdrawing status pill, current positions and available yield products.",
+   "types": [
+    "Loading",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppg3f0nv1a2g7rpdeg-sm-0797feed.webp",
    "position": 73,
-   "caption": "Earn balance updated to $2.46 with a green Done confirmation pill at the top."
+   "caption": "Earn balance updated to $2.46 with a green Done confirmation pill at the top.",
+   "types": [
+    "Acknowledgement and Success",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp0w8t2ff1598at3jx-sm-c2986ac1.webp",
    "position": 74,
-   "caption": "Stake SOL amount entry with a validator, APY, max balance and a number pad with a disabled Stake button."
+   "caption": "Stake SOL amount entry with a validator, APY, max balance and a number pad with a disabled Stake button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp8m6qmcjn4f0q7506-sm-d1b4db07.webp",
    "position": 75,
-   "caption": "Virtual Visa debit card intro with a list of supported countries, e-signature checkbox and Continue button."
+   "caption": "Virtual Visa debit card intro with a list of supported countries, e-signature checkbox and Continue button.",
+   "types": [
+    "Feature Info",
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppzq98webppb8ws4sz-sm-ad6bf486.webp",
    "position": 76,
-   "caption": "Stake SOL form with 0.02 SOL entered, its dollar value, validator and an active Stake button."
+   "caption": "Stake SOL form with 0.02 SOL entered, its dollar value, validator and an active Stake button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp0b201d63bp4e4x1m-sm-5fb87ec9.webp",
    "position": 77,
-   "caption": "Virtual debit card intro with the expanded supported countries list scrolled to more regions."
+   "caption": "Virtual debit card intro with the expanded supported countries list scrolled to more regions.",
+   "types": [
+    "Feature Info",
+    "Payment Method"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppdvam3vtkamm30ez8-sm-346e021e.webp",
    "position": 78,
-   "caption": "Stake SOL form with a red toast at the top saying the transaction failed to simulate."
+   "caption": "Stake SOL form with a red toast at the top saying the transaction failed to simulate.",
+   "types": [
+    "Error"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pph7qt2r78wkthke70-sm-43ce109a.webp",
    "position": 79,
-   "caption": "Earn overview with zero balance, lifetime and 7-day earnings cards, and a lending yield product card."
+   "caption": "Earn overview with zero balance, lifetime and 7-day earnings cards, and a lending yield product card.",
+   "types": [
+    "Wallet and Balance",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pprbbtdqe85kpqnga9-sm-ecba1898.webp",
    "position": 80,
-   "caption": "Empty activity page with a dashed circle icon saying the wallet has no transactions yet."
+   "caption": "Empty activity page with a dashed circle icon saying the wallet has no transactions yet.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppj7kzfyx9qdbdet59-sm-04b57067.webp",
    "position": 81,
-   "caption": "USDC deposit amount entry with max button, percentage ruler slider and number pad."
+   "caption": "USDC deposit amount entry with max button, percentage ruler slider and number pad.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppzwfs8x04fd67h2b5-sm-e6a768d3.webp",
    "position": 82,
-   "caption": "Activity list of crypto transactions with token icons, sent and received amounts and recovery key events."
+   "caption": "Activity list of crypto transactions with token icons, sent and received amounts and recovery key events.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppta30wsejcpt7ej85-sm-340125d9.webp",
    "position": 83,
-   "caption": "Deposit amount entry showing a disabled button warning that the minimum deposit is 5 USDC."
+   "caption": "Deposit amount entry showing a disabled button warning that the minimum deposit is 5 USDC.",
+   "types": [
+    "Error"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppy1wgh8tkwyqn33s8-sm-a3f777b5.webp",
    "position": 84,
-   "caption": "Activity list scrolled down showing recovery key changes and a received Solana transaction."
+   "caption": "Activity list scrolled down showing recovery key changes and a received Solana transaction.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppbx5c1gp5yv48qc04-sm-a9928a1c.webp",
    "position": 85,
-   "caption": "Sent USDC transaction detail sheet showing amount, date, recipient address, transaction hash and fees."
+   "caption": "Sent USDC transaction detail sheet showing amount, date, recipient address, transaction hash and fees.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppwzmy14kvgpgc54wx-sm-2a372a28.webp",
    "position": 86,
-   "caption": "USDC deposit amount set to full balance with ruler slider at 100% and a Face ID deposit button."
+   "caption": "USDC deposit amount set to full balance with ruler slider at 100% and a Face ID deposit button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppqc6ez4vnbabr1j3n-sm-8e250603.webp",
    "position": 87,
-   "caption": "Earn overview with a floating Depositing status pill while the deposit is processing."
+   "caption": "Earn overview with a floating Depositing status pill while the deposit is processing.",
+   "types": [
+    "Loading",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppwsyp326czqccgf3q-sm-b784a560.webp",
    "position": 88,
-   "caption": "Sent USDC transaction sheet with onchain fees expanded into network, priority and rent costs."
+   "caption": "Sent USDC transaction sheet with onchain fees expanded into network, priority and rent costs.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp6gp8ka3kz64hx5rc-sm-9ee3cbee.webp",
    "position": 89,
-   "caption": "Earn overview with a green Done pill, updated $5.10 balance and a current lending position."
+   "caption": "Earn overview with a green Done pill, updated $5.10 balance and a current lending position.",
+   "types": [
+    "Acknowledgement and Success",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppfk5rtb5shyemp0r6-sm-ed0d9588.webp",
    "position": 90,
-   "caption": "Bottom sheet with received SOL amount, date, sender and recipient addresses and an onchain transaction ID."
+   "caption": "Bottom sheet with received SOL amount, date, sender and recipient addresses and an onchain transaction ID.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp8t2f0wts9k3eqgdf-sm-f212f250.webp",
    "position": 91,
-   "caption": "Earn overview showing $5.10 balance, 4.58% APY and a Kamino lending yield position."
+   "caption": "Earn overview showing $5.10 balance, 4.58% APY and a Kamino lending yield position.",
+   "types": [
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppc51czzfjvf0ezbt3-sm-f2c95e19.webp",
    "position": 92,
-   "caption": "Bottom sheet with swap details from SOL to USDC, showing prices, slippage and onchain fees."
+   "caption": "Bottom sheet with swap details from SOL to USDC, showing prices, slippage and onchain fees.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pps3t7njf02y01mqgg-sm-fcb6a01c.webp",
    "position": 93,
-   "caption": "Bottom sheet with a USDC earn deposit amount, date, transaction ID and sponsored fees."
+   "caption": "Bottom sheet with a USDC earn deposit amount, date, transaction ID and sponsored fees.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp41atyej9f50vdfvd-sm-f15fa8a0.webp",
    "position": 94,
-   "caption": "Bottom sheet with details for an added recovery key, including date, transaction ID and onchain fees."
+   "caption": "Bottom sheet with details for an added recovery key, including date, transaction ID and onchain fees.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp2jm4bwxn6mccke58-sm-551ac745.webp",
    "position": 95,
-   "caption": "Settings list with an upgrade banner and sections for security, general and about."
+   "caption": "Settings list with an upgrade banner and sections for security, general and about.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppx14j3jte8vbpa03r-sm-b6eec25b.webp",
    "position": 96,
-   "caption": "Scrolled settings list ending with a delete wallet option, app version and legal links."
+   "caption": "Scrolled settings list ending with a delete wallet option, app version and legal links.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppfr64f0g87gghrbgc-sm-d0307000.webp",
    "position": 97,
-   "caption": "Treasury yield info sheet with a simulated APY, projected one-year earnings bar chart and Deposit button."
+   "caption": "Treasury yield info sheet with a simulated APY, projected one-year earnings bar chart and Deposit button.",
+   "types": [
+    "Feature Info",
+    "Other Action",
+    "Charts"
+   ],
+   "elements": [
+    "Badge",
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp76xznp7y7yf04h16-sm-322c478c.webp",
    "position": 98,
-   "caption": "Keys and recovery page with device and cloud key cards and one email recovery key."
+   "caption": "Keys and recovery page with device and cloud key cards and one email recovery key.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp728na11md99n1v23-sm-2ac7507b.webp",
    "position": 99,
-   "caption": "Treasury yield sheet animating its earnings chart, showing projected value after one month."
+   "caption": "Treasury yield sheet animating its earnings chart, showing projected value after one month.",
+   "types": [
+    "Feature Info",
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp56eyhx5wwp8d1278-sm-0c5233d0.webp",
    "position": 100,
-   "caption": "Keys and recovery page with device and cloud keys plus three recovery keys: external wallet and two emails."
+   "caption": "Keys and recovery page with device and cloud keys plus three recovery keys: external wallet and two emails.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pprr8rq70d14y3sczj-sm-026940d7.webp",
    "position": 101,
-   "caption": "Lending yield position with balance, APY, an empty earnings chart, time range tabs and an About section."
+   "caption": "Lending yield position with balance, APY, an empty earnings chart, time range tabs and an About section.",
+   "types": [
+    "Wallet and Balance",
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppv6phz293rxwn4e5w-sm-93f53cf3.webp",
    "position": 102,
-   "caption": "Keys and recovery page with device and cloud key cards and a menu open showing More info and Explorer."
+   "caption": "Keys and recovery page with device and cloud key cards and a menu open showing More info and Explorer.",
+   "types": [
+    "Settings and Preferences",
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp0vavztna20c06n6h-sm-0544e5eb.webp",
    "position": 103,
-   "caption": "Bottom sheet explaining what a device key is, with icon-led points and a Got it button."
+   "caption": "Bottom sheet explaining what a device key is, with icon-led points and a Got it button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pptbhjrsv1qg4w03pk-sm-43cdd365.webp",
    "position": 104,
-   "caption": "Keys and recovery page with a cloud key menu open listing Change 2FA Key, More info, Explorer, Back up key."
+   "caption": "Keys and recovery page with a cloud key menu open listing Change 2FA Key, More info, Explorer, Back up key.",
+   "types": [
+    "Settings and Preferences",
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppwq4sx7mjzxv0zyq4-sm-86b5462c.webp",
    "position": 105,
-   "caption": "Change 2FA key page explaining the key with icon points and a Ledger hardware wallet option."
+   "caption": "Change 2FA key page explaining the key with icon points and a Ledger hardware wallet option.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp7v87cqvq2crgrsrk-sm-cb35943a.webp",
    "position": 106,
-   "caption": "Private key page with a blurred key, a Reveal button and security warnings about sharing it."
+   "caption": "Private key page with a blurred key, a Reveal button and security warnings about sharing it.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp310xwgb9tcqw3x1s-sm-e5283968.webp",
    "position": 107,
-   "caption": "Revealed private key, blurred, with a copy to clipboard option, security warnings and a Done button."
+   "caption": "Revealed private key, blurred, with a copy to clipboard option, security warnings and a Done button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppmjqcp6gxj4b9wsmp-sm-32f8e3c4.webp",
    "position": 108,
-   "caption": "Keys and recovery page with device and cloud key cards and an open menu offering change key, info and explorer."
+   "caption": "Keys and recovery page with device and cloud key cards and an open menu offering change key, info and explorer.",
+   "types": [
+    "Settings and Preferences",
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppb58p1d7d3vw8236c-sm-633720e7.webp",
    "position": 109,
-   "caption": "Change recovery key sheet explaining recovery keys with options to use a crypto wallet or email."
+   "caption": "Change recovery key sheet explaining recovery keys with options to use a crypto wallet or email.",
+   "types": [
+    "Feature Info",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp1fbc0g5a3hv2a039-sm-7efccf03.webp",
    "position": 110,
-   "caption": "Crypto wallet entry field for a public key with paste and scan buttons and a disabled next button."
+   "caption": "Crypto wallet entry field for a public key with paste and scan buttons and a disabled next button.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppb0zkfhz5xpfmv2p6-sm-0b9a8b73.webp",
    "position": 111,
-   "caption": "Crypto wallet address field filled with a public key, a clear button and an active next button."
+   "caption": "Crypto wallet address field filled with a public key, a clear button and an active next button.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppajwqw5ef9j49apvh-sm-c41f7b66.webp",
    "position": 112,
-   "caption": "Review step comparing the old email recovery key with the new external wallet key before confirming."
+   "caption": "Review step comparing the old email recovery key with the new external wallet key before confirming.",
+   "types": [
+    "Confirmation",
+    "Edit"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppngh6ncteewy355zn-sm-74bf5685.webp",
    "position": 113,
-   "caption": "Keys and recovery page with an updating recovery key toast and loading spinner at the top."
+   "caption": "Keys and recovery page with an updating recovery key toast and loading spinner at the top.",
+   "types": [
+    "Settings and Preferences",
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pph3bbzmen5kn36y5s-sm-411c0c05.webp",
    "position": 114,
-   "caption": "Keys and recovery page with a done toast and the new external wallet listed as the recovery key."
+   "caption": "Keys and recovery page with a done toast and the new external wallet listed as the recovery key.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppn30tjm27tascffvw-sm-2a35d7ca.webp",
    "position": 115,
-   "caption": "Dark QR code scanner with a white viewfinder frame and a scan a QR code prompt."
+   "caption": "Dark QR code scanner with a white viewfinder frame and a scan a QR code prompt.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pppky8w0k9cv05vp0b-sm-69f7fbed.webp",
    "position": 116,
-   "caption": "Email entry for a new recovery key with a paste option and a disabled send code button."
+   "caption": "Email entry for a new recovery key with a paste option and a disabled send code button.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp6h5sqabapj7k15r5-sm-992ac5ab.webp",
    "position": 117,
-   "caption": "Email entry field with a paste button and a Send code button for a recovery key."
+   "caption": "Email entry field with a paste button and a Send code button for a recovery key.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp04ftp1m5ssht1g6m-sm-5ddb5393.webp",
    "position": 118,
-   "caption": "Email confirmation with empty six-digit code boxes and a paste button."
+   "caption": "Email confirmation with empty six-digit code boxes and a paste button.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppdj0wcafqvrhf1qjt-sm-4819d1dc.webp",
    "position": 119,
-   "caption": "Verification code being typed into six digit boxes with a numeric keypad open."
+   "caption": "Verification code being typed into six digit boxes with a numeric keypad open.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppz5nsd7jxkkwved64-sm-0744ff78.webp",
    "position": 120,
-   "caption": "Completed six-digit email code being checked with a loading spinner and resend code link."
+   "caption": "Completed six-digit email code being checked with a loading spinner and resend code link.",
+   "types": [
+    "Verification",
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp5ejrn01hrb948w56-sm-281ad2e0.webp",
    "position": 121,
-   "caption": "Email confirmation with a six-digit code entered in boxes and a check mark."
+   "caption": "Email confirmation with a six-digit code entered in boxes and a check mark.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppxqtca5ktv7rxaqas-sm-82871cf2.webp",
    "position": 122,
-   "caption": "Review of old and new email recovery keys side by side with a confirm change button."
+   "caption": "Review of old and new email recovery keys side by side with a confirm change button.",
+   "types": [
+    "Confirmation",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppp4fr1dahw0gn504q-sm-8f0d545e.webp",
    "position": 123,
-   "caption": "Keys and recovery page with active device and cloud keys and an updating recovery key status pill."
+   "caption": "Keys and recovery page with active device and cloud keys and an updating recovery key status pill.",
+   "types": [
+    "Settings and Preferences",
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pph8sh310p7wy16xme-sm-d1a28ca1.webp",
    "position": 124,
-   "caption": "Keys and recovery page with a green done toast confirming the recovery key update."
+   "caption": "Keys and recovery page with a green done toast confirming the recovery key update.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pph4wzpstm91vesbja-sm-137a51b0.webp",
    "position": 125,
-   "caption": "Add recovery key sheet explaining recovery rights with options for a crypto wallet or email."
+   "caption": "Add recovery key sheet explaining recovery rights with options for a crypto wallet or email.",
+   "types": [
+    "Feature Info",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppsb81mww5pmtd1fp1-sm-334ddfa8.webp",
    "position": 126,
-   "caption": "Review card for a new email recovery key with an Add Recovery Key button."
+   "caption": "Review card for a new email recovery key with an Add Recovery Key button.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp87pn8svhc9m4pf4v-sm-7b6c793d.webp",
    "position": 127,
-   "caption": "Keys and recovery page with active key cards, recovery keys list and an updating status pill."
+   "caption": "Keys and recovery page with active key cards, recovery keys list and an updating status pill.",
+   "types": [
+    "Settings and Preferences",
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppw7yfjm52v5k414gr-sm-ca1d4b73.webp",
    "position": 128,
-   "caption": "Keys and recovery page with a green Done pill confirming the recovery key was added."
+   "caption": "Keys and recovery page with a green Done pill confirming the recovery key was added.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp5w30g3578jg4nsgs-sm-76a83891.webp",
    "position": 129,
-   "caption": "Keys and recovery page with a dropdown menu offering change key, more info, explorer and delete key."
+   "caption": "Keys and recovery page with a dropdown menu offering change key, more info, explorer and delete key.",
+   "types": [
+    "Settings and Preferences",
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppjh20yr32pmy16vfh-sm-caec0e43.webp",
    "position": 130,
-   "caption": "Bottom sheet asking to confirm deleting a recovery key, with cancel and red confirm buttons."
+   "caption": "Bottom sheet asking to confirm deleting a recovery key, with cancel and red confirm buttons.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppg6wynvxm75zyzg5v-sm-a60d0efe.webp",
    "position": 131,
-   "caption": "Keys and recovery page with a pill toast showing the recovery key is being deleted."
+   "caption": "Keys and recovery page with a pill toast showing the recovery key is being deleted.",
+   "types": [
+    "Settings and Preferences",
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppjj1vkzkr1gjzskbq-sm-f5bf6ce3.webp",
    "position": 132,
-   "caption": "Keys and recovery page with a green done toast and two remaining email recovery keys."
+   "caption": "Keys and recovery page with a green done toast and two remaining email recovery keys.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp21ttza2w6cgfk357-sm-7115cc7e.webp",
    "position": 133,
-   "caption": "Empty spending limits page with a dashed placeholder and an add spending limit button."
+   "caption": "Empty spending limits page with a dashed placeholder and an add spending limit button.",
+   "types": [
+    "Empty State",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppwf9ca21d4y04wkzz-sm-89a0b2c8.webp",
    "position": 134,
-   "caption": "Bottom sheet explaining spending limits let transactions skip the 2FA key, with a got it button."
+   "caption": "Bottom sheet explaining spending limits let transactions skip the 2FA key, with a got it button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppewr62nsxym4cyjh1-sm-9e2252e4.webp",
    "position": 135,
-   "caption": "Wallet rename dialog with an editable name, shortened address, disabled Save button and keyboard."
+   "caption": "Wallet rename dialog with an editable name, shortened address, disabled Save button and keyboard.",
+   "types": [
+    "Wallet and Balance",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppa7y770b967k4dbnr-sm-1d465f82.webp",
    "position": 136,
-   "caption": "Wallet rename dialog showing the new name Sam's Wallet with an active Save button above the keyboard."
+   "caption": "Wallet rename dialog showing the new name Sam's Wallet with an active Save button above the keyboard.",
+   "types": [
+    "Wallet and Balance",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp2jm4bwxn6mccke58-sm-551ac745.webp",
    "position": 137,
-   "caption": "Settings list with a Plus upgrade banner, security, general and about sections, and a floating tab bar."
+   "caption": "Settings list with a Plus upgrade banner, security, general and about sections, and a floating tab bar.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp1ff3v086f6427ehe-sm-32f09d8d.webp",
    "position": 138,
-   "caption": "Wallet home with total balance, time range chart, tiles for cash, investments, earn and card, and a promo."
+   "caption": "Wallet home with total balance, time range chart, tiles for cash, investments, earn and card, and a promo.",
+   "types": [
+    "Wallet and Balance",
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp2v99m726nxcj2gyg-sm-44be83e1.webp",
    "position": 139,
-   "caption": "Notifications bottom sheet with a sample received USDC alert and an off Allow notifications toggle."
+   "caption": "Notifications bottom sheet with a sample received USDC alert and an off Allow notifications toggle.",
+   "types": [
+    "Permission",
+    "Notifications"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppaqtcreyy3wa7cg95-sm-c190b01c.webp",
    "position": 140,
-   "caption": "Notifications bottom sheet with the Allow notifications toggle switched on and a sample alert."
+   "caption": "Notifications bottom sheet with the Allow notifications toggle switched on and a sample alert.",
+   "types": [
+    "Settings and Preferences",
+    "Permission",
+    "Notifications"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppa6wsnfc0z5e92h34-sm-c11af837.webp",
    "position": 141,
-   "caption": "Settings list with a green Notifications enabled toast at the top and a Plus upgrade banner."
+   "caption": "Settings list with a green Notifications enabled toast at the top and a Plus upgrade banner.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppbm37avz0n0t6wqf3-sm-370dc380.webp",
    "position": 142,
-   "caption": "Empty address book with a dashed contact card placeholder, a back button and an Add contact button."
+   "caption": "Empty address book with a dashed contact card placeholder, a back button and an Add contact button.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppsmtdyk348gntjavq-sm-e9db354c.webp",
    "position": 143,
-   "caption": "Address book listing two saved contacts with avatars, shortened wallet addresses and more menus."
+   "caption": "Address book listing two saved contacts with avatars, shortened wallet addresses and more menus.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pph03whv2w9d4ccv99-sm-428d6837.webp",
    "position": 144,
-   "caption": "Add contact sheet with an editable avatar, name and address fields, paste and scan options."
+   "caption": "Add contact sheet with an editable avatar, name and address fields, paste and scan options.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppxq2y6ncph1d286xs-sm-e288ea19.webp",
    "position": 145,
-   "caption": "Avatar picker sheet with a row of brand tag icons and a grid of emoji above a Done button."
+   "caption": "Avatar picker sheet with a row of brand tag icons and a grid of emoji above a Done button.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pprkgk340qe6sgznde-sm-2bfee1e4.webp",
    "position": 146,
-   "caption": "Avatar picker sheet with the purple ghost tag selected and previewed at the top."
+   "caption": "Avatar picker sheet with the purple ghost tag selected and previewed at the top.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppn4a9cq7cg4e5rkxc-sm-0b95f2c8.webp",
    "position": 147,
-   "caption": "Add contact sheet showing the chosen ghost avatar above empty name and address fields."
+   "caption": "Add contact sheet showing the chosen ghost avatar above empty name and address fields.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppf4b1ggcnrs5tr201-sm-d98ba3f8.webp",
    "position": 148,
-   "caption": "Address book showing the newly added contact with a ghost avatar and shortened wallet address."
+   "caption": "Address book showing the newly added contact with a ghost avatar and shortened wallet address.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp7t6drkzzfst0xcc2-sm-da0460af.webp",
    "position": 149,
-   "caption": "QR code scanner in a bottom sheet with corner frame guides and a Done button."
+   "caption": "QR code scanner in a bottom sheet with corner frame guides and a Done button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppne4vm2pyddzmn66s-sm-a52a72ec.webp",
    "position": 150,
-   "caption": "Empty NFT collection page with an info note about supported NFT types and a back button."
+   "caption": "Empty NFT collection page with an info note about supported NFT types and a back button.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppycxpfnn8mqpzbhyt-sm-cf4324d4.webp",
    "position": 151,
-   "caption": "Delete wallet sheet with a trash icon on a wallet graphic, a warning about lost assets, and Continue."
+   "caption": "Delete wallet sheet with a trash icon on a wallet graphic, a warning about lost assets, and Continue.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppwxra4zvz1cab64m8-sm-eabe312a.webp",
    "position": 152,
-   "caption": "Delete wallet sheet showing the remaining $0.54 balance on a red card with a warning to send assets first."
+   "caption": "Delete wallet sheet showing the remaining $0.54 balance on a red card with a warning to send assets first.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppgcs95y62497a0r74-sm-f2b11209.webp",
    "position": 153,
-   "caption": "Delete wallet sheet with five unchecked acknowledgement checkboxes and a disabled Confirm button."
+   "caption": "Delete wallet sheet with five unchecked acknowledgement checkboxes and a disabled Confirm button.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pprj9av6e8np47170p-sm-d9188b4b.webp",
    "position": 154,
-   "caption": "Delete wallet sheet with all five acknowledgement boxes checked and an active red Confirm button."
+   "caption": "Delete wallet sheet with all five acknowledgement boxes checked and an active red Confirm button.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Button",
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/pp34ag62yhmnj0z1d4-sm-3f695705.webp",
    "position": 155,
-   "caption": "Add contact sheet filled with a name and pasted wallet address, with the Add contact button enabled."
+   "caption": "Add contact sheet filled with a name and pasted wallet address, with the Add contact button enabled.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623ZSPBVXDVF6GDEZTDGAGN/ppck6xqrn0h1n3rww3-sm-417761c1.webp",
    "position": 156,
-   "caption": "Add contact sheet with a contact name field, a filled wallet address field and an Add contact button."
+   "caption": "Add contact sheet with a contact name field, a filled wallet address field and an Add contact button.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   }
  ]
 }

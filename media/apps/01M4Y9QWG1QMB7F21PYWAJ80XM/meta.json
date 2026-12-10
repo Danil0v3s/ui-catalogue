@@ -14,592 +14,1267 @@
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp0gj1hbmqvzbe9v7d-lg-86b7060f.webp",
    "position": 1,
-   "caption": "Headspace, screen 1"
+   "caption": "Headspace, screen 1",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppz0garycpyyc71eax-lg-2613cac9.webp",
    "position": 2,
-   "caption": "Breathing exercise animation prompting the user to breathe out."
+   "caption": "Breathing exercise animation prompting the user to breathe out.",
+   "types": [],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppb41nrn7z6mys63q4-lg-eb7dbad1.webp",
    "position": 3,
-   "caption": "Welcome screen with legal agreement checkbox and account options."
+   "caption": "Welcome screen with legal agreement checkbox and account options.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Checkbox",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp7346a72x3phwc3pt-lg-a4f5047a.webp",
    "position": 4,
-   "caption": "Welcome screen showing checked terms checkbox with active registration buttons."
+   "caption": "Welcome screen showing checked terms checkbox with active registration buttons.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Checkbox",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pptzd6by7byk9e6jsy-lg-18b1f8d7.webp",
    "position": 5,
-   "caption": "Account registration options with social login buttons."
+   "caption": "Account registration options with social login buttons.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Button",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppx0h3sgn36z3axtg4-lg-b7e41931.webp",
    "position": 6,
-   "caption": "Account creation form with empty input fields."
+   "caption": "Account creation form with empty input fields.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppvgncs1v50rtgjhaq-lg-8e7db8a2.webp",
    "position": 7,
-   "caption": "Filled sign up form displaying password requirements."
+   "caption": "Filled sign up form displaying password requirements.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp365n2ybpchkzjs89-lg-1d140a71.webp",
    "position": 8,
-   "caption": "Onboarding carousel slide highlighting mindfulness benefits."
+   "caption": "Onboarding carousel slide highlighting mindfulness benefits.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp5kjxr6bqyjzw4qxx-lg-0dfe9d36.webp",
    "position": 9,
-   "caption": "Onboarding carousel slide highlighting science-backed meditation stats."
+   "caption": "Onboarding carousel slide highlighting science-backed meditation stats.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppx7n6w8bjvtenyenj-lg-7568dcca.webp",
    "position": 10,
-   "caption": "Mindfulness goal selection screen with a list of unselected radio options."
+   "caption": "Mindfulness goal selection screen with a list of unselected radio options.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppheg8rwkk08sdrk4d-lg-c666f736.webp",
    "position": 11,
-   "caption": "Mindfulness goal selection screen with an active choice and a Continue button."
+   "caption": "Mindfulness goal selection screen with an active choice and a Continue button.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Checkbox",
+    "Radio Button",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppfaw9arrkvaswwf6e-lg-d7660691.webp",
    "position": 12,
-   "caption": "Information screen explaining mindfulness features and exercises."
+   "caption": "Information screen explaining mindfulness features and exercises.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppwvv64y6ekbsyz7kv-lg-fb52dafc.webp",
    "position": 13,
-   "caption": "Subscription paywall screen explaining free trial timeline and pricing options."
+   "caption": "Subscription paywall screen explaining free trial timeline and pricing options.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppbw637k9w0fxkryxz-lg-f04108bf.webp",
    "position": 14,
-   "caption": "Subscription screen showing a purchase successful confirmation dialog."
+   "caption": "Subscription screen showing a purchase successful confirmation dialog.",
+   "types": [
+    "Acknowledgement and Success",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppnc0y2nq4tjyp0sp0-lg-b717ee92.webp",
    "position": 15,
-   "caption": "Post-trial confirmation screen requesting notification permission."
+   "caption": "Post-trial confirmation screen requesting notification permission.",
+   "types": [
+    "Permission"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppzh0qde77y0nq4mgt-lg-397ef2ad.webp",
    "position": 16,
-   "caption": "Introduction screen for a mindfulness style quiz."
+   "caption": "Introduction screen for a mindfulness style quiz.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppqqhkc1chzwk9zydf-lg-88e14552.webp",
    "position": 17,
-   "caption": "Quiz question screen about previous mindfulness experience with a progress bar."
+   "caption": "Quiz question screen about previous mindfulness experience with a progress bar.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp16s4j2dcc7jqsc8z-lg-a6905cea.webp",
    "position": 18,
-   "caption": "Mindfulness experience survey question with single-select radio options and a continue button."
+   "caption": "Mindfulness experience survey question with single-select radio options and a continue button.",
+   "types": [
+    "Account Setup",
+    "Select",
+    "Progress"
+   ],
+   "elements": [
+    "Radio Button",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppefehpg8wpt6dace2-lg-f631078f.webp",
    "position": 19,
-   "caption": "Full-screen blue loading screen displaying text while selecting a personalized course."
+   "caption": "Full-screen blue loading screen displaying text while selecting a personalized course.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppc8d83nw0x9deatm9-lg-7bc9eb9d.webp",
    "position": 20,
-   "caption": "Mindfulness personality profile result screen showing 'The Calm Explorer' badge and description."
+   "caption": "Mindfulness personality profile result screen showing 'The Calm Explorer' badge and description.",
+   "types": [
+    "Feature Info",
+    "Progress"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppd1ea403wqfzc90fn-sm-b6be8585.webp",
    "position": 21,
-   "caption": "Course recommendation screen with course details, learner count, and recommendation factors."
+   "caption": "Course recommendation screen with course details, learner count, and recommendation factors.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Class and Lesson Detail"
+   ],
+   "elements": [
+    "Button",
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppq8fga8kkf133smkt-sm-90101089.webp",
    "position": 22,
-   "caption": "Onboarding screen introducing meditation practice features with an illustration at the top."
+   "caption": "Onboarding screen introducing meditation practice features with an illustration at the top.",
+   "types": [
+    "Account Setup",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppf33cqdxna7nxf6tz-sm-1d10e3f0.webp",
    "position": 23,
-   "caption": "Course detail page for Exploring Stillness with teacher selection and a guest pass tooltip."
+   "caption": "Course detail page for Exploring Stillness with teacher selection and a guest pass tooltip.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Class and Lesson Detail"
+   ],
+   "elements": [
+    "Tooltip",
+    "Coach Marks"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp33w8y8pn0n8jrv9n-sm-4e995315.webp",
    "position": 24,
-   "caption": "Meditation audio player with pause state, progress bar, and a referral prompt banner."
+   "caption": "Meditation audio player with pause state, progress bar, and a referral prompt banner.",
+   "types": [],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppf7pfrjyejm8fa1zs-sm-3dab7e3b.webp",
    "position": 25,
-   "caption": "Meditation audio player screen showing playback controls and scrubber bar."
+   "caption": "Meditation audio player screen showing playback controls and scrubber bar.",
+   "types": [],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppta3x6dzztfpwrw4n-sm-cd673131.webp",
    "position": 26,
-   "caption": "Settings bottom sheet over audio player for session length, closed captions, and haptics."
+   "caption": "Settings bottom sheet over audio player for session length, closed captions, and haptics.",
+   "types": [
+    "Action Option",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp93e94ejyh1vwvpah-sm-705a4851.webp",
    "position": 27,
-   "caption": "Session preferences bottom sheet with 5-minute length selected."
+   "caption": "Session preferences bottom sheet with 5-minute length selected.",
+   "types": [
+    "Settings and Preferences",
+    "Action Option",
+    "Set"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp4ssxd9rzb67hj6kz-sm-538f0b15.webp",
    "position": 28,
-   "caption": "Session options bottom sheet with closed captions and haptic assistance enabled."
+   "caption": "Session options bottom sheet with closed captions and haptic assistance enabled.",
+   "types": [
+    "Action Option",
+    "Set"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppa38pm7624q3spd6z-sm-e4f59ed2.webp",
    "position": 29,
-   "caption": "Audio meditation player with closed captions subtitle overlay displayed."
+   "caption": "Audio meditation player with closed captions subtitle overlay displayed.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppfzn25dt8qym0bshe-sm-70e6b87d.webp",
    "position": 30,
-   "caption": "Post-session check-in prompt with a character illustration and an \"I'm ready\" button."
+   "caption": "Post-session check-in prompt with a character illustration and an \"I'm ready\" button.",
+   "types": [
+    "Acknowledgement and Success",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppev54zhmnr2x60fxn-sm-296beab3.webp",
    "position": 31,
-   "caption": "Reflection survey asking how the session went with multiple-choice response buttons."
+   "caption": "Reflection survey asking how the session went with multiple-choice response buttons.",
+   "types": [
+    "Feedback",
+    "Quiz"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp7qwcb4f5r4es6gyv-sm-da1fa527.webp",
    "position": 32,
-   "caption": "Encouragement screen with an illustration and positive reinforcement text."
+   "caption": "Encouragement screen with an illustration and positive reinforcement text.",
+   "types": [
+    "Acknowledgement and Success",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppb54wttxnjx6ayvgf-sm-dd8a7a00.webp",
    "position": 33,
-   "caption": "Session summary showing minutes meditated, an inspirational quote, and a share prompt banner."
+   "caption": "Session summary showing minutes meditated, an inspirational quote, and a share prompt banner.",
+   "types": [
+    "Acknowledgement and Success",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp3q6yw1xv8gyxepyc-sm-1365bbc4.webp",
    "position": 34,
-   "caption": "Streak summary showing 1 day run streak with a motivational meditation quote."
+   "caption": "Streak summary showing 1 day run streak with a motivational meditation quote.",
+   "types": [
+    "Progress",
+    "Achievements and Awards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppajbb4eka1gqp0t24-sm-bd34fe8d.webp",
    "position": 35,
-   "caption": "Streak summary with an active heart icon and an alternative inspirational quote."
+   "caption": "Streak summary with an active heart icon and an alternative inspirational quote.",
+   "types": [
+    "Progress",
+    "Achievements and Awards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppg8vm9cm3pag4pqvk-sm-c58512be.webp",
    "position": 36,
-   "caption": "Course detail screen showing description, teacher selection list, and a \"Next Session\" button."
+   "caption": "Course detail screen showing description, teacher selection list, and a \"Next Session\" button.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppfdykgsm2131w1a2e-sm-5e01680c.webp",
    "position": 37,
-   "caption": "Daily mindfulness dashboard with cards for morning routines and a progress line."
+   "caption": "Daily mindfulness dashboard with cards for morning routines and a progress line.",
+   "types": [
+    "Home",
+    "Dashboard",
+    "Progress"
+   ],
+   "elements": [
+    "Card",
+    "Progress Indicator",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppbj21tnts874ygve4-sm-e7974d8a.webp",
    "position": 38,
-   "caption": "Scrolled daily mindfulness feed showing afternoon and night relaxation sessions."
+   "caption": "Scrolled daily mindfulness feed showing afternoon and night relaxation sessions.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppscdc5k2tqm0nw4xk-sm-c04faba7.webp",
    "position": 39,
-   "caption": "Lower section of daily plan displaying bedtime and sleep audio cards."
+   "caption": "Lower section of daily plan displaying bedtime and sleep audio cards.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppzhgahqbsbzdsatz4-sm-61041cc0.webp",
    "position": 40,
-   "caption": "Session overview screen for an anxiety exercise with header illustration and play button."
+   "caption": "Session overview screen for an anxiety exercise with header illustration and play button.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppmra1bxsz9r3t22kk-sm-2e999f5b.webp",
    "position": 41,
-   "caption": "Full screen landscape illustration of a tree and rolling green hills under a bright sun."
+   "caption": "Full screen landscape illustration of a tree and rolling green hills under a bright sun.",
+   "types": [],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp8xxdafv4prv6a4fa-sm-ed86004d.webp",
    "position": 42,
-   "caption": "Today dashboard showing completed checkmarks along the daily routine path."
+   "caption": "Today dashboard showing completed checkmarks along the daily routine path.",
+   "types": [
+    "Home",
+    "Progress"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppjtn5zpf7pvcbyzy3-sm-9e3ab3ca.webp",
    "position": 43,
-   "caption": "Empty state screen for favorites with an informative prompt banner."
+   "caption": "Empty state screen for favorites with an informative prompt banner.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppak6gkadhaa4v8cm1-sm-221439a8.webp",
    "position": 44,
-   "caption": "Favorites list showing a saved course item with thumbnail and details."
+   "caption": "Favorites list showing a saved course item with thumbnail and details.",
+   "types": [],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppssc8yvqdnwb5718p-sm-e752d48c.webp",
    "position": 45,
-   "caption": "List of recently played meditations and audio sessions with titles and durations."
+   "caption": "List of recently played meditations and audio sessions with titles and durations.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppjzzyxqawndmd92q5-sm-906b8eab.webp",
    "position": 46,
-   "caption": "Meditation course detail page with an illustration, description, and teacher selection options."
+   "caption": "Meditation course detail page with an illustration, description, and teacher selection options.",
+   "types": [
+    "Class and Lesson Detail",
+    "Select"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppnhm7t98z7baqktc2-sm-77ac4599.webp",
    "position": 47,
-   "caption": "Course session progress list with numbered steps, download toggle, and related techniques."
+   "caption": "Course session progress list with numbered steps, download toggle, and related techniques.",
+   "types": [
+    "Class and Lesson Detail",
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp179yakgny5rgnnsw-sm-d5d23c62.webp",
    "position": 48,
-   "caption": "Lower section of course detail showing technique guides and related courses."
+   "caption": "Lower section of course detail showing technique guides and related courses.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppwc5db8v4x43zkjvv-sm-2533e1b8.webp",
    "position": 49,
-   "caption": "Course detail page showing a filled red heart icon after favoriting the course."
+   "caption": "Course detail page showing a filled red heart icon after favoriting the course.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppxnxbxk2nn4jy3nz2-sm-78f2ac83.webp",
    "position": 50,
-   "caption": "Bottom sheet modal displaying instructor bio card for Andy Puddicombe with pagination dots."
+   "caption": "Bottom sheet modal displaying instructor bio card for Andy Puddicombe with pagination dots.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pppmm0p9bsyjayd65j-sm-b19d1fe5.webp",
    "position": 51,
-   "caption": "Bottom sheet modal presenting bio card for meditation teacher Eve Lewis Prieto."
+   "caption": "Bottom sheet modal presenting bio card for meditation teacher Eve Lewis Prieto.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp5z0gv0gf9r42wwke-sm-a5a8ddad.webp",
    "position": 52,
-   "caption": "Course detail screen showing session progress circles, a download toggle, and a list of meditation techniques."
+   "caption": "Course detail screen showing session progress circles, a download toggle, and a list of meditation techniques.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppwejsaxt7k9mvk7f0-sm-f20d9f78.webp",
    "position": 53,
-   "caption": "Course detail with session progress and a toggled-on switch indicating completed download of sessions."
+   "caption": "Course detail with session progress and a toggled-on switch indicating completed download of sessions.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp8cgemzsxqqxyxx6z-sm-6cfecf4c.webp",
    "position": 54,
-   "caption": "Explore feed featuring a search bar, category buttons, featured collection card, and guided programs list."
+   "caption": "Explore feed featuring a search bar, category buttons, featured collection card, and guided programs list.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Search Bar",
+    "Banner",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppt82r7x4q6nvnjbv0-sm-527bb459.webp",
    "position": 55,
-   "caption": "Collections list displaying cards for podcasts, popular meditations, and seasonal mental health topics."
+   "caption": "Collections list displaying cards for podcasts, popular meditations, and seasonal mental health topics.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppc0nn99g8dcmrg9gv-sm-d72a2ab5.webp",
    "position": 56,
-   "caption": "Scrollable list of wellness collection cards with illustrations for mindful eating, money, and videos."
+   "caption": "Scrollable list of wellness collection cards with illustrations for mindful eating, money, and videos.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppf65mzw3dqkk9z7t7-sm-ef78dc01.webp",
    "position": 57,
-   "caption": "Search screen showing an active search text field, an onscreen keyboard, and an empty state illustration."
+   "caption": "Search screen showing an active search text field, an onscreen keyboard, and an empty state illustration.",
+   "types": [
+    "Empty State",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppdnr3d9v62p2hez8s-sm-063a4370.webp",
    "position": 58,
-   "caption": "Search results list displaying meditation tracks with thumbnails, titles, durations, and chevrons."
+   "caption": "Search results list displaying meditation tracks with thumbnails, titles, durations, and chevrons.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Card",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppgjrvfvcd2gqxs5db-sm-4297bb08.webp",
    "position": 59,
-   "caption": "Scrollable list of meditation exercise results with preview thumbnails, titles, and durations."
+   "caption": "Scrollable list of meditation exercise results with preview thumbnails, titles, and durations.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pptgfp265hqvtcctr5-sm-89a754f9.webp",
    "position": 60,
-   "caption": "Mental health collection overview with a featured video and content categories."
+   "caption": "Mental health collection overview with a featured video and content categories.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Badge",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppt4c6xskx4qfwbzxw-sm-1979ffa4.webp",
    "position": 61,
-   "caption": "Collection content list showing advice videos and therapist recommendations."
+   "caption": "Collection content list showing advice videos and therapist recommendations.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppt6jh3dnkf6tzzec2-sm-e8350313.webp",
    "position": 62,
-   "caption": "Grid of advice cards and habit-building resources within a collection."
+   "caption": "Grid of advice cards and habit-building resources within a collection.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppyq9ej349j05bwn2k-sm-8a3e4899.webp",
    "position": 63,
-   "caption": "Program detail view for a sleep course with parts breakdown and start button."
+   "caption": "Program detail view for a sleep course with parts breakdown and start button.",
+   "types": [
+    "Feature Info",
+    "Class and Lesson Detail"
+   ],
+   "elements": [
+    "Accordion",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp05e7sh64w6wm3zzx-sm-68205259.webp",
    "position": 64,
-   "caption": "Program details scrolled down showing multi-part syllabus and action button."
+   "caption": "Program details scrolled down showing multi-part syllabus and action button.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pps9syr98fr81a4cgv-sm-fa92904e.webp",
    "position": 65,
-   "caption": "Program session timeline showing current session card and upcoming steps."
+   "caption": "Program session timeline showing current session card and upcoming steps.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppbdy9c5nf6491dwfd-sm-c980d064.webp",
    "position": 66,
-   "caption": "Video playback of a meditation teacher speaking in a cozy room."
+   "caption": "Video playback of a meditation teacher speaking in a cozy room.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppgzkyz7egy7v88vnz-sm-4fb346d6.webp",
    "position": 67,
-   "caption": "Program session list with completed first session and next active session."
+   "caption": "Program session list with completed first session and next active session.",
+   "types": [
+    "Class and Lesson Detail",
+    "Progress"
+   ],
+   "elements": [
+    "Card",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp9xkechk04h7y8k0m-sm-2d0b282c.webp",
    "position": 68,
-   "caption": "Guided sleep program overview with a bottom sheet menu showing options to view overview or leave program."
+   "caption": "Guided sleep program overview with a bottom sheet menu showing options to view overview or leave program.",
+   "types": [
+    "Action Option",
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppammnpq632dje8ac4-sm-e6d1fc37.webp",
    "position": 69,
-   "caption": "Confirmation dialog asking the user if they are sure they want to leave the guided program."
+   "caption": "Confirmation dialog asking the user if they are sure they want to leave the guided program.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp8cgemzsxqqxyxx6z-sm-6cfecf4c.webp",
    "position": 70,
-   "caption": "Explore tab displaying categories, search bar, featured collection card, and guided programs list."
+   "caption": "Explore tab displaying categories, search bar, featured collection card, and guided programs list.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppeeh7zt8jd1mm4ebn-sm-3c8b3d09.webp",
    "position": 71,
-   "caption": "Grid of podcast show cards under the Podcasts collection heading."
+   "caption": "Grid of podcast show cards under the Podcasts collection heading.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppdrsz49kf3mgny9wp-sm-b44e1aac.webp",
    "position": 72,
-   "caption": "Podcast series page with banner art, show description, and episode cards with play buttons."
+   "caption": "Podcast series page with banner art, show description, and episode cards with play buttons.",
+   "types": [],
+   "elements": [
+    "Stacked List",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppxar2r1tz95x1xa24-sm-977c44cb.webp",
    "position": 73,
-   "caption": "Scrollable list of podcast episodes with titles, short descriptions, duration, and play icons."
+   "caption": "Scrollable list of podcast episodes with titles, short descriptions, duration, and play icons.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pphyx7xa83733v5gps-sm-c62a2d3d.webp",
    "position": 74,
-   "caption": "Podcast episode detail with cover illustration, synopsis, download option, and play button."
+   "caption": "Podcast episode detail with cover illustration, synopsis, download option, and play button.",
+   "types": [],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppphay0wy3spqf7pnd-sm-60b8a70d.webp",
    "position": 75,
-   "caption": "Scrolled podcast detail view displaying full episode notes and related episodes carousel."
+   "caption": "Scrolled podcast detail view displaying full episode notes and related episodes carousel.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppz9fb6gqy6xq7159g-sm-50aa1f3c.webp",
    "position": 76,
-   "caption": "Full-screen podcast audio player with pause, skip controls, progress slider, and toolbar."
+   "caption": "Full-screen podcast audio player with pause, skip controls, progress slider, and toolbar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppevx597b1e5jts1nw-sm-939db986.webp",
    "position": 77,
-   "caption": "User profile with meditation stats, run streak, and a guest pass promotion card."
+   "caption": "User profile with meditation stats, run streak, and a guest pass promotion card.",
+   "types": [
+    "My Account and Profile",
+    "Dashboard",
+    "Progress",
+    "Achievements and Awards"
+   ],
+   "elements": [
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppsxy8nfwvshbfhzte-sm-2b90d9f2.webp",
    "position": 78,
-   "caption": "User profile screen showing meditation stats and a reminder message under run streak."
+   "caption": "User profile screen showing meditation stats and a reminder message under run streak.",
+   "types": [
+    "My Account and Profile",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppzb8br57cptyw0sdn-sm-9ebaf180.webp",
    "position": 79,
-   "caption": "My progress section displaying stress check-in chart prompt and activity history list."
+   "caption": "My progress section displaying stress check-in chart prompt and activity history list.",
+   "types": [
+    "Empty State",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppxn2226tpnts0jj2f-sm-9ba7d705.webp",
    "position": 80,
-   "caption": "Progress tracking screen showing stress chart status and check-in countdown."
+   "caption": "Progress tracking screen showing stress chart status and check-in countdown.",
+   "types": [
+    "Charts",
+    "Progress"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppd5a31p2pdar3xjjv-sm-41ffd5b1.webp",
    "position": 81,
-   "caption": "Progress screen with anxiety toggle selected above a tracking prompt and activity history."
+   "caption": "Progress screen with anxiety toggle selected above a tracking prompt and activity history.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppjzhvsd6s7dpb0rz1-sm-e0346fe6.webp",
    "position": 82,
-   "caption": "Activity history feed with completed sessions and a view full history button."
+   "caption": "Activity history feed with completed sessions and a view full history button.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp40xxry6c873qzhp5-sm-e28232e1.webp",
    "position": 83,
-   "caption": "Anxiety assessment questionnaire with multiple-choice frequency options."
+   "caption": "Anxiety assessment questionnaire with multiple-choice frequency options.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppd8y2gmsa5hf94yqd-sm-ce02e1fd.webp",
    "position": 84,
-   "caption": "Selected response on an anxiety evaluation questionnaire."
+   "caption": "Selected response on an anxiety evaluation questionnaire.",
+   "types": [
+    "Quiz"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppjnby8cv4zj3q7jgp-sm-f5d5699c.webp",
    "position": 85,
-   "caption": "Final step of the anxiety assessment survey with a selected option."
+   "caption": "Final step of the anxiety assessment survey with a selected option.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pph4je1v2dv98h3f9y-sm-f29b3816.webp",
    "position": 86,
-   "caption": "Submitting the assessment with a spinner on the primary button."
+   "caption": "Submitting the assessment with a spinner on the primary button.",
+   "types": [
+    "Loading",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppzf4jaedqpwbqh1vf-sm-332df026.webp",
    "position": 87,
-   "caption": "Progress dashboard showing anxiety tracking bar chart and recent activity history."
+   "caption": "Progress dashboard showing anxiety tracking bar chart and recent activity history.",
+   "types": [
+    "Dashboard",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp3m7bwkw58h2f3704-sm-79b0bb14.webp",
    "position": 88,
-   "caption": "Chronological timeline of completed meditation and listening sessions."
+   "caption": "Chronological timeline of completed meditation and listening sessions.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppct3bw8dahfest5mh-sm-744f201e.webp",
    "position": 89,
-   "caption": "List of settings categories including account, shortcuts, and preferences."
+   "caption": "List of settings categories including account, shortcuts, and preferences.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppdy2fqk4gz45y8qww-sm-b7c8efda.webp",
    "position": 90,
-   "caption": "Lower section of settings menu showing legal links and log out button."
+   "caption": "Lower section of settings menu showing legal links and log out button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp0xf1wse8hker67b9-sm-5062f3c5.webp",
    "position": 91,
-   "caption": "Account and subscription settings with list rows to edit personal details and membership."
+   "caption": "Account and subscription settings with list rows to edit personal details and membership.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppv2nsm8h71gpa2kb5-sm-6f57e6df.webp",
    "position": 92,
-   "caption": "Input field for editing the user's last name with save and cancel buttons and an open keyboard."
+   "caption": "Input field for editing the user's last name with save and cancel buttons and an open keyboard.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp8ag35802y2gqwqvh-sm-2b24b129.webp",
    "position": 93,
-   "caption": "Text input field with an updated last name value, save button, and open keyboard."
+   "caption": "Text input field with an updated last name value, save button, and open keyboard.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pppprm6zkc9zm1dzn0-sm-01e0d67b.webp",
    "position": 94,
-   "caption": "Account and subscription settings showing the updated last name in the list of account details."
+   "caption": "Account and subscription settings showing the updated last name in the list of account details.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppsdf5a0ww66ntssw0-sm-82b60629.webp",
    "position": 95,
-   "caption": "Subscription details displaying membership dates, included benefits, and a cancellation button."
+   "caption": "Subscription details displaying membership dates, included benefits, and a cancellation button.",
+   "types": [
+    "Settings and Preferences",
+    "Billing",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppkrzva3jwe8jacbve-sm-f7ce4627.webp",
    "position": 96,
-   "caption": "Cancellation survey asking for reasons with three selectable options and an illustration header."
+   "caption": "Cancellation survey asking for reasons with three selectable options and an illustration header.",
+   "types": [
+    "Feedback",
+    "Cancel"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppfvbt85rnfsg7jhmv-sm-dde6f45c.webp",
    "position": 97,
-   "caption": "Cancellation flow with an unselected reason highlighted in blue among selectable buttons."
+   "caption": "Cancellation flow with an unselected reason highlighted in blue among selectable buttons.",
+   "types": [
+    "Feedback",
+    "Cancel"
+   ],
+   "elements": [
+    "Tile",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppyn26pq00nhvcqs63-sm-5807faea.webp",
    "position": 98,
-   "caption": "Retention offer presenting a 50% discount on the annual plan before confirming cancellation."
+   "caption": "Retention offer presenting a 50% discount on the annual plan before confirming cancellation.",
+   "types": [
+    "Confirmation",
+    "Pricing",
+    "Promotions and Rewards",
+    "Cancel"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppx9kthft7gtxj69ae-sm-79914b6d.webp",
    "position": 99,
-   "caption": "Confirmation dialog asking to confirm account deletion over account settings."
+   "caption": "Confirmation dialog asking to confirm account deletion over account settings.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp5qgy7j9f8zkmjejm-sm-d080b7e5.webp",
    "position": 100,
-   "caption": "Guest pass referral page with circular illustration and refer friend button."
+   "caption": "Guest pass referral page with circular illustration and refer friend button.",
+   "types": [
+    "Promotions and Rewards",
+    "Invite and Refer Friends"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppp0x14pb8af2ea992-sm-506a42b0.webp",
    "position": 101,
-   "caption": "List of notification preference categories with navigation chevrons."
+   "caption": "List of notification preference categories with navigation chevrons.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp9dc8m9enfx0r87x2-sm-87825829.webp",
    "position": 102,
-   "caption": "Mindful Moments notification setting with a toggle switch turned off."
+   "caption": "Mindful Moments notification setting with a toggle switch turned off.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppt42me561gzd5q8q9-sm-5be12b9e.webp",
    "position": 103,
-   "caption": "Mindful Moments notification setting with toggle switch switched on."
+   "caption": "Mindful Moments notification setting with toggle switch switched on.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp2tz8gsy2w5rysrdy-sm-4c390d46.webp",
    "position": 104,
-   "caption": "Bedtime reminders screen with disabled toggles for wind-down and bedtime."
+   "caption": "Bedtime reminders screen with disabled toggles for wind-down and bedtime.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppzdxpbm0fwqv38xh1-sm-c2581259.webp",
    "position": 105,
-   "caption": "Bedtime reminders screen with enabled toggles for wind-down and bedtime."
+   "caption": "Bedtime reminders screen with enabled toggles for wind-down and bedtime.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppfzpds7ck4v81nesg-sm-0c3e544b.webp",
    "position": 106,
-   "caption": "Bedtime reminders list showing wind-down and bedtime schedules."
+   "caption": "Bedtime reminders list showing wind-down and bedtime schedules.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp2w3qks98wwhnk6sx-sm-b7e82fb1.webp",
    "position": 107,
-   "caption": "Bedtime reminders page with an active time picker roller for wind-down reminder."
+   "caption": "Bedtime reminders page with an active time picker roller for wind-down reminder.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp3mp3pgntmwnn372m-sm-38d98736.webp",
    "position": 108,
-   "caption": "Adjusting the wind-down reminder time using a wheel time picker."
+   "caption": "Adjusting the wind-down reminder time using a wheel time picker.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppm8gkws8j6btkv0r9-sm-f2ca65b7.webp",
    "position": 109,
-   "caption": "Bedtime reminders list with toggles enabled for wind-down and bedtime."
+   "caption": "Bedtime reminders list with toggles enabled for wind-down and bedtime.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp76v5trzxmjygx75f-sm-b1fd04c1.webp",
    "position": 110,
-   "caption": "Language selection list with English currently checked."
+   "caption": "Language selection list with English currently checked.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppmtpq9kddtahp2tz0-sm-dfd0759a.webp",
    "position": 111,
-   "caption": "Confirmation dialog stating language settings are updated."
+   "caption": "Confirmation dialog stating language settings are updated.",
+   "types": [
+    "Acknowledgement and Success",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppyjdt7nhd1dwvtqvq-sm-19acddb9.webp",
    "position": 112,
-   "caption": "Home screen in Spanish featuring meditation and sleep cards."
+   "caption": "Home screen in Spanish featuring meditation and sleep cards.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppyxzn3tg8r48jxkwt-sm-6e84aaca.webp",
    "position": 113,
-   "caption": "Empty state illustration explaining how to download sessions for offline listening."
+   "caption": "Empty state illustration explaining how to download sessions for offline listening.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp0qhz0aa3wn5d5cwh-sm-fd5ced0f.webp",
    "position": 114,
-   "caption": "List of downloaded meditation courses with an option to clear all downloads."
+   "caption": "List of downloaded meditation courses with an option to clear all downloads.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp0xy70pbkjzgfam7k-sm-0a539843.webp",
    "position": 115,
-   "caption": "Confirmation dialog asking the user to confirm logging out from the app."
+   "caption": "Confirmation dialog asking the user to confirm logging out from the app.",
+   "types": [
+    "Settings and Preferences",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp201cqdxstkg07vrv-sm-a4291925.webp",
    "position": 116,
-   "caption": "Login form with email and password fields, SSO, and social sign-in options."
+   "caption": "Login form with email and password fields, SSO, and social sign-in options.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp5x33ssmyk8kvwdds-sm-7f0bacd3.webp",
    "position": 117,
-   "caption": "Login screen with email entered and password field focused."
+   "caption": "Login screen with email entered and password field focused.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppwhbxfdvft2kr0vga-sm-5059d507.webp",
    "position": 118,
-   "caption": "iOS home screen widgets displaying audio sleepcast sessions."
+   "caption": "iOS home screen widgets displaying audio sleepcast sessions.",
+   "types": [],
+   "elements": []
   }
  ]
 }

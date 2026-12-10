@@ -14,1712 +14,3577 @@
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp9e11thrfcw3pmzwy-lg-be7920e1.webp",
    "position": 1,
-   "caption": "Splash screen displaying a centered pink logo badge on a plain white background."
+   "caption": "Splash screen displaying a centered pink logo badge on a plain white background.",
+   "types": [],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppf482wf8xfgjvrx52-lg-c98ed102.webp",
    "position": 2,
-   "caption": "Terms agreement and welcome screen with benefit bullets, a region selector, and an unchecked consent box."
+   "caption": "Terms agreement and welcome screen with benefit bullets, a region selector, and an unchecked consent box.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppmgw3k5q22cvht4qe-lg-e95a6529.webp",
    "position": 3,
-   "caption": "Terms agreement screen with a checked consent box and an enabled continue button."
+   "caption": "Terms agreement screen with a checked consent box and an enabled continue button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp2ff19dh3na5k3sre-lg-11995a77.webp",
    "position": 4,
-   "caption": "Shopping home screen featuring top cards, search bar, store grid, and bottom navigation tab bar."
+   "caption": "Shopping home screen featuring top cards, search bar, store grid, and bottom navigation tab bar.",
+   "types": [
+    "Shop and Storefront",
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pppv5s7sr5fhfkpnwj-lg-bd262f4f.webp",
    "position": 5,
-   "caption": "Shopping feed scrolled horizontally across featured cards above popular partner stores."
+   "caption": "Shopping feed scrolled horizontally across featured cards above popular partner stores.",
+   "types": [
+    "Shop and Storefront",
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppwpr3j9v8ppjgyjqz-lg-a33ec3c9.webp",
    "position": 6,
-   "caption": "Country selection sheet showing a search field and a list of countries with radio options."
+   "caption": "Country selection sheet showing a search field and a list of countries with radio options.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppyxbw9kzm90dhnz4g-lg-d409a6df.webp",
    "position": 7,
-   "caption": "Filtered country picker sheet displaying a single search match for Canada."
+   "caption": "Filtered country picker sheet displaying a single search match for Canada.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp0cxsh6qdmx07mmvt-lg-2c496391.webp",
    "position": 8,
-   "caption": "Sign-in prompt with an input field for phone number or email and a continue button."
+   "caption": "Sign-in prompt with an input field for phone number or email and a continue button.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppe54g2daw1zxst1qp-lg-0d65ed82.webp",
    "position": 9,
-   "caption": "Account registration prompt with an input field for a phone number."
+   "caption": "Account registration prompt with an input field for a phone number.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppac7e0xadsrp7tx2f-lg-e6ff8926.webp",
    "position": 10,
-   "caption": "Account registration form with an entered phone number and a continue button."
+   "caption": "Account registration form with an entered phone number and a continue button.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp218rtnmssn1141x1-lg-5454b9ea.webp",
    "position": 11,
-   "caption": "Six-digit SMS verification code entry with a notification banner confirming the code was sent."
+   "caption": "Six-digit SMS verification code entry with a notification banner confirming the code was sent.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp2xr927re5cnvs7cj-lg-ba684d48.webp",
    "position": 12,
-   "caption": "Email collection step with an input field and a continue button."
+   "caption": "Email collection step with an input field and a continue button.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppknee089ey17qbjqe-lg-8da9bb2c.webp",
    "position": 13,
-   "caption": "Email address entry step with a populated email field and an active continue button."
+   "caption": "Email address entry step with a populated email field and an active continue button.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppx7fjnytqttv8s6ac-lg-38b1d1b7.webp",
    "position": 14,
-   "caption": "Email verification step asking for a six-digit code, with a confirmation banner."
+   "caption": "Email verification step asking for a six-digit code, with a confirmation banner.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppzmvy2jb0qq78ydm2-lg-b6791b8d.webp",
    "position": 15,
-   "caption": "Email verification code input filled with a 6-digit code and a loading spinner on the submit button."
+   "caption": "Email verification code input filled with a 6-digit code and a loading spinner on the submit button.",
+   "types": [
+    "Verification",
+    "Loading"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppzvsvrwq0ghb28m8k-lg-1e299e68.webp",
    "position": 16,
-   "caption": "Six-digit PIN creation screen with an on-screen numeric keypad."
+   "caption": "Six-digit PIN creation screen with an on-screen numeric keypad.",
+   "types": [
+    "Account Setup",
+    "Verification"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp371zae6kxg3fpf2f-lg-ab547f88.webp",
    "position": 17,
-   "caption": "PIN confirmation screen prompting user to repeat their security code with a number pad."
+   "caption": "PIN confirmation screen prompting user to repeat their security code with a number pad.",
+   "types": [
+    "Account Setup",
+    "Verification"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp88665x8c4dh2eqd0-lg-19777e19.webp",
    "position": 18,
-   "caption": "PIN confirmation screen with filled dots indicating entered digits above a number pad."
+   "caption": "PIN confirmation screen with filled dots indicating entered digits above a number pad.",
+   "types": [
+    "Account Setup",
+    "Verification"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppr2pqnc9yw0yme0yd-lg-b27668bc.webp",
    "position": 19,
-   "caption": "Biometric authentication prompt asking to enable Face ID login with a Continue button."
+   "caption": "Biometric authentication prompt asking to enable Face ID login with a Continue button.",
+   "types": [
+    "Account Setup",
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp4n27eyas0mxsssr0-lg-abd28d73.webp",
    "position": 20,
-   "caption": "Notification permission prompt explaining fraud alerts, confirmations, and reminders."
+   "caption": "Notification permission prompt explaining fraud alerts, confirmations, and reminders.",
+   "types": [
+    "Account Setup",
+    "Permission"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp5f8y0qmmmrt5sktn-sm-671e0f68.webp",
    "position": 21,
-   "caption": "Home screen showing search bar, membership card, promo banner, and store shortcuts."
+   "caption": "Home screen showing search bar, membership card, promo banner, and store shortcuts.",
+   "types": [
+    "Shop and Storefront",
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pphshz0rc279068ys9-sm-ecc015cc.webp",
    "position": 22,
-   "caption": "Shopping and finance home page with membership status, purchasing power cards, and featured store icons."
+   "caption": "Shopping and finance home page with membership status, purchasing power cards, and featured store icons.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Shop and Storefront",
+    "Home"
+   ],
+   "elements": [
+    "Search Bar",
+    "Card",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp1z1tb24v4xw07qnv-sm-182049f9.webp",
    "position": 23,
-   "caption": "Home feed displaying account balance, promotional banner, and recommended store shortcuts."
+   "caption": "Home feed displaying account balance, promotional banner, and recommended store shortcuts.",
+   "types": [
+    "Wallet and Balance",
+    "Home"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppspdv58qbvxrn59ps-sm-b295affd.webp",
    "position": 24,
-   "caption": "Home screen showing card widgets carousel, a cashback membership banner, and partner stores."
+   "caption": "Home screen showing card widgets carousel, a cashback membership banner, and partner stores.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp73ntwaygcjtb4bjr-sm-0c785d9a.webp",
    "position": 25,
-   "caption": "Home screen featuring a Visa card promotion banner and a grid of popular shopping merchants."
+   "caption": "Home screen featuring a Visa card promotion banner and a grid of popular shopping merchants.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp5dnnzw6x1nzrhy8h-sm-7fa593c6.webp",
    "position": 26,
-   "caption": "Home view scrolled to merchant links and a carousel promoting payment integrations."
+   "caption": "Home view scrolled to merchant links and a carousel promoting payment integrations.",
+   "types": [
+    "Shop and Storefront",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppakbtk4dp5n85bb4j-sm-ef0f8694.webp",
    "position": 27,
-   "caption": "Discovery section showing marketing carousel cards for Apple Pay and a gift cards row."
+   "caption": "Discovery section showing marketing carousel cards for Apple Pay and a gift cards row.",
+   "types": [
+    "Promotions and Rewards",
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pptktptq3qhpdxsw5q-sm-35918717.webp",
    "position": 28,
-   "caption": "Home feed displaying an editorial card carousel for memberships alongside gift card options."
+   "caption": "Home feed displaying an editorial card carousel for memberships alongside gift card options.",
+   "types": [
+    "Promotions and Rewards",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppqgptahm4qswasmqv-sm-df0f6ff1.webp",
    "position": 29,
-   "caption": "Gift card carousel and a promotional cashback card with brand logo badges."
+   "caption": "Gift card carousel and a promotional cashback card with brand logo badges.",
+   "types": [
+    "Promotions and Rewards",
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppn129d8jfskd7mkry-sm-d948d99e.webp",
    "position": 30,
-   "caption": "Feed of popular products and trending sale items with installment pricing."
+   "caption": "Feed of popular products and trending sale items with installment pricing.",
+   "types": [
+    "Shop and Storefront",
+    "Home"
+   ],
+   "elements": [
+    "Badge",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppnmnmcsrqjqyx8jn5-sm-59ddd55b.webp",
    "position": 31,
-   "caption": "Cashback highlights section displaying partner store tiles and percentage rates."
+   "caption": "Cashback highlights section displaying partner store tiles and percentage rates.",
+   "types": [
+    "Promotions and Rewards",
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppwzatn7yv7ek1h9mf-sm-3557d323.webp",
    "position": 32,
-   "caption": "Store categories grid featuring icons for fashion, food, travel, and more."
+   "caption": "Store categories grid featuring icons for fashion, food, travel, and more.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppqd7azc865dxhhqh0-sm-b930e052.webp",
    "position": 33,
-   "caption": "Standard membership overview displaying cashback balance and upgrade perks."
+   "caption": "Standard membership overview displaying cashback balance and upgrade perks.",
+   "types": [
+    "Feature Info",
+    "Subscription and Paywall",
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp6d2cfkzyev22axfm-sm-b76b21a4.webp",
    "position": 34,
-   "caption": "Standard membership page listing benefits and upgrade carousel cards."
+   "caption": "Standard membership page listing benefits and upgrade carousel cards.",
+   "types": [
+    "Feature Info",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppcx7pmxgb39p9gjrm-sm-ecb5c843.webp",
    "position": 35,
-   "caption": "Standard membership tier page with an Explore all benefits button."
+   "caption": "Standard membership tier page with an Explore all benefits button.",
+   "types": [
+    "Feature Info",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppgs0e0jzj7r5fhtgp-sm-a5faa8e9.webp",
    "position": 36,
-   "caption": "Plus membership tier page detailing everyday benefits, card options, and rewards."
+   "caption": "Plus membership tier page detailing everyday benefits, card options, and rewards.",
+   "types": [
+    "Feature Info",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppbepzwc7vnthvk1bw-sm-9096bff0.webp",
    "position": 37,
-   "caption": "Information modal explaining cashback rewards and redemption rules over a dimmed screen."
+   "caption": "Information modal explaining cashback rewards and redemption rules over a dimmed screen.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppdjt5zsgv5832739s-sm-1a3e2e79.webp",
    "position": 38,
-   "caption": "Cashback dashboard showing balance, earning options, partner brands, and an empty activity section."
+   "caption": "Cashback dashboard showing balance, earning options, partner brands, and an empty activity section.",
+   "types": [
+    "Promotions and Rewards",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp3ajjy36bf6m1370d-sm-a7565365.webp",
    "position": 39,
-   "caption": "Cashback dashboard displaying pending rewards and a processing transaction in progress."
+   "caption": "Cashback dashboard displaying pending rewards and a processing transaction in progress.",
+   "types": [
+    "Promotions and Rewards",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppdmjgqv6yayb3mph0-sm-ce721d7d.webp",
    "position": 40,
-   "caption": "Redeem tab showing redemption methods including cashout, travel points, and gift cards."
+   "caption": "Redeem tab showing redemption methods including cashout, travel points, and gift cards.",
+   "types": [
+    "Promotions and Rewards",
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Badge",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppgegmfbaccej6vsd0-sm-d1a6c563.webp",
    "position": 41,
-   "caption": "Bottom sheet showing cashback rates across different membership tiers."
+   "caption": "Bottom sheet showing cashback rates across different membership tiers.",
+   "types": [
+    "Feature Info",
+    "Pricing"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppfmwfvg2h9k5faw5w-sm-2757fd4e.webp",
    "position": 42,
-   "caption": "Cashback store offers page featuring product photos and categorized partner brands."
+   "caption": "Cashback store offers page featuring product photos and categorized partner brands.",
+   "types": [
+    "Promotions and Rewards",
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp5r9j3mm8y8frawqk-sm-ab809394.webp",
    "position": 43,
-   "caption": "Browse view of cashback offers by category and featured partner stores."
+   "caption": "Browse view of cashback offers by category and featured partner stores.",
+   "types": [
+    "Promotions and Rewards",
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pphrjy96qvnjyb053d-sm-c2054375.webp",
    "position": 44,
-   "caption": "Cashout transfer screen showing editable amount and recipient account selection."
+   "caption": "Cashout transfer screen showing editable amount and recipient account selection.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppx73j5ec2sy2q2482-sm-0904ffd5.webp",
    "position": 45,
-   "caption": "Grid of airline and travel partner programs available for cashback conversion."
+   "caption": "Grid of airline and travel partner programs available for cashback conversion.",
+   "types": [
+    "Promotions and Rewards",
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppyjy6tqfz25rs5nw6-sm-3fb470f6.webp",
    "position": 46,
-   "caption": "FAQ page explaining cashback with expandable accordion questions and help links."
+   "caption": "FAQ page explaining cashback with expandable accordion questions and help links.",
+   "types": [
+    "Feature Info",
+    "Help and Support"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp40p6yx4q6rnzwpv7-sm-7e6ef280.webp",
    "position": 47,
-   "caption": "Cashback information page with an expanded accordion question explaining updates."
+   "caption": "Cashback information page with an expanded accordion question explaining updates.",
+   "types": [
+    "Feature Info",
+    "Help and Support"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppmqysk83nhk3mk28n-sm-cfb68879.webp",
    "position": 48,
-   "caption": "Empty state screen indicating no missing cashback purchases to report."
+   "caption": "Empty state screen indicating no missing cashback purchases to report.",
+   "types": [
+    "Empty State",
+    "Flag and Report"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppgbew3eqbbchdtwdj-sm-65b47050.webp",
    "position": 49,
-   "caption": "Core membership plan details with pricing, benefit values, and feature list."
+   "caption": "Core membership plan details with pricing, benefit values, and feature list.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppc5d5a0rdvh3j64ky-sm-226db35b.webp",
    "position": 50,
-   "caption": "Plus membership plan details highlighting cashback rates, credits, and partner perks."
+   "caption": "Plus membership plan details highlighting cashback rates, credits, and partner perks.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp96z0yhza6n3wr2e2-sm-aea577c6.webp",
    "position": 51,
-   "caption": "Shopping protection and guarantee benefits breakdown under the Plus plan."
+   "caption": "Shopping protection and guarantee benefits breakdown under the Plus plan.",
+   "types": [
+    "Feature Info",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pprdxds4my09b9enzs-sm-47b30d01.webp",
    "position": 52,
-   "caption": "Third-party subscription perks included with the Plus membership plan."
+   "caption": "Third-party subscription perks included with the Plus membership plan.",
+   "types": [
+    "Feature Info",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pprxdw656bef3phwkf-sm-2bedc2eb.webp",
    "position": 53,
-   "caption": "Top-level Max membership plan overview with pricing, cashback, and travel perks."
+   "caption": "Top-level Max membership plan overview with pricing, cashback, and travel perks.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppd4apa8c2g0302jjc-sm-a660583b.webp",
    "position": 54,
-   "caption": "Form for entering legal name, date of birth, and US registered address with terms agreement."
+   "caption": "Form for entering legal name, date of birth, and US registered address with terms agreement.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp5agh390b670etaep-sm-5600171c.webp",
    "position": 55,
-   "caption": "Personal details form filled with name and date of birth, prompting for address search."
+   "caption": "Personal details form filled with name and date of birth, prompting for address search.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppc6py564zqwg65g3f-sm-e4fd0cc6.webp",
    "position": 56,
-   "caption": "Form populated with full name, birth date, and expanded address fields."
+   "caption": "Form populated with full name, birth date, and expanded address fields.",
+   "types": [
+    "Account Setup",
+    "Checkout"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp8vg3e6bav8akb6hw-sm-5c1758bd.webp",
    "position": 57,
-   "caption": "Completed account verification form with street address, city, state, and unchecked terms box."
+   "caption": "Completed account verification form with street address, city, state, and unchecked terms box.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp2dq9jqzyqbk2n7w3-sm-b01c4ee9.webp",
    "position": 58,
-   "caption": "Completed account verification form with checked agreement box and active update button."
+   "caption": "Completed account verification form with checked agreement box and active update button.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppprmyp39nhrdf6eam-sm-0dd63497.webp",
    "position": 59,
-   "caption": "Payment confirmation screen showing account contact, plan type, price summary, and terms checkbox."
+   "caption": "Payment confirmation screen showing account contact, plan type, price summary, and terms checkbox.",
+   "types": [
+    "Checkout",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp21qc471qa2v59xsw-sm-009ea73b.webp",
    "position": 60,
-   "caption": "Payment review screen with checked subscription agreement box and active confirm button."
+   "caption": "Payment review screen with checked subscription agreement box and active confirm button.",
+   "types": [
+    "Checkout",
+    "Payment Method",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppy1ykd8emsex5h492-sm-628feb1b.webp",
    "position": 61,
-   "caption": "Payment review screen displaying selected credit card, monthly fee, and confirm button."
+   "caption": "Payment review screen displaying selected credit card, monthly fee, and confirm button.",
+   "types": [
+    "Checkout",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pppzhjpjpz25e1gjp6-sm-aa403c05.webp",
    "position": 62,
-   "caption": "Loading state showing purchase completion in progress with a trumpet illustration."
+   "caption": "Loading state showing purchase completion in progress with a trumpet illustration.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppz378g4nys974jh2p-sm-2428c059.webp",
    "position": 63,
-   "caption": "Intro screen offering a debit card with cashback and an apply button."
+   "caption": "Intro screen offering a debit card with cashback and an apply button.",
+   "types": [
+    "Feature Info",
+    "Promotions and Rewards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp2qzkx2980y2gqcwj-sm-1883586b.webp",
    "position": 64,
-   "caption": "Card color selection showing a dark card design with a progress bar and color swatches."
+   "caption": "Card color selection showing a dark card design with a progress bar and color swatches.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Color Picker",
+    "Tile",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppbng7fhnxn3rk0tht-sm-4df0f3ac.webp",
    "position": 65,
-   "caption": "Card color selection showing a neon lime card design."
+   "caption": "Card color selection showing a neon lime card design.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppcvnay9sm6bvsqfst-sm-1b0d12fd.webp",
    "position": 66,
-   "caption": "Form reviewing user personal information and mailing address."
+   "caption": "Form reviewing user personal information and mailing address.",
+   "types": [
+    "Account Setup",
+    "Confirmation"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp6vf1kdbzjym349wz-sm-e0eebae9.webp",
    "position": 67,
-   "caption": "Selection list offering virtual card only or an additional physical card."
+   "caption": "Selection list offering virtual card only or an additional physical card.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp5cf4fkhfd1v7t11j-sm-adbd2656.webp",
    "position": 68,
-   "caption": "Identity verification screen with an input field for SSN or ITIN."
+   "caption": "Identity verification screen with an input field for SSN or ITIN.",
+   "types": [
+    "Account Setup",
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pptahm13v170je83r3-sm-cd556991.webp",
    "position": 69,
-   "caption": "Terms summary screen displaying rates, fees, APR info, and policy links."
+   "caption": "Terms summary screen displaying rates, fees, APR info, and policy links.",
+   "types": [
+    "Pricing"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp4be4c2se4p8qrnb5-sm-72d70819.webp",
    "position": 70,
-   "caption": "Full legal disclosure text with a floating button and agree button."
+   "caption": "Full legal disclosure text with a floating button and agree button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppwj3vqvz3qt9qn21j-sm-483454d5.webp",
    "position": 71,
-   "caption": "Loading state showing card activation status with a playful stacked illustration."
+   "caption": "Loading state showing card activation status with a playful stacked illustration.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp73pgygw6dh0at5n4-sm-97b6881d.webp",
    "position": 72,
-   "caption": "Success message indicating that the account balance is now open."
+   "caption": "Success message indicating that the account balance is now open.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppffdzzefbfyxfcgra-sm-33a14aa0.webp",
    "position": 73,
-   "caption": "Card ready confirmation showing a virtual card and a continue button."
+   "caption": "Card ready confirmation showing a virtual card and a continue button.",
+   "types": [
+    "Acknowledgement and Success",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppyxpp11c9sry8bkp0-sm-4dfb2579.webp",
    "position": 74,
-   "caption": "Notification permissions prompt listing benefit highlights with an action button."
+   "caption": "Notification permissions prompt listing benefit highlights with an action button.",
+   "types": [
+    "Permission"
+   ],
+   "elements": [
+    "Button",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppr55c6cdcnshxed52-sm-99b25bb3.webp",
    "position": 75,
-   "caption": "Option to add the new digital card to Apple Wallet."
+   "caption": "Option to add the new digital card to Apple Wallet.",
+   "types": [
+    "Action Option",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pppthqxr5tfj378snz-sm-2441b0ed.webp",
    "position": 76,
-   "caption": "Getting started selection between adding money and setting up Pay Later."
+   "caption": "Getting started selection between adding money and setting up Pay Later.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppg111vdjcvajkhs15-sm-920a5cf9.webp",
    "position": 77,
-   "caption": "Home screen showing search bar, quick payment cards, and store cashback links."
+   "caption": "Home screen showing search bar, quick payment cards, and store cashback links.",
+   "types": [
+    "Shop and Storefront",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppxszq0r436my1fsf0-sm-fb6a1601.webp",
    "position": 78,
-   "caption": "Card PIN creation with empty dot indicators and a custom numeric keypad."
+   "caption": "Card PIN creation with empty dot indicators and a custom numeric keypad.",
+   "types": [
+    "Account Setup",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppkjgnpyrv6tcvqx25-sm-7666acb0.webp",
    "position": 79,
-   "caption": "Card PIN creation with three digits filled into dot indicators and a numeric keypad."
+   "caption": "Card PIN creation with three digits filled into dot indicators and a numeric keypad.",
+   "types": [
+    "Account Setup",
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp2k2r6wv6j4nvv2ey-sm-32471338.webp",
    "position": 80,
-   "caption": "PIN confirmation with empty indicator dots and a numeric keypad."
+   "caption": "PIN confirmation with empty indicator dots and a numeric keypad.",
+   "types": [
+    "Account Setup",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppdp61mbsxzgntq5gn-sm-015b9c3a.webp",
    "position": 81,
-   "caption": "PIN confirmation with three digits entered into dots and a numeric keypad."
+   "caption": "PIN confirmation with three digits entered into dots and a numeric keypad.",
+   "types": [
+    "Account Setup",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp5df265h3v0hdkgn6-sm-89801375.webp",
    "position": 82,
-   "caption": "Informational page explaining how to plan a purchase with a card."
+   "caption": "Informational page explaining how to plan a purchase with a card.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppv7pz0tg7tbt6z3q0-sm-36cf72a0.webp",
    "position": 83,
-   "caption": "Spending amount entry screen with a numeric keypad and purchase power limit."
+   "caption": "Spending amount entry screen with a numeric keypad and purchase power limit.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pphd3894c7gxymfc83-sm-76a015d0.webp",
    "position": 84,
-   "caption": "Amount entry screen displaying entered value and quick-tip percentage options."
+   "caption": "Amount entry screen displaying entered value and quick-tip percentage options.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Text Field",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppzn3jw6g9jjxa6rga-sm-86277d8f.webp",
    "position": 85,
-   "caption": "Store selection page with search bar and featured store list."
+   "caption": "Store selection page with search bar and featured store list.",
+   "types": [
+    "Browse and Discover",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppvdm5nkrm0hz5frrk-sm-e3c8668b.webp",
    "position": 86,
-   "caption": "Loading screen displaying an animated illustration while preparing plans."
+   "caption": "Loading screen displaying an animated illustration while preparing plans.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppqvz79ekerrynn78r-sm-6a2618de.webp",
    "position": 87,
-   "caption": "Payment installment selection screen with Pay in 4 option unchecked."
+   "caption": "Payment installment selection screen with Pay in 4 option unchecked.",
+   "types": [
+    "Pricing",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppr9qvm0817dy66bmf-sm-39fba99f.webp",
    "position": 88,
-   "caption": "Payment installment selection screen with Pay in 4 option selected and membership discount applied."
+   "caption": "Payment installment selection screen with Pay in 4 option selected and membership discount applied.",
+   "types": [
+    "Pricing",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppj9r6bgfgp8077v4r-sm-394bdb54.webp",
    "position": 89,
-   "caption": "Plan confirmation screen showing payment schedule, balance toggle, and card details."
+   "caption": "Plan confirmation screen showing payment schedule, balance toggle, and card details.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppp1qyaprhzm9gjxbg-sm-aa90ff6c.webp",
    "position": 90,
-   "caption": "Installment plan details and truth in lending disclosure with an unchecked agreement box."
+   "caption": "Installment plan details and truth in lending disclosure with an unchecked agreement box.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppvnhk76gbk5ag6y2a-sm-9154c038.webp",
    "position": 91,
-   "caption": "Installment plan summary with a checked agreement box and an activation button."
+   "caption": "Installment plan summary with a checked agreement box and an activation button.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppkhgtry91n42ymab9-sm-2fa93fbf.webp",
    "position": 92,
-   "caption": "Loading screen showing processing your payment with three animated dots."
+   "caption": "Loading screen showing processing your payment with three animated dots.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppf1mzb286g75wdkx7-sm-fdd3dd7b.webp",
    "position": 93,
-   "caption": "Activation loading state with an illustration of stacked hats."
+   "caption": "Activation loading state with an illustration of stacked hats.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppzrafacbdwzshpcvn-sm-98f8f7b2.webp",
    "position": 94,
-   "caption": "Ready to pay confirmation screen with a virtual card placeholder and checkout action."
+   "caption": "Ready to pay confirmation screen with a virtual card placeholder and checkout action.",
+   "types": [
+    "Acknowledgement and Success",
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppzngezynqk2sx3bcn-sm-3e7ff64e.webp",
    "position": 95,
-   "caption": "List of home screen widgets with toggle switches and drag handles to reorder."
+   "caption": "List of home screen widgets with toggle switches and drag handles to reorder.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppaksh9m3ztwagnxj8-sm-ecf51e2d.webp",
    "position": 96,
-   "caption": "Widget customization list showing updated order after moving a widget item."
+   "caption": "Widget customization list showing updated order after moving a widget item.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp0zgq8ekk5034ze60-sm-bf9fbaa1.webp",
    "position": 97,
-   "caption": "Reordering widgets screen with updated item sequence and reset button."
+   "caption": "Reordering widgets screen with updated item sequence and reset button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppdr7x8y2j4hycrhs3-sm-d960d29b.webp",
    "position": 98,
-   "caption": "App home dashboard displaying cards, banner promos, and stores section."
+   "caption": "App home dashboard displaying cards, banner promos, and stores section.",
+   "types": [
+    "Home",
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pptdw0bs3v4h21ym5e-sm-11fcf7d3.webp",
    "position": 99,
-   "caption": "Widget customization screen with an active list and a hidden widgets section."
+   "caption": "Widget customization screen with an active list and a hidden widgets section.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp2e5tqdv23sdnbkv5-sm-7e966828.webp",
    "position": 100,
-   "caption": "Search and directory page listing featured partner stores with cashback rates."
+   "caption": "Search and directory page listing featured partner stores with cashback rates.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppnnrbcy3j5at8eebf-sm-2ac5150f.webp",
    "position": 101,
-   "caption": "Filtered list of featured stores highlighting pay in-store availability."
+   "caption": "Filtered list of featured stores highlighting pay in-store availability.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pppy9bsn7bxsqkb2a3-sm-95d81bf9.webp",
    "position": 102,
-   "caption": "Store search results showing a single match for Walmart."
+   "caption": "Store search results showing a single match for Walmart.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp0bcefbvmm63cmp10-sm-fb3583db.webp",
    "position": 103,
-   "caption": "Category selection bottom sheet with radio options for retail sectors."
+   "caption": "Category selection bottom sheet with radio options for retail sectors.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppbx678mkr17xr23sc-sm-7b2a973a.webp",
    "position": 104,
-   "caption": "Store directory filtered by food and drinks showing matching merchant results."
+   "caption": "Store directory filtered by food and drinks showing matching merchant results.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pprdgwhdvjwysh5h93-sm-8b1466ab.webp",
    "position": 105,
-   "caption": "Sort order bottom sheet overlaying a list of featured partner stores."
+   "caption": "Sort order bottom sheet overlaying a list of featured partner stores.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppbfb00h761drsvqpr-sm-c9fbe524.webp",
    "position": 106,
-   "caption": "Alphabetical directory of featured stores with cashback details and options."
+   "caption": "Alphabetical directory of featured stores with cashback details and options.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp4nz3wy9z0n1aynwp-sm-a212f6b3.webp",
    "position": 107,
-   "caption": "Expedia merchant details page with cashback terms and a shop online button."
+   "caption": "Expedia merchant details page with cashback terms and a shop online button.",
+   "types": [
+    "Shop and Storefront"
+   ],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppm2ah4xdjhr8gry4j-sm-62df317b.webp",
    "position": 108,
-   "caption": "In-app browser displaying the Expedia booking portal with Klarna shopping tools."
+   "caption": "In-app browser displaying the Expedia booking portal with Klarna shopping tools.",
+   "types": [
+    "Shop and Storefront"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppy8x61g9esfkv666m-sm-16b0d727.webp",
    "position": 109,
-   "caption": "Cashback policy bottom sheet detailing excluded products and payout conditions."
+   "caption": "Cashback policy bottom sheet detailing excluded products and payout conditions.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppy23tej5agrpbjsmb-sm-7641415b.webp",
    "position": 110,
-   "caption": "In-app browser showing ticket booking details with pricing and a Pay with Klarna action bar."
+   "caption": "In-app browser showing ticket booking details with pricing and a Pay with Klarna action bar.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pps74r9276r4tzm75k-sm-1e1d9b74.webp",
    "position": 111,
-   "caption": "Terms and acknowledgment page in the browser with a button to continue to Klarna."
+   "caption": "Terms and acknowledgment page in the browser with a button to continue to Klarna.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppbeya7vdydqqdxk6z-sm-162f960b.webp",
    "position": 112,
-   "caption": "Minimal transition screen showing a pink shield icon with a checkmark."
+   "caption": "Minimal transition screen showing a pink shield icon with a checkmark.",
+   "types": [
+    "Acknowledgement and Success",
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp5fv201yfs4fbbswp-sm-bcedcd35.webp",
    "position": 113,
-   "caption": "Bottom sheet modal presenting payment plan options including pay in full and pay in 4."
+   "caption": "Bottom sheet modal presenting payment plan options including pay in full and pay in 4.",
+   "types": [
+    "Checkout",
+    "Payment Method"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppa02hvvqnan9zf5z9-sm-5b669aea.webp",
    "position": 114,
-   "caption": "Bottom sheet with pay in full selected and a continue button."
+   "caption": "Bottom sheet with pay in full selected and a continue button.",
+   "types": [
+    "Checkout",
+    "Payment Method"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp49qvnt0qfxsjqknj-sm-1b702d06.webp",
    "position": 115,
-   "caption": "Confirmation screen listing user email, merchant, discount, and payment method details."
+   "caption": "Confirmation screen listing user email, merchant, discount, and payment method details.",
+   "types": [
+    "Confirmation",
+    "Checkout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp98sg730pw0exat8z-sm-672c9d5a.webp",
    "position": 116,
-   "caption": "Processing screen with a balancing items illustration while completing the purchase."
+   "caption": "Processing screen with a balancing items illustration while completing the purchase.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppzr7rdr92vjmgshct-sm-cebe7f00.webp",
    "position": 117,
-   "caption": "Connecting screen with a spinner indicator directing back to the merchant website."
+   "caption": "Connecting screen with a spinner indicator directing back to the merchant website.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp9vx243dvvewcw3zr-sm-aa7ad9fc.webp",
    "position": 118,
-   "caption": "In-app browser confirmation screen showing trip booking success details and itinerary number."
+   "caption": "In-app browser confirmation screen showing trip booking success details and itinerary number.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppgrth6e9pahs74pjg-sm-b9a2a960.webp",
    "position": 119,
-   "caption": "Introductory article page highlighting Klarna integration with Apple Pay."
+   "caption": "Introductory article page highlighting Klarna integration with Apple Pay.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppvxs7t2s7tbns39j8-sm-1ecea178.webp",
    "position": 120,
-   "caption": "Information screen explaining payment perks and features of using Klarna on Apple Pay."
+   "caption": "Information screen explaining payment perks and features of using Klarna on Apple Pay.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppmmqad433hcj7dta7-sm-adaa0c19.webp",
    "position": 121,
-   "caption": "Step-by-step instructions for adding Klarna to Apple Wallet and making purchases."
+   "caption": "Step-by-step instructions for adding Klarna to Apple Wallet and making purchases.",
+   "types": [
+    "Guided Tour and Tutorial"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppp504qee6jbm3a22r-sm-bdbbb5ca.webp",
    "position": 122,
-   "caption": "Legal disclosures, terms, and conditions text for Apple Pay and Klarna services."
+   "caption": "Legal disclosures, terms, and conditions text for Apple Pay and Klarna services.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pppq7197nnh9ac83et-sm-7d0239a9.webp",
    "position": 123,
-   "caption": "Gift cards catalog screen featuring retail brands in a two-column card grid."
+   "caption": "Gift cards catalog screen featuring retail brands in a two-column card grid.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppqnptrj85q0fg15dr-sm-8f35f92c.webp",
    "position": 124,
-   "caption": "Search results screen displaying available gift card options matching a query."
+   "caption": "Search results screen displaying available gift card options matching a query.",
+   "types": [
+    "Shop and Storefront",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppe34xcqvb5rws2xr0-sm-4337946d.webp",
    "position": 125,
-   "caption": "Gift cards catalog with a filter bottom sheet opened showing cashback, category, and brand options."
+   "caption": "Gift cards catalog with a filter bottom sheet opened showing cashback, category, and brand options.",
+   "types": [
+    "Shop and Storefront",
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppt2z9gcnq94fjx3ez-sm-d6ccbaad.webp",
    "position": 126,
-   "caption": "Filter sheet with the cashback toggle turned on, updating the product count on the apply button."
+   "caption": "Filter sheet with the cashback toggle turned on, updating the product count on the apply button.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppv7yvpq5wkjdfe5cs-sm-5e46d9ef.webp",
    "position": 127,
-   "caption": "Brand selection list with a search bar and checkboxes for selecting gift card stores."
+   "caption": "Brand selection list with a search bar and checkboxes for selecting gift card stores.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pps8pfxq0ns96whmqm-sm-cfb4bcfd.webp",
    "position": 128,
-   "caption": "Brand filter list with multiple brands selected and an updated button to show matching results."
+   "caption": "Brand filter list with multiple brands selected and an updated button to show matching results.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppkpsb9sjxk4v0m1b7-sm-53e5d113.webp",
    "position": 129,
-   "caption": "Filtered gift card results displayed in a grid with cashback tags and active filter chips."
+   "caption": "Filtered gift card results displayed in a grid with cashback tags and active filter chips.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Badge",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp7r88zc92425b89v7-sm-8583d688.webp",
    "position": 130,
-   "caption": "Gift card purchase configuration screen with amount entry, preset amount chips, and recipient choice."
+   "caption": "Gift card purchase configuration screen with amount entry, preset amount chips, and recipient choice.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": [
+    "Radio Button",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppsfgeypffgtk3k1x2-sm-a7e14376.webp",
    "position": 131,
-   "caption": "Gift card amount selection with a chosen five-dollar value showing unlocked cashback rewards."
+   "caption": "Gift card amount selection with a chosen five-dollar value showing unlocked cashback rewards.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": [
+    "Radio Button",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppew9dqa9aafe5f343-sm-9cb544c5.webp",
    "position": 132,
-   "caption": "Gift card policy and terms overview screen with card illustration preview and continue button."
+   "caption": "Gift card policy and terms overview screen with card illustration preview and continue button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppmz7fagrmr1nf76cr-sm-ba4c9a7e.webp",
    "position": 133,
-   "caption": "Product details page displaying shoe image carousel, size selection, and seller price comparison cards."
+   "caption": "Product details page displaying shoe image carousel, size selection, and seller price comparison cards.",
+   "types": [
+    "Pricing",
+    "Shop and Storefront"
+   ],
+   "elements": [
+    "Card",
+    "Divider",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp2fratb2axgchm310-sm-3a0a33b0.webp",
    "position": 134,
-   "caption": "Product page showing sneaker image swiped sideways and store pricing options."
+   "caption": "Product page showing sneaker image swiped sideways and store pricing options.",
+   "types": [
+    "Shop and Storefront"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pphqwvc68sgazeaanb-sm-04c96dda.webp",
    "position": 135,
-   "caption": "List of available merchant offers and prices for a product."
+   "caption": "List of available merchant offers and prices for a product.",
+   "types": [
+    "Pricing"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppm0g35vjvb12yhnzh-sm-556f3d90.webp",
    "position": 136,
-   "caption": "Historical price tracking graph for a product with 1-month time range selected."
+   "caption": "Historical price tracking graph for a product with 1-month time range selected.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppnvnnhvswjmyjx97a-sm-09a42096.webp",
    "position": 137,
-   "caption": "Price history chart showing a 3-month timeline and price fluctuations."
+   "caption": "Price history chart showing a 3-month timeline and price fluctuations.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppzqn9pkkb2frt3r1e-sm-a5ad0057.webp",
    "position": 138,
-   "caption": "Customer reviews and expert test summaries for a sneaker."
+   "caption": "Customer reviews and expert test summaries for a sneaker.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppmg75p3mnzfd0pv1s-sm-34ec8a63.webp",
    "position": 139,
-   "caption": "Recommended products carousel followed by product specification details."
+   "caption": "Recommended products carousel followed by product specification details.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp6zkt0v9v4q78sxat-sm-3b534956.webp",
    "position": 140,
-   "caption": "Full-screen product image viewer displaying a black sneaker with page indicator dots below."
+   "caption": "Full-screen product image viewer displaying a black sneaker with page indicator dots below.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pprwdpeg1hj4x4sjrm-sm-b6501277.webp",
    "position": 141,
-   "caption": "Full-screen product image viewer showing pair angle of black sneakers with pagination dots."
+   "caption": "Full-screen product image viewer showing pair angle of black sneakers with pagination dots.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppv6qccbag8ggatenx-sm-282d9a28.webp",
    "position": 142,
-   "caption": "US shoe size selector sheet showing available and disabled numeric sizes in a grid."
+   "caption": "US shoe size selector sheet showing available and disabled numeric sizes in a grid.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp7teskgahde4dyn2a-sm-0c540410.webp",
    "position": 143,
-   "caption": "Product detail page with selected size, showing merchant offers and pricing options."
+   "caption": "Product detail page with selected size, showing merchant offers and pricing options.",
+   "types": [
+    "Pricing"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppgd6x4m0ek2vfmjh2-sm-1b802047.webp",
    "position": 144,
-   "caption": "Bottom sheet filter menu with sorting radio buttons and toggle switches for store filters."
+   "caption": "Bottom sheet filter menu with sorting radio buttons and toggle switches for store filters.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp85p6xb2nvhksjax3-sm-66750124.webp",
    "position": 145,
-   "caption": "Filter bottom sheet with multiple toggle switches activated to refine store listings."
+   "caption": "Filter bottom sheet with multiple toggle switches activated to refine store listings.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppy3b98dxfq1q6cm2r-sm-236d5aab.webp",
    "position": 146,
-   "caption": "Product screen showing no direct filter matches with fallback store recommendations."
+   "caption": "Product screen showing no direct filter matches with fallback store recommendations.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppxsxcf6qdrz8apdb5-sm-f2b44c4e.webp",
    "position": 147,
-   "caption": "Filtered store results on a product detail page comparing retailer prices and shipping."
+   "caption": "Filtered store results on a product detail page comparing retailer prices and shipping.",
+   "types": [
+    "Pricing"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp7z004vhb4eg0dy6z-sm-10b7a189.webp",
    "position": 148,
-   "caption": "Product review summary with overall star rating distribution and customer feedback list."
+   "caption": "Product review summary with overall star rating distribution and customer feedback list.",
+   "types": [
+    "Charts"
+   ],
+   "elements": [
+    "Stacked List",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp57kxjebv8ssmret7-sm-681a88b2.webp",
    "position": 149,
-   "caption": "Sort options bottom sheet with Relevance and Date choices over product reviews."
+   "caption": "Sort options bottom sheet with Relevance and Date choices over product reviews.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppkqvreawemcjhbgm7-sm-d2401a1f.webp",
    "position": 150,
-   "caption": "Customer reviews list for a product after sorting by date."
+   "caption": "Customer reviews list for a product after sorting by date.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppj8ak0857aqb8apww-sm-c09dc2e0.webp",
    "position": 151,
-   "caption": "Bottom sheet explaining how ratings and reviews are sourced and verified."
+   "caption": "Bottom sheet explaining how ratings and reviews are sourced and verified.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppehar14jsrj11gwfv-sm-611af588.webp",
    "position": 152,
-   "caption": "Expert reviews list with pros, cons, and summaries from editorial testers."
+   "caption": "Expert reviews list with pros, cons, and summaries from editorial testers.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pped9wy6har6jdw0kf-sm-ca86153f.webp",
    "position": 153,
-   "caption": "Add to collection bottom sheet with wishlist and price drop tracking options."
+   "caption": "Add to collection bottom sheet with wishlist and price drop tracking options.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppkbwhmm9ps11s120h-sm-bf39f7f3.webp",
    "position": 154,
-   "caption": "Bottom sheet overlay on a product detail screen showing price drop tracking options and wishlist collections."
+   "caption": "Bottom sheet overlay on a product detail screen showing price drop tracking options and wishlist collections.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp33qtv7v1rfr3akyj-sm-be437beb.webp",
    "position": 155,
-   "caption": "Adjusting the target price slider within a price alert bottom sheet on a product page."
+   "caption": "Adjusting the target price slider within a price alert bottom sheet on a product page.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp0jdxn4wqm996e417-sm-a167c5eb.webp",
    "position": 156,
-   "caption": "Bottom sheet confirming a saved price drop notification and showing wishlist collection options."
+   "caption": "Bottom sheet confirming a saved price drop notification and showing wishlist collection options.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppmp2vp2hk7bvrsppe-sm-73f6bc37.webp",
    "position": 157,
-   "caption": "Bottom sheet modal prompting to name a new wishlist collection."
+   "caption": "Bottom sheet modal prompting to name a new wishlist collection.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp91nffcff89zhkbgt-sm-279b8404.webp",
    "position": 158,
-   "caption": "Naming a new wishlist collection with an active keyboard overlay."
+   "caption": "Naming a new wishlist collection with an active keyboard overlay.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppxx63v7cb5mkq5522-sm-4ff06d91.webp",
    "position": 159,
-   "caption": "Bottom sheet displaying the newly created collection containing the saved item."
+   "caption": "Bottom sheet displaying the newly created collection containing the saved item.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp8th3vf7kezqzqymt-sm-befe958d.webp",
    "position": 160,
-   "caption": "Search screen showing an active search bar and a list of featured stores with cashback offers."
+   "caption": "Search screen showing an active search bar and a list of featured stores with cashback offers.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppcvncg92eneest69f-sm-e1232c33.webp",
    "position": 161,
-   "caption": "Search screen displaying recent search queries alongside featured store suggestions."
+   "caption": "Search screen displaying recent search queries alongside featured store suggestions.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppm8gashecbk4x0z4x-sm-f805a7c1.webp",
    "position": 162,
-   "caption": "Search suggestions page with matching stores, products, and help center articles."
+   "caption": "Search suggestions page with matching stores, products, and help center articles.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppx05yv31b433t0dvy-sm-b2130e06.webp",
    "position": 163,
-   "caption": "Store search results page featuring a store header banner and a product grid."
+   "caption": "Store search results page featuring a store header banner and a product grid.",
+   "types": [
+    "Shop and Storefront",
+    "Search"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp4qt01v76phr90xnd-sm-720e8224.webp",
    "position": 164,
-   "caption": "Camera permission request screen for visual image search."
+   "caption": "Camera permission request screen for visual image search.",
+   "types": [
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppqtzzx76e8e1x2jjd-sm-4b94bbb0.webp",
    "position": 165,
-   "caption": "Camera viewfinder interface for capturing a product photo to search."
+   "caption": "Camera viewfinder interface for capturing a product photo to search.",
+   "types": [
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppk482zrrh8bpzam3e-sm-616cfa85.webp",
    "position": 166,
-   "caption": "Camera capture screen with a confirmation checkmark button."
+   "caption": "Camera capture screen with a confirmation checkmark button.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppv5daqyb97hx0ctck-sm-428667f1.webp",
    "position": 167,
-   "caption": "Visual search results showing matching products in a two-column card grid."
+   "caption": "Visual search results showing matching products in a two-column card grid.",
+   "types": [
+    "Shop and Storefront",
+    "Search"
+   ],
+   "elements": [
+    "Card",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppwc5rfr1x7h0xbtxf-sm-138538f6.webp",
    "position": 168,
-   "caption": "Product filter modal with a price range histogram slider and brand selection list."
+   "caption": "Product filter modal with a price range histogram slider and brand selection list.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppb4xxj68170b2q56x-sm-a86f2764.webp",
    "position": 169,
-   "caption": "Adjusted price filter range on a bottom sheet modal."
+   "caption": "Adjusted price filter range on a bottom sheet modal.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppq36tavkbwtvbt3cw-sm-73d51aa5.webp",
    "position": 170,
-   "caption": "Filter bottom sheet with brand checkboxes selected and price range adjusted."
+   "caption": "Filter bottom sheet with brand checkboxes selected and price range adjusted.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppnh5hq8t3fxq5kp72-sm-58ce516a.webp",
    "position": 171,
-   "caption": "Search results grid displaying filtered wall art products with filter pills above."
+   "caption": "Search results grid displaying filtered wall art products with filter pills above.",
+   "types": [
+    "Pricing",
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Card",
+    "Chip",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppeyxqwc5w3q68j1ta-sm-60e1fcfd.webp",
    "position": 172,
-   "caption": "Payments overview dashboard showing zero balance due and status cards."
+   "caption": "Payments overview dashboard showing zero balance due and status cards.",
+   "types": [
+    "Wallet and Balance",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppmj1tycpdc8zx2w5t-sm-85c36a59.webp",
    "position": 173,
-   "caption": "Payments hub showing zero total owed and recent completed transactions."
+   "caption": "Payments hub showing zero total owed and recent completed transactions.",
+   "types": [
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppps0knyghbegw932k-sm-fe2c1955.webp",
    "position": 174,
-   "caption": "Completed payment history list showing recent purchases and subscriptions."
+   "caption": "Completed payment history list showing recent purchases and subscriptions.",
+   "types": [
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp47pnjrfb666rt2pk-sm-44c1ddca.webp",
    "position": 175,
-   "caption": "Empty purchases list with a search bar and a button to start shopping."
+   "caption": "Empty purchases list with a search bar and a button to start shopping.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppba1d9xcjv59g325r-sm-8aa1c7be.webp",
    "position": 176,
-   "caption": "Purchase history list showing recent card transactions with a date filter chip."
+   "caption": "Purchase history list showing recent card transactions with a date filter chip.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppvqpw5j570c5npwph-sm-c75bd286.webp",
    "position": 177,
-   "caption": "Filter bottom sheet with date options and custom date range inputs."
+   "caption": "Filter bottom sheet with date options and custom date range inputs.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppr0e2tnwt0wk5hvzp-sm-42b08a1f.webp",
    "position": 178,
-   "caption": "Date filter bottom sheet with last 30 days option selected."
+   "caption": "Date filter bottom sheet with last 30 days option selected.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp52a0rz7sv3tstqnj-sm-3a48bbb9.webp",
    "position": 179,
-   "caption": "Date picker calendar dialog open over a filter bottom sheet."
+   "caption": "Date picker calendar dialog open over a filter bottom sheet.",
+   "types": [
+    "Filter and Sort",
+    "Calendar",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pptydfrs3b8jqtn7js-sm-d19809fd.webp",
    "position": 180,
-   "caption": "Filter bottom sheet showing selected custom from and to date ranges."
+   "caption": "Filter bottom sheet showing selected custom from and to date ranges.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppkhsfpjy3y91vy7aw-sm-9cb6d963.webp",
    "position": 181,
-   "caption": "Filtered purchase list displaying transactions within the applied date range."
+   "caption": "Filtered purchase list displaying transactions within the applied date range.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppqmb7y4yyxfq6a2zv-sm-be7de6a5.webp",
    "position": 182,
-   "caption": "Purchase overview showing the merchant name, total amount paid, payment method, and cashback status."
+   "caption": "Purchase overview showing the merchant name, total amount paid, payment method, and cashback status.",
+   "types": [],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppgn620n3h7h180a77-sm-9504dcde.webp",
    "position": 183,
-   "caption": "Purchase breakdown with subtotal, deals applied, order reference, and a reward notification card."
+   "caption": "Purchase breakdown with subtotal, deals applied, order reference, and a reward notification card.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppv0b52qy0z87rdc5t-sm-053d06c4.webp",
    "position": 184,
-   "caption": "Bottom sheet showing cashback details for an Expedia purchase with an option to open the cashback home."
+   "caption": "Bottom sheet showing cashback details for an Expedia purchase with an option to open the cashback home.",
+   "types": [
+    "Promotions and Rewards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp4rbytryrtwc8s9aq-sm-66381a26.webp",
    "position": 185,
-   "caption": "Status timeline explaining cashback progress stages, eligibility terms, and excluded product categories."
+   "caption": "Status timeline explaining cashback progress stages, eligibility terms, and excluded product categories.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp4rk252jm74vyqtn7-sm-7bb507db.webp",
    "position": 186,
-   "caption": "Cashback dashboard displaying balance, pending rewards, segmented options to earn or redeem, and offer cards."
+   "caption": "Cashback dashboard displaying balance, pending rewards, segmented options to earn or redeem, and offer cards.",
+   "types": [
+    "Promotions and Rewards",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppfz085j9k5zaf2hq7-sm-8eaa39e6.webp",
    "position": 187,
-   "caption": "Category selection grid with colorful tiles and subcategory chips for an expense."
+   "caption": "Category selection grid with colorful tiles and subcategory chips for an expense.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": [
+    "Tile",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppqs52q1gfnjt2heh3-sm-d00fa8f6.webp",
    "position": 188,
-   "caption": "Category grid displaying subcategory options under Self care."
+   "caption": "Category grid displaying subcategory options under Self care.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": [
+    "Tile",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppebrjxvd34acqexy9-sm-966006e8.webp",
    "position": 189,
-   "caption": "Category grid with the Other chip selected under Self care."
+   "caption": "Category grid with the Other chip selected under Self care.",
+   "types": [
+    "Settings and Preferences",
+    "Edit",
+    "Select"
+   ],
+   "elements": [
+    "Tile",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp3s3wk7ve497w9bg9-sm-ca3e6ace.webp",
    "position": 190,
-   "caption": "Purchase detail view showing payment information, cashback status, and updated category."
+   "caption": "Purchase detail view showing payment information, cashback status, and updated category.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppz2cx7mp9rmw1b6tq-sm-c260d32c.webp",
    "position": 191,
-   "caption": "Purchase details view with an open bottom sheet menu offering additional actions."
+   "caption": "Purchase details view with an open bottom sheet menu offering additional actions.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp77cnxc9rkfpczf5q-sm-5c7ca38f.webp",
    "position": 192,
-   "caption": "Form in a bottom sheet to add delivery tracking number and carrier, with keyboard visible."
+   "caption": "Form in a bottom sheet to add delivery tracking number and carrier, with keyboard visible.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pppwh13jgr7ngg546y-sm-19d8474c.webp",
    "position": 193,
-   "caption": "Delivery tracking form filled with tracking number and carrier info in a bottom sheet."
+   "caption": "Delivery tracking form filled with tracking number and carrier info in a bottom sheet.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppx39eqrf3m6kkm0dc-sm-7bc22eaf.webp",
    "position": 194,
-   "caption": "Purchase details screen showing a success toast confirmation that delivery tracking was added."
+   "caption": "Purchase details screen showing a success toast confirmation that delivery tracking was added.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp1wrg538tgxy8zq5c-sm-02b15124.webp",
    "position": 195,
-   "caption": "Purchase details page with package delivery status update and reward banner."
+   "caption": "Purchase details page with package delivery status update and reward banner.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppvwdhm86h0app0wkx-sm-1dbbebf7.webp",
    "position": 196,
-   "caption": "Package tracking details screen with current status waiting for delivery updates."
+   "caption": "Package tracking details screen with current status waiting for delivery updates.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp1xbcvn3jpex7r02k-sm-f3c448e5.webp",
    "position": 197,
-   "caption": "Package tracking view with an open action sheet containing delivery management options."
+   "caption": "Package tracking view with an open action sheet containing delivery management options.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppfqpecww3zkvng60j-sm-1c07159e.webp",
    "position": 198,
-   "caption": "Package details screen confirming that the order has been delivered."
+   "caption": "Package details screen confirming that the order has been delivered.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppbwrph3rb7pjepppy-sm-ab37f04a.webp",
    "position": 199,
-   "caption": "Delivery tracking details with a banner confirming the package was unlinked from a purchase."
+   "caption": "Delivery tracking details with a banner confirming the package was unlinked from a purchase.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppbc2hvkz66qxebnzq-sm-10341bb1.webp",
    "position": 200,
-   "caption": "Bottom sheet asking for confirmation to delete a tracked package."
+   "caption": "Bottom sheet asking for confirmation to delete a tracked package.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp5gfngd1cmdb97yhc-sm-c064576a.webp",
    "position": 201,
-   "caption": "Purchase detail view showing payment information, cashback status, and a promotional card."
+   "caption": "Purchase detail view showing payment information, cashback status, and a promotional card.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppyeyg6xf1fe7khxsy-sm-71f721e8.webp",
    "position": 202,
-   "caption": "Purchase details with a green notification banner stating product information has been hidden."
+   "caption": "Purchase details with a green notification banner stating product information has been hidden.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppjgj5k71fyv3mazwp-sm-96ded3f1.webp",
    "position": 203,
-   "caption": "Search screen showing query results for previous purchases."
+   "caption": "Search screen showing query results for previous purchases.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppfaqnzn8zvmycfyyj-sm-31b00a08.webp",
    "position": 204,
-   "caption": "Purchase list with an open bottom sheet menu offering options to resell products or set tracking."
+   "caption": "Purchase list with an open bottom sheet menu offering options to resell products or set tracking.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppmsybrpbjxc3far5z-sm-91abb893.webp",
    "position": 205,
-   "caption": "Resale hub page with empty state indicating no eligible items ready for reselling."
+   "caption": "Resale hub page with empty state indicating no eligible items ready for reselling.",
+   "types": [
+    "Empty State",
+    "Shop and Storefront"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppb0287y8na3r9sgd4-sm-1a2d0622.webp",
    "position": 206,
-   "caption": "Bottom sheet modal to choose a marketplace for reselling products with radio buttons."
+   "caption": "Bottom sheet modal to choose a marketplace for reselling products with radio buttons.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp6hb347p32tzhbcm5-sm-eff06fad.webp",
    "position": 207,
-   "caption": "Marketplace selector bottom sheet with eBay selected via radio button."
+   "caption": "Marketplace selector bottom sheet with eBay selected via radio button.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppbyackhdx7bk2acr4-sm-f61578dc.webp",
    "position": 208,
-   "caption": "Listing overview showing reselling steps, product search input, and estimated time."
+   "caption": "Listing overview showing reselling steps, product search input, and estimated time.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppj9x7n29vxkxby44f-sm-2bd4f7bd.webp",
    "position": 209,
-   "caption": "Reselling guide screen with search bar and ordered next steps list."
+   "caption": "Reselling guide screen with search bar and ordered next steps list.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp12e68h843qbgbt5h-sm-54efcf04.webp",
    "position": 210,
-   "caption": "Search bottom sheet with a search bar and tips cards for finding similar listings."
+   "caption": "Search bottom sheet with a search bar and tips cards for finding similar listings.",
+   "types": [
+    "Feature Info",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp45my93x1w5q27fwj-sm-4f6b6aa4.webp",
    "position": 211,
-   "caption": "Active search input with keyboard open for typing item name."
+   "caption": "Active search input with keyboard open for typing item name.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp0emf3mm6h7e0ck4f-sm-e2f50415.webp",
    "position": 212,
-   "caption": "Integrated eBay search results displaying sold listings, filters, and product details."
+   "caption": "Integrated eBay search results displaying sold listings, filters, and product details.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppsvdrw6cprj3hwtbc-sm-fd686792.webp",
    "position": 213,
-   "caption": "Date sorting bottom sheet with Latest selected and an action button over the resell dashboard."
+   "caption": "Date sorting bottom sheet with Latest selected and an action button over the resell dashboard.",
+   "types": [
+    "Action Option",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppb5w9rtvd6e3ptxfw-sm-3452808a.webp",
    "position": 214,
-   "caption": "Date sorting bottom sheet with Oldest selected over the resell options screen."
+   "caption": "Date sorting bottom sheet with Oldest selected over the resell options screen.",
+   "types": [
+    "Action Option",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppghd574rqvna53sw3-sm-0e3a3f9c.webp",
    "position": 215,
-   "caption": "Empty state showing no eligible products found after applying sort filters."
+   "caption": "Empty state showing no eligible products found after applying sort filters.",
+   "types": [
+    "Empty State",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp4y8vr16k9dfm9g80-sm-d8f63199.webp",
    "position": 216,
-   "caption": "Modal bottom sheet explaining how reselling purchases works step-by-step."
+   "caption": "Modal bottom sheet explaining how reselling purchases works step-by-step.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppmacng2yf6jzpsc6r-sm-97f5f1dd.webp",
    "position": 217,
-   "caption": "Bottom sheet prompting to connect email provider for order import."
+   "caption": "Bottom sheet prompting to connect email provider for order import.",
+   "types": [
+    "Action Option",
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppz6zyh4bvh9md4h0h-sm-d6a89a86.webp",
    "position": 218,
-   "caption": "Refunds and returns empty state with actions to report return or problem."
+   "caption": "Refunds and returns empty state with actions to report return or problem.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp5x7c2naw6t0yccdx-sm-28a6d963.webp",
    "position": 219,
-   "caption": "Refund settings screen with a toggle switch to send refunds directly to balance."
+   "caption": "Refund settings screen with a toggle switch to send refunds directly to balance.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp3kh3fhmg612vh21v-sm-b55fa7ee.webp",
    "position": 220,
-   "caption": "Confirmation bottom sheet to disable sending refunds directly to balance."
+   "caption": "Confirmation bottom sheet to disable sending refunds directly to balance.",
+   "types": [
+    "Action Option",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppr4kekq1m6eakbmnj-sm-cfe76197.webp",
    "position": 221,
-   "caption": "Refund settings screen showing a success toast after turning off direct refunds."
+   "caption": "Refund settings screen showing a success toast after turning off direct refunds.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pphddah1pevjk08th6-sm-c8b9f473.webp",
    "position": 222,
-   "caption": "Wallet tab displaying zero balance, a card promo carousel, and gift cards."
+   "caption": "Wallet tab displaying zero balance, a card promo carousel, and gift cards.",
+   "types": [
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp3htsy37e6qqdhx0a-sm-833fb0c7.webp",
    "position": 223,
-   "caption": "Wallet screen scrolled horizontally to show a one-time card promotion card."
+   "caption": "Wallet screen scrolled horizontally to show a one-time card promotion card.",
+   "types": [
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppzej9dwh0m4prh2y5-sm-fbf69793.webp",
    "position": 224,
-   "caption": "Wallet feed displaying gift cards, loyalty cards, and a widget promo card."
+   "caption": "Wallet feed displaying gift cards, loyalty cards, and a widget promo card.",
+   "types": [
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppb98ax014fft0zb11-sm-482abe30.webp",
    "position": 225,
-   "caption": "Wallet section displaying retail offers and saved payment methods."
+   "caption": "Wallet section displaying retail offers and saved payment methods.",
+   "types": [
+    "Payment Method",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp8pk96my2zavvwjyf-sm-9e5cd821.webp",
    "position": 226,
-   "caption": "Wallet tab displaying balance, account cards, and an open overflow menu with options."
+   "caption": "Wallet tab displaying balance, account cards, and an open overflow menu with options.",
+   "types": [
+    "Action Option",
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppx06x68ekjp7zxhgv-sm-161ca8a9.webp",
    "position": 227,
-   "caption": "List of wallet sections with drag handles for reordering."
+   "caption": "List of wallet sections with drag handles for reordering.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppvyg822hfj1h008w0-sm-69392b60.webp",
    "position": 228,
-   "caption": "Dragging a wallet section row to rearrange list order."
+   "caption": "Dragging a wallet section row to rearrange list order.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppx8xtqar7txye82g5-sm-2d4efd6f.webp",
    "position": 229,
-   "caption": "Updated order of wallet sections with an active reset button below."
+   "caption": "Updated order of wallet sections with an active reset button below.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp1nsfkqx7fswcr7rn-sm-bf18c1e1.webp",
    "position": 230,
-   "caption": "Searchable list of popular merchant loyalty cards to add."
+   "caption": "Searchable list of popular merchant loyalty cards to add.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppz4waftejhb2hpwwn-sm-b2455bde.webp",
    "position": 231,
-   "caption": "Barcode scanning viewfinder with manual entry options below."
+   "caption": "Barcode scanning viewfinder with manual entry options below.",
+   "types": [],
+   "elements": [
+    "Divider"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppcty05q4m8sq71em4-sm-46f2f253.webp",
    "position": 232,
-   "caption": "Manual loyalty card number entry form with an open numeric keypad."
+   "caption": "Manual loyalty card number entry form with an open numeric keypad.",
+   "types": [
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp3fdbp5v6ytyv8631-sm-ebde70d4.webp",
    "position": 233,
-   "caption": "Manual loyalty card entry screen showing an entered card number."
+   "caption": "Manual loyalty card entry screen showing an entered card number.",
+   "types": [
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp9tjy88ga2d68qzfw-sm-a270e4b3.webp",
    "position": 234,
-   "caption": "Card number input field displaying a validation error message banner."
+   "caption": "Card number input field displaying a validation error message banner.",
+   "types": [
+    "Error"
+   ],
+   "elements": [
+    "Text Field",
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppfttw8j4et6pa1k9v-sm-b4bf0bed.webp",
    "position": 235,
-   "caption": "Phone number input screen for linking a store loyalty card."
+   "caption": "Phone number input screen for linking a store loyalty card.",
+   "types": [
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppjfd87d95x0t5gc6f-sm-44b63632.webp",
    "position": 236,
-   "caption": "Loyalty card detail view displaying a barcode and a delete card option."
+   "caption": "Loyalty card detail view displaying a barcode and a delete card option.",
+   "types": [
+    "Payment Method",
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppqm2ffyg24ntv9zx5-sm-d3a10fff.webp",
    "position": 237,
-   "caption": "Confirmation bottom sheet asking to permanently delete a loyalty card."
+   "caption": "Confirmation bottom sheet asking to permanently delete a loyalty card.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppe8mt24738ztgzpdf-sm-11aae693.webp",
    "position": 238,
-   "caption": "Camera viewfinder interface prompting user to point at a Klarna QR code with flashlight toggle."
+   "caption": "Camera viewfinder interface prompting user to point at a Klarna QR code with flashlight toggle.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp5tex79fd74vt29ne-sm-69c58a76.webp",
    "position": 239,
-   "caption": "Error modal overlay over camera scanner indicating an unrecognized QR code with options to retry."
+   "caption": "Error modal overlay over camera scanner indicating an unrecognized QR code with options to retry.",
+   "types": [
+    "Action Option",
+    "Error"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp98chp33ejxyfpmar-sm-be7396ea.webp",
    "position": 240,
-   "caption": "Bottom sheet prompt asking if the scanned code is for adding a loyalty card."
+   "caption": "Bottom sheet prompt asking if the scanned code is for adding a loyalty card.",
+   "types": [
+    "Action Option",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppmjt79msvbqamy6cc-sm-0f630a1f.webp",
    "position": 241,
-   "caption": "AI assistant welcome screen with suggested topic pills and an input field."
+   "caption": "AI assistant welcome screen with suggested topic pills and an input field.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppzdk5kn9xqb67q52h-sm-63e3cfde.webp",
    "position": 242,
-   "caption": "Shopping assistant screen with recommendation category cards and suggested queries."
+   "caption": "Shopping assistant screen with recommendation category cards and suggested queries.",
+   "types": [
+    "Empty State",
+    "Suggestions and Similar Items",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp0bjsgmwtywv485dt-sm-d8b86a3c.webp",
    "position": 243,
-   "caption": "Chat interface displaying brand preference selection chips following a user query."
+   "caption": "Chat interface displaying brand preference selection chips following a user query.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Chip",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppr4qdddc3z0bck6af-sm-78861aed.webp",
    "position": 244,
-   "caption": "Active text input in a shopping chat conversation with an on-screen keyboard."
+   "caption": "Active text input in a shopping chat conversation with an on-screen keyboard.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppd05a7n7tedsscwtr-sm-c649de51.webp",
    "position": 245,
-   "caption": "Shopping assistant conversation showing a pending response status."
+   "caption": "Shopping assistant conversation showing a pending response status.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppv6fhxy5kz2ttzt5b-sm-fa72774d.webp",
    "position": 246,
-   "caption": "Shopping assistant response with recommended product cards and follow-up prompts."
+   "caption": "Shopping assistant response with recommended product cards and follow-up prompts.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppzptvbb8cypqdjvq2-sm-68b1f60b.webp",
    "position": 247,
-   "caption": "Profile hub displaying account status, shortcuts to mobile plans and insights, and help options."
+   "caption": "Profile hub displaying account status, shortcuts to mobile plans and insights, and help options.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppjfntjk1818d8p9qa-sm-697cbd99.webp",
    "position": 248,
-   "caption": "Support and benefits menu listing options for customer service, feedback, cashback, and referrals."
+   "caption": "Support and benefits menu listing options for customer service, feedback, cashback, and referrals.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp3exzpcnsdqcfybq5-sm-dca1fc3a.webp",
    "position": 249,
-   "caption": "Payment settings and control center menu listing options for autopay, security, and preferences."
+   "caption": "Payment settings and control center menu listing options for autopay, security, and preferences.",
+   "types": [
+    "Settings and Preferences",
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp8qwxkczj97n479s2-sm-b5f966d6.webp",
    "position": 250,
-   "caption": "Control center settings list with language, privacy, connected services, and a logout button."
+   "caption": "Control center settings list with language, privacy, connected services, and a logout button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppx3ve12k1asaa1kwr-sm-4041dd99.webp",
    "position": 251,
-   "caption": "Promotion page for an unlimited 5G mobile plan highlighting pricing, features, and sign-up button."
+   "caption": "Promotion page for an unlimited 5G mobile plan highlighting pricing, features, and sign-up button.",
+   "types": [
+    "Promotions and Rewards",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppmnge0c1naa3749pp-sm-46b21b26.webp",
    "position": 252,
-   "caption": "Loading screen showing an animated toaster illustration with toast popping out."
+   "caption": "Loading screen showing an animated toaster illustration with toast popping out.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Progress Indicator",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp6q8y99hzt1eht9c8-sm-720ab9fe.webp",
    "position": 253,
-   "caption": "Phone number entry form to transfer an existing mobile number with promotional details."
+   "caption": "Phone number entry form to transfer an existing mobile number with promotional details.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppj3jh11w2r267e5jh-sm-d97bf505.webp",
    "position": 254,
-   "caption": "Travel eSIM introduction screen highlighting key benefits and a call-to-action button to see plans."
+   "caption": "Travel eSIM introduction screen highlighting key benefits and a call-to-action button to see plans.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppfezhbebq1khg8m33-sm-88c9bf04.webp",
    "position": 255,
-   "caption": "Information screen explaining how to install and activate an eSIM via the app."
+   "caption": "Information screen explaining how to install and activate an eSIM via the app.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp044cgx8c11t425m0-sm-19d5e545.webp",
    "position": 256,
-   "caption": "Frequently asked questions list explaining eSIM features and compatibility."
+   "caption": "Frequently asked questions list explaining eSIM features and compatibility.",
+   "types": [
+    "Feature Info",
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp93t3sxj1jwagab8z-sm-ee491b8b.webp",
    "position": 257,
-   "caption": "Region tab showing available Europe eSIM plans with data limits and pricing."
+   "caption": "Region tab showing available Europe eSIM plans with data limits and pricing.",
+   "types": [
+    "Pricing",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pphbx5gm3z8za3hdny-sm-55982b53.webp",
    "position": 258,
-   "caption": "Global tab displaying worldwide travel eSIM data plans and pricing options."
+   "caption": "Global tab displaying worldwide travel eSIM data plans and pricing options.",
+   "types": [
+    "Pricing",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppkgzsdvs3c7qe6v22-sm-6f2319c3.webp",
    "position": 259,
-   "caption": "Global plan selection with a selected tier, unselected agreement checkbox, and a disabled checkout button."
+   "caption": "Global plan selection with a selected tier, unselected agreement checkbox, and a disabled checkout button.",
+   "types": [
+    "Pricing",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp811asbvk0dq82ejj-sm-8ce592a7.webp",
    "position": 260,
-   "caption": "Selected eSIM plan with terms checkbox checked and an active checkout button."
+   "caption": "Selected eSIM plan with terms checkbox checked and an active checkout button.",
+   "types": [
+    "Pricing",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppsh7xd36rj65qrxj3-sm-4145bdd8.webp",
    "position": 261,
-   "caption": "Spending insights page showing total spent, budget link, empty transaction graph, and bottom nav."
+   "caption": "Spending insights page showing total spent, budget link, empty transaction graph, and bottom nav.",
+   "types": [
+    "Empty State",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppznqhm35yvj5x6q3g-sm-6329ac4a.webp",
    "position": 262,
-   "caption": "Action sheet overlay presenting options for monthly budget and monthly cycle settings."
+   "caption": "Action sheet overlay presenting options for monthly budget and monthly cycle settings.",
+   "types": [
+    "Action Option",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp07jxg020jb5fnnw1-sm-678da9c9.webp",
    "position": 263,
-   "caption": "Bottom sheet modal for entering a monthly budget amount with an input field."
+   "caption": "Bottom sheet modal for entering a monthly budget amount with an input field.",
+   "types": [
+    "Set",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppqrk9z4ebvd1wc7zh-sm-052faa2d.webp",
    "position": 264,
-   "caption": "Budget confirmation bottom sheet showing $100 entered with Save and Remove budget options."
+   "caption": "Budget confirmation bottom sheet showing $100 entered with Save and Remove budget options.",
+   "types": [
+    "Confirmation",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp6fy5xzxh8hagk21q-sm-60e4dbfa.webp",
    "position": 265,
-   "caption": "Insights dashboard showing spent amount, remaining monthly budget, and bar charts."
+   "caption": "Insights dashboard showing spent amount, remaining monthly budget, and bar charts.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppn0ha345ejekk08td-sm-0fef7081.webp",
    "position": 266,
-   "caption": "Bottom sheet options for selecting a calendar month or salary month cycle."
+   "caption": "Bottom sheet options for selecting a calendar month or salary month cycle.",
+   "types": [
+    "Select",
+    "Set"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppemsb7zvragrwc43p-sm-af77331c.webp",
    "position": 267,
-   "caption": "Salary month cycle selection with horizontal date picker set to the 25th."
+   "caption": "Salary month cycle selection with horizontal date picker set to the 25th.",
+   "types": [
+    "Select",
+    "Set",
+    "Date and Time"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppqs1yk73nv2kk13cn-sm-ef5a6a69.webp",
    "position": 268,
-   "caption": "Salary month cycle selection with 'Last day of month' option highlighted."
+   "caption": "Salary month cycle selection with 'Last day of month' option highlighted.",
+   "types": [
+    "Select",
+    "Date and Time"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppjff6hqqv6fjrn69j-sm-64ab15e0.webp",
    "position": 269,
-   "caption": "Empty saved items tab with an illustration and a button to find products."
+   "caption": "Empty saved items tab with an illustration and a button to find products.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppg59373jyq4d7c2h6-sm-200f1e21.webp",
    "position": 270,
-   "caption": "List of saved items displaying product thumbnails, prices, and store counts."
+   "caption": "List of saved items displaying product thumbnails, prices, and store counts.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppnqaqhhm8cz0b9gs3-sm-cf126317.webp",
    "position": 271,
-   "caption": "Saved collections tab showing a new collection button and a birthday wishlist card."
+   "caption": "Saved collections tab showing a new collection button and a birthday wishlist card.",
+   "types": [],
+   "elements": [
+    "Tab",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppfemkgmst5fcva50j-sm-3299c972.webp",
    "position": 272,
-   "caption": "Collection details showing products saved in a birthday wishlist."
+   "caption": "Collection details showing products saved in a birthday wishlist.",
+   "types": [],
+   "elements": [
+    "Card",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppbz0xwdnrrxsrbacf-sm-0bd7d9a6.webp",
    "position": 273,
-   "caption": "Action sheet with options to manage a collection including adding items and privacy."
+   "caption": "Action sheet with options to manage a collection including adding items and privacy.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppr8t3jb68bjaqyzn6-sm-4acc8fb9.webp",
    "position": 274,
-   "caption": "Item selection modal with checkboxes next to products to add to a collection."
+   "caption": "Item selection modal with checkboxes next to products to add to a collection.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppcaarhgsxjfv48wt0-sm-9d85d60b.webp",
    "position": 275,
-   "caption": "Product selection with one item checked and an active add button at the bottom."
+   "caption": "Product selection with one item checked and an active add button at the bottom.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp1jw9zzp8jhk38mk2-sm-0ae94eee.webp",
    "position": 276,
-   "caption": "Saved collections grid updated with three items in the birthday wishlist card."
+   "caption": "Saved collections grid updated with three items in the birthday wishlist card.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp0yzf9117q75y4b7j-sm-1987ed52.webp",
    "position": 277,
-   "caption": "Bottom sheet with privacy options for a saved collection with Private currently selected."
+   "caption": "Bottom sheet with privacy options for a saved collection with Private currently selected.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp1z8v1rc6tpdh2ndj-sm-ac15d622.webp",
    "position": 278,
-   "caption": "Bottom sheet modal selecting Shared option to allow others to view a wishlist collection."
+   "caption": "Bottom sheet modal selecting Shared option to allow others to view a wishlist collection.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppbnzygbqbkc0wrk1s-sm-12c1bdf3.webp",
    "position": 279,
-   "caption": "Saved collections grid displaying a birthday wishlist card tagged as shared."
+   "caption": "Saved collections grid displaying a birthday wishlist card tagged as shared.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppyprymv35g1qgd7pj-sm-b7df6070.webp",
    "position": 280,
-   "caption": "Confirmation bottom sheet prompt asking to remove a collection permanently."
+   "caption": "Confirmation bottom sheet prompt asking to remove a collection permanently.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppwghswa806bdbqnqv-sm-7a0f3151.webp",
    "position": 281,
-   "caption": "Empty state screen prompting user to create their first saved collection."
+   "caption": "Empty state screen prompting user to create their first saved collection.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppeaqy6kwffagvv0wp-sm-4a81df72.webp",
    "position": 282,
-   "caption": "Empty customer service chat screen with an input bar at the bottom."
+   "caption": "Empty customer service chat screen with an input bar at the bottom.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppzt52p5vjyk5xw8dp-sm-794a425f.webp",
    "position": 283,
-   "caption": "Customer service chat screen with text typed in the input bar and an on-screen keyboard."
+   "caption": "Customer service chat screen with text typed in the input bar and an on-screen keyboard.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppdbabvx3mhbj96qcw-sm-425d6f30.webp",
    "position": 284,
-   "caption": "Support chat screen showing a sent user query bubble."
+   "caption": "Support chat screen showing a sent user query bubble.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppr63fffx7h2dsc04q-sm-5d2f0be4.webp",
    "position": 285,
-   "caption": "Support chat screen displaying the assistant's detailed response with a button link."
+   "caption": "Support chat screen displaying the assistant's detailed response with a button link.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppt44sfqjby9y99sse-sm-0c0d058d.webp",
    "position": 286,
-   "caption": "Help center screen featuring a search bar and a list of support categories."
+   "caption": "Help center screen featuring a search bar and a list of support categories.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pppn00v9bcesdq08yz-sm-1e0e4645.webp",
    "position": 287,
-   "caption": "Help center topic list for a specific card product with filter chips at the top."
+   "caption": "Help center topic list for a specific card product with filter chips at the top.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppn8v1xgdthhdj72ae-sm-29779278.webp",
    "position": 288,
-   "caption": "Help article detailing card features with an option to start a support chat."
+   "caption": "Help article detailing card features with an option to start a support chat.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pps6gkadn4612316nc-sm-89c7d464.webp",
    "position": 289,
-   "caption": "Inbox screen displaying past notifications and message cards grouped by date."
+   "caption": "Inbox screen displaying past notifications and message cards grouped by date.",
+   "types": [
+    "Notifications",
+    "Date and Time"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp89yfm4v585mzazv1-sm-21772fb4.webp",
    "position": 290,
-   "caption": "Feedback form with a topic selector, description field, and contact consent checkbox."
+   "caption": "Feedback form with a topic selector, description field, and contact consent checkbox.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppqmwk2rx5zc2feyj9-sm-39b47ee4.webp",
    "position": 291,
-   "caption": "Feedback screen with an open dropdown menu showing category choices."
+   "caption": "Feedback screen with an open dropdown menu showing category choices.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppjxdnrgw4xzyzasvz-sm-70f2aae8.webp",
    "position": 292,
-   "caption": "Feedback form with a topic selected and an empty text area."
+   "caption": "Feedback form with a topic selected and an empty text area.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppjwe23gctprkbev2y-sm-d4452f6c.webp",
    "position": 293,
-   "caption": "Feedback form populated with user text and character counter."
+   "caption": "Feedback form populated with user text and character counter.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp777zydjp52cgy5jm-sm-acd5c77d.webp",
    "position": 294,
-   "caption": "Feedback form with typed feedback and a checked consent checkbox."
+   "caption": "Feedback form with typed feedback and a checked consent checkbox.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppc1jg9jq29e89xby4-sm-4dc2e6fb.webp",
    "position": 295,
-   "caption": "Success confirmation page showing a checkmark badge and feedback acknowledgement."
+   "caption": "Success confirmation page showing a checkmark badge and feedback acknowledgement.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppf01sbdhjxeee9vz8-sm-2bb32377.webp",
    "position": 296,
-   "caption": "Referral program screen showing cash rewards, referral steps, and a share button."
+   "caption": "Referral program screen showing cash rewards, referral steps, and a share button.",
+   "types": [
+    "Promotions and Rewards",
+    "Invite and Refer Friends"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp1apmcnenx5mmzx2n-sm-d781f04a.webp",
    "position": 297,
-   "caption": "Scrolled referral details with reward limits and terms & conditions."
+   "caption": "Scrolled referral details with reward limits and terms & conditions.",
+   "types": [
+    "Invite and Refer Friends"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppqrpwgb2dx76twq75-sm-0bb4a6b5.webp",
    "position": 298,
-   "caption": "Purchase power summary showing available spending amount and management options."
+   "caption": "Purchase power summary showing available spending amount and management options.",
+   "types": [
+    "Settings and Preferences",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp7dqtf3770ggveeef-sm-e3072064.webp",
    "position": 299,
-   "caption": "Confirmation bottom sheet asking to verify hiding purchase power."
+   "caption": "Confirmation bottom sheet asking to verify hiding purchase power.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppq22kb5hpxv9k0vmj-sm-c9b2f941.webp",
    "position": 300,
-   "caption": "Success bottom sheet confirming that purchase power is now hidden."
+   "caption": "Success bottom sheet confirming that purchase power is now hidden.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp85dm354m9e14yfw3-sm-e49b0f9a.webp",
    "position": 301,
-   "caption": "Payment methods overview with an option to add a bank or card and Apple Pay listed below."
+   "caption": "Payment methods overview with an option to add a bank or card and Apple Pay listed below.",
+   "types": [
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppfv9zvw2jqs2yvazj-sm-e7d4a2f4.webp",
    "position": 302,
-   "caption": "Bottom sheet modal offering options to link a bank account or add a card."
+   "caption": "Bottom sheet modal offering options to link a bank account or add a card.",
+   "types": [
+    "Action Option",
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp73n82n78pmcyhzr2-sm-938ad306.webp",
    "position": 303,
-   "caption": "Bottom sheet form for entering card details including name, card number, expiry, and CVC."
+   "caption": "Bottom sheet form for entering card details including name, card number, expiry, and CVC.",
+   "types": [
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppky6hf8egrnf66p8g-sm-cd46f165.webp",
    "position": 304,
-   "caption": "Card detail form filled with a Visa card number, expiration date, and CVC."
+   "caption": "Card detail form filled with a Visa card number, expiration date, and CVC.",
+   "types": [
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppdt223ka302mm7z1h-sm-a5bd8edc.webp",
    "position": 305,
-   "caption": "Bottom sheet confirmation displaying card added success with a card graphic."
+   "caption": "Bottom sheet confirmation displaying card added success with a card graphic.",
+   "types": [
+    "Acknowledgement and Success",
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppfvt2cdqx8wm4nvt4-sm-0a24f068.webp",
    "position": 306,
-   "caption": "Payment methods screen showing a linked Visa debit card as preferred and an option to add more."
+   "caption": "Payment methods screen showing a linked Visa debit card as preferred and an option to add more.",
+   "types": [
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppcn06gzc8f1x19x09-sm-43683434.webp",
    "position": 307,
-   "caption": "Detailed view of a primary Visa debit card with cardholder and bank information."
+   "caption": "Detailed view of a primary Visa debit card with cardholder and bank information.",
+   "types": [
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppgccrwscqhs544fe4-sm-36e8cf77.webp",
    "position": 308,
-   "caption": "Card settings options to change nickname, manage active plans, or remove card."
+   "caption": "Card settings options to change nickname, manage active plans, or remove card.",
+   "types": [
+    "Settings and Preferences",
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp6b5k8kf2q4yryk18-sm-534cfdd8.webp",
    "position": 309,
-   "caption": "Bottom sheet modal for entering a custom card nickname."
+   "caption": "Bottom sheet modal for entering a custom card nickname.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp4bb2cqsea1qe8vxd-sm-ad2001a4.webp",
    "position": 310,
-   "caption": "Bottom sheet modal with a card nickname typed into the text field."
+   "caption": "Bottom sheet modal with a card nickname typed into the text field.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppd79gyp08cvnhmvjp-sm-5e80f84e.webp",
    "position": 311,
-   "caption": "Card settings view displaying a banner confirming the nickname was updated."
+   "caption": "Card settings view displaying a banner confirming the nickname was updated.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp3sk7rsj7d3zm3jg2-sm-3659064d.webp",
    "position": 312,
-   "caption": "Confirmation bottom sheet prompting before removing a payment card."
+   "caption": "Confirmation bottom sheet prompting before removing a payment card.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp8fb08fezpkwk8ayy-sm-7b2dba89.webp",
    "position": 313,
-   "caption": "Success bottom sheet confirming card removal with autopay guidance."
+   "caption": "Success bottom sheet confirming card removal with autopay guidance.",
+   "types": [
+    "Acknowledgement and Success",
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppkxwke4hqpdewy80k-sm-b6160b26.webp",
    "position": 314,
-   "caption": "Empty state screen showing no active autopay plans."
+   "caption": "Empty state screen showing no active autopay plans.",
+   "types": [
+    "Empty State",
+    "Billing"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppdn5qht11t16f59yp-sm-3ca57502.webp",
    "position": 315,
-   "caption": "Empty state screen showing no subscriptions or connected apps."
+   "caption": "Empty state screen showing no subscriptions or connected apps.",
+   "types": [
+    "Empty State",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppp10t23p8ngbmgxzr-sm-3441e6fd.webp",
    "position": 316,
-   "caption": "Account details list showing phone, email, identity details, and billing address."
+   "caption": "Account details list showing phone, email, identity details, and billing address.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppwe6732vt25sp9egy-sm-37166927.webp",
    "position": 317,
-   "caption": "Profile picture options with photo upload choices and default color avatar selections."
+   "caption": "Profile picture options with photo upload choices and default color avatar selections.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Color Picker",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppxznv8f7q3vkmd06b-sm-c2907ec6.webp",
    "position": 318,
-   "caption": "Profile picture selection screen with a loading state on the bottom action button."
+   "caption": "Profile picture selection screen with a loading state on the bottom action button.",
+   "types": [
+    "Loading",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppxkct10q0vmwrbfzm-sm-458898ea.webp",
    "position": 319,
-   "caption": "Account info overview displaying an updated user photo avatar and personal details."
+   "caption": "Account info overview displaying an updated user photo avatar and personal details.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppjay2ekd0sfv8j811-sm-07f2fecf.webp",
    "position": 320,
-   "caption": "Email update form showing a disabled input field and a notice that updates are not available."
+   "caption": "Email update form showing a disabled input field and a notice that updates are not available.",
+   "types": [
+    "Error",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp3f1aja462598nt2c-sm-0facfb16.webp",
    "position": 321,
-   "caption": "Display name input field with explanatory text and a Done button."
+   "caption": "Display name input field with explanatory text and a Done button.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppqp9kwzpd8d10bz8j-sm-ae37dc45.webp",
    "position": 322,
-   "caption": "Display name input field with on-screen keyboard active while typing."
+   "caption": "Display name input field with on-screen keyboard active while typing.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppa81s8882vqzdx9ny-sm-261ab955.webp",
    "position": 323,
-   "caption": "Account info screen with a green success toast confirming the display name has been updated."
+   "caption": "Account info screen with a green success toast confirming the display name has been updated.",
+   "types": [
+    "My Account and Profile",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppwpc9cv7rx6qdbhx3-sm-b38c570d.webp",
    "position": 324,
-   "caption": "Security and privacy settings list with passkey, Face ID, and device management options."
+   "caption": "Security and privacy settings list with passkey, Face ID, and device management options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppzahc9gbd9s1z43rm-sm-22de5dbd.webp",
    "position": 325,
-   "caption": "Passkey introduction screen with biometric icons and an add passkey button."
+   "caption": "Passkey introduction screen with biometric icons and an add passkey button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppr6khkxzc78t2pfx2-sm-a5140225.webp",
    "position": 326,
-   "caption": "App preferences settings for selecting system, light, or dark appearance and color themes."
+   "caption": "App preferences settings for selecting system, light, or dark appearance and color themes.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppp0eh6w2e9wt14a11-sm-4487ddb3.webp",
    "position": 327,
-   "caption": "App preferences settings in dark mode showing appearance, theme, and launch tab options."
+   "caption": "App preferences settings in dark mode showing appearance, theme, and launch tab options.",
+   "types": [
+    "Settings and Preferences",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppw9r0jhh16x2hhfrz-sm-332806a2.webp",
    "position": 328,
-   "caption": "Shopping home dashboard in dark mode featuring membership status, cashback promos, and popular stores."
+   "caption": "Shopping home dashboard in dark mode featuring membership status, cashback promos, and popular stores.",
+   "types": [
+    "Shop and Storefront",
+    "Home",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppd17k4m5fcszax73k-sm-602e183b.webp",
    "position": 329,
-   "caption": "Store instructions page explaining how to pay online with cashback info."
+   "caption": "Store instructions page explaining how to pay online with cashback info.",
+   "types": [
+    "Feature Info",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppv26csc4c299c5408-sm-78a34cf4.webp",
    "position": 330,
-   "caption": "Payments overview in dark mode showing total owed, payment actions, and purchase categories."
+   "caption": "Payments overview in dark mode showing total owed, payment actions, and purchase categories.",
+   "types": [
+    "Wallet and Balance",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp4mee5yc0jvs4j1je-sm-55f4036d.webp",
    "position": 331,
-   "caption": "Wallet tab in dark mode displaying main account balance and loyalty or gift card shortcuts."
+   "caption": "Wallet tab in dark mode displaying main account balance and loyalty or gift card shortcuts.",
+   "types": [
+    "Wallet and Balance",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppprdryyq1p64dpkn3-sm-c081b4f0.webp",
    "position": 332,
-   "caption": "User profile screen in dark mode with account info, feature links, and support options."
+   "caption": "User profile screen in dark mode with account info, feature links, and support options.",
+   "types": [
+    "My Account and Profile",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pps3w64z2b18d78rdd-sm-ac03e768.webp",
    "position": 333,
-   "caption": "Sustainability options list highlighting resale, second-hand deals, and conscious shopping."
+   "caption": "Sustainability options list highlighting resale, second-hand deals, and conscious shopping.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppwmvmzs9m9ag7mcrz-sm-6c8379f9.webp",
    "position": 334,
-   "caption": "Sign out confirmation prompt displayed as an overlay on the control center screen."
+   "caption": "Sign out confirmation prompt displayed as an overlay on the control center screen.",
+   "types": [
+    "Settings and Preferences",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppax2spheb73c5dfz9-sm-9e70cf67.webp",
    "position": 335,
-   "caption": "Logged-out profile screen prompting user to log in to access the full experience."
+   "caption": "Logged-out profile screen prompting user to log in to access the full experience.",
+   "types": [
+    "Login",
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppcy6654neevw28zqr-sm-895d4ae1.webp",
    "position": 336,
-   "caption": "Sign-in screen with an input field for phone number or email."
+   "caption": "Sign-in screen with an input field for phone number or email.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp781m3ak95sfpktc2-sm-c56265e4.webp",
    "position": 337,
-   "caption": "Verification screen requesting a 6-digit code sent via text message with numeric keypad."
+   "caption": "Verification screen requesting a 6-digit code sent via text message with numeric keypad.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pperdkqn6xr86x7cr0-sm-4197648c.webp",
    "position": 338,
-   "caption": "Verification code input screen displaying entered code with a loading indicator."
+   "caption": "Verification code input screen displaying entered code with a loading indicator.",
+   "types": [
+    "Verification",
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp5ew14r53xwpt336g-sm-b87c56e9.webp",
    "position": 339,
-   "caption": "Empty state iOS widget preview prompting to add the first card."
+   "caption": "Empty state iOS widget preview prompting to add the first card.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppdbdj7md2gesjyg2s-sm-72a99a7e.webp",
    "position": 340,
-   "caption": "iOS widget displaying a loyalty barcode and brand shortcut."
+   "caption": "iOS widget displaying a loyalty barcode and brand shortcut.",
+   "types": [
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/pp9wf63p7yxw9gg0ds-sm-29c21c8f.webp",
    "position": 341,
-   "caption": "Search and navigation shortcuts previewed in medium and small widgets."
+   "caption": "Search and navigation shortcuts previewed in medium and small widgets.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9SHT3PMV794SXGGG2GEZ7/ppxswh8qq7map4dn1x-sm-8f477dbc.webp",
    "position": 342,
-   "caption": "Store loyalty card widget options in multiple sizes with brand logos."
+   "caption": "Store loyalty card widget options in multiple sizes with brand logos.",
+   "types": [
+    "Wallet and Balance"
+   ],
+   "elements": []
   }
  ]
 }

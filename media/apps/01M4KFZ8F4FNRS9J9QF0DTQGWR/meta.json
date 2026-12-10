@@ -14,2177 +14,4549 @@
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppamj78569ymckg2p0-lg-e1db6ce0.webp",
    "position": 1,
-   "caption": "AI search home with a prompt box and a sign-in popup offering Google, Apple and email options."
+   "caption": "AI search home with a prompt box and a sign-in popup offering Google, Apple and email options.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp8138ax5f1tsj84q3-lg-a0e7d761.webp",
    "position": 2,
-   "caption": "Sign-in popup with an email filled in and an active continue with email button beside the search home."
+   "caption": "Sign-in popup with an email filled in and an active continue with email button beside the search home.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppvn6cdk22v0xxt7k7-lg-92a2b2fb.webp",
    "position": 3,
-   "caption": "Check your email page with a six-digit code entry and a disabled confirm button."
+   "caption": "Check your email page with a six-digit code entry and a disabled confirm button.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppz5ew0vms3v6yabeh-lg-f66a6eb3.webp",
    "position": 4,
-   "caption": "Six-digit email code filled in with a loading spinner on the confirm button."
+   "caption": "Six-digit email code filled in with a loading spinner on the confirm button.",
+   "types": [
+    "Verification",
+    "Loading"
+   ],
+   "elements": [
+    "Text Field",
+    "Loading Indicator",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppyxyx9vt10asexp68-lg-2358d1db.webp",
    "position": 5,
-   "caption": "Welcome page with a serif headline, get started button and two cards previewing search and agent features."
+   "caption": "Welcome page with a serif headline, get started button and two cards previewing search and agent features.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp3a2rpskzrgy683j1-lg-e385306e.webp",
    "position": 6,
-   "caption": "Work type question with a two-column grid of job options, an other field and a disabled finish button."
+   "caption": "Work type question with a two-column grid of job options, an other field and a disabled finish button.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pptn8cyyh2p1tjjja8-lg-4a9ce123.webp",
    "position": 7,
-   "caption": "Work type grid with Product selected and the finish button now active."
+   "caption": "Work type grid with Product selected and the finish button now active.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Button",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp1rhngaexr74b15dg-lg-ab7d83aa.webp",
    "position": 8,
-   "caption": "Usage question with three option cards for individual, team and school, one tagged 50% off."
+   "caption": "Usage question with three option cards for individual, team and school, one tagged 50% off.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp89qadm08qm3y2z47-lg-d9f5acd2.webp",
    "position": 9,
-   "caption": "Blank off-white loading view with a small centered logo mark and a close icon in the corner."
+   "caption": "Blank off-white loading view with a small centered logo mark and a close icon in the corner.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pprr9hwx0p2rtdpabg-lg-5369b2c9.webp",
    "position": 10,
-   "caption": "Plan picker with Personal, Education and Business tabs and two enterprise pricing cards listing features."
+   "caption": "Plan picker with Personal, Education and Business tabs and two enterprise pricing cards listing features.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Badge",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppk1mpd6ph230zwmk2-lg-89c07b46.webp",
    "position": 11,
-   "caption": "Home page with a centered ask-anything prompt box, suggested task buttons and a left sidebar on a free plan."
+   "caption": "Home page with a centered ask-anything prompt box, suggested task buttons and a left sidebar on a free plan.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pps5y6wdr8pdmbbp51-lg-f2c71922.webp",
    "position": 12,
-   "caption": "Pro home page with an ask-anything prompt box, a selected AI model and suggested task buttons."
+   "caption": "Pro home page with an ask-anything prompt box, a selected AI model and suggested task buttons.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp80zwfm5m9ggjfnn6-lg-b914ce2f.webp",
    "position": 13,
-   "caption": "AI prompt composer filled with a multi-line request, with suggested task buttons below and a sidebar menu."
+   "caption": "AI prompt composer filled with a multi-line request, with suggested task buttons below and a sidebar menu.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppg8kn3c8jcfnarzxs-lg-e460c4cc.webp",
    "position": 14,
-   "caption": "Attachment menu open below the prompt box with upload files, connectors and spaces options."
+   "caption": "Attachment menu open below the prompt box with upload files, connectors and spaces options.",
+   "types": [],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp5gb9saz64kg0h7dj-lg-176f5b4c.webp",
    "position": 15,
-   "caption": "Attachment menu with a tooltip noting that attached files are kept for 7 days."
+   "caption": "Attachment menu with a tooltip noting that attached files are kept for 7 days.",
+   "types": [],
+   "elements": [
+    "Tooltip",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppv4txmnwp4nrg8r9b-lg-469e9dcc.webp",
    "position": 16,
-   "caption": "Prompt box with an image attachment still uploading, shown with a spinner and a remove button."
+   "caption": "Prompt box with an image attachment still uploading, shown with a spinner and a remove button.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppaeec4nfexg9jngdc-lg-591a095c.webp",
    "position": 17,
-   "caption": "Prompt box with an uploaded image thumbnail and file size, ready to send to the AI."
+   "caption": "Prompt box with an uploaded image thumbnail and file size, ready to send to the AI.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp5ayp0gpznf5w6yke-lg-41815641.webp",
    "position": 18,
-   "caption": "Search mode dropdown listing search, deep research, model council and learn step by step options."
+   "caption": "Search mode dropdown listing search, deep research, model council and learn step by step options.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppnjq4j57nh54vbdee-lg-eb9a9e20.webp",
    "position": 19,
-   "caption": "Prompt box with an attached image and the learn step by step mode chosen, ready to submit."
+   "caption": "Prompt box with an attached image and the learn step by step mode chosen, ready to submit.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppkqccpg3fqc9gqs32-lg-f277f219.webp",
    "position": 20,
-   "caption": "AI answer page with the sent prompt and image, a thinking status and a follow-up input below."
+   "caption": "AI answer page with the sent prompt and image, a thinking status and a follow-up input below.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp0znqn8hyrt6ehw12-sm-190c80ea.webp",
    "position": 21,
-   "caption": "AI answer thread with a collapsed prompt, attached screenshot file and a follow-up input bar."
+   "caption": "AI answer thread with a collapsed prompt, attached screenshot file and a follow-up input bar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp03c9b7tzhe8d6vyh-sm-57954be6.webp",
    "position": 22,
-   "caption": "AI answer thread with the full prompt expanded above the reply and a follow-up input."
+   "caption": "AI answer thread with the full prompt expanded above the reply and a follow-up input.",
+   "types": [],
+   "elements": [
+    "Tab"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppdf4m9h0bkr5entc9-sm-5817e81f.webp",
    "position": 23,
-   "caption": "End of an AI answer with action icons for share, download, copy, rewrite and sources."
+   "caption": "End of an AI answer with action icons for share, download, copy, rewrite and sources.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppnr17hv12tnz4k7bk-sm-0b2ec2d7.webp",
    "position": 24,
-   "caption": "Download menu open under an AI answer offering PDF, Markdown and DOCX export formats."
+   "caption": "Download menu open under an AI answer offering PDF, Markdown and DOCX export formats.",
+   "types": [
+    "Import and Export"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppz1sadtg1n9mb55xb-sm-19b78ff9.webp",
    "position": 25,
-   "caption": "Toast notifications in the corner showing a thread export in progress and export succeeded."
+   "caption": "Toast notifications in the corner showing a thread export in progress and export succeeded.",
+   "types": [
+    "Acknowledgement and Success",
+    "Import and Export"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppjkkrfhbrwxz9m235-sm-7c7e72b9.webp",
    "position": 26,
-   "caption": "AI answer with a right side panel listing its single source, an attached image file."
+   "caption": "AI answer with a right side panel listing its single source, an attached image file.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppqh4e8xm4j1f86qfh-sm-9918c953.webp",
    "position": 27,
-   "caption": "AI answer with a feedback popover offering reason buttons like Accurate, Helpful and Good sources."
+   "caption": "AI answer with a feedback popover offering reason buttons like Accurate, Helpful and Good sources.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp3rhpnev4f0rnbbt1-sm-5227b95c.webp",
    "position": 28,
-   "caption": "Feedback popover with an empty text box for adding specific details about a liked AI response."
+   "caption": "Feedback popover with an empty text box for adding specific details about a liked AI response.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pppa5zthqm96etatm0-sm-40c5d34c.webp",
    "position": 29,
-   "caption": "Feedback popover with typed text \"detail & helpful\" and an active send button below an AI answer."
+   "caption": "Feedback popover with typed text \"detail & helpful\" and an active send button below an AI answer.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Text Field",
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp2s6r1gc86q1kgkp0-sm-f0129641.webp",
    "position": 30,
-   "caption": "AI answer thread with numbered steps, action icons, thumbs ratings and a follow-up input."
+   "caption": "AI answer thread with numbered steps, action icons, thumbs ratings and a follow-up input.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppbnc186yh99b3t6sm-sm-903661b1.webp",
    "position": 31,
-   "caption": "AI answer with a small more-options menu open showing a Report option."
+   "caption": "AI answer with a small more-options menu open showing a Report option.",
+   "types": [
+    "Flag and Report"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppp4j65ynqj93y8gz1-sm-1d80ef99.webp",
    "position": 32,
-   "caption": "Help us improve dialog with feedback reason options, an optional comment field, and Cancel and Submit."
+   "caption": "Help us improve dialog with feedback reason options, an optional comment field, and Cancel and Submit.",
+   "types": [
+    "Feedback",
+    "Flag and Report"
+   ],
+   "elements": [
+    "Checkbox",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp0nh436nyxktnhny8-sm-36bd07a9.webp",
    "position": 33,
-   "caption": "Feedback dialog with the Too long reason checked and the Submit button enabled."
+   "caption": "Feedback dialog with the Too long reason checked and the Submit button enabled.",
+   "types": [
+    "Feedback",
+    "Flag and Report"
+   ],
+   "elements": [
+    "Button",
+    "Checkbox",
+    "Tile",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppjehe0xmq0kc26nvj-sm-eff88d35.webp",
    "position": 34,
-   "caption": "AI answer page with a Thank you for your feedback toast in the top right corner."
+   "caption": "AI answer page with a Thank you for your feedback toast in the top right corner.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppenf81gy20dda27wc-sm-a3e12e6f.webp",
    "position": 35,
-   "caption": "AI chat answer with an overflow dropdown offering add to space, rename, export formats and delete."
+   "caption": "AI chat answer with an overflow dropdown offering add to space, rename, export formats and delete.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp9cgb8ccm7mxpy7p4-sm-a3cc0f3e.webp",
    "position": 36,
-   "caption": "Choose Space dialog with existing and create new tabs, a search field and a list of spaces to pick."
+   "caption": "Choose Space dialog with existing and create new tabs, a search field and a list of spaces to pick.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppq3t0jyzr1b8m0271-sm-0b8273a8.webp",
    "position": 37,
-   "caption": "Choose Space dialog with the Product Exploration space selected and the Add button enabled."
+   "caption": "Choose Space dialog with the Product Exploration space selected and the Add button enabled.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppk047c7qbvh038wpw-sm-7ca2fefc.webp",
    "position": 38,
-   "caption": "AI chat answer with a toast confirming the session was added to a space successfully."
+   "caption": "AI chat answer with a toast confirming the session was added to a space successfully.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp2w0bj6spf8k8nb3g-sm-db774b8f.webp",
    "position": 39,
-   "caption": "Edit Session Title dialog with a text area holding the long original prompt and a Save button."
+   "caption": "Edit Session Title dialog with a text area holding the long original prompt and a Save button.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppvtv4pxa825nyjsd7-sm-446972ed.webp",
    "position": 40,
-   "caption": "Edit Session Title dialog with a short new title typed into the field and a Save button."
+   "caption": "Edit Session Title dialog with a short new title typed into the field and a Save button.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppxz1dx65wq9m94534-sm-1740e64f.webp",
    "position": 41,
-   "caption": "AI chat thread showing the user's prompt with an attached image and a structured step-by-step answer."
+   "caption": "AI chat thread showing the user's prompt with an attached image and a structured step-by-step answer.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppmjzm4wv9rntydkqv-sm-c71046f7.webp",
    "position": 42,
-   "caption": "Delete session confirmation dialog over a blurred chat with Cancel and a red Delete button."
+   "caption": "Delete session confirmation dialog over a blurred chat with Cancel and a red Delete button.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp5a2t5dqs5d9e41gy-sm-a40f2781.webp",
    "position": 43,
-   "caption": "AI prompt box with a typed cat meow audio request and autocomplete query suggestions below it."
+   "caption": "AI prompt box with a typed cat meow audio request and autocomplete query suggestions below it.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppgcnasr66n8hknk3v-sm-dbaa3dd0.webp",
    "position": 44,
-   "caption": "AI computer mode prompt box with a typed request, model selector and suggested task chips below."
+   "caption": "AI computer mode prompt box with a typed request, model selector and suggested task chips below.",
+   "types": [],
+   "elements": [
+    "Text Field",
+    "Top Navigation Bar",
+    "Illustration",
+    "Side Navigation"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppe22sst0y2r30k1em-sm-bf4df01b.webp",
    "position": 45,
-   "caption": "AI prompt box with an open model dropdown listing GPT-5.5, Claude Opus and Claude Sonnet options."
+   "caption": "AI prompt box with an open model dropdown listing GPT-5.5, Claude Opus and Claude Sonnet options.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppvweb4akdzwsa6epy-sm-a0fa4499.webp",
    "position": 46,
-   "caption": "Model dropdown in an AI prompt box with Claude Opus 4.8 now checked as the selected model."
+   "caption": "Model dropdown in an AI prompt box with Claude Opus 4.8 now checked as the selected model.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppdy79gkvkt54vh06f-sm-da8f8b9c.webp",
    "position": 47,
-   "caption": "AI chat reply with step-by-step agent actions and a generated MP3 file in an inline audio player."
+   "caption": "AI chat reply with step-by-step agent actions and a generated MP3 file in an inline audio player.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppe3b0k5kjf6mymbrr-sm-071ca5c5.webp",
    "position": 48,
-   "caption": "AI chat reply with an inline MP3 audio player playing, showing progress bar and pause button."
+   "caption": "AI chat reply with an inline MP3 audio player playing, showing progress bar and pause button.",
+   "types": [],
+   "elements": [
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp23tppgzzcqsa609c-sm-3e94d420.webp",
    "position": 49,
-   "caption": "AI chat reply with an inline MP3 player whose volume is muted, shown by a crossed speaker icon."
+   "caption": "AI chat reply with an inline MP3 player whose volume is muted, shown by a crossed speaker icon.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppr1sarwrmdst0zv85-sm-66a2f381.webp",
    "position": 50,
-   "caption": "AI chat reply with steps for making a cat meow MP3, an inline audio player and a typed follow-up prompt."
+   "caption": "AI chat reply with steps for making a cat meow MP3, an inline audio player and a typed follow-up prompt.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp7b4c847c2fh620gn-sm-962fc5d2.webp",
    "position": 51,
-   "caption": "AI chat reply with agent steps for making a cat video and a generated video preview below it."
+   "caption": "AI chat reply with agent steps for making a cat video and a generated video preview below it.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pptywy3nnvae72yb1h-sm-6ee5640c.webp",
    "position": 52,
-   "caption": "Generated cat video file in an AI chat thread, with pin, download and feedback actions below it."
+   "caption": "Generated cat video file in an AI chat thread, with pin, download and feedback actions below it.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp11kvw7c6hjyk6sem-sm-bd5d3c9c.webp",
    "position": 53,
-   "caption": "Video lightbox playing a cat clip, with playback controls, side arrows and a 2 of 2 counter."
+   "caption": "Video lightbox playing a cat clip, with playback controls, side arrows and a 2 of 2 counter.",
+   "types": [],
+   "elements": [
+    "Full-Screen Overlay",
+    "Animation and Video"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp6wp9cr42mt1hpj6f-sm-cc1a1f50.webp",
    "position": 54,
-   "caption": "AI prompt box in listening mode for voice dictation, with suggested task buttons below."
+   "caption": "AI prompt box in listening mode for voice dictation, with suggested task buttons below.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pphq544mdr9zydnhj5-sm-3a8850d9.webp",
    "position": 55,
-   "caption": "Dictated prompt transcribed in the input box with a no-audio-detected error toast at the top right."
+   "caption": "Dictated prompt transcribed in the input box with a no-audio-detected error toast at the top right.",
+   "types": [
+    "Error"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppmemhyqnw5a4a09nn-sm-27ebb2ba.webp",
    "position": 56,
-   "caption": "Transcribed prompt ready to send in the input box, with model picker, mic and send button."
+   "caption": "Transcribed prompt ready to send in the input box, with model picker, mic and send button.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppa6j4vbxxcp1bfyhw-sm-9d3e4611.webp",
    "position": 57,
-   "caption": "AI answer generating an image, shown as a grid of colored loading dots below the prompt."
+   "caption": "AI answer generating an image, shown as a grid of colored loading dots below the prompt.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppp8qdybzh7tvsvds0-sm-5da0cb00.webp",
    "position": 58,
-   "caption": "AI-generated labeled illustration of a balanced meal plate in a chat answer, with follow-up box."
+   "caption": "AI-generated labeled illustration of a balanced meal plate in a chat answer, with follow-up box.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppc8d83r75wymdt60t-sm-16330f09.webp",
    "position": 59,
-   "caption": "Expanded image generation step with a thumbnail and caption above the generated meal illustration."
+   "caption": "Expanded image generation step with a thumbnail and caption above the generated meal illustration.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppbz3qdgjvqzjbpaf9-sm-7ee5a3a2.webp",
    "position": 60,
-   "caption": "Links tab listing web sources with titles, URLs, snippets and thumbnails for the prompt."
+   "caption": "Links tab listing web sources with titles, URLs, snippets and thumbnails for the prompt.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Stacked List",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppw7drv8bjxhzcb20e-sm-16ad3374.webp",
    "position": 61,
-   "caption": "Images tab with a grid of web image results of healthy eating plate diagrams and their sources."
+   "caption": "Images tab with a grid of web image results of healthy eating plate diagrams and their sources.",
+   "types": [
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppjn5w898dz513nm3k-sm-432a7228.webp",
    "position": 62,
-   "caption": "AI chat answer showing a generated plate illustration of food groups with download and regenerate actions."
+   "caption": "AI chat answer showing a generated plate illustration of food groups with download and regenerate actions.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppew461w36b2qfrzb4-sm-f683f8e5.webp",
    "position": 63,
-   "caption": "Generated meal illustration in an AI chat with a 'Downloading file' toast in the top right corner."
+   "caption": "Generated meal illustration in an AI chat with a 'Downloading file' toast in the top right corner.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppja099p0trcb0c3p2-sm-8d2751a9.webp",
    "position": 64,
-   "caption": "AI chat thread with a generated food-group plate illustration and an empty follow-up prompt box."
+   "caption": "AI chat thread with a generated food-group plate illustration and an empty follow-up prompt box.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppxmh9kpvcz85sh05c-sm-76f01ff7.webp",
    "position": 65,
-   "caption": "Dark image viewer showing a balanced meal chart enlarged beside a grid of related image results."
+   "caption": "Dark image viewer showing a balanced meal chart enlarged beside a grid of related image results.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppagjez8rh3k25z3bk-sm-9adbaf34.webp",
    "position": 66,
-   "caption": "AI chat response with a generated meal illustration and an open session sharing popover."
+   "caption": "AI chat response with a generated meal illustration and an open session sharing popover.",
+   "types": [
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppstd7s9jsmfmxzxnw-sm-bda51b67.webp",
    "position": 67,
-   "caption": "Session sharing popover with an email address entered into the invite text field."
+   "caption": "Session sharing popover with an email address entered into the invite text field.",
+   "types": [
+    "Share"
+   ],
+   "elements": [
+    "Text Field",
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppj8z5hjqkhdzyg1j7-sm-f70a21c0.webp",
    "position": 68,
-   "caption": "Session sharing modal showing an invited confirmation toast and an updated member list."
+   "caption": "Session sharing modal showing an invited confirmation toast and an updated member list.",
+   "types": [
+    "Acknowledgement and Success",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppw3wpcj3rp6ckjea3-sm-7994811a.webp",
    "position": 69,
-   "caption": "Share session popover displaying an expanded general access dropdown menu."
+   "caption": "Share session popover displaying an expanded general access dropdown menu.",
+   "types": [
+    "Set",
+    "Share"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppmmf5bev8m0dejexg-sm-120412d9.webp",
    "position": 70,
-   "caption": "Session sharing popover with restricted view permissions selected under general access."
+   "caption": "Session sharing popover with restricted view permissions selected under general access.",
+   "types": [
+    "Set",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pppq40h9ng38gat60q-sm-adb7bfe8.webp",
    "position": 71,
-   "caption": "News discovery feed with headline story cards, topic chips, weather widget and market outlook sidebar."
+   "caption": "News discovery feed with headline story cards, topic chips, weather widget and market outlook sidebar.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppnfah8gedg8vn8tdw-sm-78878420.webp",
    "position": 72,
-   "caption": "Scrolled news feed with article cards, source counts and a trending companies stock list."
+   "caption": "Scrolled news feed with article cards, source counts and a trending companies stock list.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pps45jc9y49asew90a-sm-4f35a3c0.webp",
    "position": 73,
-   "caption": "News feed with a topics dropdown open listing tech, business, arts, sports and entertainment."
+   "caption": "News feed with a topics dropdown open listing tech, business, arts, sports and entertainment.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp8enbyt6nhkyqvq7q-sm-3a01e2ed.webp",
    "position": 74,
-   "caption": "Sports-filtered news feed with World Cup and tennis story cards beside weather and market widgets."
+   "caption": "Sports-filtered news feed with World Cup and tennis story cards beside weather and market widgets.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppmm6y96b3qb1jc0tt-sm-1eb3de68.webp",
    "position": 75,
-   "caption": "AI-written news article with headline, source cards, hero image and an ask follow-up input bar."
+   "caption": "AI-written news article with headline, source cards, hero image and an ask follow-up input bar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pppna15sbwd1fzaf2e-sm-c7a6d04f.webp",
    "position": 76,
-   "caption": "Article body with source citations and a row of related story cards under Discover more."
+   "caption": "Article body with source citations and a row of related story cards under Discover more.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp6vvf0stssntfrtxr-sm-22ba096f.webp",
    "position": 77,
-   "caption": "Article with a citation popover previewing a source with title, author and excerpt."
+   "caption": "Article with a citation popover previewing a source with title, author and excerpt.",
+   "types": [],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pphbbtcmbepd4qvpnd-sm-592289c1.webp",
    "position": 78,
-   "caption": "Article with a right side panel listing three cited sources with titles and summaries."
+   "caption": "Article with a right side panel listing three cited sources with titles and summaries.",
+   "types": [
+    "Multi-Column Layout"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp5pvggq5h0b92zv93-sm-3eeeca16.webp",
    "position": 79,
-   "caption": "News article page with a share popover offering a copy link option at the top right."
+   "caption": "News article page with a share popover offering a copy link option at the top right.",
+   "types": [
+    "Share"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp6agpk6qfnhnzntxh-sm-9a8521bd.webp",
    "position": 80,
-   "caption": "News article with a share popover showing a checkmark confirming the link was copied."
+   "caption": "News article with a share popover showing a checkmark confirming the link was copied.",
+   "types": [
+    "Share"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppzpy496tcn83c35nb-sm-53a89b20.webp",
    "position": 81,
-   "caption": "News article with a more-options menu open showing a Report Page option."
+   "caption": "News article with a more-options menu open showing a Report Page option.",
+   "types": [
+    "Flag and Report"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppdatxzr3vpwy5pngc-sm-766671d4.webp",
    "position": 82,
-   "caption": "Feedback dialog with report reason chips, an optional comment field and Cancel and Submit buttons."
+   "caption": "Feedback dialog with report reason chips, an optional comment field and Cancel and Submit buttons.",
+   "types": [
+    "Feedback",
+    "Flag and Report"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pphbvfnz3jj54xmt26-sm-df5a171f.webp",
    "position": 83,
-   "caption": "Feedback dialog with Inaccurate and Low quality reasons checked and a typed comment ready to submit."
+   "caption": "Feedback dialog with Inaccurate and Low quality reasons checked and a typed comment ready to submit.",
+   "types": [
+    "Feedback",
+    "Flag and Report"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp9b48z01fdefax30m-sm-b6ca1c40.webp",
    "position": 84,
-   "caption": "News article with a toast thanking the user for their feedback after reporting."
+   "caption": "News article with a toast thanking the user for their feedback after reporting.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppw55269ajdekr4z7d-sm-0c213134.webp",
    "position": 85,
-   "caption": "News discover feed of article cards with weather and market widgets and a toast about liking articles."
+   "caption": "News discover feed of article cards with weather and market widgets and a toast about liking articles.",
+   "types": [
+    "Like and Upvote"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppv12x0pz34f6yzfrk-sm-c0567764.webp",
    "position": 86,
-   "caption": "News feed with an options menu showing a dislike action on a featured article card."
+   "caption": "News feed with an options menu showing a dislike action on a featured article card.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pptqw8nxt6detx2vz1-sm-81e476b5.webp",
    "position": 87,
-   "caption": "News feed displaying an in-card confirmation after hiding a story with an undo button."
+   "caption": "News feed displaying an in-card confirmation after hiding a story with an undo button.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppdrfgy4fnc13wpm4n-sm-7c263a25.webp",
    "position": 88,
-   "caption": "Discover news feed with a topic customization card on the right containing interest chips."
+   "caption": "Discover news feed with a topic customization card on the right containing interest chips.",
+   "types": [
+    "Settings and Preferences",
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Card",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppk2qc89080n0hj5dr-sm-3b0b95db.webp",
    "position": 89,
-   "caption": "Curated news feed with top tech and financial stories alongside stock market tickers."
+   "caption": "Curated news feed with top tech and financial stories alongside stock market tickers.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp3zkwgqwnv3fttk6q-sm-c5378755.webp",
    "position": 90,
-   "caption": "Modal dialog over a blurred background for selecting topics and interests to customize feed content."
+   "caption": "Modal dialog over a blurred background for selecting topics and interests to customize feed content.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Chip",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppnskwq0602rfqrhc5-sm-9028a720.webp",
    "position": 91,
-   "caption": "Stock market dashboard with index futures charts, AI market summary, S&P 500 heatmap and prediction markets."
+   "caption": "Stock market dashboard with index futures charts, AI market summary, S&P 500 heatmap and prediction markets.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Accordion",
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppa81fxqfner002jmf-sm-a96c83a6.webp",
    "position": 92,
-   "caption": "Earnings calendar with a week day picker, company earnings summaries and prediction market odds."
+   "caption": "Earnings calendar with a week day picker, company earnings summaries and prediction market odds.",
+   "types": [
+    "Dashboard",
+    "Calendar",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp9dctrqdv87qnmxbn-sm-ebfcc3c4.webp",
    "position": 93,
-   "caption": "Stock screener with a natural-language query field and an empty results area beside a watchlist."
+   "caption": "Stock screener with a natural-language query field and an empty results area beside a watchlist.",
+   "types": [
+    "Filter and Sort",
+    "Search"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp9bnrjaff02bzs23k-sm-168785ca.webp",
    "position": 94,
-   "caption": "Watchlist page with an AI-written summary of stock moves, a performance table and top gainers list."
+   "caption": "Watchlist page with an AI-written summary of stock moves, a performance table and top gainers list.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp6dsdr6z8wf6mjp5r-sm-1fe92097.webp",
    "position": 95,
-   "caption": "Watchlist performance table and multi-line movers chart with time range tabs and equity sector prices."
+   "caption": "Watchlist performance table and multi-line movers chart with time range tabs and equity sector prices.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppjfat1mvpvqpd0jkd-sm-6ceadbd3.webp",
    "position": 96,
-   "caption": "Multi-line stock comparison chart with a legend list, notable price movement timeline and crypto prices."
+   "caption": "Multi-line stock comparison chart with a legend list, notable price movement timeline and crypto prices.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppdd1ve84t8n43jqwj-sm-593c8491.webp",
    "position": 97,
-   "caption": "Notable price movement timeline for Tesla, a two-column watchlist news list and fixed income prices."
+   "caption": "Notable price movement timeline for Tesla, a two-column watchlist news list and fixed income prices.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppf9rqn30yxna3hvsr-sm-4633da65.webp",
    "position": 98,
-   "caption": "Finance dashboard with an S&P 500 heatmap, news cards, top gainers list and equity sector prices."
+   "caption": "Finance dashboard with an S&P 500 heatmap, news cards, top gainers list and equity sector prices.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp7q6grh71wr4srcye-sm-36a56e58.webp",
    "position": 99,
-   "caption": "Market news cards, finance research spaces, sector prices and popular cryptocurrency list."
+   "caption": "Market news cards, finance research spaces, sector prices and popular cryptocurrency list.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppmz6sakqydvxyyfv4-sm-ac96f308.webp",
    "position": 100,
-   "caption": "Bottom of a finance page with crypto and fixed income price lists and a data source disclaimer."
+   "caption": "Bottom of a finance page with crypto and fixed income price lists and a data source disclaimer.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppbch3t047vdsknj8k-sm-1bdbfab8.webp",
    "position": 101,
-   "caption": "Expanded S&P 500 heatmap of stocks grouped by sector, colored green and red by daily change."
+   "caption": "Expanded S&P 500 heatmap of stocks grouped by sector, colored green and red by daily change.",
+   "types": [
+    "Charts"
+   ],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp2fzrjq9hxbp4rk8s-sm-e9d249e6.webp",
    "position": 102,
-   "caption": "S&P 500 heatmap with a hover popover showing Amazon's price, daily change and sector."
+   "caption": "S&P 500 heatmap with a hover popover showing Amazon's price, daily change and sector.",
+   "types": [
+    "Charts"
+   ],
+   "elements": [
+    "Tooltip",
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppmf64h03xzy93x5vc-sm-ae8d0cb7.webp",
    "position": 103,
-   "caption": "Tesla stock overview with an intraday price chart, key stats, company profile and analyst consensus sidebar."
+   "caption": "Tesla stock overview with an intraday price chart, key stats, company profile and analyst consensus sidebar.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pptcjn384eyzc0jfc6-sm-c487cd83.webp",
    "position": 104,
-   "caption": "Financials tab with a yearly key stats table of revenue, margins and net income for Tesla."
+   "caption": "Financials tab with a yearly key stats table of revenue, margins and net income for Tesla.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppp7rf17g1wxwe2sdy-sm-d0829d17.webp",
    "position": 105,
-   "caption": "Earnings call summary for Tesla Q1 with quarter chips, revenue and EPS beats, and AI highlights."
+   "caption": "Earnings call summary for Tesla Q1 with quarter chips, revenue and EPS beats, and AI highlights.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppvd28rz0d47782trq-sm-c91b0eae.webp",
    "position": 106,
-   "caption": "Institutional holders table listing fund managers, filing dates, shares, value and change."
+   "caption": "Institutional holders table listing fund managers, filing dates, shares, value and change.",
+   "types": [],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp9csjas6jnw19pxs4-sm-ae7818b2.webp",
    "position": 107,
-   "caption": "Politicians holding Tesla stock listed with portraits, party tags, districts and min to max values."
+   "caption": "Politicians holding Tesla stock listed with portraits, party tags, districts and min to max values.",
+   "types": [],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppep8z3at1wd5v23p4-sm-e8d6787b.webp",
    "position": 108,
-   "caption": "Prediction market cards for Tesla events showing outcome odds, volume and AI summaries."
+   "caption": "Prediction market cards for Tesla events showing outcome odds, volume and AI summaries.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppxgqqjqd9dbgmd2sp-sm-55552c05.webp",
    "position": 109,
-   "caption": "Historical price data table with date range filters and daily open, high, low, close and volume."
+   "caption": "Historical price data table with date range filters and daily open, high, low, close and volume.",
+   "types": [],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp1k5tdgq6vk1sgy97-sm-9cbf5028.webp",
    "position": 110,
-   "caption": "Analyst ratings table with consensus, price target range and an AI-written ratings synthesis."
+   "caption": "Analyst ratings table with consensus, price target range and an AI-written ratings synthesis.",
+   "types": [],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppw8gjhx95xmd02xwj-sm-75bf592c.webp",
    "position": 111,
-   "caption": "Stock analyst consensus with bullish, neutral and bearish counts, price target range and research report list."
+   "caption": "Stock analyst consensus with bullish, neutral and bearish counts, price target range and research report list.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp2yr3gxejdn9t3c8d-sm-a4e82e3c.webp",
    "position": 112,
-   "caption": "Stock overview with a 5-year price chart, key stats, company profile and analyst consensus panel."
+   "caption": "Stock overview with a 5-year price chart, key stats, company profile and analyst consensus panel.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp10pwahcqf2rvb0nx-sm-3143daca.webp",
    "position": 113,
-   "caption": "Stock price chart with a hover tooltip showing open, close, high, low and volume for a date."
+   "caption": "Stock price chart with a hover tooltip showing open, close, high, low and volume for a date.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Charts"
+   ],
+   "elements": [
+    "Tooltip",
+    "Coach Marks"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppvk55hh38bq9t9mzp-sm-126b7ad2.webp",
    "position": 114,
-   "caption": "Price movement timeline, news stories with thumbnails, earnings history dot chart and prediction markets."
+   "caption": "Price movement timeline, news stories with thumbnails, earnings history dot chart and prediction markets.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pppet832dnfjck3ahx-sm-464ad5d6.webp",
    "position": 115,
-   "caption": "Latest stock news headlines, key issues with bullish and bearish views, prediction markets and peer stocks."
+   "caption": "Latest stock news headlines, key issues with bullish and bearish views, prediction markets and peer stocks.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp899rzexm6sdk5es1-sm-6e9d3123.webp",
    "position": 116,
-   "caption": "Expandable key issues comparing bullish and bearish views side by side, with a peers list."
+   "caption": "Expandable key issues comparing bullish and bearish views side by side, with a peers list.",
+   "types": [],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp7m8cs3fnj1ws94j0-sm-e581af6c.webp",
    "position": 117,
-   "caption": "Stock detail page with a price chart and an open calendar date range picker over the chart."
+   "caption": "Stock detail page with a price chart and an open calendar date range picker over the chart.",
+   "types": [
+    "Filter and Sort",
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp64qj7rnc6mcaxsv7-sm-6f6652f0.webp",
    "position": 118,
-   "caption": "Stock chart with a calendar popover showing a selected date range and an active Apply button."
+   "caption": "Stock chart with a calendar popover showing a selected date range and an active Apply button.",
+   "types": [
+    "Filter and Sort",
+    "Charts",
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppth1a2z5wx6vm5ppe-sm-adc066a7.webp",
    "position": 119,
-   "caption": "Tesla stock overview with a one-week price chart, volume bars, key stats and analyst consensus."
+   "caption": "Tesla stock overview with a one-week price chart, volume bars, key stats and analyst consensus.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp225qdnm16t1p5qqa-sm-4cb5bc32.webp",
    "position": 120,
-   "caption": "Stock overview with a five-year candlestick price chart, key stats and analyst consensus panel."
+   "caption": "Stock overview with a five-year candlestick price chart, key stats and analyst consensus panel.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppps9v6jjnvr3wy9b7-sm-4a83312c.webp",
    "position": 121,
-   "caption": "Share screenshot dialog with a stock chart preview, aspect ratio and theme options, and copy or download."
+   "caption": "Share screenshot dialog with a stock chart preview, aspect ratio and theme options, and copy or download.",
+   "types": [
+    "Share"
+   ],
+   "elements": [
+    "Button",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppasshpthfbmk3g26g-sm-9b654c89.webp",
    "position": 122,
-   "caption": "Share screenshot dialog previewing a dark-theme stock chart in 16:9 with copy and download buttons."
+   "caption": "Share screenshot dialog previewing a dark-theme stock chart in 16:9 with copy and download buttons.",
+   "types": [
+    "Share"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp4da53ky29t9y15nn-sm-0b5d4c96.webp",
    "position": 123,
-   "caption": "Share screenshot dialog with a dark chart preview and a toast confirming the chart was downloaded."
+   "caption": "Share screenshot dialog with a dark chart preview and a toast confirming the chart was downloaded.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppbhht9cw6bwtyjns3-sm-6ca07276.webp",
    "position": 124,
-   "caption": "Stock detail with a 5-year price chart and a chart options popover set to a 1-week price interval."
+   "caption": "Stock detail with a 5-year price chart and a chart options popover set to a 1-week price interval.",
+   "types": [
+    "Set",
+    "Charts"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppa6bagcnsz2k5bvr4-sm-7fd59235.webp",
    "position": 125,
-   "caption": "Stock price chart switched to a 1-month interval in the chart options popover."
+   "caption": "Stock price chart switched to a 1-month interval in the chart options popover.",
+   "types": [
+    "Set",
+    "Charts"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppgvjd667y14enzp3p-sm-f6dfc399.webp",
    "position": 126,
-   "caption": "Stock chart with a 10-period simple moving average line selected in the chart options popover."
+   "caption": "Stock chart with a 10-period simple moving average line selected in the chart options popover.",
+   "types": [
+    "Set",
+    "Charts"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppwpkg62nk0dmj0y5p-sm-a4e950cc.webp",
    "position": 127,
-   "caption": "Tesla stock overview with a monthly price chart, moving average line, key stats and company profile."
+   "caption": "Tesla stock overview with a monthly price chart, moving average line, key stats and company profile.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp5qdzm1rrt6sjk0yx-sm-673368cc.webp",
    "position": 128,
-   "caption": "Stock detail with an intraday chart and a toast confirming TSLA was added to the watchlist."
+   "caption": "Stock detail with an intraday chart and a toast confirming TSLA was added to the watchlist.",
+   "types": [
+    "Acknowledgement and Success",
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp38dze9spnpvgvkdk-sm-1ea77d88.webp",
    "position": 129,
-   "caption": "Finance markets dashboard with index cards, market summary, watchlist, prediction markets and heatmap."
+   "caption": "Finance markets dashboard with index cards, market summary, watchlist, prediction markets and heatmap.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppstapqrr4s5nxtt5v-sm-ec7d9e94.webp",
    "position": 130,
-   "caption": "Watchlist editing dialog with a search field and draggable, removable stock rows and a Done button."
+   "caption": "Watchlist editing dialog with a search field and draggable, removable stock rows and a Done button.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp0xzsnn7ejvgx84zg-sm-8c65a7b1.webp",
    "position": 131,
-   "caption": "Price alert dialog over a Tesla stock page with target price field, notification dropdown and query text."
+   "caption": "Price alert dialog over a Tesla stock page with target price field, notification dropdown and query text.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pphbkn3sdhacnmcda9-sm-8b4edceb.webp",
    "position": 132,
-   "caption": "Price alert dialog with a $420 target price, email notification selected and Save button."
+   "caption": "Price alert dialog with a $420 target price, email notification selected and Save button.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppdb1fry6g7342t1s9-sm-5db6bee4.webp",
    "position": 133,
-   "caption": "Tesla stock detail page with intraday price chart, key stats, company profile and analyst consensus."
+   "caption": "Tesla stock detail page with intraday price chart, key stats, company profile and analyst consensus.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppc73h6b6df8466dfc-sm-d322bc64.webp",
    "position": 134,
-   "caption": "Stock screener tab with a natural-language query box, watchlist and prediction market cards."
+   "caption": "Stock screener tab with a natural-language query box, watchlist and prediction market cards.",
+   "types": [
+    "Filter and Sort",
+    "Search"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pppp9hk37r5wm2vtqh-sm-b5ee1ec6.webp",
    "position": 135,
-   "caption": "Stock screener processing a query with a spinner and \"Researching stocks...\" placeholder."
+   "caption": "Stock screener processing a query with a spinner and \"Researching stocks...\" placeholder.",
+   "types": [
+    "Loading",
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp3g6742kfg61aa7af-sm-49cf83b7.webp",
    "position": 136,
-   "caption": "Stock screener showing a message that the query is not supported by the finance screener."
+   "caption": "Stock screener showing a message that the query is not supported by the finance screener.",
+   "types": [
+    "Empty State",
+    "Error"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppp5mshbgf11qf48zx-sm-63642cfd.webp",
    "position": 137,
-   "caption": "Finance home with an open search dropdown listing a recent ticker and trending stocks."
+   "caption": "Finance home with an open search dropdown listing a recent ticker and trending stocks.",
+   "types": [
+    "Search",
+    "Dashboard"
+   ],
+   "elements": [
+    "Search Bar",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppqqpftc793mze8j05-sm-1b2b89d5.webp",
    "position": 138,
-   "caption": "Search bar typed with \"nv\" showing matching stock suggestions like NVIDIA with prices and changes."
+   "caption": "Search bar typed with \"nv\" showing matching stock suggestions like NVIDIA with prices and changes.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppyq2c89c1sn1pw1x4-sm-c227d056.webp",
    "position": 139,
-   "caption": "Introductory onboarding screen explaining health data features alongside a sample dashboard preview."
+   "caption": "Introductory onboarding screen explaining health data features alongside a sample dashboard preview.",
+   "types": [
+    "Account Setup",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp0rzp2yyex9x1b2af-sm-9e5ad793.webp",
    "position": 140,
-   "caption": "Health goals selection step showing unselected goal options with preview cards on the side."
+   "caption": "Health goals selection step showing unselected goal options with preview cards on the side.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppvpbnhggnwqrx1tz9-sm-7066b85a.webp",
    "position": 141,
-   "caption": "Health goals selection screen with multiple goal options checked."
+   "caption": "Health goals selection screen with multiple goal options checked.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Checkbox",
+    "Tile",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp72w2qg45e8cstb7p-sm-dce9fbae.webp",
    "position": 142,
-   "caption": "Activity level question with unselected radio button options and activity preview cards."
+   "caption": "Activity level question with unselected radio button options and activity preview cards.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppmda89esb2nymwgd1-sm-ba1c64ce.webp",
    "position": 143,
-   "caption": "Activity level selection screen with the sedentary option selected."
+   "caption": "Activity level selection screen with the sedentary option selected.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp3571fy25nmkp4fx6-sm-bd252b6e.webp",
    "position": 144,
-   "caption": "Medical conditions step with a search bar and a scrollable list of conditions to select."
+   "caption": "Medical conditions step with a search bar and a scrollable list of conditions to select.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppxarc5w899cvg6b51-sm-f41b28be.webp",
    "position": 145,
-   "caption": "Filtered search results for medical conditions matching query with options unselected."
+   "caption": "Filtered search results for medical conditions matching query with options unselected.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppg7f32nnbtnnbymwj-sm-7cae8202.webp",
    "position": 146,
-   "caption": "Filtered medical conditions search results with anemia selected."
+   "caption": "Filtered medical conditions search results with anemia selected.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp8pc1x65ryqxn0rre-sm-b707d1c5.webp",
    "position": 147,
-   "caption": "Onboarding step to enter a health bio with a multi-line text input field and progress indicator."
+   "caption": "Onboarding step to enter a health bio with a multi-line text input field and progress indicator.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppp9g1v54z3rpykcjx-sm-be20b391.webp",
    "position": 148,
-   "caption": "Health bio text input step filled with personal wellness goals and navigation buttons."
+   "caption": "Health bio text input step filled with personal wellness goals and navigation buttons.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppde4tcjc326kx9ncw-sm-98cca486.webp",
    "position": 149,
-   "caption": "Wearables connection screen with a search bar and skeleton loading placeholders."
+   "caption": "Wearables connection screen with a search bar and skeleton loading placeholders.",
+   "types": [
+    "Account Setup",
+    "Loading"
+   ],
+   "elements": [
+    "Skeleton"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppxvy778a26p0k7k0f-sm-f2847d57.webp",
    "position": 150,
-   "caption": "Wearables list with connect buttons for services like Fitbit, Google, and Withings."
+   "caption": "Wearables list with connect buttons for services like Fitbit, Google, and Withings.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppyvc4730f74fsmzcd-sm-b3474fa9.webp",
    "position": 151,
-   "caption": "Health dashboard overview with setup tasks, quick workflows, and an AI chat search input."
+   "caption": "Health dashboard overview with setup tasks, quick workflows, and an AI chat search input.",
+   "types": [
+    "Home",
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppszfqh8y9vf3r7900-sm-c53d8cc1.webp",
    "position": 152,
-   "caption": "Consent step explaining wearable data sharing via a third-party provider, beside a health stats card preview."
+   "caption": "Consent step explaining wearable data sharing via a third-party provider, beside a health stats card preview.",
+   "types": [
+    "Feature Info",
+    "Permission"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppw17h3dp5nvvd5ea9-sm-645007f0.webp",
    "position": 153,
-   "caption": "Google sign-in permission page listing health data scopes with unchecked boxes for a third-party app."
+   "caption": "Google sign-in permission page listing health data scopes with unchecked boxes for a third-party app.",
+   "types": [
+    "Permission"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppffz2d5wrdgykpztz-sm-9f053e42.webp",
    "position": 154,
-   "caption": "Google access request with most health data permission checkboxes selected and a partial select-all state."
+   "caption": "Google access request with most health data permission checkboxes selected and a partial select-all state.",
+   "types": [
+    "Permission",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppyrp0cr2k3r920qv3-sm-54948390.webp",
    "position": 155,
-   "caption": "Bottom of a Google permission page with checked health scopes, trust notice and Cancel and Continue buttons."
+   "caption": "Bottom of a Google permission page with checked health scopes, trust notice and Cancel and Continue buttons.",
+   "types": [
+    "Permission"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppmt08yaxx9hcb3gvb-sm-99fa8670.webp",
    "position": 156,
-   "caption": "Health app connection list with search, Connect buttons per wearable and Google shown as connected."
+   "caption": "Health app connection list with search, Connect buttons per wearable and Google shown as connected.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppgs75prv74z2995pv-sm-6604150b.webp",
    "position": 157,
-   "caption": "Setup completion message with three suggested starting actions and a Continue to Health button."
+   "caption": "Setup completion message with three suggested starting actions and a Continue to Health button.",
+   "types": [
+    "Acknowledgement and Success",
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp3f8hmpa796t91znx-sm-510e611a.webp",
    "position": 158,
-   "caption": "Health dashboard home with a sync-in-progress toast, import loading banner and setup checklist accordion."
+   "caption": "Health dashboard home with a sync-in-progress toast, import loading banner and setup checklist accordion.",
+   "types": [
+    "Home",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppqxw3xwajwg9xhk96-sm-803526bf.webp",
    "position": 159,
-   "caption": "Health home with setup checklist, health workflow cards, connectors panel and an ask-anything prompt box."
+   "caption": "Health home with setup checklist, health workflow cards, connectors panel and an ask-anything prompt box.",
+   "types": [
+    "Home",
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pph7pcs8w6x9c8ksfh-sm-7da01df6.webp",
    "position": 160,
-   "caption": "Health dashboard with weekly steps, active minutes and calorie bar charts, connectors panel and workflows."
+   "caption": "Health dashboard with weekly steps, active minutes and calorie bar charts, connectors panel and workflows.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Badge",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pptxhc285wykg8j9ce-sm-cffe2b3e.webp",
    "position": 161,
-   "caption": "Health overview with distance and calorie charts, daily insights, and connectors and health files sidebar."
+   "caption": "Health overview with distance and calorie charts, daily insights, and connectors and health files sidebar.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppwehs99jmpbfxg3bp-sm-964fc632.webp",
    "position": 162,
-   "caption": "Daily health insights with suggested follow-up questions above a grid of guided health workflow cards."
+   "caption": "Daily health insights with suggested follow-up questions above a grid of guided health workflow cards.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Dashboard"
+   ],
+   "elements": [
+    "Card",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppr2ntn5bjm76k1srk-sm-3958eec3.webp",
    "position": 163,
-   "caption": "Grid of guided health workflow cards and health topics with category chips and suggested questions."
+   "caption": "Grid of guided health workflow cards and health topics with category chips and suggested questions.",
+   "types": [
+    "Browse and Discover",
+    "Dashboard"
+   ],
+   "elements": [
+    "Card",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppzkc2pkpcmjj36qd4-sm-8a2a305b.webp",
    "position": 164,
-   "caption": "Latest activity cards and a carousel of curated health articles with photos, sources and like buttons."
+   "caption": "Latest activity cards and a carousel of curated health articles with photos, sources and like buttons.",
+   "types": [
+    "Browse and Discover",
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppzdradyggsfe167h0-sm-ce362e7c.webp",
    "position": 165,
-   "caption": "Steps detail side panel with AI trend summary, previous reading, weekly bar chart and suggested questions."
+   "caption": "Steps detail side panel with AI trend summary, previous reading, weekly bar chart and suggested questions.",
+   "types": [
+    "Charts",
+    "Progress"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppdx4x1t7mgmkwhpe4-sm-37d45063.webp",
    "position": 166,
-   "caption": "Steps detail panel with a tooltip on the weekly trend chart showing the day's step count and date."
+   "caption": "Steps detail panel with a tooltip on the weekly trend chart showing the day's step count and date.",
+   "types": [
+    "Charts",
+    "Progress"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppqze5xz48mg2h1yn0-sm-6554ba23.webp",
    "position": 167,
-   "caption": "Scrolled steps detail panel with trend chart, suggested questions, source chips and a medical disclaimer."
+   "caption": "Scrolled steps detail panel with trend chart, suggested questions, source chips and a medical disclaimer.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Charts"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp5b2mckz9b30x73gq-sm-d7462abd.webp",
    "position": 168,
-   "caption": "Empty files dialog with a filter field, add button and a note that synced files will appear here."
+   "caption": "Empty files dialog with a filter field, add button and a note that synced files will appear here.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp62h5tv1x9r5vcdrg-sm-f7481769.webp",
    "position": 169,
-   "caption": "Files dialog with an add menu open offering to upload files or add connectors."
+   "caption": "Files dialog with an add menu open offering to upload files or add connectors.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dialog",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppmycccfj51xn950rd-sm-7189b6d2.webp",
    "position": 170,
-   "caption": "Files dialog listing a blood test PDF as queued with an uploading progress bar at the bottom."
+   "caption": "Files dialog listing a blood test PDF as queued with an uploading progress bar at the bottom.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppt1j0hy4v5xkannwh-sm-edb31ea2.webp",
    "position": 171,
-   "caption": "Files dialog showing an uploaded blood test PDF marked ready with a full progress bar."
+   "caption": "Files dialog showing an uploaded blood test PDF marked ready with a full progress bar.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pptk1ra778fz0rqtny-sm-192bfa20.webp",
    "position": 172,
-   "caption": "Health dashboard with weekly steps, active minutes and calorie bar charts, insights and an uploaded file."
+   "caption": "Health dashboard with weekly steps, active minutes and calorie bar charts, insights and an uploaded file.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppqpesxzpxp2mfszvw-sm-b15d3884.webp",
    "position": 173,
-   "caption": "Health history tab listing creations and activity categories like workouts, vitals and appointments."
+   "caption": "Health history tab listing creations and activity categories like workouts, vitals and appointments.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppp48wkfmk4gnw986q-sm-4a6f1361.webp",
    "position": 174,
-   "caption": "Empty state for health threads and tasks with an option to start a new task."
+   "caption": "Empty state for health threads and tasks with an option to start a new task.",
+   "types": [
+    "Empty State",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pphznnvy0cdfcc4che-sm-a65f999b.webp",
    "position": 175,
-   "caption": "Modal dialog prompting for a prompt description to start a new health task."
+   "caption": "Modal dialog prompting for a prompt description to start a new health task.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pphwgwckm08ws9t4v1-sm-2056439f.webp",
    "position": 176,
-   "caption": "Modal dialog with entered prompt to summarize lab results before initiating the task."
+   "caption": "Modal dialog with entered prompt to summarize lab results before initiating the task.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppkkjp8j25jpecw5zb-sm-747d8a97.webp",
    "position": 177,
-   "caption": "AI conversation thread processing and responding to a lab results summary task."
+   "caption": "AI conversation thread processing and responding to a lab results summary task.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppth9v3gt3ykfv6wdb-sm-63217f82.webp",
    "position": 178,
-   "caption": "Health history list showing a recently created lab results task under threads."
+   "caption": "Health history list showing a recently created lab results task under threads.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppfv93d01we27vjn6y-sm-d1dd8751.webp",
    "position": 179,
-   "caption": "Workouts history screen listing logged activity sessions with durations and calories."
+   "caption": "Workouts history screen listing logged activity sessions with durations and calories.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppf764heka1e96pbd0-sm-a4bbab7b.webp",
    "position": 180,
-   "caption": "Workout list with an open side drawer displaying metrics and insights for a session."
+   "caption": "Workout list with an open side drawer displaying metrics and insights for a session.",
+   "types": [
+    "Multi-Column Layout"
+   ],
+   "elements": [
+    "Card",
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp65hny565n5qjzfag-sm-f5b7dc22.webp",
    "position": 181,
-   "caption": "Workout detail panel showing activity analysis, related prompt suggestions, and sources."
+   "caption": "Workout detail panel showing activity analysis, related prompt suggestions, and sources.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp9h07k5vdwdy8b1cz-sm-b06db6b4.webp",
    "position": 182,
-   "caption": "Academic search home with a prompt box, subject shortcut buttons and a carousel of trending topic cards."
+   "caption": "Academic search home with a prompt box, subject shortcut buttons and a carousel of trending topic cards.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Text Field",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppfw36k8n5tk0kdwre-sm-e9c38b6a.webp",
    "position": 183,
-   "caption": "Patent search home with a prompt box, quick search buttons and an expanded how-to guide panel."
+   "caption": "Patent search home with a prompt box, quick search buttons and an expanded how-to guide panel.",
+   "types": [
+    "Feature Info",
+    "Search"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp1k0b137j3r7s7sxd-sm-59654591.webp",
    "position": 184,
-   "caption": "Patent search home with collapsed tips panel and a carousel of category cards to explore."
+   "caption": "Patent search home with collapsed tips panel and a carousel of category cards to explore.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppfngp417n4sntxfkj-sm-f0f724f6.webp",
    "position": 185,
-   "caption": "AI answer in progress showing search steps, found patent sources and a thinking indicator."
+   "caption": "AI answer in progress showing search steps, found patent sources and a thinking indicator.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppmvx2bej6f19pxgxq-sm-858212ef.webp",
    "position": 186,
-   "caption": "AI chat answer listing diagnostic imaging patents by modality, with sources and usage panels."
+   "caption": "AI chat answer listing diagnostic imaging patents by modality, with sources and usage panels.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppb2qne3wtz892gjkc-sm-e87cd28e.webp",
    "position": 187,
-   "caption": "End of an AI patent answer with source count, feedback icons and a suggested follow-up question."
+   "caption": "End of an AI patent answer with source count, feedback icons and a suggested follow-up question.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppbvaa3qp6dcvdxzv6-sm-1423d90b.webp",
    "position": 188,
-   "caption": "AI search home with a Scheduled dropdown suggesting portfolio tracker, morning brief and trend research ideas."
+   "caption": "AI search home with a Scheduled dropdown suggesting portfolio tracker, morning brief and trend research ideas.",
+   "types": [],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp924vc64bh4tcvy2g-sm-1b29b181.webp",
    "position": 189,
-   "caption": "AI agent prompt box filled with a request to track stock portfolio performance every hour."
+   "caption": "AI agent prompt box filled with a request to track stock portfolio performance every hour.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppe3fj1ar7rxbn8a76-sm-bef2baaf.webp",
    "position": 190,
-   "caption": "AI chat asking a clarifying question with three numbered options for tracking a portfolio."
+   "caption": "AI chat asking a clarifying question with three numbered options for tracking a portfolio.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppfw8nrw3k5y2z10jv-sm-af534e95.webp",
    "position": 191,
-   "caption": "AI chat clarifying question with the list of tickers option selected and a Continue button."
+   "caption": "AI chat clarifying question with the list of tickers option selected and a Continue button.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp8mw1hb91jm1egnjz-sm-57c02a50.webp",
    "position": 192,
-   "caption": "AI agent reasoning transcript with a confirmation prompt to schedule an hourly stock tracker."
+   "caption": "AI agent reasoning transcript with a confirmation prompt to schedule an hourly stock tracker.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppvxnc729zbyzd6eke-sm-d159d6c2.webp",
    "position": 193,
-   "caption": "AI chat thread summarizing answered setup questions with a scheduled count in the side panel."
+   "caption": "AI chat thread summarizing answered setup questions with a scheduled count in the side panel.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppdbyp8jjf6mkzb5yy-sm-cd7267ae.webp",
    "position": 194,
-   "caption": "AI response confirming a live hourly stock tracker with watchlist, schedule and next run details."
+   "caption": "AI response confirming a live hourly stock tracker with watchlist, schedule and next run details.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppressywbxg8zn55e0-sm-4541409c.webp",
    "position": 195,
-   "caption": "AI agent home with an empty prompt box and a Scheduled button showing one active task."
+   "caption": "AI agent home with an empty prompt box and a Scheduled button showing one active task.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppnxtp6an8727fzxcg-sm-19ed1fe6.webp",
    "position": 196,
-   "caption": "AI computer prompt home with a scheduled-tasks dropdown showing an hourly stock portfolio tracker."
+   "caption": "AI computer prompt home with a scheduled-tasks dropdown showing an hourly stock portfolio tracker.",
+   "types": [],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppjy6cj1s2bq18efwn-sm-7247d0fd.webp",
    "position": 197,
-   "caption": "AI search home with a tooltip explaining incognito sessions that expire after 24 hours."
+   "caption": "AI search home with a tooltip explaining incognito sessions that expire after 24 hours.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp9mzspt7364cxpdkr-sm-936b4b0a.webp",
    "position": 198,
-   "caption": "Incognito mode prompt page noting threads won't be saved to history and expire after 24 hours."
+   "caption": "Incognito mode prompt page noting threads won't be saved to history and expire after 24 hours.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppms5jjgfe3e6qnjv8-sm-f815da97.webp",
    "position": 199,
-   "caption": "Incognito prompt box with a typed query and a list of autocomplete search suggestions below."
+   "caption": "Incognito prompt box with a typed query and a list of autocomplete search suggestions below.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppk07j2n0gx220cghz-sm-a12e5261.webp",
    "position": 200,
-   "caption": "AI answer to a business plan request with sectioned text, source citations and a follow-up field."
+   "caption": "AI answer to a business plan request with sectioned text, source citations and a follow-up field.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp5g3hkcah91sb5efh-sm-f8965d24.webp",
    "position": 201,
-   "caption": "Intro to an AI agent workspace with template shortcuts, sources and usage panels and a prompt field."
+   "caption": "Intro to an AI agent workspace with template shortcuts, sources and usage panels and a prompt field.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppt9cycsjq4vnfqrsh-sm-215c3e09.webp",
    "position": 202,
-   "caption": "Agent sessions list grouped by date, with a scheduled task, attachment chips and filter tabs."
+   "caption": "Agent sessions list grouped by date, with a scheduled task, attachment chips and filter tabs.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppbkbca2aac59mx518-sm-dfa4bd9e.webp",
    "position": 203,
-   "caption": "Agent sessions list with collapsed date groups and one scheduled hourly tracking task."
+   "caption": "Agent sessions list with collapsed date groups and one scheduled hourly tracking task.",
+   "types": [],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pps2wcp4b0srd2d7kp-sm-1fb450a8.webp",
    "position": 204,
-   "caption": "List of AI agent sessions grouped by date with filter chips, a search field and a prompt box below."
+   "caption": "List of AI agent sessions grouped by date with filter chips, a search field and a prompt box below.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pptnayvm1an770aet9-sm-2fa72966.webp",
    "position": 205,
-   "caption": "Session search results for “skill” with matching text snippets highlighted under each session title."
+   "caption": "Session search results for “skill” with matching text snippets highlighted under each session title.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp8g4s19s6d26kcetd-sm-714d1b51.webp",
    "position": 206,
-   "caption": "Empty Spaces page with a “No Spaces yet” message, a View examples link and a New space button."
+   "caption": "Empty Spaces page with a “No Spaces yet” message, a View examples link and a New space button.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pptky20qcw1nkq09ph-sm-dabee88f.webp",
    "position": 207,
-   "caption": "Pinned Spaces list with emoji icons, private or shared status, update times and pin icons."
+   "caption": "Pinned Spaces list with emoji icons, private or shared status, update times and pin icons.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pppdv7n5ef8bxqc1yf-sm-57e01010.webp",
    "position": 208,
-   "caption": "Empty create-space dialog with title, optional description and instructions fields over a dimmed page."
+   "caption": "Empty create-space dialog with title, optional description and instructions fields over a dimmed page.",
+   "types": [],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pps9e6z65zpf1gj59x-sm-ed05c2d0.webp",
    "position": 209,
-   "caption": "Create-space dialog filled with a Health & Wellness title, description and custom AI instructions."
+   "caption": "Create-space dialog filled with a Health & Wellness title, description and custom AI instructions.",
+   "types": [],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppe9x4e5srgpfg2sy9-sm-151d56ba.webp",
    "position": 210,
-   "caption": "Emoji picker popover with search and category icons open over the create-space dialog."
+   "caption": "Emoji picker popover with search and category icons open over the create-space dialog.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pps4xmbqnnpwh6jcxd-sm-301fc6cc.webp",
    "position": 211,
-   "caption": "Completed create-space dialog showing a chosen emoji icon next to the title, ready to create."
+   "caption": "Completed create-space dialog showing a chosen emoji icon next to the title, ready to create.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp7jyqj4j7r88nr2mx-sm-6956939b.webp",
    "position": 212,
-   "caption": "Sharing dialog to add people by email, list who has access and set general link access."
+   "caption": "Sharing dialog to add people by email, list who has access and set general link access.",
+   "types": [
+    "Invite Teammates",
+    "Share"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp76rnap26r1t6bv0j-sm-c7ef54a3.webp",
    "position": 213,
-   "caption": "Share dialog with an email typed into the add-people field and the owner listed under access."
+   "caption": "Share dialog with an email typed into the add-people field and the owner listed under access.",
+   "types": [
+    "Invite Teammates",
+    "Share"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp588weq2as9755725-sm-fc0194eb.webp",
    "position": 214,
-   "caption": "Share dialog listing an invited collaborator with Can edit permission and an Invited toast."
+   "caption": "Share dialog listing an invited collaborator with Can edit permission and an Invited toast.",
+   "types": [
+    "Invite Teammates",
+    "Share"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppkmvhjg4dqqef80x8-sm-73bbe2d9.webp",
    "position": 215,
-   "caption": "New space page with emoji header, suggested sessions, chat composer and side panels for instructions and files."
+   "caption": "New space page with emoji header, suggested sessions, chat composer and side panels for instructions and files.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppsp8wsbhz627pcbp9-sm-86387dca.webp",
    "position": 216,
-   "caption": "Workspace page with a sessions list, a side panel for instructions, files, skills and links, and a prompt box."
+   "caption": "Workspace page with a sessions list, a side panel for instructions, files, skills and links, and a prompt box.",
+   "types": [
+    "User / Group Profile",
+    "Dashboard",
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppd5y5hpgxfebg8sfq-sm-2c5e7758.webp",
    "position": 217,
-   "caption": "Scrolled workspace with breadcrumb header, sessions list and side panel showing a scheduled daily session."
+   "caption": "Scrolled workspace with breadcrumb header, sessions list and side panel showing a scheduled daily session.",
+   "types": [
+    "User / Group Profile",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp363za1d7ts92s9s0-sm-e37cc2dc.webp",
    "position": 218,
-   "caption": "Credits popover listing plan, purchased and bonus credits with Add credits and manage usage buttons."
+   "caption": "Credits popover listing plan, purchased and bonus credits with Add credits and manage usage buttons.",
+   "types": [
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppnb084ev52d8nvcen-sm-54f2ba52.webp",
    "position": 219,
-   "caption": "Workspace side panel with a website link entered in the Links field and an Add link button."
+   "caption": "Workspace side panel with a website link entered in the Links field and an Add link button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppta4zm3p3d92nebr9-sm-f7040ad5.webp",
    "position": 220,
-   "caption": "Workspace with a newly added website listed under Links in the side panel and suggested prompts."
+   "caption": "Workspace with a newly added website listed under Links in the side panel and suggested prompts.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppf4z27txbhkb29wfx-sm-6a7001c1.webp",
    "position": 221,
-   "caption": "Workspace with a more-options menu open showing Manage Memory, Unpin Space and Delete Space."
+   "caption": "Workspace with a more-options menu open showing Manage Memory, Unpin Space and Delete Space.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp14aqyk5m9mtqy9jx-sm-d0e7bae3.webp",
    "position": 222,
-   "caption": "Space Memory dialog with an off toggle for referencing personal sessions and a memory search field."
+   "caption": "Space Memory dialog with an off toggle for referencing personal sessions and a memory search field.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppq6327egbdg2ja1yk-sm-ef48351b.webp",
    "position": 223,
-   "caption": "Space Memory dialog with the personal sessions toggle switched on and a memory search field."
+   "caption": "Space Memory dialog with the personal sessions toggle switched on and a memory search field.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppn6ryar7tb2qd9qdz-sm-935cff8c.webp",
    "position": 224,
-   "caption": "Grid of space template cards with emoji icons and category tabs like Life, Finance and Education."
+   "caption": "Grid of space template cards with emoji icons and category tabs like Life, Finance and Education.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Tab",
+    "Card",
+    "Grid List"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppvhaedqvz8eejy891-sm-509ef4d0.webp",
    "position": 225,
-   "caption": "Quiz space page with past sessions, a prompt box and side panel for instructions, files, skills and links."
+   "caption": "Quiz space page with past sessions, a prompt box and side panel for instructions, files, skills and links.",
+   "types": [
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp1fqj9458gbzg70f3-sm-15431aca.webp",
    "position": 226,
-   "caption": "Pinned spaces list with an open menu offering Manage Memory, Unpin Space and Delete Space."
+   "caption": "Pinned spaces list with an open menu offering Manage Memory, Unpin Space and Delete Space.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppmfgy7bdrhb0mwsja-sm-9a9abe9b.webp",
    "position": 227,
-   "caption": "Spaces list split into Pinned and Your Spaces sections, with the unpinned space moved below."
+   "caption": "Spaces list split into Pinned and Your Spaces sections, with the unpinned space moved below.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp9c6fqh7ja02dp1hf-sm-2a7f0cc7.webp",
    "position": 228,
-   "caption": "Grid of generated artifacts with image thumbnails, filter chips and a grid or list view toggle."
+   "caption": "Grid of generated artifacts with image thumbnails, filter chips and a grid or list view toggle.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppf2163d9ey37xmk40-sm-901c72bc.webp",
    "position": 229,
-   "caption": "Artifacts library grid of image and document thumbnails with filter chips and a sidebar."
+   "caption": "Artifacts library grid of image and document thumbnails with filter chips and a sidebar.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppcwvxpa7aqzypc5m5-sm-79b549d0.webp",
    "position": 230,
-   "caption": "Artifacts grid in selection mode with one item checked and Pin, Download, Delete, Cancel actions."
+   "caption": "Artifacts grid in selection mode with one item checked and Pin, Download, Delete, Cancel actions.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppet86fhekkhsgd5cy-sm-6d00b933.webp",
    "position": 231,
-   "caption": "Artifacts grid with six items selected and bulk Pin, Download and Delete buttons in the header."
+   "caption": "Artifacts grid with six items selected and bulk Pin, Download and Delete buttons in the header.",
+   "types": [
+    "Action Option",
+    "Delete",
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp9e31fawkpkjyrq25-sm-a96d1f62.webp",
    "position": 232,
-   "caption": "Dialog asking to confirm deleting six artifacts over a blurred grid, with Cancel and red Delete."
+   "caption": "Dialog asking to confirm deleting six artifacts over a blurred grid, with Cancel and red Delete.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppkvrpay0rwa47rhr8-sm-8a7e17cc.webp",
    "position": 233,
-   "caption": "Artifacts grid after removal with a toast confirming six artifacts were deleted."
+   "caption": "Artifacts grid after removal with a toast confirming six artifacts were deleted.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppmgvcxcetgk37wm58-sm-69c9f261.webp",
    "position": 234,
-   "caption": "Artifacts grid with a filter dropdown listing types like reports, documents, images and audio."
+   "caption": "Artifacts grid with a filter dropdown listing types like reports, documents, images and audio.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppymw3rfdkbh5fb53t-sm-b2c6ebf6.webp",
    "position": 235,
-   "caption": "Artifacts filtered to Documents with a removable filter chip and one document result."
+   "caption": "Artifacts filtered to Documents with a removable filter chip and one document result.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppg2ttcf0rpdmdny93-sm-56cff357.webp",
    "position": 236,
-   "caption": "Empty state saying no artifacts match after filtering by Apps, with the filter menu open."
+   "caption": "Empty state saying no artifacts match after filtering by Apps, with the filter menu open.",
+   "types": [
+    "Empty State",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppvpgccf5zxqxcydb6-sm-b2637578.webp",
    "position": 237,
-   "caption": "Artifacts library in list view showing generated images and documents grouped by month with timestamps."
+   "caption": "Artifacts library in list view showing generated images and documents grouped by month with timestamps.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp4z9dgd1ptzswf118-sm-84a28eed.webp",
    "position": 238,
-   "caption": "Connectors directory with grid cards of integrations like Google Drive, Gmail and Figma, grouped by category."
+   "caption": "Connectors directory with grid cards of integrations like Google Drive, Gmail and Figma, grouped by category.",
+   "types": [
+    "Settings and Preferences",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pph55g96cwrqc4q3hg-sm-005e2b4b.webp",
    "position": 239,
-   "caption": "Connected integrations filter showing Gmail with Calendar and Health and Fitness Apps cards with checkmarks."
+   "caption": "Connected integrations filter showing Gmail with Calendar and Health and Fitness Apps cards with checkmarks.",
+   "types": [
+    "Settings and Preferences",
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp211bz3htjxrwxy85-sm-e47e0c19.webp",
    "position": 240,
-   "caption": "Skills page listing reusable AI capabilities as cards with descriptions and a create skill button."
+   "caption": "Skills page listing reusable AI capabilities as cards with descriptions and a create skill button.",
+   "types": [
+    "Settings and Preferences",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppnw77hpmgwgbjsarn-sm-953c1d14.webp",
    "position": 241,
-   "caption": "Workflows gallery with recommended task templates as cards and a media category list below."
+   "caption": "Workflows gallery with recommended task templates as cards and a media category list below.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppvr7afgdbzj1dfxdh-sm-bc84e6bb.webp",
    "position": 242,
-   "caption": "Memory page with a folder tree and an empty state prompting an upgrade to smarter memory."
+   "caption": "Memory page with a folder tree and an empty state prompting an upgrade to smarter memory.",
+   "types": [
+    "Empty State",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppvm1wt7vc0ztat3q5-sm-09203045.webp",
    "position": 243,
-   "caption": "Gmail with Calendar connector dialog listing tool permissions with Allow and Disable toggles."
+   "caption": "Gmail with Calendar connector dialog listing tool permissions with Allow and Disable toggles.",
+   "types": [
+    "Feature Info",
+    "Permission"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp2887tq0wkhfzae5b-sm-6530bfea.webp",
    "position": 244,
-   "caption": "Connector dialog with read-only tools set to Disable and write tools showing a Mixed permission state."
+   "caption": "Connector dialog with read-only tools set to Disable and write tools showing a Mixed permission state.",
+   "types": [
+    "Permission",
+    "Set"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp7s44x7rhpr41bg2q-sm-6350d58a.webp",
    "position": 245,
-   "caption": "Google sign-in consent page with unchecked checkboxes for contacts, calendar and Gmail access scopes."
+   "caption": "Google sign-in consent page with unchecked checkboxes for contacts, calendar and Gmail access scopes.",
+   "types": [
+    "Permission"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppsktf50gdm42dsay6-sm-26108d03.webp",
    "position": 246,
-   "caption": "Google consent page with all access permission checkboxes selected for the connector."
+   "caption": "Google consent page with all access permission checkboxes selected for the connector.",
+   "types": [
+    "Permission",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppfjvhhtdkzc03xgab-sm-2bc4ba6d.webp",
    "position": 247,
-   "caption": "Bottom of Google consent page with checked scopes, trust notice and Cancel and Continue buttons."
+   "caption": "Bottom of Google consent page with checked scopes, trust notice and Cancel and Continue buttons.",
+   "types": [
+    "Confirmation",
+    "Permission"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppxdr4d5effe0g0es0-sm-7ecbe0f2.webp",
    "position": 248,
-   "caption": "Authentication successful message with a check mark icon and a Close button on a dark background."
+   "caption": "Authentication successful message with a check mark icon and a Close button on a dark background.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pps8vx88c7mp9mzgrv-sm-c795850b.webp",
    "position": 249,
-   "caption": "Gmail with Calendar connector dialog marked Connected, showing linked account and tool permissions."
+   "caption": "Gmail with Calendar connector dialog marked Connected, showing linked account and tool permissions.",
+   "types": [
+    "Feature Info",
+    "Permission"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp9zrk8qjwh56vtr7x-sm-f88af3e1.webp",
    "position": 250,
-   "caption": "Connectors page with a connected Gmail card and grids of available integrations grouped by category."
+   "caption": "Connectors page with a connected Gmail card and grids of available integrations grouped by category.",
+   "types": [
+    "Settings and Preferences",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card",
+    "Avatar",
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppsv38fyvrwhtfm7qd-sm-e14b4f17.webp",
    "position": 251,
-   "caption": "Gmail with Calendar connector modal with tool permission toggles and a Disconnect option in an open menu."
+   "caption": "Gmail with Calendar connector modal with tool permission toggles and a Disconnect option in an open menu.",
+   "types": [
+    "Settings and Preferences",
+    "Action Option"
+   ],
+   "elements": [
+    "Dialog",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pptx82pkh8q5exszkp-sm-2678a92b.webp",
    "position": 252,
-   "caption": "Confirmation dialog asking to disconnect a connector, with Cancel and red Disconnect buttons over a blurred modal."
+   "caption": "Confirmation dialog asking to disconnect a connector, with Cancel and red Disconnect buttons over a blurred modal.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppb2nvkjgcvvmz2fkb-sm-689bf02c.webp",
    "position": 253,
-   "caption": "Connectors directory with grids of integration cards, filter pills and a toast confirming uninstall."
+   "caption": "Connectors directory with grids of integration cards, filter pills and a toast confirming uninstall.",
+   "types": [
+    "Acknowledgement and Success",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp2jvkb78gej5k824y-sm-a23bf044.webp",
    "position": 254,
-   "caption": "Empty add custom connector dialog with icon upload, name, description and MCP server URL fields."
+   "caption": "Empty add custom connector dialog with icon upload, name, description and MCP server URL fields.",
+   "types": [],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppdw6gh4ddh9gh8f4d-sm-09510eae.webp",
    "position": 255,
-   "caption": "Custom connector dialog with an uploaded black logo icon and empty name and URL fields."
+   "caption": "Custom connector dialog with an uploaded black logo icon and empty name and URL fields.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pppanrqyjmgwceks8y-sm-2d69a501.webp",
    "position": 256,
-   "caption": "Custom connector dialog with name and description filled in and a blurred MCP server URL."
+   "caption": "Custom connector dialog with name and description filled in and a blurred MCP server URL.",
+   "types": [],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp3wnfa46e9n383h4p-sm-edcd2605.webp",
    "position": 257,
-   "caption": "Expanded advanced section of a connector dialog with OAuth authentication, client ID and transport selects."
+   "caption": "Expanded advanced section of a connector dialog with OAuth authentication, client ID and transport selects.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppb5gpkeqhaqcn961p-sm-3fe9cd38.webp",
    "position": 258,
-   "caption": "Connector dialog with the risk acknowledgement checkbox ticked and the Add button now enabled."
+   "caption": "Connector dialog with the risk acknowledgement checkbox ticked and the Add button now enabled.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppdv9q7rmbckhnvz9t-sm-586cc754.webp",
    "position": 259,
-   "caption": "Connector dialog showing a red error message that the server doesn't support automatic registration."
+   "caption": "Connector dialog showing a red error message that the server doesn't support automatic registration.",
+   "types": [
+    "Error"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp0j0bzxrbaa414rht-sm-5a36714f.webp",
    "position": 260,
-   "caption": "Wide modal of a skill's markdown file with an About sidebar, file list and formatted guidance text."
+   "caption": "Wide modal of a skill's markdown file with an About sidebar, file list and formatted guidance text.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppwww641136yay4vxz-sm-a644708d.webp",
    "position": 261,
-   "caption": "Skill modal scrolled to a headline formula table and bulleted CTA rules and gotchas."
+   "caption": "Skill modal scrolled to a headline formula table and bulleted CTA rules and gotchas.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp2xtzaq9fnxa3pgey-sm-a0be1e0b.webp",
    "position": 262,
-   "caption": "Skills library grid of skill cards with a Create skill dropdown offering create with Computer or upload."
+   "caption": "Skills library grid of skill cards with a Create skill dropdown offering create with Computer or upload.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppwy6c8sq9fp0mxr8f-sm-c04878f8.webp",
    "position": 263,
-   "caption": "Computer sessions list with a prefilled prompt to create a skill and a ready-to-submit toast."
+   "caption": "Computer sessions list with a prefilled prompt to create a skill and a ready-to-submit toast.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp44m0h2f9tvqvct09-sm-c66bc56c.webp",
    "position": 264,
-   "caption": "AI chat thread where the assistant loads a skill guide and asks what the new skill should do."
+   "caption": "AI chat thread where the assistant loads a skill guide and asks what the new skill should do.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppj4nv4htwvbegzt30-sm-1466fa21.webp",
    "position": 265,
-   "caption": "AI chat thread with a reply typed into the composer describing the skill as formatting meeting notes."
+   "caption": "AI chat thread with a reply typed into the composer describing the skill as formatting meeting notes.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppewpmz8qemz7cs021-sm-5c0b654f.webp",
    "position": 266,
-   "caption": "AI chat asking a multiple-choice question about the skill's main input, step 1 of 4, with a skip button."
+   "caption": "AI chat asking a multiple-choice question about the skill's main input, step 1 of 4, with a skip button.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppja5g0wrzhw4kyetz-sm-1fbde198.webp",
    "position": 267,
-   "caption": "AI clarifying question card with the Both / flexible option selected and a Continue button."
+   "caption": "AI clarifying question card with the Both / flexible option selected and a Continue button.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppctygn9377p4cey3g-sm-68421f0b.webp",
    "position": 268,
-   "caption": "AI question card, step 2 of 4, listing unchecked fields to include in each action item."
+   "caption": "AI question card, step 2 of 4, listing unchecked fields to include in each action item.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppz7y3qa3ydvrqgjrq-sm-ca1728d2.webp",
    "position": 269,
-   "caption": "AI question card with owner, context and other checkboxes ticked and a Continue button."
+   "caption": "AI question card with owner, context and other checkboxes ticked and a Continue button.",
+   "types": [
+    "Quiz",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox",
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppzzxhhmab14wjj327-sm-c69d699a.webp",
    "position": 270,
-   "caption": "AI chat asking a multiple-choice question about action item fields, with checkboxes and Continue button."
+   "caption": "AI chat asking a multiple-choice question about action item fields, with checkboxes and Continue button.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppr732j878s65bdext-sm-d0906630.webp",
    "position": 271,
-   "caption": "AI chat reply with a generated SKILL file preview, download menu and command input below."
+   "caption": "AI chat reply with a generated SKILL file preview, download menu and command input below.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppwvsbb1ce8xx0btzv-sm-fdc0c2be.webp",
    "position": 272,
-   "caption": "AI chat with generated skill file and an expanded usage panel showing credits used by media type."
+   "caption": "AI chat with generated skill file and an expanded usage panel showing credits used by media type.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppyj8t6tcwykj2xvga-sm-2d59bdc9.webp",
    "position": 273,
-   "caption": "AI chat with generated skill file and a floating prompt outline list on the right edge."
+   "caption": "AI chat with generated skill file and a floating prompt outline list on the right edge.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppf6wnb1m9n9mmvg7r-sm-520d053c.webp",
    "position": 274,
-   "caption": "AI chat thread where the assistant loads a skill guide and asks what the new skill should do."
+   "caption": "AI chat thread where the assistant loads a skill guide and asks what the new skill should do.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppf3g00xmxrxpwsjce-sm-26991d09.webp",
    "position": 275,
-   "caption": "AI chat with a generated skill file card showing an Open SKILL hover overlay."
+   "caption": "AI chat with a generated skill file card showing an Open SKILL hover overlay.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pppctc3ae2a85g7s4e-sm-3c435e45.webp",
    "position": 276,
-   "caption": "Split view with AI chat on the left and the open skill document in a side panel with View and Edit."
+   "caption": "Split view with AI chat on the left and the open skill document in a side panel with View and Edit.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pps555yp4tchmg6gp7-sm-5a5b76b5.webp",
    "position": 277,
-   "caption": "Split view of AI chat and version 2 of a skill document showing example input and output code blocks."
+   "caption": "Split view of AI chat and version 2 of a skill document showing example input and output code blocks.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppc19k8cbrjwsp3hhm-sm-36a2fa1c.webp",
    "position": 278,
-   "caption": "Split view with an AI chat on the left and a skill document in edit mode with an inline edit prompt on the right."
+   "caption": "Split view with an AI chat on the left and a skill document in edit mode with an inline edit prompt on the right.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppaa8xhx8zch93zrnn-sm-7f5dd309.webp",
    "position": 279,
-   "caption": "Skill document with a highlighted passage selected for an inline edit and a change prompt field above it."
+   "caption": "Skill document with a highlighted passage selected for an inline edit and a change prompt field above it.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppew57e8xa2kzc61h5-sm-4c9724b5.webp",
    "position": 280,
-   "caption": "Inline edit prompt filled with a request to add due dates, attached to a highlighted passage in a document."
+   "caption": "Inline edit prompt filled with a request to add due dates, attached to a highlighted passage in a document.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp7scjswbye66ptrc9-sm-7e6320c7.webp",
    "position": 281,
-   "caption": "Chat panel showing a submitted inline edit request and AI starting work beside the skill document preview."
+   "caption": "Chat panel showing a submitted inline edit request and AI starting work beside the skill document preview.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp0efvjkg8mpr0h43t-sm-16784134.webp",
    "position": 282,
-   "caption": "AI chat summarizing a due date field added to a skill, with the updated v2 document shown on the right."
+   "caption": "AI chat summarizing a due date field added to a skill, with the updated v2 document shown on the right.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppn423fx4ggrpnyqbz-sm-224a0104.webp",
    "position": 283,
-   "caption": "AI agent session showing a generated skill file with a 'Create a fork of this session' banner above the prompt box."
+   "caption": "AI agent session showing a generated skill file with a 'Create a fork of this session' banner above the prompt box.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pphwx4fne8q72g7nqv-sm-19bfeb7d.webp",
    "position": 284,
-   "caption": "AI session with fork banner active and a typed prompt asking to create an example of the skill."
+   "caption": "AI session with fork banner active and a typed prompt asking to create an example of the skill.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp0gw29tp9nmb8v9mn-sm-2794962e.webp",
    "position": 285,
-   "caption": "Forked AI session labeled 'Forked from' the original, with the agent loading a skill and showing raw notes."
+   "caption": "Forked AI session labeled 'Forked from' the original, with the agent loading a skill and showing raw notes.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp9ty75gxcsyerq9g3-sm-65f17ade.webp",
    "position": 286,
-   "caption": "AI response listing action items, key decisions and open questions extracted from meeting notes."
+   "caption": "AI response listing action items, key decisions and open questions extracted from meeting notes.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppvyksg5ena4fmetth-sm-41277f2f.webp",
    "position": 287,
-   "caption": "AI session with a 'Collapse pane' tooltip shown over the side panel toggle in the top bar."
+   "caption": "AI session with a 'Collapse pane' tooltip shown over the side panel toggle in the top bar.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppjcsvghfnrffhv17y-sm-76b122e8.webp",
    "position": 288,
-   "caption": "AI session with the right side panel collapsed, widening the conversation with a skill file preview."
+   "caption": "AI session with the right side panel collapsed, widening the conversation with a skill file preview.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppx77yjpqnv9y4mdn9-sm-28ac1819.webp",
    "position": 289,
-   "caption": "Session options menu open with pin, rename, add to space, archive and delete actions."
+   "caption": "Session options menu open with pin, rename, add to space, archive and delete actions.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppym9zbnng0ztqtx2b-sm-315da07f.webp",
    "position": 290,
-   "caption": "Sessions list filtered to Archived, showing one archived session with a file tag and timestamp."
+   "caption": "Sessions list filtered to Archived, showing one archived session with a file tag and timestamp.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppds1c3bghtx11p6sc-sm-47ae3812.webp",
    "position": 291,
-   "caption": "Upload skills dialog listing file requirements above an empty drag-and-drop zone over a dimmed skills page."
+   "caption": "Upload skills dialog listing file requirements above an empty drag-and-drop zone over a dimmed skills page.",
+   "types": [
+    "Import and Export"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp1jmpaag2srzr6w95-sm-17ae2b3a.webp",
    "position": 292,
-   "caption": "Upload skills dialog with a SKILL.md file uploaded and checked, shown below the drag-and-drop zone."
+   "caption": "Upload skills dialog with a SKILL.md file uploaded and checked, shown below the drag-and-drop zone.",
+   "types": [],
+   "elements": [
+    "Dialog",
+    "Link"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp1zmcn0whn7pn4c4g-sm-ef2f44f0.webp",
    "position": 293,
-   "caption": "Skills page with a two-column grid of skill cards, a toggled-on custom skill, filter chips and search."
+   "caption": "Skills page with a two-column grid of skill cards, a toggled-on custom skill, filter chips and search.",
+   "types": [
+    "Settings and Preferences",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppgjd1z80tbbrvp151-sm-6980fb76.webp",
    "position": 294,
-   "caption": "My skills filter showing a single uploaded skill card with its toggle switched on."
+   "caption": "My skills filter showing a single uploaded skill card with its toggle switched on.",
+   "types": [
+    "Settings and Preferences",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppnt8jjsvhqxn5a5jm-sm-4f887946.webp",
    "position": 295,
-   "caption": "Modal dialog with a form to configure parameters for generating video thumbnails."
+   "caption": "Modal dialog with a form to configure parameters for generating video thumbnails.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppp0k2zq6kcxpfyvde-sm-4963a574.webp",
    "position": 296,
-   "caption": "Modal dialog for thumbnail creator with filled video title and selected styles."
+   "caption": "Modal dialog for thumbnail creator with filled video title and selected styles.",
+   "types": [],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppad09rwsr0t81qh2n-sm-37a0a3b5.webp",
    "position": 297,
-   "caption": "Thumbnail creator dialog showing expanded additional settings with upload zones."
+   "caption": "Thumbnail creator dialog showing expanded additional settings with upload zones.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppw4xpszjmvaxjcdxe-sm-8dc5c6f5.webp",
    "position": 298,
-   "caption": "Thumbnail creator modal dialog with entered brand kit font settings."
+   "caption": "Thumbnail creator modal dialog with entered brand kit font settings.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp65cp0t8qkwpen7gb-sm-05551679.webp",
    "position": 299,
-   "caption": "Thumbnail creator modal dialog with an uploaded face photo file attached."
+   "caption": "Thumbnail creator modal dialog with an uploaded face photo file attached.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppy7n62vwz4fptek6h-sm-5b7d9ab9.webp",
    "position": 300,
-   "caption": "Thumbnail creator dialog scrolled down to display additional treatment options."
+   "caption": "Thumbnail creator dialog scrolled down to display additional treatment options.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppgmktt2as7ptmh4ag-sm-ac84d75c.webp",
    "position": 301,
-   "caption": "AI agent chat workspace displaying workflow execution progress and log steps."
+   "caption": "AI agent chat workspace displaying workflow execution progress and log steps.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppja6jarmxxf2rkae8-sm-20db9b6e.webp",
    "position": 302,
-   "caption": "AI agent conversation output showing generated thumbnail image concepts and details."
+   "caption": "AI agent conversation output showing generated thumbnail image concepts and details.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pppdc4bej60tbzfajq-sm-8ce83357.webp",
    "position": 303,
-   "caption": "AI task result with four generated thumbnail images, a progress checklist and an artifacts sidebar."
+   "caption": "AI task result with four generated thumbnail images, a progress checklist and an artifacts sidebar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppvwajh5kthe23fr4g-sm-1dc4686e.webp",
    "position": 304,
-   "caption": "Workflows library with a grid of suggested workflow cards, browse and pinned tabs, and a search field."
+   "caption": "Workflows library with a grid of suggested workflow cards, browse and pinned tabs, and a search field.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppwsspm8hqamvk8zb5-sm-06b84d9f.webp",
    "position": 305,
-   "caption": "Workflows library with the Thumbnail creator card now marked with a pin icon in the list."
+   "caption": "Workflows library with the Thumbnail creator card now marked with a pin icon in the list.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppx2364n8t3fwmw64b-sm-17a60b7b.webp",
    "position": 306,
-   "caption": "Pinned workflows tab showing a single pinned Thumbnail creator card."
+   "caption": "Pinned workflows tab showing a single pinned Thumbnail creator card.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppv69zcsh1fb3d1zym-sm-ae7ab243.webp",
    "position": 307,
-   "caption": "Empty history page reading \"No sessions yet\" with type, temporary sessions and sort filters."
+   "caption": "Empty history page reading \"No sessions yet\" with type, temporary sessions and sort filters.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp4th4jj3ykbjeq6zh-sm-00d1fc2e.webp",
    "position": 308,
-   "caption": "History list of past search and computer sessions with type labels, space tags and timestamps."
+   "caption": "History list of past search and computer sessions with type labels, space tags and timestamps.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp73kjmxp0kjykmn86-sm-4f30e362.webp",
    "position": 309,
-   "caption": "Session history table with type labels, topic tags, timestamps, filters and a sort dropdown in a sidebar layout."
+   "caption": "Session history table with type labels, topic tags, timestamps, filters and a sort dropdown in a sidebar layout.",
+   "types": [],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppjyk89wxat3j5wjde-sm-66072e7a.webp",
    "position": 310,
-   "caption": "History list in selection mode with one session checked and Cancel and Delete buttons at the top."
+   "caption": "History list in selection mode with one session checked and Cancel and Delete buttons at the top.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppgarsze9hwk5mzwja-sm-ec6a3332.webp",
    "position": 311,
-   "caption": "History list with four sessions checked for bulk deletion and a red Delete button."
+   "caption": "History list with four sessions checked for bulk deletion and a red Delete button.",
+   "types": [
+    "Delete",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp1k76ap8yb4x2tp18-sm-ab174ef7.webp",
    "position": 312,
-   "caption": "Confirmation dialog asking to delete 4 sessions over a blurred history list, with Cancel and Delete."
+   "caption": "Confirmation dialog asking to delete 4 sessions over a blurred history list, with Cancel and Delete.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pps381s2v92eves8hd-sm-5932ac50.webp",
    "position": 313,
-   "caption": "Updated session history list after the selected sessions were removed, with filters and sort."
+   "caption": "Updated session history list after the selected sessions were removed, with filters and sort.",
+   "types": [],
+   "elements": [
+    "Badge",
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp16x8qeeftcsybrjy-sm-6448948e.webp",
    "position": 314,
-   "caption": "Session history list with a Type filter dropdown open showing All, Deep research, Computer and more."
+   "caption": "Session history list with a Type filter dropdown open showing All, Deep research, Computer and more.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp6fs0kzynhghjwta0-sm-693a38f0.webp",
    "position": 315,
-   "caption": "History list filtered to Computer sessions with an active Type filter chip and sort control."
+   "caption": "History list filtered to Computer sessions with an active Type filter chip and sort control.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppa5s7t3fp4y68eqr8-sm-b2d43245.webp",
    "position": 316,
-   "caption": "Filtered session history with temporary sessions set to show and results sorted newest first."
+   "caption": "Filtered session history with temporary sessions set to show and results sorted newest first.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppw8k03gn9vp8kh7m7-sm-c79859c7.webp",
    "position": 317,
-   "caption": "Computer session history sorted oldest first, with filter and sort chips above the list."
+   "caption": "Computer session history sorted oldest first, with filter and sort chips above the list.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pph792ep17hf7j2qq8-sm-80e6cab6.webp",
    "position": 318,
-   "caption": "Plan picker with Personal, Education and Business tabs comparing Pro and Max cards with feature lists."
+   "caption": "Plan picker with Personal, Education and Business tabs comparing Pro and Max cards with feature lists.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppkkz18ew02f3t7fvk-sm-dd06d0cd.webp",
    "position": 319,
-   "caption": "Checkout form with currency choice, card and billing fields beside a Pro plan order summary."
+   "caption": "Checkout form with currency choice, card and billing fields beside a Pro plan order summary.",
+   "types": [
+    "Checkout",
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppdpgx5cw5tt30enfz-sm-ce0df4e0.webp",
    "position": 320,
-   "caption": "Payment form with SGD/USD currency choice, card or US bank account options and a $200 order summary."
+   "caption": "Payment form with SGD/USD currency choice, card or US bank account options and a $200 order summary.",
+   "types": [
+    "Checkout",
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pppgdf3gzp7d847454-sm-a4e73ad9.webp",
    "position": 321,
-   "caption": "Filled card details with an optional panel to save info for faster checkout, beside the order summary."
+   "caption": "Filled card details with an optional panel to save info for faster checkout, beside the order summary.",
+   "types": [
+    "Checkout",
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp17h95dk0qs298eaq-sm-83d92d7e.webp",
    "position": 322,
-   "caption": "Scrolled checkout form showing saved-info fields and empty billing name, country and address inputs."
+   "caption": "Scrolled checkout form showing saved-info fields and empty billing name, country and address inputs.",
+   "types": [
+    "Billing",
+    "Checkout"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppb6knv5t8fckdkqq9-sm-dee6fbe0.webp",
    "position": 323,
-   "caption": "Billing address field with an autocomplete dropdown of suggested addresses and updated tax total."
+   "caption": "Billing address field with an autocomplete dropdown of suggested addresses and updated tax total.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": [
+    "Text Field",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppq2hs1s7a0j9h8heg-sm-b605312c.webp",
    "position": 324,
-   "caption": "Completed billing address with city, state and ZIP fields next to a Pro plan summary and pay button."
+   "caption": "Completed billing address with city, state and ZIP fields next to a Pro plan summary and pay button.",
+   "types": [
+    "Billing",
+    "Checkout"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppc1cx5xjvfxh4gdjg-sm-9bcfb5bd.webp",
    "position": 325,
-   "caption": "Checkout with annual billing toggled off, showing a $20 monthly total beside the filled billing form."
+   "caption": "Checkout with annual billing toggled off, showing a $20 monthly total beside the filled billing form.",
+   "types": [
+    "Checkout",
+    "Pricing"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp405p1y2ny39cvcxw-sm-8e30de0e.webp",
    "position": 326,
-   "caption": "Welcome to Pro dialog with a glowing orb photo, plan perks text, and Maybe later and Try Computer buttons."
+   "caption": "Welcome to Pro dialog with a glowing orb photo, plan perks text, and Maybe later and Try Computer buttons.",
+   "types": [
+    "Acknowledgement and Success",
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppbnr0fx9qcr7xc5eh-sm-c5e20438.webp",
    "position": 327,
-   "caption": "AI search home with a centered prompt box, sidebar navigation, and a setup checklist card in the corner."
+   "caption": "AI search home with a centered prompt box, sidebar navigation, and a setup checklist card in the corner.",
+   "types": [
+    "Goal and Task",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pprkcfen710c8tw2nq-sm-d5a80a5e.webp",
    "position": 328,
-   "caption": "Dialog with checkmark and bell cards asking to enable notifications for completed or blocked tasks."
+   "caption": "Dialog with checkmark and bell cards asking to enable notifications for completed or blocked tasks.",
+   "types": [
+    "Permission",
+    "Notifications"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp078ajqtyf88v7ady-sm-250630ca.webp",
    "position": 329,
-   "caption": "Search home with a toast confirming notifications enabled and a setup checklist with two items crossed off."
+   "caption": "Search home with a toast confirming notifications enabled and a setup checklist with two items crossed off.",
+   "types": [
+    "Acknowledgement and Success",
+    "Home",
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppne0gr6jdxdr2xpkr-sm-f5a971b2.webp",
    "position": 330,
-   "caption": "Account menu opened from the sidebar with settings, upgrade plan, install apps, appearance, language, sign out."
+   "caption": "Account menu opened from the sidebar with settings, upgrade plan, install apps, appearance, language, sign out.",
+   "types": [
+    "Settings and Preferences",
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppk8x5yb1h5jhgth1p-sm-93063ce8.webp",
    "position": 331,
-   "caption": "Two download cards for the AI search app and a browser, each with device mockups, QR code, and platform list."
+   "caption": "Two download cards for the AI search app and a browser, each with device mockups, QR code, and platform list.",
+   "types": [],
+   "elements": [
+    "Button",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp2x4g5qrq7h91xqbs-sm-9752edb8.webp",
    "position": 332,
-   "caption": "AI search home in light mode with an account menu open and an Appearance submenu listing Light, Dark, System."
+   "caption": "AI search home in light mode with an account menu open and an Appearance submenu listing Light, Dark, System.",
+   "types": [
+    "Settings and Preferences",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppygn3q4s63r3nc0jf-sm-d542c3a9.webp",
    "position": 333,
-   "caption": "AI search home switched to dark theme with the account menu showing Dark selected under Appearance."
+   "caption": "AI search home switched to dark theme with the account menu showing Dark selected under Appearance.",
+   "types": [
+    "Settings and Preferences",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppe862mvjgz45e94yj-sm-67256a9a.webp",
    "position": 334,
-   "caption": "Dark intro page for an AI agent feature with a welcome message, template buttons and a prompt box."
+   "caption": "Dark intro page for an AI agent feature with a welcome message, template buttons and a prompt box.",
+   "types": [
+    "Feature Info",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppxsf26az1z8pwz7w0-sm-386e05d7.webp",
    "position": 335,
-   "caption": "Dark grid of space templates with emoji icons and category tabs such as Life, Finance and Education."
+   "caption": "Dark grid of space templates with emoji icons and category tabs such as Life, Finance and Education.",
+   "types": [
+    "Browse and Discover",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppwa72m45msq8sc5cv-sm-71a01e32.webp",
    "position": 336,
-   "caption": "Dark space page for a quiz assistant with past sessions, instructions, files, skills and a prompt box."
+   "caption": "Dark space page for a quiz assistant with past sessions, instructions, files, skills and a prompt box.",
+   "types": [
+    "User / Group Profile",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppqrh32rc5h14epecz-sm-ac757f18.webp",
    "position": 337,
-   "caption": "Dark connectors directory with filter chips, a search field and cards for apps like Google Drive and Notion."
+   "caption": "Dark connectors directory with filter chips, a search field and cards for apps like Google Drive and Notion.",
+   "types": [
+    "Browse and Discover",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppz6swq4m5qwhz2cq0-sm-45e56852.webp",
    "position": 338,
-   "caption": "Account menu open from the sidebar with a language submenu listing English, Spanish, French and more."
+   "caption": "Account menu open from the sidebar with a language submenu listing English, Spanish, French and more.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp0meend7dbe2d6k1t-sm-c91c7d5d.webp",
    "position": 339,
-   "caption": "AI search home page shown in Spanish with a centered prompt box and sidebar navigation."
+   "caption": "AI search home page shown in Spanish with a centered prompt box and sidebar navigation.",
+   "types": [
+    "Home",
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp0f7nav9xg6vp5q3p-sm-cfa2e092.webp",
    "position": 340,
-   "caption": "AI agent welcome message in Spanish with template suggestion buttons above a prompt input."
+   "caption": "AI agent welcome message in Spanish with template suggestion buttons above a prompt input.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppsh9vs78dreb6ckyq-sm-652e01dd.webp",
    "position": 341,
-   "caption": "Connectors directory in Spanish with filter chips and cards for Gmail, Google Drive, Notion and more."
+   "caption": "Connectors directory in Spanish with filter chips and cards for Gmail, Google Drive, Notion and more.",
+   "types": [
+    "Settings and Preferences",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppvb5js6h77dbzfdsx-sm-f9532b8d.webp",
    "position": 342,
-   "caption": "Account menu with a Help submenu listing help center, changelog, keyboard shortcuts and support."
+   "caption": "Account menu with a Help submenu listing help center, changelog, keyboard shortcuts and support.",
+   "types": [
+    "Action Option",
+    "Help and Support"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppm15b8f6fmmfz9knc-sm-90f54927.webp",
    "position": 343,
-   "caption": "Keyboard shortcuts dialog listing general, navigation and interface commands with key combos."
+   "caption": "Keyboard shortcuts dialog listing general, navigation and interface commands with key combos.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppvg28sf88kk9a4w7p-sm-5596532f.webp",
    "position": 344,
-   "caption": "Signed-out AI search home with a prompt box, two promo cards and a sign in link in the sidebar."
+   "caption": "Signed-out AI search home with a prompt box, two promo cards and a sign in link in the sidebar.",
+   "types": [
+    "Home",
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppp8q4jcb0r80hb106-sm-a951144f.webp",
    "position": 345,
-   "caption": "Empty notifications popover above the sidebar on an AI search home with a centered prompt box."
+   "caption": "Empty notifications popover above the sidebar on an AI search home with a centered prompt box.",
+   "types": [
+    "Empty State",
+    "Notifications"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp78456gdgw19r110k-sm-70f21846.webp",
    "position": 346,
-   "caption": "Notifications popover listing task updates marked action needed with timestamps, over an AI search home."
+   "caption": "Notifications popover listing task updates marked action needed with timestamps, over an AI search home.",
+   "types": [
+    "Notifications"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pphzc3g339dx6xjq1p-sm-b7905c61.webp",
    "position": 347,
-   "caption": "AI search home with collapsed icon-only sidebar and a setup checklist card in the bottom corner."
+   "caption": "AI search home with collapsed icon-only sidebar and a setup checklist card in the bottom corner.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Side Navigation"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp1qed0jhn9e5zy78p-sm-8e91e921.webp",
    "position": 348,
-   "caption": "Account settings modal with avatar, name, username, subscription plan, annual switch offer and security."
+   "caption": "Account settings modal with avatar, name, username, subscription plan, annual switch offer and security.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppye8m74rrhrqc8z0s-sm-c20143d2.webp",
    "position": 349,
-   "caption": "Scrolled account settings showing subscription, two-factor setup, sign out options and delete account."
+   "caption": "Scrolled account settings showing subscription, two-factor setup, sign out options and delete account.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp9er1qzqb3a9gv4n1-sm-53af45f6.webp",
    "position": 350,
-   "caption": "Preferences modal with light, dark and auto theme previews, answer font choice, language dropdowns and toggles."
+   "caption": "Preferences modal with light, dark and auto theme previews, answer font choice, language dropdowns and toggles.",
+   "types": [
+    "Settings and Preferences",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pptmnx6qxfv69e6482-sm-c0774226.webp",
    "position": 351,
-   "caption": "Scrolled preferences with language dropdowns, toggles and AI model and data retention settings."
+   "caption": "Scrolled preferences with language dropdowns, toggles and AI model and data retention settings.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppa5cndvxy4w9fxgyy-sm-244d634d.webp",
    "position": 352,
-   "caption": "Personalization settings with occupation and company fields, custom instructions box and location sharing."
+   "caption": "Personalization settings with occupation and company fields, custom instructions box and location sharing.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppmb7ver31p504qf0y-sm-4dd2f894.webp",
    "position": 353,
-   "caption": "Scrolled personalization with location sharing, response style dropdowns, health profile and finance watchlist."
+   "caption": "Scrolled personalization with location sharing, response style dropdowns, health profile and finance watchlist.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppn86sdkm4ff3tc6vd-sm-a8481636.webp",
    "position": 354,
-   "caption": "Memory settings with search history and notes toggles plus an upgrade prompt for smarter memory."
+   "caption": "Memory settings with search history and notes toggles plus an upgrade prompt for smarter memory.",
+   "types": [
+    "Settings and Preferences",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppj6zav31r7y0vpyfr-sm-d541219c.webp",
    "position": 355,
-   "caption": "Notifications settings with a scheduled search prompt, template cards, empty schedule list and price alerts."
+   "caption": "Notifications settings with a scheduled search prompt, template cards, empty schedule list and price alerts.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp85mxp8y1gcn3747s-sm-307a54ef.webp",
    "position": 356,
-   "caption": "Notification settings modal with price alerts for TSLA and delivery dropdowns for each notification category."
+   "caption": "Notification settings modal with price alerts for TSLA and delivery dropdowns for each notification category.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppg69esyar281f82kw-sm-0676c2ca.webp",
    "position": 357,
-   "caption": "Usage-based credits panel showing 4,000 available credits, a grant table, saved Visa card and auto-refill toggle."
+   "caption": "Usage-based credits panel showing 4,000 available credits, a grant table, saved Visa card and auto-refill toggle.",
+   "types": [
+    "Billing",
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pppwy0ce5bek9hjx1j-sm-004dfd96.webp",
    "position": 358,
-   "caption": "Credit usage breakdown by text, image, video and audio above a paginated table of sessions and credits spent."
+   "caption": "Credit usage breakdown by text, image, video and audio above a paginated table of sessions and credits spent.",
+   "types": [
+    "Billing"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppvb4hz19rce2gkq10-sm-15e97d1f.webp",
    "position": 359,
-   "caption": "Analytics panel with total credit and active day stats, a 7/30/90 day range picker and a credit usage bar chart."
+   "caption": "Analytics panel with total credit and active day stats, a 7/30/90 day range picker and a credit usage bar chart.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppv9n5dty5r2dp6rpe-sm-96572c40.webp",
    "position": 360,
-   "caption": "Credit usage bar chart with a hover tooltip showing 229 credits used on June 12, 2026."
+   "caption": "Credit usage bar chart with a hover tooltip showing 229 credits used on June 12, 2026.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Tab",
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppj784tvcccbv8s86c-sm-85df21e1.webp",
    "position": 361,
-   "caption": "Analytics with a stacked artifacts bar chart, empty connectors panel and horizontal bars for skill usage."
+   "caption": "Analytics with a stacked artifacts bar chart, empty connectors panel and horizontal bars for skill usage.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppkqnvehxzvf0ck8kh-sm-a7d9544f.webp",
    "position": 362,
-   "caption": "Analytics panels with empty connectors and spaces charts beside skill uses and task duration bar lists."
+   "caption": "Analytics panels with empty connectors and spaces charts beside skill uses and task duration bar lists.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppqygxt01jqyccjdks-sm-39b4c421.webp",
    "position": 363,
-   "caption": "Computer settings with a single toggle for an extended context window that uses more credits."
+   "caption": "Computer settings with a single toggle for an extended context window that uses more credits.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppbyths0r2w6frxf00-sm-d7d249c4.webp",
    "position": 364,
-   "caption": "Skills settings modal listing browser shortcuts and prompt triggers."
+   "caption": "Skills settings modal listing browser shortcuts and prompt triggers.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Banner",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppxdrzppwsnwg1h6tq-sm-3c9054d3.webp",
    "position": 365,
-   "caption": "Account settings modal displaying profile details, subscription management, and security options."
+   "caption": "Account settings modal displaying profile details, subscription management, and security options.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp46y3xrnswzb40a2s-sm-88b38d3a.webp",
    "position": 366,
-   "caption": "Change username dialog with a text field over the dimmed account settings page."
+   "caption": "Change username dialog with a text field over the dimmed account settings page.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppxxxb34r1nwhd9ycv-sm-0dc20039.webp",
    "position": 367,
-   "caption": "Change username pop-up dialog with an active text input field."
+   "caption": "Change username pop-up dialog with an active text input field.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp6w896cmxvztkat4m-sm-40dbe97a.webp",
    "position": 368,
-   "caption": "Change username dialog showing a character rule validation message."
+   "caption": "Change username dialog showing a character rule validation message.",
+   "types": [
+    "Error",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp8962wqeshv46g4a4-sm-5c4cee10.webp",
    "position": 369,
-   "caption": "Change username modal with character constraint validation text displayed."
+   "caption": "Change username modal with character constraint validation text displayed.",
+   "types": [
+    "Error",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppabz1zxxhx11nj7bt-sm-cb4442a9.webp",
    "position": 370,
-   "caption": "Account preferences modal displaying profile information, plan status, and security settings."
+   "caption": "Account preferences modal displaying profile information, plan status, and security settings.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppb8n0bxrb3wkajmtx-sm-d0468b1c.webp",
    "position": 371,
-   "caption": "Pro subscription dialog with monthly plan, next billing date, saved Visa card and invoice table."
+   "caption": "Pro subscription dialog with monthly plan, next billing date, saved Visa card and invoice table.",
+   "types": [
+    "Billing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pppjcpaxbaxqf78qbc-sm-df53393d.webp",
    "position": 372,
-   "caption": "Subscription dialog with a Manage menu open showing upgrade plan and cancel subscription options."
+   "caption": "Subscription dialog with a Manage menu open showing upgrade plan and cancel subscription options.",
+   "types": [
+    "Billing",
+    "Cancel"
+   ],
+   "elements": [
+    "Dialog",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp9r28wmeez9xcfdt8-sm-79bc2922.webp",
    "position": 373,
-   "caption": "Cancellation survey dialog asking why the user wants to cancel, with reason options and a disabled button."
+   "caption": "Cancellation survey dialog asking why the user wants to cancel, with reason options and a disabled button.",
+   "types": [
+    "Feedback",
+    "Cancel"
+   ],
+   "elements": [
+    "Radio Button",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppjkac6eqh2nwggej2-sm-4e3af95c.webp",
    "position": 374,
-   "caption": "Cancellation survey dialog with the reason \"try it temporarily\" selected and Continue enabled."
+   "caption": "Cancellation survey dialog with the reason \"try it temporarily\" selected and Continue enabled.",
+   "types": [
+    "Feedback",
+    "Cancel"
+   ],
+   "elements": [
+    "Radio Button",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppk6phv9sd8qft55da-sm-5af9b0ad.webp",
    "position": 375,
-   "caption": "Retention dialog listing Pro features lost on cancel, with an abstract image and Keep Pro button."
+   "caption": "Retention dialog listing Pro features lost on cancel, with an abstract image and Keep Pro button.",
+   "types": [
+    "Confirmation",
+    "Subscription and Paywall",
+    "Cancel"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppecej1sppb5hrahpb-sm-77c345d3.webp",
    "position": 376,
-   "caption": "Dialog to choose cancelling the subscription at the end of the billing period, with go back option."
+   "caption": "Dialog to choose cancelling the subscription at the end of the billing period, with go back option.",
+   "types": [
+    "Confirmation",
+    "Cancel"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppm8260zc46zmmbrnr-sm-d96d5268.webp",
    "position": 377,
-   "caption": "AI prompt home page with a sidebar and a toast confirming the cancellation is scheduled."
+   "caption": "AI prompt home page with a sidebar and a toast confirming the cancellation is scheduled.",
+   "types": [
+    "Acknowledgement and Success",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp0f90k01fc6da65ax-sm-1367c06a.webp",
    "position": 378,
-   "caption": "Subscription dialog showing the plan will be canceled on a date, with a Resubscribe button and invoices."
+   "caption": "Subscription dialog showing the plan will be canceled on a date, with a Resubscribe button and invoices.",
+   "types": [
+    "Billing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppapdnh9m2ygh9p1b0-sm-ad28b9e3.webp",
    "position": 379,
-   "caption": "Two-factor authentication setup dialog with a QR code to scan and a manual setup key."
+   "caption": "Two-factor authentication setup dialog with a QR code to scan and a manual setup key.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppejtvwn4n0vxdpwsz-sm-8c7b7226.webp",
    "position": 380,
-   "caption": "Dialog asking for a 6-digit authenticator code, with an empty code field and Verify button."
+   "caption": "Dialog asking for a 6-digit authenticator code, with an empty code field and Verify button.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppmvg9syk9gzqe3drh-sm-06970785.webp",
    "position": 381,
-   "caption": "Authenticator verification dialog with a six-digit code entered and a Verify button."
+   "caption": "Authenticator verification dialog with a six-digit code entered and a Verify button.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppthwy8mwejzrp9cez-sm-125956f3.webp",
    "position": 382,
-   "caption": "Dialog listing ten backup codes in two columns with Copy codes and Done buttons."
+   "caption": "Dialog listing ten backup codes in two columns with Copy codes and Done buttons.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppqx346yvm9k4jvfx2-sm-3f40216c.webp",
    "position": 383,
-   "caption": "Success dialog with a check mark confirming two-factor authentication is now enabled."
+   "caption": "Success dialog with a check mark confirming two-factor authentication is now enabled.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppevgyehy20arjg567-sm-09ec86d4.webp",
    "position": 384,
-   "caption": "Account settings modal showing profile, subscription and security with two-factor authentication enabled."
+   "caption": "Account settings modal showing profile, subscription and security with two-factor authentication enabled.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Side Navigation"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pprsq5pz5gz3vmkn27-sm-1549b9e6.webp",
    "position": 385,
-   "caption": "Dialog to disable two-factor authentication with an empty code field and a red Disable 2FA button."
+   "caption": "Dialog to disable two-factor authentication with an empty code field and a red Disable 2FA button.",
+   "types": [
+    "Verification",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pps5zfhym6wftygw80-sm-a93abf63.webp",
    "position": 386,
-   "caption": "Disable two-factor authentication dialog with a code entered and a red Disable 2FA button."
+   "caption": "Disable two-factor authentication dialog with a code entered and a red Disable 2FA button.",
+   "types": [
+    "Verification",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppq5qepk60xz8aq46y-sm-4bd81483.webp",
    "position": 387,
-   "caption": "Confirm account deletion dialog explaining data removal, with Cancel and Confirm Deletion buttons."
+   "caption": "Confirm account deletion dialog explaining data removal, with Cancel and Confirm Deletion buttons.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppw6j2yxeexdn5hsxm-sm-cbaefcd5.webp",
    "position": 388,
-   "caption": "Settings modal with appearance theme cards, answer font options, language dropdowns and an autosuggest toggle."
+   "caption": "Settings modal with appearance theme cards, answer font options, language dropdowns and an autosuggest toggle.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppbnp8mrdygcxghsyv-sm-19241fbd.webp",
    "position": 389,
-   "caption": "AI answer thread about healthy habits with bulleted text, source tags, sources panel and a command input."
+   "caption": "AI answer thread about healthy habits with bulleted text, source tags, sources panel and a command input.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppy3dk6d5h7vn7cbrg-sm-7e4ef60e.webp",
    "position": 390,
-   "caption": "Preferences settings with autosuggest switched off, serif font and auto theme selected."
+   "caption": "Preferences settings with autosuggest switched off, serif font and auto theme selected.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppbc7r8xcfemfqwjw6-sm-01f27774.webp",
    "position": 391,
-   "caption": "Settings with an open dropdown listing image generation models like Nano Banana 2 and GPT Image 2."
+   "caption": "Settings with an open dropdown listing image generation models like Nano Banana 2 and GPT Image 2.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp1d76vvttkmbyrjeh-sm-868af996.webp",
    "position": 392,
-   "caption": "Preferences settings showing Nano Banana 2 chosen as the image generation model and AI data retention toggle."
+   "caption": "Preferences settings showing Nano Banana 2 chosen as the image generation model and AI data retention toggle.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppdhw7fbrc1eftv7qh-sm-ab6a2272.webp",
    "position": 393,
-   "caption": "Personalization settings modal with occupation, company, birth date, gender and custom instructions fields."
+   "caption": "Personalization settings modal with occupation, company, birth date, gender and custom instructions fields.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppanwyaqfxakznk67t-sm-5649f51b.webp",
    "position": 394,
-   "caption": "Date of birth dialog with an empty mm/dd/yyyy entry field and a Done button."
+   "caption": "Date of birth dialog with an empty mm/dd/yyyy entry field and a Done button.",
+   "types": [
+    "My Account and Profile",
+    "Date and Time"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppp9v4z6w6pcnyj7va-sm-c227800d.webp",
    "position": 395,
-   "caption": "Date of birth dialog with 02/18/1995 entered and a Done button to confirm."
+   "caption": "Date of birth dialog with 02/18/1995 entered and a Done button to confirm.",
+   "types": [
+    "My Account and Profile",
+    "Date and Time"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp2dszwhdf00z6592j-sm-e920b7f2.webp",
    "position": 396,
-   "caption": "Personalization settings showing the saved birth date with a Profile updated toast in the corner."
+   "caption": "Personalization settings showing the saved birth date with a Profile updated toast in the corner.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp09k7dg1zfhmggt4x-sm-36617f8c.webp",
    "position": 397,
-   "caption": "Gender dialog listing Male, Female and Other options with none selected and a Done button."
+   "caption": "Gender dialog listing Male, Female and Other options with none selected and a Done button.",
+   "types": [
+    "My Account and Profile",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp3w0wm5a4c560a3x0-sm-241c6168.webp",
    "position": 398,
-   "caption": "Gender dialog with Male selected among Male, Female and Other options and a Done button."
+   "caption": "Gender dialog with Male selected among Male, Female and Other options and a Done button.",
+   "types": [
+    "My Account and Profile",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pprfgdad1xb0ns27fk-sm-1d4ddb5f.webp",
    "position": 399,
-   "caption": "Personalization settings showing saved birth date and gender with a Profile updated toast."
+   "caption": "Personalization settings showing saved birth date and gender with a Profile updated toast.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppmy8d7tvyx42skq95-sm-00d57884.webp",
    "position": 400,
-   "caption": "Personalization settings with an Information updated toast after saving and a disabled Save button."
+   "caption": "Personalization settings with an Information updated toast after saving and a disabled Save button.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppzs4s7wgms877pd8r-sm-f2fb2957.webp",
    "position": 401,
-   "caption": "Scheduled search dialog with instructions, space, daily schedule, expiration date and notification fields."
+   "caption": "Scheduled search dialog with instructions, space, daily schedule, expiration date and notification fields.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppy3qsxr1srb2dm7er-sm-de7f4444.webp",
    "position": 402,
-   "caption": "Scheduled search dialog with a space dropdown open listing three spaces with emoji icons."
+   "caption": "Scheduled search dialog with a space dropdown open listing three spaces with emoji icons.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dialog",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp2wv1gnxw5a1sgg3m-sm-6928c508.webp",
    "position": 403,
-   "caption": "Scheduled search dialog with Health & Wellness space selected and daily 9:00 PM schedule."
+   "caption": "Scheduled search dialog with Health & Wellness space selected and daily 9:00 PM schedule.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp61pvhzd595cdbw3s-sm-02726fd0.webp",
    "position": 404,
-   "caption": "Scheduled search dialog with a time dropdown open listing half-hour evening times."
+   "caption": "Scheduled search dialog with a time dropdown open listing half-hour evening times.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp21qcmz9p3jkwp0nv-sm-ed397cd7.webp",
    "position": 405,
-   "caption": "Scheduled search dialog updated to run daily at 10:00 PM in the Health & Wellness space."
+   "caption": "Scheduled search dialog updated to run daily at 10:00 PM in the Health & Wellness space.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppe56yr0exh80wqxb6-sm-abaca0c8.webp",
    "position": 406,
-   "caption": "Scheduled search dialog with a June 2026 calendar open for choosing an expiration date."
+   "caption": "Scheduled search dialog with a June 2026 calendar open for choosing an expiration date.",
+   "types": [
+    "Calendar",
+    "Date and Time"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppzk78wb52k3m7azms-sm-cb6077a0.webp",
    "position": 407,
-   "caption": "Scheduled search dialog showing a 6/30/2026 expiration date with daily 10:00 PM schedule."
+   "caption": "Scheduled search dialog showing a 6/30/2026 expiration date with daily 10:00 PM schedule.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppdv0xzkzwqkfm654t-sm-2c1351f1.webp",
    "position": 408,
-   "caption": "Scheduled search dialog with expanded model options for mode, model and sources, and email notifications."
+   "caption": "Scheduled search dialog with expanded model options for mode, model and sources, and email notifications.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppc6ehwtj0g2spm5yg-sm-3b0ad9eb.webp",
    "position": 409,
-   "caption": "Modal dialog for configuring a recurring scheduled AI search with frequency, date, and model settings."
+   "caption": "Modal dialog for configuring a recurring scheduled AI search with frequency, date, and model settings.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppj7nrtn50qq5rvcmx-sm-8cfbe7a1.webp",
    "position": 410,
-   "caption": "Scheduled search setup modal with an open dropdown menu to select connector sources."
+   "caption": "Scheduled search setup modal with an open dropdown menu to select connector sources.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp2h4wyq4szwasa5tk-sm-66934ee2.webp",
    "position": 411,
-   "caption": "Dropdown menu showing multiple sources selected with checkboxes in the scheduled search dialog."
+   "caption": "Dropdown menu showing multiple sources selected with checkboxes in the scheduled search dialog.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppp9aq35vqqzb0bb2b-sm-4f8f01b6.webp",
    "position": 412,
-   "caption": "Scheduled search creation dialog configured with sources and ready to be saved."
+   "caption": "Scheduled search creation dialog configured with sources and ready to be saved.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppsaqrxqmv8pzngbrh-sm-d3ba794f.webp",
    "position": 413,
-   "caption": "Notifications settings modal showing a scheduled search creation input and preset topic cards."
+   "caption": "Notifications settings modal showing a scheduled search creation input and preset topic cards.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp7q2grfdmyq9996rp-sm-95897224.webp",
    "position": 414,
-   "caption": "Notification settings page with an open menu displaying an option to send a test browser notification."
+   "caption": "Notification settings page with an open menu displaying an option to send a test browser notification.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppm45b5jg2ywmj1cc4-sm-a82b3421.webp",
    "position": 415,
-   "caption": "Notification settings view showing a confirmation toast indicating a test notification was sent."
+   "caption": "Notification settings view showing a confirmation toast indicating a test notification was sent.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppev6rn6y0yrzexy93-sm-5747c303.webp",
    "position": 416,
-   "caption": "Notification settings in a modal with a dropdown of Email and Browser notification checkboxes open."
+   "caption": "Notification settings in a modal with a dropdown of Email and Browser notification checkboxes open.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pppd0zsmjqnbn4kpf5-sm-04f75f32.webp",
    "position": 417,
-   "caption": "Notification categories with an open dropdown where Email and Browser notification are both unchecked."
+   "caption": "Notification categories with an open dropdown where Email and Browser notification are both unchecked.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppwhedmk6q0m92mnjd-sm-0db49b8e.webp",
    "position": 418,
-   "caption": "Notification settings listing categories with per-category email and browser delivery selects."
+   "caption": "Notification settings listing categories with per-category email and browser delivery selects.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppb3ndyw2j2r4jdqc5-sm-9ef3a376.webp",
    "position": 419,
-   "caption": "Add credits dialog on auto-refill tab with refill amount, monthly limit error and saved Visa card."
+   "caption": "Add credits dialog on auto-refill tab with refill amount, monthly limit error and saved Visa card.",
+   "types": [
+    "Error",
+    "Billing",
+    "Set"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppdzk5ttmms651k6tf-sm-c33d5947.webp",
    "position": 420,
-   "caption": "Add credits dialog on one-time purchase tab with empty amount, preset amounts and zero total."
+   "caption": "Add credits dialog on one-time purchase tab with empty amount, preset amounts and zero total.",
+   "types": [
+    "Billing"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pphks0bgdrw0p9t7ah-sm-943c2af8.webp",
    "position": 421,
-   "caption": "One-time credit purchase dialog with $5 entered for 500 credits and an active Purchase button."
+   "caption": "One-time credit purchase dialog with $5 entered for 500 credits and an active Purchase button.",
+   "types": [
+    "Billing",
+    "Checkout"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppbsnq9w293geb7w7w-sm-90c2a45f.webp",
    "position": 422,
-   "caption": "Usage and credits settings with a payment success toast and available credit balance of 3,570."
+   "caption": "Usage and credits settings with a payment success toast and available credit balance of 3,570.",
+   "types": [
+    "Acknowledgement and Success",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp1d45ccfrc575v9qf-sm-b078d7a1.webp",
    "position": 423,
-   "caption": "Usage and credits page showing 4,070 credits, a grants table with purchased and bonus credits."
+   "caption": "Usage and credits page showing 4,070 credits, a grants table with purchased and bonus credits.",
+   "types": [
+    "Billing",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppf3anq1h5s7yyx1jg-sm-cf5392bb.webp",
    "position": 424,
-   "caption": "Auto-refill dialog with refill amount, monthly max charge fields, saved Visa card and Save button."
+   "caption": "Auto-refill dialog with refill amount, monthly max charge fields, saved Visa card and Save button.",
+   "types": [
+    "Wallet and Balance",
+    "Set"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppxkq0ktp0yqy0w977-sm-a68728aa.webp",
    "position": 425,
-   "caption": "Auto-refill dialog with refill amount and monthly limit both lowered to $5 for 500 credits."
+   "caption": "Auto-refill dialog with refill amount and monthly limit both lowered to $5 for 500 credits.",
+   "types": [
+    "Wallet and Balance",
+    "Set"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp8sjtqrn2vmatwegj-sm-c9457180.webp",
    "position": 426,
-   "caption": "Usage and credits settings with credit balance, auto-refill toggle on and an update success toast."
+   "caption": "Usage and credits settings with credit balance, auto-refill toggle on and an update success toast.",
+   "types": [
+    "Acknowledgement and Success",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp9v5jxbje2sj1emsr-sm-3c2eb3b6.webp",
    "position": 427,
-   "caption": "Analytics settings with credit stats cards, a 30-day credit usage bar chart and time range chips."
+   "caption": "Analytics settings with credit stats cards, a 30-day credit usage bar chart and time range chips.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp0f6xhq5m0wa7qrgj-sm-9612003c.webp",
    "position": 428,
-   "caption": "Analytics settings with the 90-day range selected, showing credit usage and artifacts bar charts."
+   "caption": "Analytics settings with the 90-day range selected, showing credit usage and artifacts bar charts.",
+   "types": [
+    "Settings and Preferences",
+    "Filter and Sort",
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pp1vkbn0wb7mes6rhj-sm-205ffae5.webp",
    "position": 429,
-   "caption": "AI search home with an ask box, sidebar navigation and a toast saying the browser is downloading."
+   "caption": "AI search home with an ask box, sidebar navigation and a toast saying the browser is downloading.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pph7ycs8ngm6skwhp0-sm-98b3841a.webp",
    "position": 430,
-   "caption": "Download started modal with three illustrated steps for installing the desktop browser on a Mac."
+   "caption": "Download started modal with three illustrated steps for installing the desktop browser on a Mac.",
+   "types": [
+    "Guided Tour and Tutorial"
+   ],
+   "elements": [
+    "Dialog",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppm6cvk7s3deztkbpe-sm-e38977d3.webp",
    "position": 431,
-   "caption": "Sign-up page with Google and Apple buttons, an empty email field and a single sign-on link."
+   "caption": "Sign-up page with Google and Apple buttons, an empty email field and a single sign-on link.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppykm1tsxrray84fag-sm-619151a2.webp",
    "position": 432,
-   "caption": "Sign-up page with a filled email field and an active Continue with email button below social login options."
+   "caption": "Sign-up page with a filled email field and an active Continue with email button below social login options.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppsnk5ap0sg5ppbpq3-sm-3d394724.webp",
    "position": 433,
-   "caption": "Check your email prompt with a paper plane icon, six empty code boxes and a disabled Confirm button."
+   "caption": "Check your email prompt with a paper plane icon, six empty code boxes and a disabled Confirm button.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/pptx4pfejbbwkqf0q9-sm-a22b4552.webp",
    "position": 434,
-   "caption": "Email verification with a six-digit code filled in and a spinner on the Confirm button."
+   "caption": "Email verification with a six-digit code filled in and a spinner on the Confirm button.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KFZ8F4FNRS9J9QF0DTQGWR/ppb4mepns6cb6p9efm-sm-c2d8b34e.webp",
    "position": 435,
-   "caption": "AI search home with a sidebar, central Ask anything prompt box and a Google Drive feature promo card."
+   "caption": "AI search home with a sidebar, central Ask anything prompt box and a Google Drive feature promo card.",
+   "types": [
+    "Feature Info",
+    "Home"
+   ],
+   "elements": []
   }
  ]
 }

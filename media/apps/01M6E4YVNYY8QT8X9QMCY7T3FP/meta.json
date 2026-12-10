@@ -14,2127 +14,4696 @@
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppdk99a137v2075zkg-lg-14e7008f.webp",
    "position": 1,
-   "caption": "Landing page with an email input to sign up, mobile app previews, and a top navigation bar."
+   "caption": "Landing page with an email input to sign up, mobile app previews, and a top navigation bar.",
+   "types": [
+    "Signup",
+    "Home"
+   ],
+   "elements": [
+    "Button",
+    "Top Navigation Bar",
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppt1a3tqfqnn5txacn-lg-bc39fe59.webp",
    "position": 2,
-   "caption": "Account registration modal with an email input field and third-party login options."
+   "caption": "Account registration modal with an email input field and third-party login options.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp1g7g81rda64j2zpy-lg-0ddb472c.webp",
    "position": 3,
-   "caption": "Sign-up form with an entered email address and an enabled continue button."
+   "caption": "Sign-up form with an entered email address and an enabled continue button.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp5pwxwn5wjhee5a5e-lg-cec42be0.webp",
    "position": 4,
-   "caption": "Verification screen displaying an animated dot loader while confirming human identity."
+   "caption": "Verification screen displaying an animated dot loader while confirming human identity.",
+   "types": [
+    "Verification",
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppkt982efh4dkabgar-lg-c6038984.webp",
    "position": 5,
-   "caption": "Email verification step with six blank one-time passcode input boxes."
+   "caption": "Email verification step with six blank one-time passcode input boxes.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppj1aj2ezkyd5h7ydr-lg-e76ca728.webp",
    "position": 6,
-   "caption": "Email verification step with a six-digit security code entered into input slots."
+   "caption": "Email verification step with a six-digit security code entered into input slots.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp18da3bbydg93zn1n-lg-6a062b36.webp",
    "position": 7,
-   "caption": "Password creation screen with an empty password input and a requirements checklist."
+   "caption": "Password creation screen with an empty password input and a requirements checklist.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppx4611s1sexzekkjt-lg-2be41880.webp",
    "position": 8,
-   "caption": "Password creation screen with entered password meeting all listed security requirements."
+   "caption": "Password creation screen with entered password meeting all listed security requirements.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppetjfp4afxkvew350-lg-865f0b0d.webp",
    "position": 9,
-   "caption": "Password creation form with password strength checklist indicators."
+   "caption": "Password creation form with password strength checklist indicators.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppmq1vtsmpq7edz8ax-lg-a8f14bcb.webp",
    "position": 10,
-   "caption": "Name entry form with text fields for first name and last name."
+   "caption": "Name entry form with text fields for first name and last name.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppfn69cc4d394wbtb8-lg-7b11ba1e.webp",
    "position": 11,
-   "caption": "Name entry form filled out with an active continue button."
+   "caption": "Name entry form filled out with an active continue button.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pps690f0thqwb67pyy-lg-46f2e288.webp",
    "position": 12,
-   "caption": "Phone number entry form with country code selector."
+   "caption": "Phone number entry form with country code selector.",
+   "types": [
+    "Signup",
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp4gd4580g6b38qpvc-lg-b2ab7d48.webp",
    "position": 13,
-   "caption": "Phone number verification form with an entered phone number."
+   "caption": "Phone number verification form with an entered phone number.",
+   "types": [
+    "Signup",
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppfma2rzw12mhk05ec-lg-2b2735e9.webp",
    "position": 14,
-   "caption": "Six-digit verification code entry screen with input boxes."
+   "caption": "Six-digit verification code entry screen with input boxes.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppb7d4hvmd1bt8511y-lg-558b49c8.webp",
    "position": 15,
-   "caption": "Six-digit SMS verification code entry with digits being typed."
+   "caption": "Six-digit SMS verification code entry with digits being typed.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppzj6xnfnsn4d5z5b1-lg-3940c5e2.webp",
    "position": 16,
-   "caption": "Onboarding checklist showing setup progress and an agreement checkbox."
+   "caption": "Onboarding checklist showing setup progress and an agreement checkbox.",
+   "types": [
+    "Account Setup",
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp9zd4y7e3cva72f58-lg-35437143.webp",
    "position": 17,
-   "caption": "Account setup checklist with completed account creation and pending verification steps."
+   "caption": "Account setup checklist with completed account creation and pending verification steps.",
+   "types": [
+    "Account Setup",
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp2a3nskjawd2gzydm-lg-2975c34c.webp",
    "position": 18,
-   "caption": "Questionnaire form with dropdown menus for purpose, wealth source, and employment status."
+   "caption": "Questionnaire form with dropdown menus for purpose, wealth source, and employment status.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppj36sjgv5rhjc8fjb-lg-1c2f8267.webp",
    "position": 19,
-   "caption": "Dropdown menu expanded displaying multiple options for intended account usage."
+   "caption": "Dropdown menu expanded displaying multiple options for intended account usage.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppvtndzafm4vp3c1pk-lg-1e07bfb0.webp",
    "position": 20,
-   "caption": "Completed questionnaire form with chosen purpose, funds source, and employment status."
+   "caption": "Completed questionnaire form with chosen purpose, funds source, and employment status.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp8bxp7g2b9pn7ac2p-sm-78e1cfdb.webp",
    "position": 21,
-   "caption": "Financial verification form with dropdown fields for annual transfer amount and industry."
+   "caption": "Financial verification form with dropdown fields for annual transfer amount and industry.",
+   "types": [
+    "Account Setup",
+    "Verification"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp3csk9990kdx40msv-sm-d4b0d9ad.webp",
    "position": 22,
-   "caption": "Verification step with selected transfer value and industry options ready for submission."
+   "caption": "Verification step with selected transfer value and industry options ready for submission.",
+   "types": [
+    "Account Setup",
+    "Verification"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppn815ng582sh6tpsd-sm-acd87983.webp",
    "position": 23,
-   "caption": "Dashboard home screen showing onboarding progress, remaining steps, and a quick-trade panel."
+   "caption": "Dashboard home screen showing onboarding progress, remaining steps, and a quick-trade panel.",
+   "types": [
+    "Home",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppx16gher9wdj4vs6g-sm-036013c8.webp",
    "position": 24,
-   "caption": "Email notifications opt-in prompt with speech bubble illustrations and Yes or No buttons."
+   "caption": "Email notifications opt-in prompt with speech bubble illustrations and Yes or No buttons.",
+   "types": [
+    "Account Setup",
+    "Permission"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp11pn8m3rejq3e69c-sm-9b5af064.webp",
    "position": 25,
-   "caption": "Citizenship selection screen with a country dropdown picker and a submit button."
+   "caption": "Citizenship selection screen with a country dropdown picker and a submit button.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppqm0yw34bnsedtwfh-sm-992e5a02.webp",
    "position": 26,
-   "caption": "Place of birth form with an empty city text field and country selector."
+   "caption": "Place of birth form with an empty city text field and country selector.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp3bwekgt4s66nsznd-sm-a6647535.webp",
    "position": 27,
-   "caption": "Place of birth form with city entered and active submit button."
+   "caption": "Place of birth form with city entered and active submit button.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppgsaz97hj1j8m93aw-sm-a5ab4783.webp",
    "position": 28,
-   "caption": "Setup checklist showing completed steps and the next identity verification task."
+   "caption": "Setup checklist showing completed steps and the next identity verification task.",
+   "types": [
+    "Account Setup",
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp8kcy1vxj8efc7v1t-sm-0381a3a8.webp",
    "position": 29,
-   "caption": "Document type selection list with driver's license and identity card options."
+   "caption": "Document type selection list with driver's license and identity card options.",
+   "types": [
+    "Verification",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp8tz9zkjq49azrnkq-sm-6710245c.webp",
    "position": 30,
-   "caption": "Upload area for front and back images of a photo ID document."
+   "caption": "Upload area for front and back images of a photo ID document.",
+   "types": [
+    "Verification"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp3dbndw4sj1dbxhxr-sm-55a4fa51.webp",
    "position": 31,
-   "caption": "Uploaded ID preview screen with front and back document thumbnails and an upload button."
+   "caption": "Uploaded ID preview screen with front and back document thumbnails and an upload button.",
+   "types": [
+    "Verification"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp4fqnz84gyc13za6e-sm-42353099.webp",
    "position": 32,
-   "caption": "Loading screen with animated dots showing document upload progress."
+   "caption": "Loading screen with animated dots showing document upload progress.",
+   "types": [
+    "Verification",
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppm4fgw48f09vhawhm-sm-4b6a313e.webp",
    "position": 33,
-   "caption": "Verification in progress screen with an ID card badge icon."
+   "caption": "Verification in progress screen with an ID card badge icon.",
+   "types": [
+    "Verification",
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppyn5z5k5hgkb29hsc-sm-e205842e.webp",
    "position": 34,
-   "caption": "Success screen confirming ID verification with a blue checkmark badge and a continue button."
+   "caption": "Success screen confirming ID verification with a blue checkmark badge and a continue button.",
+   "types": [
+    "Verification",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp36p2cdeqd9nk8fkd-sm-4e1f924c.webp",
    "position": 35,
-   "caption": "Personal details review form showing pre-filled legal name, birth date, and ID number."
+   "caption": "Personal details review form showing pre-filled legal name, birth date, and ID number.",
+   "types": [
+    "Account Setup",
+    "Confirmation"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pprft5b8zchqs357b0-sm-6087921d.webp",
    "position": 36,
-   "caption": "Address review form displaying pre-filled street, city, and postal code fields."
+   "caption": "Address review form displaying pre-filled street, city, and postal code fields.",
+   "types": [
+    "Account Setup",
+    "Confirmation"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppetj31sfyzeg485mp-sm-246657ce.webp",
    "position": 37,
-   "caption": "Modal overlay showing FAST bank transfer deposit details to set up a fiat wallet."
+   "caption": "Modal overlay showing FAST bank transfer deposit details to set up a fiat wallet.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pphpzdfttnb2esa579-sm-2027f29a.webp",
    "position": 38,
-   "caption": "Modal displaying a PayNow QR code and step-by-step instructions to deposit cash."
+   "caption": "Modal displaying a PayNow QR code and step-by-step instructions to deposit cash.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp1w937ean069rw646-sm-62e2ec6f.webp",
    "position": 39,
-   "caption": "Instructions modal for depositing funds via PayNow QR code with an OK confirmation button."
+   "caption": "Instructions modal for depositing funds via PayNow QR code with an OK confirmation button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppgxzdwsk0weagc5y8-sm-97b62210.webp",
    "position": 40,
-   "caption": "Processing confirmation dialog stating funds will be credited shortly."
+   "caption": "Processing confirmation dialog stating funds will be credited shortly.",
+   "types": [
+    "Acknowledgement and Success",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppvrhqv2pj981xtmx1-sm-c784b4e2.webp",
    "position": 41,
-   "caption": "Onboarding checklist on the dashboard showing completed steps and a prompt to buy crypto."
+   "caption": "Onboarding checklist on the dashboard showing completed steps and a prompt to buy crypto.",
+   "types": [
+    "Goal and Task",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp4ndht7y77bgtsbn8-sm-92df9372.webp",
    "position": 42,
-   "caption": "Crypto dashboard homepage displaying total balance, earning rates, quick promo cards, and market prices."
+   "caption": "Crypto dashboard homepage displaying total balance, earning rates, quick promo cards, and market prices.",
+   "types": [
+    "Home",
+    "Dashboard"
+   ],
+   "elements": [
+    "Search Bar",
+    "Banner",
+    "Divider",
+    "Top Navigation Bar",
+    "Logo",
+    "Side Navigation"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp6s2qvvvnc298ecx1-sm-19635893.webp",
    "position": 43,
-   "caption": "Dashboard view showing top movers carousel and suggested educational articles."
+   "caption": "Dashboard view showing top movers carousel and suggested educational articles.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp3sc0vg5n5nn6jwjd-sm-a1b36a44.webp",
    "position": 44,
-   "caption": "Dashboard view showing scrolled top movers carousel with educational content cards below."
+   "caption": "Dashboard view showing scrolled top movers carousel with educational content cards below.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppddvr4fb33swcfbxe-sm-74cc8c76.webp",
    "position": 45,
-   "caption": "Home dashboard with educational cards, market ticker banner, quick buy panel, and side navigation."
+   "caption": "Home dashboard with educational cards, market ticker banner, quick buy panel, and side navigation.",
+   "types": [
+    "Home",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp0tqvqq41qnymq46d-sm-c75bf5c2.webp",
    "position": 46,
-   "caption": "Home dashboard displaying portfolio balance chart, balance breakdowns, and quick trade panel."
+   "caption": "Home dashboard displaying portfolio balance chart, balance breakdowns, and quick trade panel.",
+   "types": [
+    "Home",
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppqra9kab7bdpdv59k-sm-e099fcbf.webp",
    "position": 47,
-   "caption": "Asset detail page for Bitcoin with interactive price line chart and trading order widget."
+   "caption": "Asset detail page for Bitcoin with interactive price line chart and trading order widget.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pph3y9zbpm1bkvexhh-sm-5839584f.webp",
    "position": 48,
-   "caption": "Asset detail chart with interactive scrubber showing historical price at a selected timestamp."
+   "caption": "Asset detail chart with interactive scrubber showing historical price at a selected timestamp.",
+   "types": [
+    "Charts",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppc6k294ppycjy11jp-sm-a13f53b9.webp",
    "position": 49,
-   "caption": "Asset detail page showing About Bitcoin summary, bull and bear analysis, and key statistics."
+   "caption": "Asset detail page showing About Bitcoin summary, bull and bear analysis, and key statistics.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppf0dpzq93pwtcc3kc-sm-f7ec1d5f.webp",
    "position": 50,
-   "caption": "Asset detail page scrolled to the statistics section displaying market cap, volume, and supply."
+   "caption": "Asset detail page scrolled to the statistics section displaying market cap, volume, and supply.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppdfbz0zt8ntm1jrzs-sm-e129143c.webp",
    "position": 51,
-   "caption": "Asset statistics with an active popover tooltip explaining the market cap metric."
+   "caption": "Asset statistics with an active popover tooltip explaining the market cap metric.",
+   "types": [],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppvtytdn7tsrdj878k-sm-3d1267e6.webp",
    "position": 52,
-   "caption": "Modal dialog displaying detailed statistics and historical metrics for an asset."
+   "caption": "Modal dialog displaying detailed statistics and historical metrics for an asset.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppewjvmaxygqvj5myg-sm-05724414.webp",
    "position": 53,
-   "caption": "Cryptocurrency detail screen showing Bitcoin price chart, user balance, and a buy panel."
+   "caption": "Cryptocurrency detail screen showing Bitcoin price chart, user balance, and a buy panel.",
+   "types": [
+    "Wallet and Balance",
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pptmva9fprw6g3av7x-sm-bc21a50e.webp",
    "position": 54,
-   "caption": "Bitcoin asset details scrolled down to recent transactions and recommended coins."
+   "caption": "Bitcoin asset details scrolled down to recent transactions and recommended coins.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppha268zngfr9d9fha-sm-d056bc99.webp",
    "position": 55,
-   "caption": "Home screen showing an asset search dropdown menu populated with popular cryptocurrencies."
+   "caption": "Home screen showing an asset search dropdown menu populated with popular cryptocurrencies.",
+   "types": [
+    "Home",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp0ej42bc5f0pxt31m-sm-5c3d8347.webp",
    "position": 56,
-   "caption": "Search bar with query entered and dropdown showing matching USD-pegged crypto assets."
+   "caption": "Search bar with query entered and dropdown showing matching USD-pegged crypto assets.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppcm0q32bdcpc3cz0a-sm-2bd41a62.webp",
    "position": 57,
-   "caption": "USDC detail page displaying performance chart, balance, and order form."
+   "caption": "USDC detail page displaying performance chart, balance, and order form.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppcrjt7zgs8t7m646x-sm-a4569a18.webp",
    "position": 58,
-   "caption": "Dropdown overlay showing a list of recent account activity and price alert notifications."
+   "caption": "Dropdown overlay showing a list of recent account activity and price alert notifications.",
+   "types": [
+    "Notifications"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppfat5c2qny7b2pfs0-sm-f3948db1.webp",
    "position": 59,
-   "caption": "Notification dropdown showing an empty state with a bell illustration for custom alerts."
+   "caption": "Notification dropdown showing an empty state with a bell illustration for custom alerts.",
+   "types": [
+    "Empty State",
+    "Notifications"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp7b6bdc1sk5b2qnha-sm-3c14b73b.webp",
    "position": 60,
-   "caption": "Dashboard with an open notifications popover listing recent account activity and price alerts."
+   "caption": "Dashboard with an open notifications popover listing recent account activity and price alerts.",
+   "types": [
+    "Notifications",
+    "Home"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp45q4zaqk2a5sve8j-sm-89be2fed.webp",
    "position": 61,
-   "caption": "Notifications popover on the dashboard with a notification dismissed toast banner at the bottom."
+   "caption": "Notifications popover on the dashboard with a notification dismissed toast banner at the bottom.",
+   "types": [
+    "Acknowledgement and Success",
+    "Notifications",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp7j66hvzq3945pk1h-sm-f4ffd091.webp",
    "position": 62,
-   "caption": "Account dashboard with onboarding checklist and a crypto trade widget in the right sidebar."
+   "caption": "Account dashboard with onboarding checklist and a crypto trade widget in the right sidebar.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp8vdw8pzts8v4k6bz-sm-aee9aa5a.webp",
    "position": 63,
-   "caption": "Order type selection panel in the trade sidebar offering one-time or recurring purchase options."
+   "caption": "Order type selection panel in the trade sidebar offering one-time or recurring purchase options.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppbsh4zf0z98kqtgef-sm-487c701d.webp",
    "position": 64,
-   "caption": "Frequency selection list for recurring crypto purchases with options from daily to monthly."
+   "caption": "Frequency selection list for recurring crypto purchases with options from daily to monthly.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppps98yxw8qwvmsdq7-sm-1929d9d6.webp",
    "position": 65,
-   "caption": "Crypto buy widget set to monthly recurring purchases with an amount entry field."
+   "caption": "Crypto buy widget set to monthly recurring purchases with an amount entry field.",
+   "types": [
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppabenr3xwt2t83ray-sm-ff95406f.webp",
    "position": 66,
-   "caption": "Dashboard with an onboarding checklist and a cryptocurrency purchase widget in the right panel."
+   "caption": "Dashboard with an onboarding checklist and a cryptocurrency purchase widget in the right panel.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppm3qk3yk17gwwckf7-sm-88b7f615.webp",
    "position": 67,
-   "caption": "Crypto asset selection list in the side panel with search and price changes."
+   "caption": "Crypto asset selection list in the side panel with search and price changes.",
+   "types": [
+    "Browse and Discover",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pps5qsf7zjyfqk55er-sm-cc2aecb9.webp",
    "position": 68,
-   "caption": "Buy widget with Ethereum selected, recurring frequency option, and purchase amount."
+   "caption": "Buy widget with Ethereum selected, recurring frequency option, and purchase amount.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp0s0ks8bdwpe8m74h-sm-2e174de2.webp",
    "position": 69,
-   "caption": "Order preview in the side panel detailing Ethereum price, recurring schedule, and total fees."
+   "caption": "Order preview in the side panel detailing Ethereum price, recurring schedule, and total fees.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Confirmation",
+    "Checkout",
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppmxvt6ncvvzg0ntbd-sm-e18ca18b.webp",
    "position": 70,
-   "caption": "Order submitted confirmation in the side panel with promotional banner and done button."
+   "caption": "Order submitted confirmation in the side panel with promotional banner and done button.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppenx8vqymtdmmgyvp-sm-b5c804b1.webp",
    "position": 71,
-   "caption": "Trade successful confirmation in the side panel displaying the amount of Ethereum received."
+   "caption": "Trade successful confirmation in the side panel displaying the amount of Ethereum received.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppysth6qx2s7tmav70-sm-e4367dff.webp",
    "position": 72,
-   "caption": "Dashboard with a side panel for selling cryptocurrency showing an insufficient balance warning."
+   "caption": "Dashboard with a side panel for selling cryptocurrency showing an insufficient balance warning.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp4581g1sh7sdcqngg-sm-26140a80.webp",
    "position": 73,
-   "caption": "Asset selection side panel displaying available cryptocurrency balances to sell."
+   "caption": "Asset selection side panel displaying available cryptocurrency balances to sell.",
+   "types": [
+    "Home",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppfq6cgv90hbdsaj84-sm-ccb475d7.webp",
    "position": 74,
-   "caption": "Cryptocurrency selling form with entered Ethereum amount and target fiat wallet."
+   "caption": "Cryptocurrency selling form with entered Ethereum amount and target fiat wallet.",
+   "types": [
+    "Home",
+    "Other Action"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppzd46qmc2yswzgn5y-sm-829e746b.webp",
    "position": 75,
-   "caption": "Order preview panel detailing asset amount, exchange rate, fees, and destination wallet."
+   "caption": "Order preview panel detailing asset amount, exchange rate, fees, and destination wallet.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pppz5meypdep33eer4-sm-d72c266d.webp",
    "position": 76,
-   "caption": "Order submitted confirmation panel with an illustration and completion message."
+   "caption": "Order submitted confirmation panel with an illustration and completion message.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp01dwts6bjgpc68bj-sm-bc492ef0.webp",
    "position": 77,
-   "caption": "Crypto conversion panel with Bitcoin input amount and Ethereum selected as the target asset."
+   "caption": "Crypto conversion panel with Bitcoin input amount and Ethereum selected as the target asset.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppv7nvpjem3awpsm7y-sm-28da4bfc.webp",
    "position": 78,
-   "caption": "Crypto conversion review panel showing conversion rate, fee breakdown, and total received."
+   "caption": "Crypto conversion review panel showing conversion rate, fee breakdown, and total received.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppsmknkhdc4z0gm9yb-sm-88bb942d.webp",
    "position": 79,
-   "caption": "Order submitted confirmation panel after completing a cryptocurrency conversion."
+   "caption": "Order submitted confirmation panel after completing a cryptocurrency conversion.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp716h7jy1b81kek90-sm-6d2fbb38.webp",
    "position": 80,
-   "caption": "Modal dialog for sending crypto with amount input and recipient selection options."
+   "caption": "Modal dialog for sending crypto with amount input and recipient selection options.",
+   "types": [],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppknpk365362g9pgwq-sm-e7141fbc.webp",
    "position": 81,
-   "caption": "Network selection dialog showing options such as phone or email, Ethereum, and layer 2 networks."
+   "caption": "Network selection dialog showing options such as phone or email, Ethereum, and layer 2 networks.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppnt81szwrg4rwejk2-sm-a5329a26.webp",
    "position": 82,
-   "caption": "Recipient entry dialog with an input field for entering a phone number or email address."
+   "caption": "Recipient entry dialog with an input field for entering a phone number or email address.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppchqan6k9qz5taj42-sm-e8010bb1.webp",
    "position": 83,
-   "caption": "Recipient selection modal displaying the entered contact with an add contact option."
+   "caption": "Recipient selection modal displaying the entered contact with an add contact option.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppvte9as8wkgjjh04k-sm-5ccd537f.webp",
    "position": 84,
-   "caption": "Send crypto modal with selected recipient and zero amount ready for entry."
+   "caption": "Send crypto modal with selected recipient and zero amount ready for entry.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppqbejr41r4h1p5hfy-sm-c4a541f3.webp",
    "position": 85,
-   "caption": "Send crypto modal with entered SGD and ETH amount and an active preview send button."
+   "caption": "Send crypto modal with entered SGD and ETH amount and an active preview send button.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp17692635zw4wezrv-sm-e58a9655.webp",
    "position": 86,
-   "caption": "Transaction review dialog detailing recipient, note, estimated send time, and total amount."
+   "caption": "Transaction review dialog detailing recipient, note, estimated send time, and total amount.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pph1n019m4p11de6gd-sm-1c31b525.webp",
    "position": 87,
-   "caption": "Loading modal displaying animated dots while processing the crypto transaction."
+   "caption": "Loading modal displaying animated dots while processing the crypto transaction.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppg5272mp6teye2a2n-sm-5ad50399.webp",
    "position": 88,
-   "caption": "Modal dialog confirming completed crypto transfer with transaction details and promo banner."
+   "caption": "Modal dialog confirming completed crypto transfer with transaction details and promo banner.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp7s1heq66ezeagtr2-sm-3f20a575.webp",
    "position": 89,
-   "caption": "Modal dialog with a text input to write an optional message to the recipient."
+   "caption": "Modal dialog with a text input to write an optional message to the recipient.",
+   "types": [],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppzwyyan4qjx7vtnaw-sm-f406d576.webp",
    "position": 90,
-   "caption": "Modal dialog displaying a typed note for the recipient with a Done button."
+   "caption": "Modal dialog displaying a typed note for the recipient with a Done button.",
+   "types": [],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppn4bajxx1mvenhamg-sm-4797e099.webp",
    "position": 91,
-   "caption": "Modal dialog displaying crypto send details, recipient, and buttons to edit note or preview send."
+   "caption": "Modal dialog displaying crypto send details, recipient, and buttons to edit note or preview send.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppg5d670w6pcapt3th-sm-df2f512e.webp",
    "position": 92,
-   "caption": "Asset selection dialog to receive cryptocurrency over a dashboard."
+   "caption": "Asset selection dialog to receive cryptocurrency over a dashboard.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp5thgfmjqp40f789b-sm-888e1153.webp",
    "position": 93,
-   "caption": "Network selection modal showing available blockchains and estimated transfer times."
+   "caption": "Network selection modal showing available blockchains and estimated transfer times.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pprfk53qbzbc0x1rkc-sm-294c38c5.webp",
    "position": 94,
-   "caption": "Warning modal advising about selecting the correct network to prevent loss of funds."
+   "caption": "Warning modal advising about selecting the correct network to prevent loss of funds.",
+   "types": [
+    "Confirmation",
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppbz004cp9we2apw3d-sm-541730b7.webp",
    "position": 95,
-   "caption": "Warning modal about network selection with the do not show again checkbox selected."
+   "caption": "Warning modal about network selection with the do not show again checkbox selected.",
+   "types": [
+    "Confirmation",
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pprghrgs4qfzmw12re-sm-d8fb891f.webp",
    "position": 96,
-   "caption": "Cryptocurrency receiving modal displaying a QR code and wallet address."
+   "caption": "Cryptocurrency receiving modal displaying a QR code and wallet address.",
+   "types": [
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppj0t7q4jz8ypfkzqq-sm-acc7c46d.webp",
    "position": 97,
-   "caption": "Cryptocurrency receiving modal with a copied to clipboard toast notification."
+   "caption": "Cryptocurrency receiving modal with a copied to clipboard toast notification.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppza16ck1tnbmmj4ae-sm-4d035124.webp",
    "position": 98,
-   "caption": "Modal dialog displaying a crypto receiving address and QR code with an open dropdown menu."
+   "caption": "Modal dialog displaying a crypto receiving address and QR code with an open dropdown menu.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dialog",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppqmjpxv09myjsc8bg-sm-78b9a930.webp",
    "position": 99,
-   "caption": "Confirmation dialog with an illustration explaining how generating a new address works."
+   "caption": "Confirmation dialog with an illustration explaining how generating a new address works.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp2536zxqkawy5kkeg-sm-1c082bad.webp",
    "position": 100,
-   "caption": "Crypto receiving modal showing a QR code and address with a toast notification at the bottom."
+   "caption": "Crypto receiving modal showing a QR code and address with a toast notification at the bottom.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp910180518w30r45n-sm-3ab2d08b.webp",
    "position": 101,
-   "caption": "Modal dialog over home dashboard to select a fiat wallet for withdrawal."
+   "caption": "Modal dialog over home dashboard to select a fiat wallet for withdrawal.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pps7pdn5vf3abys3f4-sm-91a18fdf.webp",
    "position": 102,
-   "caption": "Modal dialog to enter cash out amount with zero entered."
+   "caption": "Modal dialog to enter cash out amount with zero entered.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppxcqzgc8vkt9f484h-sm-039b38cf.webp",
    "position": 103,
-   "caption": "Cash out modal with amount entered and continue button enabled."
+   "caption": "Cash out modal with amount entered and continue button enabled.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pppevb5384vd8n2cb2-sm-5e136f5d.webp",
    "position": 104,
-   "caption": "Modal to select a bank account destination for instant or standard cash out."
+   "caption": "Modal to select a bank account destination for instant or standard cash out.",
+   "types": [
+    "Payment Method",
+    "Select"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppe0gta0exhwrz0pzz-sm-f37d7346.webp",
    "position": 105,
-   "caption": "Destination selection modal with a bank account selected for cash out."
+   "caption": "Destination selection modal with a bank account selected for cash out.",
+   "types": [
+    "Payment Method",
+    "Select"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp4admx8wxv1kssh07-sm-b2a4ba4f.webp",
    "position": 106,
-   "caption": "Cash out preview modal showing destination, fee, arrival time, and total amount."
+   "caption": "Cash out preview modal showing destination, fee, arrival time, and total amount.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppfch4f3cw9s546v7h-sm-e5e04a71.webp",
    "position": 107,
-   "caption": "Two-factor verification modal with six empty digit input boxes."
+   "caption": "Two-factor verification modal with six empty digit input boxes.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppv2t96tn9ra4kj40a-sm-81428237.webp",
    "position": 108,
-   "caption": "Two-factor verification modal with four digits entered into input boxes."
+   "caption": "Two-factor verification modal with four digits entered into input boxes.",
+   "types": [
+    "Verification",
+    "Timer and Clock"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppnj3hd9q3v38ja75r-sm-3c09a918.webp",
    "position": 109,
-   "caption": "Six-digit verification code input dialog over the home dashboard."
+   "caption": "Six-digit verification code input dialog over the home dashboard.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp8f916qrx485rx3ra-sm-5873a263.webp",
    "position": 110,
-   "caption": "Confirmation dialog stating cash out request was sent over the home dashboard."
+   "caption": "Confirmation dialog stating cash out request was sent over the home dashboard.",
+   "types": [
+    "Acknowledgement and Success",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp9t27t80dyxx0dxee-sm-5fc00319.webp",
    "position": 111,
-   "caption": "Assets overview page showing crypto balances, current prices, and trade widgets."
+   "caption": "Assets overview page showing crypto balances, current prices, and trade widgets.",
+   "types": [
+    "Verification",
+    "Wallet and Balance",
+    "Dashboard"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppdp6h7zxk78xxzndc-sm-d3d4164a.webp",
    "position": 112,
-   "caption": "Modal dialog displaying total balance breakdown, trading and cash out availability."
+   "caption": "Modal dialog displaying total balance breakdown, trading and cash out availability.",
+   "types": [
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp7rst5kcm79en97f9-sm-c51e6be5.webp",
    "position": 113,
-   "caption": "Table column customization popover showing checkboxes for balance and current price."
+   "caption": "Table column customization popover showing checkboxes for balance and current price.",
+   "types": [
+    "Wallet and Balance",
+    "Set"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp76ddk72fc9ytkvn9-sm-40bf0581.webp",
    "position": 114,
-   "caption": "Customize table popover with balance unchecked and current price reordered."
+   "caption": "Customize table popover with balance unchecked and current price reordered.",
+   "types": [
+    "Wallet and Balance",
+    "Set"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppqm4m55jyj0yh68ax-sm-1a007d3d.webp",
    "position": 115,
-   "caption": "Assets table showing only the current price column after customization."
+   "caption": "Assets table showing only the current price column after customization.",
+   "types": [
+    "Wallet and Balance",
+    "Dashboard"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppdzvgkj5xmsevwrgn-sm-06d04c42.webp",
    "position": 116,
-   "caption": "Cash asset balance overview with options to deposit, convert, send, or receive funds."
+   "caption": "Cash asset balance overview with options to deposit, convert, send, or receive funds.",
+   "types": [
+    "Wallet and Balance",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppw1v13g887xgsjnqd-sm-70bf1c3f.webp",
    "position": 117,
-   "caption": "Modal dialog for selecting a cash deposit method, including PayNow and bank transfers."
+   "caption": "Modal dialog for selecting a cash deposit method, including PayNow and bank transfers.",
+   "types": [
+    "Payment Method"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppytvc0483rdq7pp08-sm-efb494e6.webp",
    "position": 118,
-   "caption": "Empty balance alert modal prompting the user to buy crypto to send."
+   "caption": "Empty balance alert modal prompting the user to buy crypto to send.",
+   "types": [
+    "Action Option",
+    "Empty State"
+   ],
+   "elements": [
+    "Dialog",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp5qmmt8tjn5kzja07-sm-6e0f2eee.webp",
    "position": 119,
-   "caption": "Transactions history page with recurring buys overview and a quick trade order form."
+   "caption": "Transactions history page with recurring buys overview and a quick trade order form.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppmehbwjgjyj43h7ax-sm-b1fc7353.webp",
    "position": 120,
-   "caption": "Activity history showing detailed crypto transactions alongside a buy order panel."
+   "caption": "Activity history showing detailed crypto transactions alongside a buy order panel.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp81gz1btxj6db9kgt-sm-5dff0e7f.webp",
    "position": 121,
-   "caption": "List of active recurring buys with details on frequency and execution date."
+   "caption": "List of active recurring buys with details on frequency and execution date.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppt89qzxrcdwgfpbz0-sm-375304f8.webp",
    "position": 122,
-   "caption": "Modal detailing a recurring purchase with an option to cancel."
+   "caption": "Modal detailing a recurring purchase with an option to cancel.",
+   "types": [
+    "Cancel"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppwjvyn9tc6q51c97h-sm-c46b54e2.webp",
    "position": 123,
-   "caption": "Empty state screen indicating no recurring buys are configured."
+   "caption": "Empty state screen indicating no recurring buys are configured.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppyge63m0nj9zst2g9-sm-220ed47b.webp",
    "position": 124,
-   "caption": "Transactions history page with an open modal dialog displaying activity filter categories."
+   "caption": "Transactions history page with an open modal dialog displaying activity filter categories.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp9d24p3r82xxh06qg-sm-5ee4e24c.webp",
    "position": 125,
-   "caption": "Transaction filter dialog showing an unselected list of transaction types."
+   "caption": "Transaction filter dialog showing an unselected list of transaction types.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp7trj4v6sf9fdkwkf-sm-3f26c94c.webp",
    "position": 126,
-   "caption": "Transaction filter dialog with Buys and Sells checked in the transaction type list."
+   "caption": "Transaction filter dialog with Buys and Sells checked in the transaction type list.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppswv45cekgkkqabjm-sm-ea7b89ff.webp",
    "position": 127,
-   "caption": "Transactions activity list filtered by type with filter chips above the history table."
+   "caption": "Transactions activity list filtered by type with filter chips above the history table.",
+   "types": [
+    "Filter and Sort",
+    "Date and Time"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp7wtag3ea7m59pq9y-sm-232c66fa.webp",
    "position": 128,
-   "caption": "Transactions page showing an open asset dropdown menu with unchecked options."
+   "caption": "Transactions page showing an open asset dropdown menu with unchecked options.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp8z2z9sen13r0t61f-sm-89a219fa.webp",
    "position": 129,
-   "caption": "Transactions page with Ethereum checked in the asset filter dropdown menu."
+   "caption": "Transactions page with Ethereum checked in the asset filter dropdown menu.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppey72bam5pjp3tv97-sm-a4999e8a.webp",
    "position": 130,
-   "caption": "Transactions activity table filtered to show only Ethereum buy and sell orders."
+   "caption": "Transactions activity table filtered to show only Ethereum buy and sell orders.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppe1v83vbmmvm3r41c-sm-f785484a.webp",
    "position": 131,
-   "caption": "Cryptocurrency explore dashboard with top movers, asset price table, and buy panel."
+   "caption": "Cryptocurrency explore dashboard with top movers, asset price table, and buy panel.",
+   "types": [
+    "Pricing",
+    "Shop and Storefront",
+    "Browse and Discover",
+    "Dashboard"
+   ],
+   "elements": [
+    "Avatar",
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppd5djrzdk9sgz06dd-sm-944669a5.webp",
    "position": 132,
-   "caption": "Cryptocurrency price listing table with filter options and side trading panel."
+   "caption": "Cryptocurrency price listing table with filter options and side trading panel.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp60frg3jskgb2kdc3-sm-2ed96eb4.webp",
    "position": 133,
-   "caption": "Promotional landing screen for trading perpetual futures with feature highlights."
+   "caption": "Promotional landing screen for trading perpetual futures with feature highlights.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppdwk2hgwfh2tezvj6-sm-a9898ead.webp",
    "position": 134,
-   "caption": "Learning rewards notice showing an empty state illustration prompting account setup."
+   "caption": "Learning rewards notice showing an empty state illustration prompting account setup.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp5fqhgznr02yctftc-sm-0825572a.webp",
    "position": 135,
-   "caption": "Learning rewards portal displaying cards for available crypto educational tasks."
+   "caption": "Learning rewards portal displaying cards for available crypto educational tasks.",
+   "types": [
+    "Promotions and Rewards",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp67x9fmzge8qcka1d-sm-5ba78bee.webp",
    "position": 136,
-   "caption": "Educational lesson card about NEAR blockchain with an architecture diagram and take quiz button."
+   "caption": "Educational lesson card about NEAR blockchain with an architecture diagram and take quiz button.",
+   "types": [
+    "Feature Info",
+    "Class and Lesson Detail"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp6jennn6dwtn494dj-sm-37333c4e.webp",
    "position": 137,
-   "caption": "Multiple choice quiz question asking what is NEAR with selectable answer options."
+   "caption": "Multiple choice quiz question asking what is NEAR with selectable answer options.",
+   "types": [
+    "Quiz"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp0hv42tg1r4xyp3xj-sm-5fbd9ed7.webp",
    "position": 138,
-   "caption": "Quiz question screen showing a dark banner notification indicating an incorrect answer."
+   "caption": "Quiz question screen showing a dark banner notification indicating an incorrect answer.",
+   "types": [
+    "Error",
+    "Quiz"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppcdjytjcm7ptk3dsx-sm-cb3470cc.webp",
    "position": 139,
-   "caption": "Reward acknowledgement screen with a checkmark graphic confirming earned crypto reward."
+   "caption": "Reward acknowledgement screen with a checkmark graphic confirming earned crypto reward.",
+   "types": [
+    "Acknowledgement and Success",
+    "Promotions and Rewards",
+    "Achievements and Awards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp231q0h07dxtkvfvx-sm-e898558d.webp",
    "position": 140,
-   "caption": "Lesson completion summary showing total crypto earned and suggested next actions."
+   "caption": "Lesson completion summary showing total crypto earned and suggested next actions.",
+   "types": [
+    "Acknowledgement and Success",
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppmj2qh9mstqa2zvmc-sm-9479a3a5.webp",
    "position": 141,
-   "caption": "Quest overview detailing steps to activate a trial, trade with zero fees, and earn rewards."
+   "caption": "Quest overview detailing steps to activate a trial, trade with zero fees, and earn rewards.",
+   "types": [
+    "Promotions and Rewards",
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp59z4zkx7trj9qt9j-sm-3cfc3389.webp",
    "position": 142,
-   "caption": "Completed quest overview displaying earned BTC reward and a completed state button."
+   "caption": "Completed quest overview displaying earned BTC reward and a completed state button.",
+   "types": [
+    "Acknowledgement and Success",
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppy6m05g9ssxrycemz-sm-369c7e54.webp",
    "position": 143,
-   "caption": "Empty state for task history showing an illustration and a button to view active quests."
+   "caption": "Empty state for task history showing an illustration and a button to view active quests.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp1b73d3kt58pxvvyg-sm-d659e1a5.webp",
    "position": 144,
-   "caption": "Task history listing completed crypto learning rewards cards with earned amounts."
+   "caption": "Task history listing completed crypto learning rewards cards with earned amounts.",
+   "types": [
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Badge",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppq2excdkyaz2wz4ad-sm-8f019a2e.webp",
    "position": 145,
-   "caption": "Learning rewards module details for NEAR Protocol with completed lessons list."
+   "caption": "Learning rewards module details for NEAR Protocol with completed lessons list.",
+   "types": [
+    "Class and Lesson Detail",
+    "Achievements and Awards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppwpsw07cvh8zwyw3s-sm-c036d808.webp",
    "position": 146,
-   "caption": "Coinbase One subscription page with monthly and annual plan options and feature highlights."
+   "caption": "Coinbase One subscription page with monthly and annual plan options and feature highlights.",
+   "types": [
+    "Feature Info",
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pphdtvz2p4sv75jsxe-sm-c9addd62.webp",
    "position": 147,
-   "caption": "Coinbase One membership page scrolled to expandable frequently asked questions."
+   "caption": "Coinbase One membership page scrolled to expandable frequently asked questions.",
+   "types": [
+    "Help and Support",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppdckaq96pvfaq9gy5-sm-697b2cad.webp",
    "position": 148,
-   "caption": "Frequently asked questions section with an expanded answer explaining membership value."
+   "caption": "Frequently asked questions section with an expanded answer explaining membership value.",
+   "types": [
+    "Help and Support",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppssy3vnhpfgvn3zsw-sm-13dfd01a.webp",
    "position": 149,
-   "caption": "Modal prompt over a subscription page offering credit or debit card as an option to add a payment method."
+   "caption": "Modal prompt over a subscription page offering credit or debit card as an option to add a payment method.",
+   "types": [
+    "Action Option",
+    "Payment Method"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp1r82sqxc78tr8qa2-sm-8765713c.webp",
    "position": 150,
-   "caption": "Credit card entry modal showing an inline validation error message requiring the cardholder name."
+   "caption": "Credit card entry modal showing an inline validation error message requiring the cardholder name.",
+   "types": [
+    "Error",
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppad4s8re6d9y01as1-sm-3781849a.webp",
    "position": 151,
-   "caption": "Card details modal with filled billing information and an enabled Add Card button."
+   "caption": "Card details modal with filled billing information and an enabled Add Card button.",
+   "types": [
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp5nbtm1tfsr4h2hr8-sm-88190fae.webp",
    "position": 152,
-   "caption": "Error modal with a warning icon stating the credit card is not supported, with retry and cancel options."
+   "caption": "Error modal with a warning icon stating the credit card is not supported, with retry and cancel options.",
+   "types": [
+    "Error"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp48mg9e7tc4zs7c61-sm-c1279b59.webp",
    "position": 153,
-   "caption": "Subscription checkout page with billing plan options, selected card, and a join button."
+   "caption": "Subscription checkout page with billing plan options, selected card, and a join button.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppnjz2yv4bg4sptxsv-sm-35c31418.webp",
    "position": 154,
-   "caption": "Payment method selection dialog overlaying a subscription checkout screen."
+   "caption": "Payment method selection dialog overlaying a subscription checkout screen.",
+   "types": [
+    "Payment Method",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppn39k45sfhg2b0ggy-sm-7e991f68.webp",
    "position": 155,
-   "caption": "Confirmation modal announcing active membership with a large brand logo."
+   "caption": "Confirmation modal announcing active membership with a large brand logo.",
+   "types": [
+    "Acknowledgement and Success",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp823pv8jzgq1hx9g7-sm-520bde8c.webp",
    "position": 156,
-   "caption": "Dashboard displaying active subscription benefits, trial status, and plan management."
+   "caption": "Dashboard displaying active subscription benefits, trial status, and plan management.",
+   "types": [
+    "Subscription and Paywall",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp54rktvqntvbrz7hf-sm-556d2345.webp",
    "position": 157,
-   "caption": "Dialog detailing zero trading fees benefit status with a progress bar and action button."
+   "caption": "Dialog detailing zero trading fees benefit status with a progress bar and action button.",
+   "types": [
+    "Feature Info",
+    "Progress"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppe7ykk839p4kwgz2s-sm-22dc6169.webp",
    "position": 158,
-   "caption": "Modal input field for entering a promotional code on a subscription screen."
+   "caption": "Modal input field for entering a promotional code on a subscription screen.",
+   "types": [
+    "Promotions and Rewards",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppjqytjepxfet4nctk-sm-f46d520a.webp",
    "position": 159,
-   "caption": "Promo code text field with entered text and an active Apply button inside a dialog."
+   "caption": "Promo code text field with entered text and an active Apply button inside a dialog.",
+   "types": [
+    "Promotions and Rewards",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppd7t1ssvc33fzwx3h-sm-4aa57d35.webp",
    "position": 160,
-   "caption": "Promo code input dialog displaying an error message for an invalid code."
+   "caption": "Promo code input dialog displaying an error message for an invalid code.",
+   "types": [
+    "Error",
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppax4473zspg3xd5cd-sm-58012795.webp",
    "position": 161,
-   "caption": "Modal dialog detailing Base network gas benefits with an action to verify a crypto wallet."
+   "caption": "Modal dialog detailing Base network gas benefits with an action to verify a crypto wallet.",
+   "types": [
+    "Action Option",
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp6mp3tmhd5agpa057-sm-945c86d1.webp",
    "position": 162,
-   "caption": "Overview of wallet verification benefits with informational cards and a get verified button."
+   "caption": "Overview of wallet verification benefits with informational cards and a get verified button.",
+   "types": [
+    "Verification",
+    "Feature Info"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppvdvm9a7whkc5b5ts-sm-7c61052f.webp",
    "position": 163,
-   "caption": "Step-by-step verification instructions and available decentralized app integration options."
+   "caption": "Step-by-step verification instructions and available decentralized app integration options.",
+   "types": [
+    "Feature Info",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp4mbes3pqpfkaqs4h-sm-1d19ef81.webp",
    "position": 164,
-   "caption": "List of third-party platforms and decentralized protocols supporting account verification."
+   "caption": "List of third-party platforms and decentralized protocols supporting account verification.",
+   "types": [
+    "Feature Info",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp4bshe9n2z4v9gb9h-sm-4cf77b82.webp",
    "position": 165,
-   "caption": "First step of wallet verification with an explanation and a button to choose a crypto wallet."
+   "caption": "First step of wallet verification with an explanation and a button to choose a crypto wallet.",
+   "types": [
+    "Verification",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp72ad3aq2g2ay3nww-sm-0308311e.webp",
    "position": 166,
-   "caption": "Modal dialog listing supported crypto wallet providers to connect for onchain verification."
+   "caption": "Modal dialog listing supported crypto wallet providers to connect for onchain verification.",
+   "types": [
+    "Verification",
+    "Select"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppe376t1ndnpmvp584-sm-18db5855.webp",
    "position": 167,
-   "caption": "Verification options form with checkboxes to select credentials to verify onchain."
+   "caption": "Verification options form with checkboxes to select credentials to verify onchain.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppw3czpxtnh0f1tz8d-sm-6578fb62.webp",
    "position": 168,
-   "caption": "Verification checklist with multiple credentials selected before confirming onchain proof."
+   "caption": "Verification checklist with multiple credentials selected before confirming onchain proof.",
+   "types": [
+    "Verification",
+    "Select",
+    "Progress"
+   ],
+   "elements": [
+    "Checkbox",
+    "Progress Indicator",
+    "Full-Screen Overlay",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp75bcatce9fa2zy4y-sm-f5c17fa1.webp",
    "position": 169,
-   "caption": "Verification step displaying an error toast alert stating address verification failed."
+   "caption": "Verification step displaying an error toast alert stating address verification failed.",
+   "types": [
+    "Verification",
+    "Error"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppdkwxgvx23vserrnc-sm-67c90e51.webp",
    "position": 170,
-   "caption": "Confirmation dialog warning that verification progress will be lost if cancelled."
+   "caption": "Confirmation dialog warning that verification progress will be lost if cancelled.",
+   "types": [
+    "Confirmation",
+    "Cancel"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppm2vgs4rnp0xp0psf-sm-4cee695e.webp",
    "position": 171,
-   "caption": "Membership settings showing plan tier, payment method, billing history, and support."
+   "caption": "Membership settings showing plan tier, payment method, billing history, and support.",
+   "types": [
+    "Billing",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppve31we6zmd9yw1s3-sm-c6aae82c.webp",
    "position": 172,
-   "caption": "Invoice modal over the membership page showing order total, supplier address, and date."
+   "caption": "Invoice modal over the membership page showing order total, supplier address, and date.",
+   "types": [
+    "Billing"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppht5kbzmemw5tghp0-sm-bf87d354.webp",
    "position": 173,
-   "caption": "Modal dialog over membership settings with options to switch between annual and monthly plans."
+   "caption": "Modal dialog over membership settings with options to switch between annual and monthly plans.",
+   "types": [
+    "Settings and Preferences",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppj2kfn4vnke8xs6yn-sm-2f236656.webp",
    "position": 174,
-   "caption": "Modal confirmation to switch to an annual plan with terms and a call to action button."
+   "caption": "Modal confirmation to switch to an annual plan with terms and a call to action button.",
+   "types": [
+    "Confirmation",
+    "Subscription and Paywall",
+    "Edit",
+    "Select"
+   ],
+   "elements": [
+    "Tile",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppts1eg7jvtvhf4bf0-sm-bbc13050.webp",
    "position": 175,
-   "caption": "Confirmation modal showing a checkmark and message that the account is switched to the annual plan."
+   "caption": "Confirmation modal showing a checkmark and message that the account is switched to the annual plan.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pppzqqrswqy1azfzyq-sm-233572f7.webp",
    "position": 176,
-   "caption": "Modal dialog with an option to cancel membership after the current billing cycle ends."
+   "caption": "Modal dialog with an option to cancel membership after the current billing cycle ends.",
+   "types": [
+    "Subscription and Paywall",
+    "Cancel"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppe5w84b4f729r58ar-sm-e23a2b07.webp",
    "position": 177,
-   "caption": "Retention modal asking for confirmation and listing benefits that will be lost upon cancellation."
+   "caption": "Retention modal asking for confirmation and listing benefits that will be lost upon cancellation.",
+   "types": [
+    "Confirmation",
+    "Cancel"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp10rvwm0s6ymq4ztt-sm-348b1f2a.webp",
    "position": 178,
-   "caption": "Success modal confirming membership cancellation with an active end date."
+   "caption": "Success modal confirming membership cancellation with an active end date.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppafx252p9bgxk5q9j-sm-64a1a61c.webp",
    "position": 179,
-   "caption": "Membership management page showing canceled plan status with a banner to opt back in."
+   "caption": "Membership management page showing canceled plan status with a banner to opt back in.",
+   "types": [
+    "Settings and Preferences",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pprae6zafyvdn0vsv4-sm-e851370f.webp",
    "position": 180,
-   "caption": "Dialog modal to disable crypto backup payments on a membership management page."
+   "caption": "Dialog modal to disable crypto backup payments on a membership management page.",
+   "types": [
+    "Settings and Preferences",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp2tcr6v9hh19j7xmd-sm-83d78323.webp",
    "position": 181,
-   "caption": "Confirmation modal showing settings saved with a large checkmark icon."
+   "caption": "Confirmation modal showing settings saved with a large checkmark icon.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppac218vm5hwt5js0f-sm-b146d33e.webp",
    "position": 182,
-   "caption": "Invite friends page with referral reward details, referral link box, and share button."
+   "caption": "Invite friends page with referral reward details, referral link box, and share button.",
+   "types": [
+    "Promotions and Rewards",
+    "Invite and Refer Friends"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppcg80kq2gx101wrdc-sm-98b68d57.webp",
    "position": 183,
-   "caption": "Invite friends referral screen showing copied status on the referral link field."
+   "caption": "Invite friends referral screen showing copied status on the referral link field.",
+   "types": [
+    "Promotions and Rewards",
+    "Invite and Refer Friends"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppcjb5g09dhpf7ynst-sm-50c9a067.webp",
    "position": 184,
-   "caption": "Invite friends screen with a share popover showing social media apps."
+   "caption": "Invite friends screen with a share popover showing social media apps.",
+   "types": [
+    "Invite and Refer Friends",
+    "Share"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppp0xxgzbj17c1fsht-sm-c5e6a49a.webp",
    "position": 185,
-   "caption": "Home dashboard highlighting the advanced trading switch with a blue tooltip callout."
+   "caption": "Home dashboard highlighting the advanced trading switch with a blue tooltip callout.",
+   "types": [
+    "Feature Info",
+    "Home"
+   ],
+   "elements": [
+    "Tooltip",
+    "Coach Marks"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppdad442xjqwmse7tx-sm-3d1ffb17.webp",
    "position": 186,
-   "caption": "Advanced trading dashboard with candlestick chart, order book, and account restriction notice."
+   "caption": "Advanced trading dashboard with candlestick chart, order book, and account restriction notice.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppxds1xad83bekjg0s-sm-86f8f3ef.webp",
    "position": 187,
-   "caption": "Introduction to perpetual futures trading with terms agreement and disclaimer details."
+   "caption": "Introduction to perpetual futures trading with terms agreement and disclaimer details.",
+   "types": [
+    "Account Setup",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppkxwpnf8s2m06b4jq-sm-9ee11682.webp",
    "position": 188,
-   "caption": "Experience verification step presenting trading criteria confirmation buttons."
+   "caption": "Experience verification step presenting trading criteria confirmation buttons.",
+   "types": [
+    "Account Setup",
+    "Verification"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp6mtnjqazz3kam45n-sm-95a1f469.webp",
    "position": 189,
-   "caption": "Place of birth entry form with empty city input field and country dropdown selector."
+   "caption": "Place of birth entry form with empty city input field and country dropdown selector.",
+   "types": [
+    "Account Setup",
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pprspfgb64j8nw8467-sm-a1999f00.webp",
    "position": 190,
-   "caption": "Place of birth form with populated city field and an enabled submit button."
+   "caption": "Place of birth form with populated city field and an enabled submit button.",
+   "types": [
+    "Account Setup",
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppajgabzxbqe6c4w2p-sm-0d1b0846.webp",
    "position": 191,
-   "caption": "Investment knowledge assessment showing multiple true/false questions with unselected radio buttons."
+   "caption": "Investment knowledge assessment showing multiple true/false questions with unselected radio buttons.",
+   "types": [
+    "Verification",
+    "Quiz"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp6t7sshpr346qhvb8-sm-60e80345.webp",
    "position": 192,
-   "caption": "Investment knowledge quiz with selected radio options and an enabled continue button."
+   "caption": "Investment knowledge quiz with selected radio options and an enabled continue button.",
+   "types": [
+    "Account Setup",
+    "Verification",
+    "Quiz"
+   ],
+   "elements": [
+    "Radio Button",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppz0pe47rx0pmttejw-sm-82f67b68.webp",
    "position": 193,
-   "caption": "Risk disclosure screen listing confirmations for high-risk perpetual futures trading."
+   "caption": "Risk disclosure screen listing confirmations for high-risk perpetual futures trading.",
+   "types": [
+    "Confirmation",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppetj7zpbbfr7c7gpj-sm-59ef958d.webp",
    "position": 194,
-   "caption": "Approval success screen with a checkmark badge and options to transfer funds."
+   "caption": "Approval success screen with a checkmark badge and options to transfer funds.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppsq127svvr72yre82-sm-41a6adf6.webp",
    "position": 195,
-   "caption": "Advanced crypto trading interface with a candlestick chart and an order form onboarding tooltip."
+   "caption": "Advanced crypto trading interface with a candlestick chart and an order form onboarding tooltip.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Tooltip",
+    "Coach Marks"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppap8zmgtjjyw5tmwr-sm-3c64a5d3.webp",
    "position": 196,
-   "caption": "Advanced trading dashboard featuring a candlestick price chart, live order book, and order entry panel."
+   "caption": "Advanced trading dashboard featuring a candlestick price chart, live order book, and order entry panel.",
+   "types": [
+    "Pricing",
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Tab",
+    "Banner",
+    "Top Navigation Bar",
+    "Side Navigation",
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppgx3ckfhw1v3chvkr-sm-f91f1929.webp",
    "position": 197,
-   "caption": "Trading interface displaying a filled limit order in the open orders table alongside market charts."
+   "caption": "Trading interface displaying a filled limit order in the open orders table alongside market charts.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pps76dm839t1cwgv8d-sm-5c49943c.webp",
    "position": 198,
-   "caption": "Perpetual futures trading dashboard displaying BTC perpetual contract price chart and margin controls."
+   "caption": "Perpetual futures trading dashboard displaying BTC perpetual contract price chart and margin controls.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pppr69jc6wwddf3rw1-sm-6ae5cee3.webp",
    "position": 199,
-   "caption": "Crypto trading dashboard with a dropdown menu open to select candlestick chart time intervals."
+   "caption": "Crypto trading dashboard with a dropdown menu open to select candlestick chart time intervals.",
+   "types": [
+    "Filter and Sort",
+    "Select",
+    "Dashboard"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppxk58bxek9zqtpbqv-sm-9a5d95bc.webp",
    "position": 200,
-   "caption": "Crypto trading screen showing an updated 6-hour interval candlestick chart and active market statistics."
+   "caption": "Crypto trading screen showing an updated 6-hour interval candlestick chart and active market statistics.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppsfj2sj76fc9mxdjs-sm-172e1deb.webp",
    "position": 201,
-   "caption": "Trading chart interface with the time interval dropdown menu open highlighting the active 6-hour period."
+   "caption": "Trading chart interface with the time interval dropdown menu open highlighting the active 6-hour period.",
+   "types": [
+    "Filter and Sort",
+    "Dashboard"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp2zt03wr60xj17amy-sm-7b3f42f7.webp",
    "position": 202,
-   "caption": "Trading view displaying a zoomed-in 1-minute interval candlestick chart with real-time price updates."
+   "caption": "Trading view displaying a zoomed-in 1-minute interval candlestick chart with real-time price updates.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppprgynzv95gj7hb64-sm-99d523ad.webp",
    "position": 203,
-   "caption": "Trading chart interface with a chart type dropdown menu open displaying candle and line options."
+   "caption": "Trading chart interface with a chart type dropdown menu open displaying candle and line options.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppzg2s96vtn275ytby-sm-500ed601.webp",
    "position": 204,
-   "caption": "Crypto trading interface displaying a line price chart alongside an order book and trade panel."
+   "caption": "Crypto trading interface displaying a line price chart alongside an order book and trade panel.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp8s07abw66knvacy9-sm-bb246093.webp",
    "position": 205,
-   "caption": "Advanced trading view with an open dropdown menu selecting the area chart visualization style."
+   "caption": "Advanced trading view with an open dropdown menu selecting the area chart visualization style.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp3rgr4tjhsxvgyysb-sm-4385c604.webp",
    "position": 206,
-   "caption": "Crypto trading dashboard displaying a columns price chart with order book and trade controls."
+   "caption": "Crypto trading dashboard displaying a columns price chart with order book and trade controls.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppdzrznyg0bweyefhn-sm-6fead0b5.webp",
    "position": 207,
-   "caption": "Chart settings modal on a trading platform showing candlestick color and price line options."
+   "caption": "Chart settings modal on a trading platform showing candlestick color and price line options.",
+   "types": [
+    "Settings and Preferences",
+    "Charts"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppky6ggmr48mkpfadj-sm-e8b59798.webp",
    "position": 208,
-   "caption": "Chart settings modal showing data modification options including precision and timezone."
+   "caption": "Chart settings modal showing data modification options including precision and timezone.",
+   "types": [
+    "Settings and Preferences",
+    "Charts"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppe8eynq202zkhmfp9-sm-be2015f6.webp",
    "position": 209,
-   "caption": "Dropdown menu displaying decimal precision options within the chart settings modal."
+   "caption": "Dropdown menu displaying decimal precision options within the chart settings modal.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Dialog",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppssysmgc11hg5hthe-sm-48ceb6bb.webp",
    "position": 210,
-   "caption": "Chart settings modal showing precision updated to four decimals."
+   "caption": "Chart settings modal showing precision updated to four decimals.",
+   "types": [
+    "Settings and Preferences",
+    "Charts"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppt4tx72nsw65kfeq9-sm-e7c3308f.webp",
    "position": 211,
-   "caption": "Chart settings modal on the canvas tab displaying background, grid lines, and crosshair options."
+   "caption": "Chart settings modal on the canvas tab displaying background, grid lines, and crosshair options.",
+   "types": [
+    "Settings and Preferences",
+    "Charts"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppc8wnrhsbk0pzxrhp-sm-ae6d1365.webp",
    "position": 212,
-   "caption": "Chart settings modal with the watermark option selected on the canvas tab."
+   "caption": "Chart settings modal with the watermark option selected on the canvas tab.",
+   "types": [
+    "Settings and Preferences",
+    "Charts"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppe604fbedq1fvftns-sm-5acb4bdb.webp",
    "position": 213,
-   "caption": "Chart settings modal showing button visibility and margin inputs under the canvas tab."
+   "caption": "Chart settings modal showing button visibility and margin inputs under the canvas tab.",
+   "types": [
+    "Settings and Preferences",
+    "Charts"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppqzctepf2zj6jva24-sm-236a924e.webp",
    "position": 214,
-   "caption": "Canvas settings dialog displaying margin percentages and navigation controls."
+   "caption": "Canvas settings dialog displaying margin percentages and navigation controls.",
+   "types": [
+    "Settings and Preferences",
+    "Charts"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp17j1zhd7s3p43p5r-sm-06708a33.webp",
    "position": 215,
-   "caption": "Chart settings dialog overlaid on an advanced cryptocurrency trading dashboard."
+   "caption": "Chart settings dialog overlaid on an advanced cryptocurrency trading dashboard.",
+   "types": [
+    "Settings and Preferences",
+    "Charts"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pphbas6wjt5ces0ptg-sm-f40efda5.webp",
    "position": 216,
-   "caption": "Advanced crypto trading dashboard showing a candlestick price chart, order book, and buy/sell panel."
+   "caption": "Advanced crypto trading dashboard showing a candlestick price chart, order book, and buy/sell panel.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp4bkv89wepaqywf77-sm-53cfc947.webp",
    "position": 217,
-   "caption": "Trading chart with a snapshot dropdown menu open to copy or download the chart image."
+   "caption": "Trading chart with a snapshot dropdown menu open to copy or download the chart image.",
+   "types": [
+    "Action Option",
+    "Charts"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp17fs8p7k8e9wsc43-sm-09ec13e5.webp",
    "position": 218,
-   "caption": "Toast notification confirming the chart image was copied to clipboard over a trading chart."
+   "caption": "Toast notification confirming the chart image was copied to clipboard over a trading chart.",
+   "types": [
+    "Acknowledgement and Success",
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppha0frcz7e58hyv7z-sm-814028dd.webp",
    "position": 219,
-   "caption": "Trading chart interface with an open date-picker modal to jump to a specific date."
+   "caption": "Trading chart interface with an open date-picker modal to jump to a specific date.",
+   "types": [
+    "Charts",
+    "Date and Time"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp9xaz9pg0614gbkpm-sm-9427ce1e.webp",
    "position": 220,
-   "caption": "Custom date range modal showing a monthly calendar view for navigating previous months."
+   "caption": "Custom date range modal showing a monthly calendar view for navigating previous months.",
+   "types": [
+    "Charts",
+    "Date and Time"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppb05p1hq5ay4pg6cj-sm-85d4e24d.webp",
    "position": 221,
-   "caption": "Date selection dialog with a specific day chosen on the calendar."
+   "caption": "Date selection dialog with a specific day chosen on the calendar.",
+   "types": [
+    "Charts",
+    "Date and Time"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp0v7ds50ct9er4g2j-sm-ed87f36c.webp",
    "position": 222,
-   "caption": "Date range picker modal with a time dropdown menu open to select an hour."
+   "caption": "Date range picker modal with a time dropdown menu open to select an hour.",
+   "types": [
+    "Charts",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppe6e41b79baf90k0x-sm-bb9b685c.webp",
    "position": 223,
-   "caption": "Go to date modal displaying the selected date and time before applying."
+   "caption": "Go to date modal displaying the selected date and time before applying.",
+   "types": [
+    "Filter and Sort",
+    "Charts",
+    "Calendar",
+    "Date and Time"
+   ],
+   "elements": [
+    "Dialog",
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppvpt9fs59jd7zeev7-sm-8f40edef.webp",
    "position": 224,
-   "caption": "Advanced trading dashboard displaying a candlestick chart filtered to a specific historical date."
+   "caption": "Advanced trading dashboard displaying a candlestick chart filtered to a specific historical date.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppcdgv8547314s7qpy-sm-dcd8543d.webp",
    "position": 225,
-   "caption": "Advanced crypto trading interface with a candlestick chart, order book, and drawing tools toolbar."
+   "caption": "Advanced crypto trading interface with a candlestick chart, order book, and drawing tools toolbar.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pppa35y60wemxrb58m-sm-72239691.webp",
    "position": 226,
-   "caption": "Drawing tools dropdown menu expanded over an advanced candlestick price chart."
+   "caption": "Drawing tools dropdown menu expanded over an advanced candlestick price chart.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppt6bsb1dpwdfkbf36-sm-f7b3fa94.webp",
    "position": 227,
-   "caption": "Candlestick price chart with active crosshairs ready for placing a trendline point."
+   "caption": "Candlestick price chart with active crosshairs ready for placing a trendline point.",
+   "types": [
+    "Draw and Annotate",
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp910p94x45kx46ra7-sm-ec6062cf.webp",
    "position": 228,
-   "caption": "Trading chart displaying a starting anchor point for drawing a regression trend line."
+   "caption": "Trading chart displaying a starting anchor point for drawing a regression trend line.",
+   "types": [
+    "Draw and Annotate",
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppcjkcf3jkre2hwaye-sm-375c473f.webp",
    "position": 229,
-   "caption": "Candlestick chart showing an extended regression trend channel being drawn across price bars."
+   "caption": "Candlestick chart showing an extended regression trend channel being drawn across price bars.",
+   "types": [
+    "Draw and Annotate",
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppn36jjfxg9wyc1xt8-sm-3dd36067.webp",
    "position": 230,
-   "caption": "Completed regression trend channel on a candlestick chart with a floating tool properties bar."
+   "caption": "Completed regression trend channel on a candlestick chart with a floating tool properties bar.",
+   "types": [
+    "Draw and Annotate",
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppnp5jzrpwy3jp4ccp-sm-08bcf1cd.webp",
    "position": 231,
-   "caption": "Trading chart displaying an open line-thickness dropdown on the regression trend toolbar."
+   "caption": "Trading chart displaying an open line-thickness dropdown on the regression trend toolbar.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppgedpwhymty5cpnrd-sm-071e25a6.webp",
    "position": 232,
-   "caption": "Candlestick trading chart showing an applied regression trend line and floating action toolbar."
+   "caption": "Candlestick trading chart showing an applied regression trend line and floating action toolbar.",
+   "types": [
+    "Edit",
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pprhzx160mf6zedfnw-sm-3474d782.webp",
    "position": 233,
-   "caption": "Chart view with an open Regression Trend settings dialog showing the Inputs tab configuration."
+   "caption": "Chart view with an open Regression Trend settings dialog showing the Inputs tab configuration.",
+   "types": [
+    "Edit",
+    "Charts"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pptb4yp07wmjch9r6r-sm-6afc5bcd.webp",
    "position": 234,
-   "caption": "Regression Trend modal displaying the Style tab with color swatch pickers and line options."
+   "caption": "Regression Trend modal displaying the Style tab with color swatch pickers and line options.",
+   "types": [
+    "Edit",
+    "Charts"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppzzmfazthsw6dy88r-sm-154ea870.webp",
    "position": 235,
-   "caption": "Regression trend settings dialog with an active color-picker palette popover and opacity slider."
+   "caption": "Regression trend settings dialog with an active color-picker palette popover and opacity slider.",
+   "types": [
+    "Edit",
+    "Charts"
+   ],
+   "elements": [
+    "Color Picker"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp262km4qve2zr4d9z-sm-898545a6.webp",
    "position": 236,
-   "caption": "Regression trend dialog displaying a selected yellow swatch in the color-picker popover."
+   "caption": "Regression trend dialog displaying a selected yellow swatch in the color-picker popover.",
+   "types": [
+    "Edit",
+    "Charts"
+   ],
+   "elements": [
+    "Color Picker",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp3azyac15ndpbs2pc-sm-c67b2364.webp",
    "position": 237,
-   "caption": "Regression trend settings dialog showing the updated yellow base line color preview."
+   "caption": "Regression trend settings dialog showing the updated yellow base line color preview.",
+   "types": [
+    "Edit",
+    "Charts"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppwwvbfmdbfd7w1dx5-sm-212f20f2.webp",
    "position": 238,
-   "caption": "Candlestick trading chart showing the regression trend line rendered with updated styling."
+   "caption": "Candlestick trading chart showing the regression trend line rendered with updated styling.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppephcfmenh2m94bmd-sm-220b7399.webp",
    "position": 239,
-   "caption": "Candlestick trading chart displaying an annotation options menu with a hide action."
+   "caption": "Candlestick trading chart displaying an annotation options menu with a hide action.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppt91v9mfq1svvmrg1-sm-af880696.webp",
    "position": 240,
-   "caption": "Advanced trading view with a candlestick price chart, order book, and trade placement panel."
+   "caption": "Advanced trading view with a candlestick price chart, order book, and trade placement panel.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp15hgx6712jhrjzxs-sm-5551de89.webp",
    "position": 241,
-   "caption": "Cryptocurrency price chart showing technical analysis tools on the left toolbar."
+   "caption": "Cryptocurrency price chart showing technical analysis tools on the left toolbar.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp1de07g9fgnkh7dem-sm-674394ab.webp",
    "position": 242,
-   "caption": "Trading chart displaying an open flyout menu for drawing brushes, arrows, and shapes."
+   "caption": "Trading chart displaying an open flyout menu for drawing brushes, arrows, and shapes.",
+   "types": [
+    "Draw and Annotate",
+    "Charts"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppw24605pxs8m65njc-sm-879e0cfc.webp",
    "position": 243,
-   "caption": "Candlestick price chart with the curve drawing tool selected in the left toolbar."
+   "caption": "Candlestick price chart with the curve drawing tool selected in the left toolbar.",
+   "types": [
+    "Draw and Annotate",
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp8zh91yfxh886td96-sm-29852356.webp",
    "position": 244,
-   "caption": "Candlestick chart showing a drawn curve annotation and a floating formatting toolbar."
+   "caption": "Candlestick chart showing a drawn curve annotation and a floating formatting toolbar.",
+   "types": [
+    "Draw and Annotate",
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp3gt4v8gqqdrs3hde-sm-1e80303a.webp",
    "position": 245,
-   "caption": "Trading chart showing an annotation floating toolbar with a hover tooltip over the lock button."
+   "caption": "Trading chart showing an annotation floating toolbar with a hover tooltip over the lock button.",
+   "types": [
+    "Draw and Annotate",
+    "Charts"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppq1mjm9zj3gnwvw1d-sm-b5f9bd22.webp",
    "position": 246,
-   "caption": "Price chart displaying a locked curve annotation and its floating action toolbar."
+   "caption": "Price chart displaying a locked curve annotation and its floating action toolbar.",
+   "types": [
+    "Draw and Annotate",
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp0r2457g6r9x6t6xw-sm-ebbe1e6c.webp",
    "position": 247,
-   "caption": "Cryptocurrency candlestick chart with an active drawing annotation toolbar showing a Remove action."
+   "caption": "Cryptocurrency candlestick chart with an active drawing annotation toolbar showing a Remove action.",
+   "types": [
+    "Draw and Annotate",
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppca77nvx5t7kwhyk6-sm-25887cd0.webp",
    "position": 248,
-   "caption": "Cryptocurrency trading interface with a candlestick chart and order book after removing an annotation."
+   "caption": "Cryptocurrency trading interface with a candlestick chart and order book after removing an annotation.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppqc59fqjm7rhd38re-sm-15dc380a.webp",
    "position": 249,
-   "caption": "Candlestick trading chart view with a popover menu showing text and note annotation tools."
+   "caption": "Candlestick trading chart view with a popover menu showing text and note annotation tools.",
+   "types": [
+    "Draw and Annotate",
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp0takak5pwew0cgb0-sm-3ab56bbd.webp",
    "position": 250,
-   "caption": "Candlestick chart interface with trading sidebar and active annotation tool selected."
+   "caption": "Candlestick chart interface with trading sidebar and active annotation tool selected.",
+   "types": [
+    "Draw and Annotate",
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppzx8xnh4jnfftp542-sm-1981a3e6.webp",
    "position": 251,
-   "caption": "Candlestick price chart with crosshair cursor positioned to place an annotation."
+   "caption": "Candlestick price chart with crosshair cursor positioned to place an annotation.",
+   "types": [
+    "Draw and Annotate",
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppts4ke44f7d3sp224-sm-cace208e.webp",
    "position": 252,
-   "caption": "Chart view with an open modal dialog for customizing text annotation settings."
+   "caption": "Chart view with an open modal dialog for customizing text annotation settings.",
+   "types": [
+    "Draw and Annotate",
+    "Charts"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppx27hk01axyz2ajja-sm-e07ff946.webp",
    "position": 253,
-   "caption": "Modal dialog for text annotation with entered text and formatting controls over a chart."
+   "caption": "Modal dialog for text annotation with entered text and formatting controls over a chart.",
+   "types": [
+    "Draw and Annotate",
+    "Charts"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppj0vt6vfhvrq2acpc-sm-72122fcf.webp",
    "position": 254,
-   "caption": "Text annotation modal with highlighted note content placed onto the trading chart."
+   "caption": "Text annotation modal with highlighted note content placed onto the trading chart.",
+   "types": [
+    "Draw and Annotate",
+    "Charts"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppwxtez3mjz2x9qzk3-sm-a71be533.webp",
    "position": 255,
-   "caption": "Text annotation modal with color picker options displayed for the chart note."
+   "caption": "Text annotation modal with color picker options displayed for the chart note.",
+   "types": [
+    "Draw and Annotate",
+    "Charts"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppew275c0gy8kr3sgp-sm-0e37dec0.webp",
    "position": 256,
-   "caption": "Visibility tab within the text annotation modal showing display checkboxes over chart."
+   "caption": "Visibility tab within the text annotation modal showing display checkboxes over chart.",
+   "types": [
+    "Draw and Annotate",
+    "Charts"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppvdhm70n2d5br7z1p-sm-8fd225e9.webp",
    "position": 257,
-   "caption": "Candlestick trading chart view with a text annotation styling dialog overlay."
+   "caption": "Candlestick trading chart view with a text annotation styling dialog overlay.",
+   "types": [
+    "Draw and Annotate",
+    "Charts"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppp4tb9epe8bcm9gh1-sm-372f579e.webp",
    "position": 258,
-   "caption": "Candlestick price chart with a text annotation and an inline floating formatting toolbar."
+   "caption": "Candlestick price chart with a text annotation and an inline floating formatting toolbar.",
+   "types": [
+    "Draw and Annotate",
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppk5h4kv80q5gq4hmr-sm-1c7d0870.webp",
    "position": 259,
-   "caption": "Text annotation formatting dialog with editable title and font options over a trading chart."
+   "caption": "Text annotation formatting dialog with editable title and font options over a trading chart.",
+   "types": [
+    "Draw and Annotate",
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp9z980x2m3a7w9z3x-sm-43c74413.webp",
    "position": 260,
-   "caption": "Dialog for editing chart annotation title over a cryptocurrency trading chart."
+   "caption": "Dialog for editing chart annotation title over a cryptocurrency trading chart.",
+   "types": [
+    "Draw and Annotate",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pptm7bm6e082c7xx07-sm-308f4b85.webp",
    "position": 261,
-   "caption": "Renamed text annotation dialog titled Watching with font settings over a price chart."
+   "caption": "Renamed text annotation dialog titled Watching with font settings over a price chart.",
+   "types": [
+    "Draw and Annotate",
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppcw45tkt80s3qqmmh-sm-2fb419ed.webp",
    "position": 262,
-   "caption": "Visibility tab in chart text dialog showing timeframe range sliders over a trading chart."
+   "caption": "Visibility tab in chart text dialog showing timeframe range sliders over a trading chart.",
+   "types": [
+    "Draw and Annotate",
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppcq5cvyw86r14dzfy-sm-82a5a61c.webp",
    "position": 263,
-   "caption": "Adjusting timeframe visibility ranges with dual sliders in a chart settings dialog."
+   "caption": "Adjusting timeframe visibility ranges with dual sliders in a chart settings dialog.",
+   "types": [
+    "Draw and Annotate",
+    "Edit",
+    "Set"
+   ],
+   "elements": [
+    "Button",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppkw481nxf2g2n8582-sm-3cbb7951.webp",
    "position": 264,
-   "caption": "Trading chart view displaying an active text annotation on candlestick price data."
+   "caption": "Trading chart view displaying an active text annotation on candlestick price data.",
+   "types": [
+    "Draw and Annotate",
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppq6pm73babdhf232a-sm-997bbdb0.webp",
    "position": 265,
-   "caption": "Advanced trading interface displaying a candlestick price chart, order book, and order placement panel."
+   "caption": "Advanced trading interface displaying a candlestick price chart, order book, and order placement panel.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp6nztc7mkg7p67b4x-sm-88c0b4c6.webp",
    "position": 266,
-   "caption": "Candlestick chart showing an active measurement tool box measuring time and price difference."
+   "caption": "Candlestick chart showing an active measurement tool box measuring time and price difference.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppjqczcjgby6fw6sjp-sm-4083c261.webp",
    "position": 267,
-   "caption": "Trading chart with an expanded measurement box showing negative price change, bars, and volume."
+   "caption": "Trading chart with an expanded measurement box showing negative price change, bars, and volume.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp955gzs10whx61n4b-sm-c691a876.webp",
    "position": 268,
-   "caption": "Advanced trading dashboard showing a completed price measurement box overlay on a BTC chart."
+   "caption": "Advanced trading dashboard showing a completed price measurement box overlay on a BTC chart.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp06st61e42987x6wa-sm-c1cea80e.webp",
    "position": 269,
-   "caption": "Advanced trading chart showing BTC-USDC candlesticks and volume indicator bars."
+   "caption": "Advanced trading chart showing BTC-USDC candlesticks and volume indicator bars.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppqba10pwqa877ef8r-sm-032feb7c.webp",
    "position": 270,
-   "caption": "Trading chart with a tooltip hovering over the hide all drawings tool on the left toolbar."
+   "caption": "Trading chart with a tooltip hovering over the hide all drawings tool on the left toolbar.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppnt8n92m7yc3832h4-sm-0722c1f6.webp",
    "position": 271,
-   "caption": "Trading chart displaying a dropdown menu with options to hide drawings, indicators, or all."
+   "caption": "Trading chart displaying a dropdown menu with options to hide drawings, indicators, or all.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppt4wtk9a3d971qq22-sm-230c3abd.webp",
    "position": 272,
-   "caption": "Advanced trading dashboard displaying a candlestick chart with volume indicators hidden."
+   "caption": "Advanced trading dashboard displaying a candlestick chart with volume indicators hidden.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp33bgd0h2ndw29brz-sm-ff7ad82a.webp",
    "position": 273,
-   "caption": "Candlestick trading chart view with an open object tree overlay showing drawing indicators."
+   "caption": "Candlestick trading chart view with an open object tree overlay showing drawing indicators.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppq1pvp5f97bye9d7b-sm-a4b7e4cf.webp",
    "position": 274,
-   "caption": "Object tree popup open over a candlestick trading chart with indicators listed."
+   "caption": "Object tree popup open over a candlestick trading chart with indicators listed.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pphp61ff53ffyxh4f7-sm-9feb07c8.webp",
    "position": 275,
-   "caption": "Object tree dialog on a trading chart with the regression trend indicator hidden."
+   "caption": "Object tree dialog on a trading chart with the regression trend indicator hidden.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pphcbn7xdagyjevvp9-sm-d6ae08a3.webp",
    "position": 276,
-   "caption": "Candlestick trading chart view with order book and trade form panels."
+   "caption": "Candlestick trading chart view with order book and trade form panels.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pphf5qm0sazh4jvq62-sm-d726e745.webp",
    "position": 277,
-   "caption": "Crypto trading interface showing a chart, order book, and limit order buy panel."
+   "caption": "Crypto trading interface showing a chart, order book, and limit order buy panel.",
+   "types": [
+    "Checkout",
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppjny9p9xcz5q7jdyc-sm-c9d4740e.webp",
    "position": 278,
-   "caption": "Buy crypto form with a fee summary popover open over the order details."
+   "caption": "Buy crypto form with a fee summary popover open over the order details.",
+   "types": [
+    "Charts"
+   ],
+   "elements": [
+    "Tooltip",
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppjsb40mdpr3arktnb-sm-0ba93fde.webp",
    "position": 279,
-   "caption": "Trading dashboard with an order confirmation button and filled order entry in history."
+   "caption": "Trading dashboard with an order confirmation button and filled order entry in history.",
+   "types": [
+    "Acknowledgement and Success",
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppknra0j13az5kc40a-sm-171e3234.webp",
    "position": 280,
-   "caption": "Advanced trading terminal showing depth chart, order book, and order placement panel for BTC-USDC."
+   "caption": "Advanced trading terminal showing depth chart, order book, and order placement panel for BTC-USDC.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp4txg39144xzgt0mf-sm-2246ba0e.webp",
    "position": 281,
-   "caption": "Trading terminal displaying market depth chart and order book for the BTC-USDC trading pair."
+   "caption": "Trading terminal displaying market depth chart and order book for the BTC-USDC trading pair.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppcd253byxx69m1qa2-sm-9710c84d.webp",
    "position": 282,
-   "caption": "Market search popover open over trading chart showing search input and recommended crypto assets."
+   "caption": "Market search popover open over trading chart showing search input and recommended crypto assets.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp5sykhmx3y1djkhn2-sm-aea55cc8.webp",
    "position": 283,
-   "caption": "Market search popover overlaid on trading interface with search field and recommended markets list."
+   "caption": "Market search popover overlaid on trading interface with search field and recommended markets list.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppg65bb58exnnbm19w-sm-8ba22592.webp",
    "position": 284,
-   "caption": "Market search popover displaying filtered search results for Bitcoin pairs over the trading view."
+   "caption": "Market search popover displaying filtered search results for Bitcoin pairs over the trading view.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppf81x079zq6423sk2-sm-7f56226c.webp",
    "position": 285,
-   "caption": "Transfer dropdown menu open with options to send crypto, receive crypto, deposit cash, and withdraw."
+   "caption": "Transfer dropdown menu open with options to send crypto, receive crypto, deposit cash, and withdraw.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp13bvgvsb9pf35qk6-sm-ed6aa215.webp",
    "position": 286,
-   "caption": "Modal dialog to send cryptocurrency with amount input, asset selection, and recipient lookup."
+   "caption": "Modal dialog to send cryptocurrency with amount input, asset selection, and recipient lookup.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppq09kwn1c9dg9bxbg-sm-43e8c172.webp",
    "position": 287,
-   "caption": "Portfolio overview with total balance, cash balances, and perpetuals section."
+   "caption": "Portfolio overview with total balance, cash balances, and perpetuals section.",
+   "types": [
+    "Wallet and Balance",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppr7gv5cs40bwpfrg5-sm-495e9d5e.webp",
    "position": 288,
-   "caption": "Portfolio overview displaying cash assets and an empty perpetuals position state."
+   "caption": "Portfolio overview displaying cash assets and an empty perpetuals position state.",
+   "types": [
+    "Empty State",
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppmpjz5hg6jwv22xgf-sm-d0eab6e3.webp",
    "position": 289,
-   "caption": "Portfolio cash list highlighting SGD balance with action icons for deposit and withdrawal."
+   "caption": "Portfolio cash list highlighting SGD balance with action icons for deposit and withdrawal.",
+   "types": [
+    "Action Option",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppbnjr8ph2s1z0wtt8-sm-dba2ae98.webp",
    "position": 290,
-   "caption": "Portfolio screen showing a hover tooltip for withdrawing cash from an asset row."
+   "caption": "Portfolio screen showing a hover tooltip for withdrawing cash from an asset row.",
+   "types": [
+    "Action Option",
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pphs1g9xfr1mck85cc-sm-a657f10a.webp",
    "position": 291,
-   "caption": "Cash out modal dialog with amount input, cash out all option, and continue button."
+   "caption": "Cash out modal dialog with amount input, cash out all option, and continue button.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pptnn4d4hg0jz4rny1-sm-6505ea40.webp",
    "position": 292,
-   "caption": "Order management table displaying recent crypto limit orders with filter dropdowns."
+   "caption": "Order management table displaying recent crypto limit orders with filter dropdowns.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppdk34bznjaqbf8c7n-sm-b7da16bd.webp",
    "position": 293,
-   "caption": "Fee schedule table showing maker and taker trade fee tiers based on 30-day volume."
+   "caption": "Fee schedule table showing maker and taker trade fee tiers based on 30-day volume.",
+   "types": [
+    "Pricing"
+   ],
+   "elements": [
+    "Badge",
+    "Table",
+    "Link"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp5n0sq8bm6a5mkecd-sm-3c500c5d.webp",
    "position": 294,
-   "caption": "Earn dashboard showing staking rewards notice, APY earnings info, and active earning assets."
+   "caption": "Earn dashboard showing staking rewards notice, APY earnings info, and active earning assets.",
+   "types": [
+    "Feature Info",
+    "Promotions and Rewards",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pptfa3w3xs779fn5cw-sm-36f7cd02.webp",
    "position": 295,
-   "caption": "Earn section listing active earning assets and available crypto assets to buy for staking rewards."
+   "caption": "Earn section listing active earning assets and available crypto assets to buy for staking rewards.",
+   "types": [
+    "Promotions and Rewards",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppxmrg5sp2yac5j9mz-sm-5185d94d.webp",
    "position": 296,
-   "caption": "Slide-out navigation drawer displaying trade, onchain apps, and developer tools menu options."
+   "caption": "Slide-out navigation drawer displaying trade, onchain apps, and developer tools menu options.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Side Navigation",
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pps8e1yjjfqjbakghx-sm-2603a1b7.webp",
    "position": 297,
-   "caption": "Decentralized applications directory featuring trending onchain apps and a ranked popular apps list."
+   "caption": "Decentralized applications directory featuring trending onchain apps and a ranked popular apps list.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppvcpnm3v0yfmfbkcj-sm-3590920c.webp",
    "position": 298,
-   "caption": "Web3 applications list displaying ranked onchain apps across gaming, swapping, and earning categories."
+   "caption": "Web3 applications list displaying ranked onchain apps across gaming, swapping, and earning categories.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp2gjgz57kx66cs3hr-sm-4ab7117a.webp",
    "position": 299,
-   "caption": "Search input with an autocomplete dropdown showing matching decentralized apps for the query bit."
+   "caption": "Search input with an autocomplete dropdown showing matching decentralized apps for the query bit.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pppt7n9tkhpzcewe61-sm-58ebc100.webp",
    "position": 300,
-   "caption": "Web3 app details page for Bit5 with ranking stats, supported networks, ratings, and similar apps."
+   "caption": "Web3 app details page for Bit5 with ranking stats, supported networks, ratings, and similar apps.",
+   "types": [],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppaa3d9pkxyryfjzw7-sm-a37553e6.webp",
    "position": 301,
-   "caption": "Dialog prompting user to select a star rating for an app."
+   "caption": "Dialog prompting user to select a star rating for an app.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppebpd4t2h3ta26g50-sm-9a4eda74.webp",
    "position": 302,
-   "caption": "Rating dialog with four stars selected and an active submit button."
+   "caption": "Rating dialog with four stars selected and an active submit button.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp3v7stkdq0qmaw3nj-sm-891ae50f.webp",
    "position": 303,
-   "caption": "Confirmation message in a dialog stating the rating has been submitted."
+   "caption": "Confirmation message in a dialog stating the rating has been submitted.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp2kz8v02ye03ct9ng-sm-2d45753b.webp",
    "position": 304,
-   "caption": "Web3 app directory with an open network filter dropdown menu."
+   "caption": "Web3 app directory with an open network filter dropdown menu.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppmb82b31s9pw7jg70-sm-c32d1c22.webp",
    "position": 305,
-   "caption": "Decentralized app directory filtered by Ethereum network."
+   "caption": "Decentralized app directory filtered by Ethereum network.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppdpmchsym1p2gtabe-sm-542cc445.webp",
    "position": 306,
-   "caption": "App directory sorted by rating showing highest-rated Ethereum apps."
+   "caption": "App directory sorted by rating showing highest-rated Ethereum apps.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Tab",
+    "Card",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp4tc5xt2e9ng7ra8n-sm-de502fc2.webp",
    "position": 307,
-   "caption": "App submission form with contact, name, website, and category fields."
+   "caption": "App submission form with contact, name, website, and category fields.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp368x5nkstyg7hew4-sm-bde9c679.webp",
    "position": 308,
-   "caption": "App submission form filled with contact, name, and website information."
+   "caption": "App submission form filled with contact, name, and website information.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppt00daw76sc78t27m-sm-7855c0de.webp",
    "position": 309,
-   "caption": "App category dropdown menu open with category choices like Bridge, Collect, and Earn."
+   "caption": "App category dropdown menu open with category choices like Bridge, Collect, and Earn.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppbpe5ehjvmn6t3yh0-sm-b9efa871.webp",
    "position": 310,
-   "caption": "App submission form with Manage selected as the app category."
+   "caption": "App submission form with Manage selected as the app category.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp4yfa7fvex6beab98-sm-633604d8.webp",
    "position": 311,
-   "caption": "Form section for selecting supported blockchain networks, SDK integration, and advertising options."
+   "caption": "Form section for selecting supported blockchain networks, SDK integration, and advertising options.",
+   "types": [],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppr5sfatpe8n8dzt4m-sm-e2fcbb99.webp",
    "position": 312,
-   "caption": "Supported networks checklist with Arbitrum and Polygon checkboxes selected."
+   "caption": "Supported networks checklist with Arbitrum and Polygon checkboxes selected.",
+   "types": [],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppqj9ecnh6jygg9bzs-sm-35e0d129.webp",
    "position": 313,
-   "caption": "Form bottom section showing advertising budget input, privacy checkbox, and disabled submit button."
+   "caption": "Form bottom section showing advertising budget input, privacy checkbox, and disabled submit button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pppk1sbsshfev1ck8x-sm-fb81cb09.webp",
    "position": 314,
-   "caption": "Completed app submission form with entered budget, accepted privacy policy, and enabled submit button."
+   "caption": "Completed app submission form with entered budget, accepted privacy policy, and enabled submit button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp1nna5gzcmdvrgrem-sm-cb332343.webp",
    "position": 315,
-   "caption": "Confirmation modal showing \"Request submitted\" with an envelope illustration over an app submission form."
+   "caption": "Confirmation modal showing \"Request submitted\" with an envelope illustration over an app submission form.",
+   "types": [
+    "Acknowledgement and Success",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp5b0a3r7baxxzwm6t-sm-24d48eff.webp",
    "position": 316,
-   "caption": "Crypto dashboard with an open app launcher dropdown menu listing consumer, business, and developer tools."
+   "caption": "Crypto dashboard with an open app launcher dropdown menu listing consumer, business, and developer tools.",
+   "types": [
+    "Action Option",
+    "Home"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppjkgx2fsx011638gd-sm-0c4a068b.webp",
    "position": 317,
-   "caption": "Web3 explore page highlighting a featured NFT drop with mint details and trending onchain experiences."
+   "caption": "Web3 explore page highlighting a featured NFT drop with mint details and trending onchain experiences.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Button",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pptmzr5c077d2j9rza-sm-3c5e08a2.webp",
    "position": 318,
-   "caption": "Web3 wallet dashboard showing connected account points, rank, and trending NFT drops with sidebar navigation."
+   "caption": "Web3 wallet dashboard showing connected account points, rank, and trending NFT drops with sidebar navigation.",
+   "types": [
+    "Home",
+    "Dashboard"
+   ],
+   "elements": [
+    "Badge",
+    "Banner",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppd0n9wvwwzdd766gq-sm-c1b8486a.webp",
    "position": 319,
-   "caption": "Modal prompt with options to sign up or connect an existing Coinbase Wallet over a dark web3 page."
+   "caption": "Modal prompt with options to sign up or connect an existing Coinbase Wallet over a dark web3 page.",
+   "types": [
+    "Login",
+    "Action Option"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppmw30nh4hnm5xvf1r-sm-b222daf1.webp",
    "position": 320,
-   "caption": "Modal selection dialog to choose between Smart Wallet passkey or mobile app wallet."
+   "caption": "Modal selection dialog to choose between Smart Wallet passkey or mobile app wallet.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp2bntw50vk0wzda8q-sm-ae28aab8.webp",
    "position": 321,
-   "caption": "QR code screen for scanning and connecting with the Coinbase Wallet mobile app."
+   "caption": "QR code screen for scanning and connecting with the Coinbase Wallet mobile app.",
+   "types": [
+    "Login"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pphmz7j8rhrc8sy0bf-sm-93dc9b5e.webp",
    "position": 322,
-   "caption": "Notice indicating missing Prime access with a button to begin the application process."
+   "caption": "Notice indicating missing Prime access with a button to begin the application process.",
+   "types": [
+    "Error",
+    "Feature Info",
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppwc68d43q27tmpegp-sm-7fd037f6.webp",
    "position": 323,
-   "caption": "Organization portal displaying a list of submitted entity applications and their review statuses."
+   "caption": "Organization portal displaying a list of submitted entity applications and their review statuses.",
+   "types": [
+    "My Account and Profile",
+    "Dashboard"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppg6w6r9g412kt613j-sm-82bffa0d.webp",
    "position": 324,
-   "caption": "Form step with an input field to enter an organization name."
+   "caption": "Form step with an input field to enter an organization name.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppybkehkbpgt137617-sm-15ab346a.webp",
    "position": 325,
-   "caption": "Form step with a filled organization name field and active save button."
+   "caption": "Form step with a filled organization name field and active save button.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppnb33entsdh0dk6c0-sm-f8b9895e.webp",
    "position": 326,
-   "caption": "Client type selection step displaying categories with radio options and help FAQs."
+   "caption": "Client type selection step displaying categories with radio options and help FAQs.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp97v4pahf5r5yq6dh-sm-b90c9c29.webp",
    "position": 327,
-   "caption": "Client type selection step with an option selected."
+   "caption": "Client type selection step with an option selected.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppan4rmwfe80ewsd4m-sm-d31ee628.webp",
    "position": 328,
-   "caption": "Client type selection list scrolled to show business options and a continue button."
+   "caption": "Client type selection list scrolled to show business options and a continue button.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp2tsfmwkdcn6d00jv-sm-007790b4.webp",
    "position": 329,
-   "caption": "Business profile form with multiple dropdown selects and helper FAQs."
+   "caption": "Business profile form with multiple dropdown selects and helper FAQs.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppcvszwv08mrne003d-sm-851b6c3f.webp",
    "position": 330,
-   "caption": "Business questionnaire form with answered fields and a save button."
+   "caption": "Business questionnaire form with answered fields and a save button.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppxwqg8g7rsazrde67-sm-fca8ee46.webp",
    "position": 331,
-   "caption": "Application progress dashboard showing completed steps and remaining verification tasks."
+   "caption": "Application progress dashboard showing completed steps and remaining verification tasks.",
+   "types": [
+    "Dashboard",
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp7dymmy8jqrkpj4zb-sm-436a31f3.webp",
    "position": 332,
-   "caption": "Institutional application checklist page showing partially completed setup sections and progress bar."
+   "caption": "Institutional application checklist page showing partially completed setup sections and progress bar.",
+   "types": [
+    "Account Setup",
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp1x5mv4gymde7n8wy-sm-c8753927.webp",
    "position": 333,
-   "caption": "Completed application checklist with a submit button and full progress bar."
+   "caption": "Completed application checklist with a submit button and full progress bar.",
+   "types": [
+    "Account Setup",
+    "Confirmation"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp3ndjy9r3166q9byk-sm-cc51eeee.webp",
    "position": 334,
-   "caption": "Application submitted confirmation with a clipboard illustration and review status."
+   "caption": "Application submitted confirmation with a clipboard illustration and review status.",
+   "types": [
+    "Verification",
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp8n99jc4fskwcc0y4-sm-8cbc5fdc.webp",
    "position": 335,
-   "caption": "Modal dialog to invite an application collaborator by entering an email address."
+   "caption": "Modal dialog to invite an application collaborator by entering an email address.",
+   "types": [
+    "Invite Teammates"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppqk2e7dytmpkdbfmn-sm-6b7478ca.webp",
    "position": 336,
-   "caption": "Modal dialog for inviting an application collaborator with an email address entered."
+   "caption": "Modal dialog for inviting an application collaborator with an email address entered.",
+   "types": [
+    "Invite Teammates"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppx7sw2j299eee5539-sm-3f2977c2.webp",
    "position": 337,
-   "caption": "Terms of service acceptance prompt centered on a card."
+   "caption": "Terms of service acceptance prompt centered on a card.",
+   "types": [
+    "Account Setup",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppz7ky4djqsvcj4s52-sm-42fe9ccc.webp",
    "position": 338,
-   "caption": "Merchant onboarding dashboard with tutorial banner, setup steps, and side navigation."
+   "caption": "Merchant onboarding dashboard with tutorial banner, setup steps, and side navigation.",
+   "types": [
+    "Account Setup",
+    "Guided Tour and Tutorial"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppdaphwvprat8r8v2r-sm-3c0dc14f.webp",
    "position": 339,
-   "caption": "Setup checklist for accepting crypto payments with wallet options and documentation links."
+   "caption": "Setup checklist for accepting crypto payments with wallet options and documentation links.",
+   "types": [
+    "Account Setup",
+    "Empty State",
+    "Help and Support"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppyee7rb6m6xd496ma-sm-5ee9707d.webp",
    "position": 340,
-   "caption": "Card modal prompting acceptance of terms of service and privacy policy."
+   "caption": "Card modal prompting acceptance of terms of service and privacy policy.",
+   "types": [
+    "Confirmation",
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppkd9csp7yzzswjg89-sm-824be2b1.webp",
    "position": 341,
-   "caption": "404 page not found error in developer portal with sidebar navigation."
+   "caption": "404 page not found error in developer portal with sidebar navigation.",
+   "types": [
+    "Empty State",
+    "Error"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp8mdsfdn2zetqf29v-sm-3222eaf4.webp",
    "position": 342,
-   "caption": "Expanded popover menu showing onchain developer tools over an error page."
+   "caption": "Expanded popover menu showing onchain developer tools over an error page.",
+   "types": [
+    "Action Option",
+    "Error"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp1zx9z3x015k1t3n1-sm-bb1d991c.webp",
    "position": 343,
-   "caption": "Developer platform overview page for staking APIs with promotion banner and network cards."
+   "caption": "Developer platform overview page for staking APIs with promotion banner and network cards.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pppdstb9qtf9h52m3w-sm-831f6228.webp",
    "position": 344,
-   "caption": "Feature highlights grid and wallet integration teaser for staking APIs."
+   "caption": "Feature highlights grid and wallet integration teaser for staking APIs.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppja7cy2ttgvmnbjc6-sm-4ec4a33f.webp",
    "position": 345,
-   "caption": "Documentation overview for Coinbase App APIs with features grid and quick links."
+   "caption": "Documentation overview for Coinbase App APIs with features grid and quick links.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppssh70tvvsgbx9x21-sm-148bc6d2.webp",
    "position": 346,
-   "caption": "Home dashboard with an account dropdown menu open showing settings, dark mode switch, and sign out."
+   "caption": "Home dashboard with an account dropdown menu open showing settings, dark mode switch, and sign out.",
+   "types": [
+    "Action Option",
+    "Home"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppr4xk4e4bqbx4dkjc-sm-24d5dde7.webp",
    "position": 347,
-   "caption": "Profile settings page showing personal and contact information sections with edit options."
+   "caption": "Profile settings page showing personal and contact information sections with edit options.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppf13z478v0gv3ykzf-sm-e3d3b829.webp",
    "position": 348,
-   "caption": "Account security settings with options to update recovery email, change password, and check security."
+   "caption": "Account security settings with options to update recovery email, change password, and check security.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp0nnagxed96xmgh6j-sm-d695297d.webp",
    "position": 349,
-   "caption": "Statements page with options to download transaction history or generate custom reports."
+   "caption": "Statements page with options to download transaction history or generate custom reports.",
+   "types": [
+    "Settings and Preferences",
+    "Import and Export"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp14b7c1av865696vm-sm-c452c4e6.webp",
    "position": 350,
-   "caption": "Account activity page listing currently active web sessions and IP addresses in a table."
+   "caption": "Account activity page listing currently active web sessions and IP addresses in a table.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp26jjrdrgbsk20g6e-sm-bd9cd2f0.webp",
    "position": 351,
-   "caption": "List of cryptocurrency receiving addresses with quick copy and QR code actions."
+   "caption": "List of cryptocurrency receiving addresses with quick copy and QR code actions.",
+   "types": [
+    "Settings and Preferences",
+    "Wallet and Balance",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppb5qcs2f9hqztfpey-sm-cea8250b.webp",
    "position": 352,
-   "caption": "Account closure warning page with requirements and an option to permanently close the account."
+   "caption": "Account closure warning page with requirements and an option to permanently close the account.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp01dcs4prb9v51knh-sm-cd1e0130.webp",
    "position": 353,
-   "caption": "User profile settings screen with an open modal dialog prompting to upload a photo."
+   "caption": "User profile settings screen with an open modal dialog prompting to upload a photo.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppwamc7j100e8a3rbr-sm-8e1e6ee1.webp",
    "position": 354,
-   "caption": "Profile settings showing personal information with a toast confirming profile picture change."
+   "caption": "Profile settings showing personal information with a toast confirming profile picture change.",
+   "types": [
+    "My Account and Profile",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp6m27q121yavqehn7-sm-a9ac6f44.webp",
    "position": 355,
-   "caption": "User profile overview displaying contact info, personal info, and address details."
+   "caption": "User profile overview displaying contact info, personal info, and address details.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppk0mxh4gk54z28x76-sm-4f0f6078.webp",
    "position": 356,
-   "caption": "Security settings page showing two-factor authentication methods and a passkey upgrade banner."
+   "caption": "Security settings page showing two-factor authentication methods and a passkey upgrade banner.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppp1vpz24s33vqk3bc-sm-ca069b27.webp",
    "position": 357,
-   "caption": "Security connections tab showing third-party sign-in options and an empty state for applications."
+   "caption": "Security connections tab showing third-party sign-in options and an empty state for applications.",
+   "types": [
+    "Settings and Preferences",
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppwygt5qtnvq2y67fg-sm-93c4bdfe.webp",
    "position": 358,
-   "caption": "Form prompting entry of a new email address with an input field and a continue button."
+   "caption": "Form prompting entry of a new email address with an input field and a continue button.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp2z65qjanwbcxkvd4-sm-e245d597.webp",
    "position": 359,
-   "caption": "Email update form with a filled email address field and an enabled continue button."
+   "caption": "Email update form with a filled email address field and an enabled continue button.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppvakxhn8e2ba6s75t-sm-790b5294.webp",
    "position": 360,
-   "caption": "Six-digit verification code input screen to verify the new email address."
+   "caption": "Six-digit verification code input screen to verify the new email address.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pphgwy2amfrk3mp621-sm-a0dfda87.webp",
    "position": 361,
-   "caption": "Security settings page displaying an email update success notification toast."
+   "caption": "Security settings page displaying an email update success notification toast.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppyx50eqeb9mxsz7p7-sm-618430e7.webp",
    "position": 362,
-   "caption": "Account security settings overview showing email and password management options."
+   "caption": "Account security settings overview showing email and password management options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp56w5gsn5kn0n9zbg-sm-77d687c8.webp",
    "position": 363,
-   "caption": "Password change form with empty fields for new password and password confirmation."
+   "caption": "Password change form with empty fields for new password and password confirmation.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp31tgg4kdmyr2tr62-sm-14385e5f.webp",
    "position": 364,
-   "caption": "Password change form with filled matching passwords and active continue button."
+   "caption": "Password change form with filled matching passwords and active continue button.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppydgg6640011fd4mp-sm-de7ddec0.webp",
    "position": 365,
-   "caption": "Account security settings displaying a password update confirmation toast."
+   "caption": "Account security settings displaying a password update confirmation toast.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppcr1x63scd2zkmh50-sm-2924aedc.webp",
    "position": 366,
-   "caption": "Two-factor authentication settings page showing enrolled SMS phone numbers and security options."
+   "caption": "Two-factor authentication settings page showing enrolled SMS phone numbers and security options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppf96zf2k64yq34q59-sm-fe33122f.webp",
    "position": 367,
-   "caption": "Confirmation modal prompting to set a secondary phone number as the primary 2FA method."
+   "caption": "Confirmation modal prompting to set a secondary phone number as the primary 2FA method.",
+   "types": [
+    "Action Option",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppbwmzqrys6kdzgvsj-sm-6dffb431.webp",
    "position": 368,
-   "caption": "Verification modal with six empty input boxes for entering an SMS verification code."
+   "caption": "Verification modal with six empty input boxes for entering an SMS verification code.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp8j0stezr2a0tb4gc-sm-6072d838.webp",
    "position": 369,
-   "caption": "Verification modal displaying digits being entered into six code input boxes."
+   "caption": "Verification modal displaying digits being entered into six code input boxes.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppy6rfb0xz15jjnkyk-sm-2f766a3b.webp",
    "position": 370,
-   "caption": "Two-factor authentication settings screen showing the updated primary phone number."
+   "caption": "Two-factor authentication settings screen showing the updated primary phone number.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pptbc6kbmd4watk3xs-sm-b9fb5554.webp",
    "position": 371,
-   "caption": "Two-factor authentication settings view with available security methods expanded in a list."
+   "caption": "Two-factor authentication settings view with available security methods expanded in a list.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppem04freb1031dv32-sm-bf4ee76d.webp",
    "position": 372,
-   "caption": "Statements page with form controls to configure and generate custom transaction reports."
+   "caption": "Statements page with form controls to configure and generate custom transaction reports.",
+   "types": [
+    "Settings and Preferences",
+    "Import and Export"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp7y8ssc1fcq1sxge1-sm-ea7f37ab.webp",
    "position": 373,
-   "caption": "Statements page with custom start and end dates entered for report generation."
+   "caption": "Statements page with custom start and end dates entered for report generation.",
+   "types": [
+    "Settings and Preferences",
+    "Import and Export"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp8h1sgg8gd10ytpvg-sm-0aadbf91.webp",
    "position": 374,
-   "caption": "Statements page displaying a loading button and notification banner while generating report."
+   "caption": "Statements page displaying a loading button and notification banner while generating report.",
+   "types": [
+    "Loading",
+    "Import and Export"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp0c6denh7va25jw3b-sm-b6bc55ff.webp",
    "position": 375,
-   "caption": "Statements page showing a download button for the generated report."
+   "caption": "Statements page showing a download button for the generated report.",
+   "types": [
+    "Acknowledgement and Success",
+    "Import and Export"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppndxraxrsqr4xf7a3-sm-f8746926.webp",
    "position": 376,
-   "caption": "Confirmed devices security page listing active web sessions and IP addresses."
+   "caption": "Confirmed devices security page listing active web sessions and IP addresses.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppqd0k30rv1gyr8hzf-sm-c137404b.webp",
    "position": 377,
-   "caption": "Empty state illustration on the confirmed devices page stating no devices are verified."
+   "caption": "Empty state illustration on the confirmed devices page stating no devices are verified.",
+   "types": [
+    "Settings and Preferences",
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp8p5rbzm5hw0edecz-sm-abf1a195.webp",
    "position": 378,
-   "caption": "Account settings page with navigation menu and notification alert preferences."
+   "caption": "Account settings page with navigation menu and notification alert preferences.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Tab"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pphn97grwwt281jq0f-sm-3b2e218d.webp",
    "position": 379,
-   "caption": "Address book allowlist settings page with a toggle and button to add addresses."
+   "caption": "Address book allowlist settings page with a toggle and button to add addresses.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pptpwvyqh5ms7g4xss-sm-b9f20aac.webp",
    "position": 380,
-   "caption": "Settings navigation panel showing privacy, API, activity, and trading options."
+   "caption": "Settings navigation panel showing privacy, API, activity, and trading options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppxskgx7g6bz4dr521-sm-3d3d9d02.webp",
    "position": 381,
-   "caption": "Privacy settings page with an instant sends toggle and personal data request options."
+   "caption": "Privacy settings page with an instant sends toggle and personal data request options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppf6p5radg6dn3zwxz-sm-f476ecd0.webp",
    "position": 382,
-   "caption": "Notification dialog modal with delivery channel toggles and an alert preview."
+   "caption": "Notification dialog modal with delivery channel toggles and an alert preview.",
+   "types": [
+    "Settings and Preferences",
+    "Action Option"
+   ],
+   "elements": [
+    "Switch",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppzj2vpgb7cfn6rfn2-sm-b93ff0f0.webp",
    "position": 383,
-   "caption": "Notification dialog modal with push, in-app, and email notification toggles enabled."
+   "caption": "Notification dialog modal with push, in-app, and email notification toggles enabled.",
+   "types": [
+    "Settings and Preferences",
+    "Action Option"
+   ],
+   "elements": [
+    "Switch",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pptfhrx4x1f0vgph2j-sm-a7db9123.webp",
    "position": 384,
-   "caption": "Notification settings page displaying a confirmation toast after saving changes."
+   "caption": "Notification settings page displaying a confirmation toast after saving changes.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pps3827r3hqhmb9g5z-sm-bdae228a.webp",
    "position": 385,
-   "caption": "Add address modal dialog with currency selector and address input fields over settings."
+   "caption": "Add address modal dialog with currency selector and address input fields over settings.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppz4mz6ejcck7xesjg-sm-39fa6ec7.webp",
    "position": 386,
-   "caption": "Add address modal dialog populated with Ethereum recipient details."
+   "caption": "Add address modal dialog populated with Ethereum recipient details.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp8dtd1k5a6mh2p1ar-sm-73ec1b58.webp",
    "position": 387,
-   "caption": "Two-factor verification modal dialog requesting a six-digit code sent via text."
+   "caption": "Two-factor verification modal dialog requesting a six-digit code sent via text.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppk3xh1gyaerzn843p-sm-66f0019d.webp",
    "position": 388,
-   "caption": "Two-factor authentication modal dialog with a six-digit code entered in digit fields."
+   "caption": "Two-factor authentication modal dialog with a six-digit code entered in digit fields.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppzanrd9sdee0fdw26-sm-d141ce0e.webp",
    "position": 389,
-   "caption": "Address book allowlist settings page listing allowed cryptocurrency addresses in a table."
+   "caption": "Address book allowlist settings page listing allowed cryptocurrency addresses in a table.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppkkhejd21r4m0k1gq-sm-d9a07236.webp",
    "position": 390,
-   "caption": "Privacy settings page with options to request data export, deletion, and manage sharing preferences."
+   "caption": "Privacy settings page with options to request data export, deletion, and manage sharing preferences.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp78c2wcykwhzsrjas-sm-08a582c6.webp",
    "position": 391,
-   "caption": "Modal dialog to request a data export with selectable products and data categories."
+   "caption": "Modal dialog to request a data export with selectable products and data categories.",
+   "types": [
+    "Select",
+    "Import and Export"
+   ],
+   "elements": [
+    "Checkbox",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp289z1stzv3tffje4-sm-1e64ee90.webp",
    "position": 392,
-   "caption": "Modal dialog to request a data export with various data categories checked."
+   "caption": "Modal dialog to request a data export with various data categories checked.",
+   "types": [
+    "Other Action",
+    "Select",
+    "Import and Export"
+   ],
+   "elements": [
+    "Checkbox",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppf7jpzerjvvcd2t21-sm-8ec2d720.webp",
    "position": 393,
-   "caption": "Confirmation modal indicating that the data export request was submitted."
+   "caption": "Confirmation modal indicating that the data export request was submitted.",
+   "types": [
+    "Acknowledgement and Success",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppgr21r4r3yfb4jvn0-sm-14b10503.webp",
    "position": 394,
-   "caption": "API key management dashboard showing an empty state with a button to create a new API key."
+   "caption": "API key management dashboard showing an empty state with a button to create a new API key.",
+   "types": [
+    "Settings and Preferences",
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp2qsdxhk5nzkkm1p1-sm-587a5fd9.webp",
    "position": 395,
-   "caption": "Modal dialog for creating an API key with inputs for nickname, portfolio, permissions, and IP whitelist."
+   "caption": "Modal dialog for creating an API key with inputs for nickname, portfolio, permissions, and IP whitelist.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppfbqjcnbczg2st7na-sm-73cddcec.webp",
    "position": 396,
-   "caption": "Modal dialog filled with API key details including nickname, portfolio selection, and permissions."
+   "caption": "Modal dialog filled with API key details including nickname, portfolio selection, and permissions.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppvsfmtgnt2v896ydr-sm-7215e233.webp",
    "position": 397,
-   "caption": "Modal dialog prompting the user to complete two-factor authentication to continue creating an API key."
+   "caption": "Modal dialog prompting the user to complete two-factor authentication to continue creating an API key.",
+   "types": [
+    "Verification",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pppp1wx1w6b3g2sjm4-sm-7edadfdc.webp",
    "position": 398,
-   "caption": "Two-factor authentication modal with six input boxes for entering an SMS verification code."
+   "caption": "Two-factor authentication modal with six input boxes for entering an SMS verification code.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppw49xbn44tr7bfxpc-sm-5c7f1d8d.webp",
    "position": 399,
-   "caption": "Two-factor authentication modal displaying a six-digit SMS verification code entered in boxes."
+   "caption": "Two-factor authentication modal displaying a six-digit SMS verification code entered in boxes.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppzsa1dggy5y2c9azw-sm-2a566a16.webp",
    "position": 400,
-   "caption": "Modal dialog showing generated API credentials and private key to copy before saving."
+   "caption": "Modal dialog showing generated API credentials and private key to copy before saving.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp6sh8s0g6m4hkqe9m-sm-ca1e892b.webp",
    "position": 401,
-   "caption": "API key management dashboard displaying the active key in a table with a success toast notification."
+   "caption": "API key management dashboard displaying the active key in a table with a success toast notification.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pprampfr1318bp5qpj-sm-acc240c2.webp",
    "position": 402,
-   "caption": "Modal displaying newly created API credentials with private key and copy options."
+   "caption": "Modal displaying newly created API credentials with private key and copy options.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog",
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppywrn6r0anzhd05cb-sm-f2db5ad7.webp",
    "position": 403,
-   "caption": "API key confirmation modal showing a copied confirmation tooltip on the private key field."
+   "caption": "API key confirmation modal showing a copied confirmation tooltip on the private key field.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppng803198pmrpch0m-sm-c9a93334.webp",
    "position": 404,
-   "caption": "Account menu popover displaying settings options and a dark mode toggle."
+   "caption": "Account menu popover displaying settings options and a dark mode toggle.",
+   "types": [
+    "Settings and Preferences",
+    "Home"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppbr1pcakfvnmvzxnq-sm-6c156e47.webp",
    "position": 405,
-   "caption": "Dashboard home view showing watchlisted crypto prices, educational guides, and top market movers."
+   "caption": "Dashboard home view showing watchlisted crypto prices, educational guides, and top market movers.",
+   "types": [
+    "Home",
+    "Dashboard",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppm7eg547fysh8g2zm-sm-51b635ac.webp",
    "position": 406,
-   "caption": "Trading overview showing a table of cryptocurrencies alongside a buy, sell, and convert module."
+   "caption": "Trading overview showing a table of cryptocurrencies alongside a buy, sell, and convert module.",
+   "types": [
+    "Browse and Discover",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppcr2t0ne3yvvynme3-sm-5e7123a1.webp",
    "position": 407,
-   "caption": "Asset detail page with a Tether price chart and an exchange panel on the right."
+   "caption": "Asset detail page with a Tether price chart and an exchange panel on the right.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pps1t5kb94tm5hgrbm-sm-de6f27e1.webp",
    "position": 408,
-   "caption": "Cryptocurrency details view with price history chart, market statistics, and trade panel."
+   "caption": "Cryptocurrency details view with price history chart, market statistics, and trade panel.",
+   "types": [
+    "Charts",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp0jfznr82f8kbj1mk-sm-89318637.webp",
    "position": 409,
-   "caption": "Interactive price chart with a timestamp tooltip showing crypto stats and trade widget."
+   "caption": "Interactive price chart with a timestamp tooltip showing crypto stats and trade widget.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp8wt57q1gfn0t9mve-sm-d33c3473.webp",
    "position": 410,
-   "caption": "Sign-in card with an email input field and alternative login options."
+   "caption": "Sign-in card with an email input field and alternative login options.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppv389bbqswayrjypf-sm-3a95e410.webp",
    "position": 411,
-   "caption": "Sign-in card displaying a filled email address and a continue button."
+   "caption": "Sign-in card displaying a filled email address and a continue button.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppmtssk7mhcy6mrmam-sm-bcd3d701.webp",
    "position": 412,
-   "caption": "Password entry form with an account identifier and forgot password link."
+   "caption": "Password entry form with an account identifier and forgot password link.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pphg0c0eqhq46g0e06-sm-edaf634b.webp",
    "position": 413,
-   "caption": "Password field populated with masked characters and a continue button."
+   "caption": "Password field populated with masked characters and a continue button.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp0gp0fynd7ta54vbc-sm-4dd73c89.webp",
    "position": 414,
-   "caption": "Six-digit verification code entry card with a resend countdown timer."
+   "caption": "Six-digit verification code entry card with a resend countdown timer.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppw1egt2h0910wa36j-sm-c9b6debb.webp",
    "position": 415,
-   "caption": "Six-digit verification code input boxes with entered numbers."
+   "caption": "Six-digit verification code input boxes with entered numbers.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppg83ch6vjxg4qdax3-sm-ae4630e0.webp",
    "position": 416,
-   "caption": "Passkey setup prompt with a key illustration and action buttons."
+   "caption": "Passkey setup prompt with a key illustration and action buttons.",
+   "types": [
+    "Account Setup",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppgdt8w5aj3xxs3agd-sm-d46c9b5a.webp",
    "position": 417,
-   "caption": "Home dashboard with asset prices, top market movers, articles, and a sidebar navigation."
+   "caption": "Home dashboard with asset prices, top market movers, articles, and a sidebar navigation.",
+   "types": [
+    "Home",
+    "Dashboard"
+   ],
+   "elements": [
+    "Side Navigation"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppth2qmz69vwnhsbv7-sm-91ec06c7.webp",
    "position": 418,
-   "caption": "Email entry card to request a password reset link with options to cancel or reset using SMS."
+   "caption": "Email entry card to request a password reset link with options to cancel or reset using SMS.",
+   "types": [
+    "Forgot Password"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp7zxn6dqmdvp7tc6q-sm-d9f693c8.webp",
    "position": 419,
-   "caption": "Password reset email submission form with a loading spinner inside the primary button."
+   "caption": "Password reset email submission form with a loading spinner inside the primary button.",
+   "types": [
+    "Loading",
+    "Forgot Password"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppdj1wh7xv0xdv8xjk-sm-1f69d465.webp",
    "position": 420,
-   "caption": "Notice confirming password reset instructions were sent to the user's email address."
+   "caption": "Notice confirming password reset instructions were sent to the user's email address.",
+   "types": [
+    "Acknowledgement and Success",
+    "Confirmation",
+    "Forgot Password"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp91tkv86y8eb7cs2f-sm-1d198c99.webp",
    "position": 421,
-   "caption": "Password creation form with requirement rules and empty new and confirm password inputs."
+   "caption": "Password creation form with requirement rules and empty new and confirm password inputs.",
+   "types": [
+    "Forgot Password"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp6xvsjentzfk9avk6-sm-bca29d97.webp",
    "position": 422,
-   "caption": "New password input form showing a low password strength meter indicator."
+   "caption": "New password input form showing a low password strength meter indicator.",
+   "types": [
+    "Forgot Password"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp6pfj5r7q9fz9j6tn-sm-39e31704.webp",
    "position": 423,
-   "caption": "New password input form displaying a moderate password strength bar."
+   "caption": "New password input form displaying a moderate password strength bar.",
+   "types": [
+    "Forgot Password"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppq0cz8rtmqtcratxw-sm-5f050d80.webp",
    "position": 424,
-   "caption": "Password form displaying an inline error that password confirmation does not match."
+   "caption": "Password form displaying an inline error that password confirmation does not match.",
+   "types": [
+    "Error",
+    "Forgot Password"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppfdt80npfhpd0mg96-sm-6efc7bd4.webp",
    "position": 425,
-   "caption": "Password reset form with matching fields filled out and an active Update button."
+   "caption": "Password reset form with matching fields filled out and an active Update button.",
+   "types": [
+    "Forgot Password"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   }
  ]
 }

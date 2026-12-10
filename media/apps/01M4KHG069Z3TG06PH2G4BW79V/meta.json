@@ -14,1697 +14,3672 @@
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppk128jaacpyram6w2-lg-8e60955c.webp",
    "position": 1,
-   "caption": "Landing page with an AI prompt input bar, action buttons, and template suggestions."
+   "caption": "Landing page with an AI prompt input bar, action buttons, and template suggestions.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp6xkbbyrq38p2awz9-lg-d885a5ea.webp",
    "position": 2,
-   "caption": "Sign-up dialog overlay with social login buttons and an email option."
+   "caption": "Sign-up dialog overlay with social login buttons and an email option.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppc7vz91tjs5vm900g-lg-da1caf82.webp",
    "position": 3,
-   "caption": "Split screen sign-up page with social auth options and an email text field."
+   "caption": "Split screen sign-up page with social auth options and an email text field.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp1hztxav0df3e5jfm-lg-d108ed02.webp",
    "position": 4,
-   "caption": "Registration form with an email entered into the text field."
+   "caption": "Registration form with an email entered into the text field.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppmap00mshfe2vaha9-lg-c8b168a0.webp",
    "position": 5,
-   "caption": "Account registration form with email confirmed and a password field showing requirements."
+   "caption": "Account registration form with email confirmed and a password field showing requirements.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppctq68xs1vhxn2269-lg-92b4049e.webp",
    "position": 6,
-   "caption": "Account creation form with valid password entered and requirements met."
+   "caption": "Account creation form with valid password entered and requirements met.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field",
+    "Divider"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppmrrmvvqw9k3a8nmz-lg-75422d04.webp",
    "position": 7,
-   "caption": "Sign-up form in a loading state after submitting account credentials."
+   "caption": "Sign-up form in a loading state after submitting account credentials.",
+   "types": [
+    "Signup",
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppn803rfr96dfphf38-lg-16568137.webp",
    "position": 8,
-   "caption": "Email verification prompt card with a button to open Gmail and resend options."
+   "caption": "Email verification prompt card with a button to open Gmail and resend options.",
+   "types": [
+    "Verification"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppvn0bbbzpybh2hxv5-lg-b70dd7ca.webp",
    "position": 9,
-   "caption": "Email verification message with a redirect notice and toast notification in the corner."
+   "caption": "Email verification message with a redirect notice and toast notification in the corner.",
+   "types": [
+    "Verification",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppz2rz16eq63fd7kcj-lg-de7910f2.webp",
    "position": 10,
-   "caption": "Personalization step with a name input field and light or dark theme selector tiles."
+   "caption": "Personalization step with a name input field and light or dark theme selector tiles.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppv19hz9kjn662n9m4-lg-ee3d106e.webp",
    "position": 11,
-   "caption": "Personalization form showing an entered name and theme preview options."
+   "caption": "Personalization form showing an entered name and theme preview options.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp33ft01rxv9aq8zx2-lg-fb8863f4.webp",
    "position": 12,
-   "caption": "Grid of job role tiles for choosing professional background during onboarding."
+   "caption": "Grid of job role tiles for choosing professional background during onboarding.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppm35swn24fsx4yyjv-lg-8ff0cb48.webp",
    "position": 13,
-   "caption": "Company size options presented as selectable tiles in onboarding."
+   "caption": "Company size options presented as selectable tiles in onboarding.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppz4m61zze27yjk2pa-lg-4c8fa3ad.webp",
    "position": 14,
-   "caption": "Workspace dashboard featuring a central prompt input bar, side menu, and templates."
+   "caption": "Workspace dashboard featuring a central prompt input bar, side menu, and templates.",
+   "types": [
+    "Empty State",
+    "Home"
+   ],
+   "elements": [
+    "Text Field",
+    "Logo",
+    "Side Navigation"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp4kyy9qq6zz7efba0-lg-32522b1d.webp",
    "position": 15,
-   "caption": "Central AI creation prompt input box over a colorful background with recent projects below."
+   "caption": "Central AI creation prompt input box over a colorful background with recent projects below.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp7zwbgq3j628ewmng-lg-712c34aa.webp",
    "position": 16,
-   "caption": "Recently viewed tab displaying user project cards with previews and timestamps."
+   "caption": "Recently viewed tab displaying user project cards with previews and timestamps.",
+   "types": [
+    "Home",
+    "Dashboard"
+   ],
+   "elements": [
+    "Tab",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppa6cstrfc4phw2gag-lg-b519272e.webp",
    "position": 17,
-   "caption": "Shared with me tab showing collaborative projects on a minimal canvas."
+   "caption": "Shared with me tab showing collaborative projects on a minimal canvas.",
+   "types": [
+    "Home",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp80685f9tbs6p1yp9-lg-eba2a6ef.webp",
    "position": 18,
-   "caption": "Templates tab featuring a grid of starter app and website templates with thumbnails."
+   "caption": "Templates tab featuring a grid of starter app and website templates with thumbnails.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Card",
+    "Grid List"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppdgrnymrd2sc9phm5-lg-58972973.webp",
    "position": 19,
-   "caption": "Home screen featuring a central prompt input card to generate an app, with sidebar navigation and templates."
+   "caption": "Home screen featuring a central prompt input card to generate an app, with sidebar navigation and templates.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppt8w70datw12n2da2-lg-3638e47c.webp",
    "position": 20,
-   "caption": "Dual-pane AI builder workspace showing an active generation request with live preview loading."
+   "caption": "Dual-pane AI builder workspace showing an active generation request with live preview loading.",
+   "types": [
+    "Permission",
+    "Multi-Column Layout"
+   ],
+   "elements": [
+    "Banner",
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppvbfqbt1c9pwkm1k4-sm-eabf8388.webp",
    "position": 21,
-   "caption": "Workspace split view showing AI planning the design direction alongside a carousel in the preview pane."
+   "caption": "Workspace split view showing AI planning the design direction alongside a carousel in the preview pane.",
+   "types": [
+    "Date and Time",
+    "Multi-Column Layout"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppkyskwbxbqsxyqqm9-sm-455c536b.webp",
    "position": 22,
-   "caption": "AI generation in progress with reasoning output in the chat panel and feature slides in the preview pane."
+   "caption": "AI generation in progress with reasoning output in the chat panel and feature slides in the preview pane.",
+   "types": [
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppts6e81k385drpaqs-sm-d356f23e.webp",
    "position": 23,
-   "caption": "Workspace view showing file generation progress in the chat panel and live preview preparing to render."
+   "caption": "Workspace view showing file generation progress in the chat panel and live preview preparing to render.",
+   "types": [
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp1k85cd7tzhd66kh4-sm-04077266.webp",
    "position": 24,
-   "caption": "Chat panel displaying edited component files and quick prompt chips alongside a loading preview."
+   "caption": "Chat panel displaying edited component files and quick prompt chips alongside a loading preview.",
+   "types": [
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppzkffy3csq05w54c5-sm-a7b567f6.webp",
    "position": 25,
-   "caption": "Builder workspace showing a generated website hero section in the preview pane and AI assistant instructions."
+   "caption": "Builder workspace showing a generated website hero section in the preview pane and AI assistant instructions.",
+   "types": [],
+   "elements": [
+    "Button",
+    "Chip",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppb7y8ewz1f20j1ps6-sm-f9a2ed4a.webp",
    "position": 26,
-   "caption": "Live website preview scrolled to the about section alongside the AI conversation panel."
+   "caption": "Live website preview scrolled to the about section alongside the AI conversation panel.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppfwadrzwtm6mmx3tt-sm-5f11f771.webp",
    "position": 27,
-   "caption": "Split workspace with an AI chat assistant on the left and a live portfolio preview on the right."
+   "caption": "Split workspace with an AI chat assistant on the left and a live portfolio preview on the right.",
+   "types": [
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppdtnj00tehyyqxv2a-sm-1821602a.webp",
    "position": 28,
-   "caption": "AI web editor showing live preview of skills and expertise section with feature cards."
+   "caption": "AI web editor showing live preview of skills and expertise section with feature cards.",
+   "types": [
+    "Multi-Column Layout"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppyat4t29xackg0dm3-sm-a21f6e21.webp",
    "position": 29,
-   "caption": "AI web editor previewing contact details and footer of the generated portfolio website."
+   "caption": "AI web editor previewing contact details and footer of the generated portfolio website.",
+   "types": [
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp72w8fb9rje3zj1x1-sm-7fd8496e.webp",
    "position": 30,
-   "caption": "AI website editor previewing hero header with a confirmation toast for enabled notifications."
+   "caption": "AI website editor previewing hero header with a confirmation toast for enabled notifications.",
+   "types": [
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppwf60n3saytf9ww92-sm-2e1ca413.webp",
    "position": 31,
-   "caption": "AI prompt input filled with instructions to generate project hero images alongside site preview."
+   "caption": "AI prompt input filled with instructions to generate project hero images alongside site preview.",
+   "types": [
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pppj345971xt3msvty-sm-20119bf0.webp",
    "position": 32,
-   "caption": "AI chat sidebar showing execution progress and generated image steps next to preview."
+   "caption": "AI chat sidebar showing execution progress and generated image steps next to preview.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppsaphgaae59hvfwyh-sm-f22c3e24.webp",
    "position": 33,
-   "caption": "Split view showing completed AI image generation in chat and updated project preview with mockup."
+   "caption": "Split view showing completed AI image generation in chat and updated project preview with mockup.",
+   "types": [
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppqzx5t59crq1a37zv-sm-f829f22e.webp",
    "position": 34,
-   "caption": "Portfolio preview displaying newly generated application mockup images in project cards."
+   "caption": "Portfolio preview displaying newly generated application mockup images in project cards.",
+   "types": [
+    "Multi-Column Layout"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pprnnz688v2j6nagxn-sm-a3d4eacb.webp",
    "position": 35,
-   "caption": "Live preview loading screen with a side design panel and webpage preview."
+   "caption": "Live preview loading screen with a side design panel and webpage preview.",
+   "types": [
+    "Loading",
+    "Edit"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppb8m1e7sh1hr1fnr8-sm-062197c6.webp",
    "position": 36,
-   "caption": "Visual editing mode prompting to select an element on the webpage preview."
+   "caption": "Visual editing mode prompting to select an element on the webpage preview.",
+   "types": [
+    "Empty State",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppvz584dey8082sycy-sm-5c2aa43b.webp",
    "position": 37,
-   "caption": "Visual editing panel displaying CSS styling controls for a selected webpage section."
+   "caption": "Visual editing panel displaying CSS styling controls for a selected webpage section.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppjjq324jxzwds9j7j-sm-07a3294e.webp",
    "position": 38,
-   "caption": "Visual property inspector with an AI prompt entered in the chat input."
+   "caption": "Visual property inspector with an AI prompt entered in the chat input.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppap5r7km9z3rjzw5g-sm-31eb4f91.webp",
    "position": 39,
-   "caption": "Visual editor displaying an open menu with project settings and attachment options."
+   "caption": "Visual editor displaying an open menu with project settings and attachment options.",
+   "types": [
+    "Action Option",
+    "Edit"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp5y40cysvjx93c79s-sm-b4bd1847.webp",
    "position": 40,
-   "caption": "Visual editor with a loading indicator while uploading an image into the AI prompt."
+   "caption": "Visual editor with a loading indicator while uploading an image into the AI prompt.",
+   "types": [
+    "Loading",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppeev4p2pzpaepv8y4-sm-3e8b635e.webp",
    "position": 41,
-   "caption": "Visual editor with an attached reference image thumbnail in the AI prompt input."
+   "caption": "Visual editor with an attached reference image thumbnail in the AI prompt input.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppwvzxmbhfmvj0ckjr-sm-11308d54.webp",
    "position": 42,
-   "caption": "AI chat sidebar showing completed changes applied to the website preview."
+   "caption": "AI chat sidebar showing completed changes applied to the website preview.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp9rmhgzwwj81da19z-sm-e99af600.webp",
    "position": 43,
-   "caption": "Split screen showing an AI chat assistant sidebar and a live website preview with a tooltip over chat mode."
+   "caption": "Split screen showing an AI chat assistant sidebar and a live website preview with a tooltip over chat mode.",
+   "types": [],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pps0d7zs24tbzm9n62-sm-7482c84f.webp",
    "position": 44,
-   "caption": "Split-view workspace showing an AI chat history sidebar alongside a live portfolio website preview."
+   "caption": "Split-view workspace showing an AI chat history sidebar alongside a live portfolio website preview.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppkp8m1kw388ktm9zj-sm-d8eb69c6.webp",
    "position": 45,
-   "caption": "Website builder with a user typing a review query into the chat input bar beside the live website."
+   "caption": "Website builder with a user typing a review query into the chat input bar beside the live website.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppsvvsx3cbty6qra3y-sm-9703d528.webp",
    "position": 46,
-   "caption": "AI chat sidebar presenting an overall rating and critique of the live portfolio website preview."
+   "caption": "AI chat sidebar presenting an overall rating and critique of the live portfolio website preview.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp6c6k3526yge8gmgv-sm-36c4e376.webp",
    "position": 47,
-   "caption": "AI chat interface showing a structured table breakdown of website design scores and improvements."
+   "caption": "AI chat interface showing a structured table breakdown of website design scores and improvements.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp9e63vnwk5f6jr5d9-sm-ff81223a.webp",
    "position": 48,
-   "caption": "AI assistant panel displaying star ratings, improvement suggestions, and follow-up prompt chips."
+   "caption": "AI assistant panel displaying star ratings, improvement suggestions, and follow-up prompt chips.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppa09kbw4j858fejzx-sm-ecea1660.webp",
    "position": 49,
-   "caption": "Website builder workspace with an AI chat assistant panel on the left and a live preview on the right."
+   "caption": "Website builder workspace with an AI chat assistant panel on the left and a live preview on the right.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pppxrjjgvtv77emyx2-sm-c9aec689.webp",
    "position": 50,
-   "caption": "AI web editor with a prompt typed into the chat box requesting a dark mode toggle button."
+   "caption": "AI web editor with a prompt typed into the chat box requesting a dark mode toggle button.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pppr5h0m4jxcp2r18h-sm-b40e7821.webp",
    "position": 51,
-   "caption": "AI website builder displaying an active voice transcription indicator above the prompt input."
+   "caption": "AI website builder displaying an active voice transcription indicator above the prompt input.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppvknsjqh564ea0esv-sm-de1a4402.webp",
    "position": 52,
-   "caption": "AI builder showing completed change details in the chat and an updated navigation bar in the preview."
+   "caption": "AI builder showing completed change details in the chat and an updated navigation bar in the preview.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp7qga3c0d5yamvey8-sm-effa39f2.webp",
    "position": 53,
-   "caption": "Website builder preview switched to dark mode alongside the AI chat conversation panel."
+   "caption": "Website builder preview switched to dark mode alongside the AI chat conversation panel.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp4p3yx96yrb70qjry-sm-895117e4.webp",
    "position": 54,
-   "caption": "Project portfolio section displayed in dark mode inside the website builder live preview frame."
+   "caption": "Project portfolio section displayed in dark mode inside the website builder live preview frame.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pph04tc80mv3ywxhhh-sm-59598ea1.webp",
    "position": 55,
-   "caption": "Split screen showing an AI generation chat on the left and component code on the right."
+   "caption": "Split screen showing an AI generation chat on the left and component code on the right.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppr029ebhwmbaexq3y-sm-b2dc180d.webp",
    "position": 56,
-   "caption": "Code editor pane showing ContactSection code beside an AI chat sidebar."
+   "caption": "Code editor pane showing ContactSection code beside an AI chat sidebar.",
+   "types": [],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppxqgey65vqsx8vtyk-sm-c7f0584d.webp",
    "position": 57,
-   "caption": "Code workspace with a loading spinner in the file search sidebar."
+   "caption": "Code workspace with a loading spinner in the file search sidebar.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp21scbde3qadafkq3-sm-ecc11789.webp",
    "position": 58,
-   "caption": "Code editor with an expanded project file tree and React source code."
+   "caption": "Code editor with an expanded project file tree and React source code.",
+   "types": [
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppcp52543hs587kev4-sm-978cf268.webp",
    "position": 59,
-   "caption": "Live website preview with a bookmark confirmation toast at the bottom right."
+   "caption": "Live website preview with a bookmark confirmation toast at the bottom right.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp9ebnw57zts2a943f-sm-8b8bfabc.webp",
    "position": 60,
-   "caption": "Live website preview with a feedback confirmation toast at the bottom right."
+   "caption": "Live website preview with a feedback confirmation toast at the bottom right.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp2sz0zewznqnzt3cp-sm-48773e3f.webp",
    "position": 61,
-   "caption": "AI chat panel showing a copy message tooltip beside a live web preview."
+   "caption": "AI chat panel showing a copy message tooltip beside a live web preview.",
+   "types": [],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppsfbtmbnbhxty7xct-sm-16b658b6.webp",
    "position": 62,
-   "caption": "Split view of an AI builder chat panel and an interactive website preview."
+   "caption": "Split view of an AI builder chat panel and an interactive website preview.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppsfab1j34q11v0x4v-sm-4bed5b1b.webp",
    "position": 63,
-   "caption": "Split workspace view with an AI chat assistant panel on the left and a live website preview on the right."
+   "caption": "Split workspace view with an AI chat assistant panel on the left and a live website preview on the right.",
+   "types": [
+    "Multi-Column Layout"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppc75xkc1tbj6wxby9-sm-f87f20d5.webp",
    "position": 64,
-   "caption": "Full screen preview of a hero section for a designer portfolio website."
+   "caption": "Full screen preview of a hero section for a designer portfolio website.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppkdf2nnbjs9pn1v87-sm-6ac7fc93.webp",
    "position": 65,
-   "caption": "Project gallery section of a portfolio website displaying featured work cards."
+   "caption": "Project gallery section of a portfolio website displaying featured work cards.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp07wqqd1kbajda1b3-sm-e222382d.webp",
    "position": 66,
-   "caption": "Version history sidebar showing timestamps of past edits next to the live site preview."
+   "caption": "Version history sidebar showing timestamps of past edits next to the live site preview.",
+   "types": [
+    "Date and Time",
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppn2gmk9f6w0b8bqxr-sm-818fba1e.webp",
    "position": 67,
-   "caption": "Version history list with a hover action to restore a specific edit."
+   "caption": "Version history list with a hover action to restore a specific edit.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppqz1991zyyzdqx3hx-sm-dca68c1c.webp",
    "position": 68,
-   "caption": "Revert confirmation banner and dialog prompt while previewing an earlier project version."
+   "caption": "Revert confirmation banner and dialog prompt while previewing an earlier project version.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp8hh72zzwty4eebj0-sm-c1e58cf4.webp",
    "position": 69,
-   "caption": "Success notification displayed in the bottom corner after reverting project to an earlier message."
+   "caption": "Success notification displayed in the bottom corner after reverting project to an earlier message.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp35e37qvn8vs2qhwc-sm-91783527.webp",
    "position": 70,
-   "caption": "Workspace with the AI sidebar collapsed, expanding the website preview canvas across the screen."
+   "caption": "Workspace with the AI sidebar collapsed, expanding the website preview canvas across the screen.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppm5qb2a1p2t03kqwq-sm-445a6c90.webp",
    "position": 71,
-   "caption": "AI web editor with project chat on the left and a Lovable Cloud feature promotion card on the right."
+   "caption": "AI web editor with project chat on the left and a Lovable Cloud feature promotion card on the right.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp9am4j22dc45rmvvj-sm-adfb3a17.webp",
    "position": 72,
-   "caption": "Collaboration modal dialog prompting to invite teammates via email over the editor workspace."
+   "caption": "Collaboration modal dialog prompting to invite teammates via email over the editor workspace.",
+   "types": [
+    "Invite Teammates"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp3gs74d2vtjv1m6zn-sm-0ac4761a.webp",
    "position": 73,
-   "caption": "Publish modal dialog asking for a custom project subdomain URL before going live."
+   "caption": "Publish modal dialog asking for a custom project subdomain URL before going live.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp1dhhj6drp81snz8j-sm-36a43640.webp",
    "position": 74,
-   "caption": "AI chat interface showing a permission request card to allow enabling Cloud backend services."
+   "caption": "AI chat interface showing a permission request card to allow enabling Cloud backend services.",
+   "types": [
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppqrwc1atvsxt80zgf-sm-7b9cd9b7.webp",
    "position": 75,
-   "caption": "Dropdown menu showing Allow and Decline options on a cloud enablement permission action."
+   "caption": "Dropdown menu showing Allow and Decline options on a cloud enablement permission action.",
+   "types": [
+    "Action Option",
+    "Permission"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppsmxfsysdp7bxnj61-sm-ad4bf469.webp",
    "position": 76,
-   "caption": "Backend dashboard overview displaying database, users, storage, and edge functions sections."
+   "caption": "Backend dashboard overview displaying database, users, storage, and edge functions sections.",
+   "types": [
+    "Settings and Preferences",
+    "Empty State",
+    "Dashboard"
+   ],
+   "elements": [
+    "Side Navigation"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp0gten7y6sgzgbrkd-sm-0d895027.webp",
    "position": 77,
-   "caption": "Scrolled view of the Cloud backend dashboard showing edge functions, AI, secrets, and logs."
+   "caption": "Scrolled view of the Cloud backend dashboard showing edge functions, AI, secrets, and logs.",
+   "types": [
+    "Settings and Preferences",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppfwpzp82kd2cnjj47-sm-2e3a1d20.webp",
    "position": 78,
-   "caption": "User management screen with a signups analytics chart and an empty list of registered users."
+   "caption": "User management screen with a signups analytics chart and an empty list of registered users.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppkcp0tq470ekqa6ys-sm-0a97ba47.webp",
    "position": 79,
-   "caption": "Design sidebar with Themes and Visual edits navigation alongside a live portfolio website preview."
+   "caption": "Design sidebar with Themes and Visual edits navigation alongside a live portfolio website preview.",
+   "types": [],
+   "elements": [
+    "Side Navigation"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppjt8wdqggzfpmqw2t-sm-9c7d1fbe.webp",
    "position": 80,
-   "caption": "Themes panel listing color palette presets next to a website preview in the design editor."
+   "caption": "Themes panel listing color palette presets next to a website preview in the design editor.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppwtw754n1yfs41e31-sm-47e2484a.webp",
    "position": 81,
-   "caption": "Theme list with Orchid theme selected and an Apply button visible next to live website preview."
+   "caption": "Theme list with Orchid theme selected and an Apply button visible next to live website preview.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pph22vf99px57d79t1-sm-e01831fe.webp",
    "position": 82,
-   "caption": "Confirmation dialog prompting to apply the Orchid theme to the project over a dimmed workspace."
+   "caption": "Confirmation dialog prompting to apply the Orchid theme to the project over a dimmed workspace.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppbh7k08fphyzp278r-sm-cecfa65d.webp",
    "position": 83,
-   "caption": "Sidebar displaying an Applying theme loading status with spinner beside the live website canvas."
+   "caption": "Sidebar displaying an Applying theme loading status with spinner beside the live website canvas.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppmzgma4d929hzsckp-sm-0e26a330.webp",
    "position": 84,
-   "caption": "Updated website preview reflecting applied Orchid theme styles and pink accent colors."
+   "caption": "Updated website preview reflecting applied Orchid theme styles and pink accent colors.",
+   "types": [
+    "Acknowledgement and Success",
+    "Edit"
+   ],
+   "elements": [
+    "Color Picker"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp950z5sak802nafxj-sm-b426981c.webp",
    "position": 85,
-   "caption": "Scrolled website canvas displaying Skills & Expertise feature cards styled with the new theme."
+   "caption": "Scrolled website canvas displaying Skills & Expertise feature cards styled with the new theme.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppfawe0fwy1sph9m5m-sm-fcd2c698.webp",
    "position": 86,
-   "caption": "Website builder with a sidebar listing preset themes and an open context menu on an item."
+   "caption": "Website builder with a sidebar listing preset themes and an open context menu on an item.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppg832ryeea80z859j-sm-0343c17e.webp",
    "position": 87,
-   "caption": "Theme manager dialog with color tokens configuration and live UI preview cards."
+   "caption": "Theme manager dialog with color tokens configuration and live UI preview cards.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppe61e1z3rycxs818w-sm-c126fb30.webp",
    "position": 88,
-   "caption": "Theme manager dialog with an open dropdown menu showing available themes."
+   "caption": "Theme manager dialog with an open dropdown menu showing available themes.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppb67q8w8w3d5chrqc-sm-1b48e472.webp",
    "position": 89,
-   "caption": "Theme customizer previewing a monochrome palette across UI sample components."
+   "caption": "Theme customizer previewing a monochrome palette across UI sample components.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp7568wfvm7ng6htjr-sm-43983ab0.webp",
    "position": 90,
-   "caption": "Theme manager dialog with randomized colors previewed and a success toast notification."
+   "caption": "Theme manager dialog with randomized colors previewed and a success toast notification.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppypfbqdscgva59n3j-sm-efc366c8.webp",
    "position": 91,
-   "caption": "Theme manager dialog with an open color picker popover listing slate color shades."
+   "caption": "Theme manager dialog with an open color picker popover listing slate color shades.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Color Picker"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp81qw46vayhz1q9a2-sm-82525482.webp",
    "position": 92,
-   "caption": "Theme editor showing expanded base, card, and border color settings in light mode."
+   "caption": "Theme editor showing expanded base, card, and border color settings in light mode.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Switch",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppqrgmfaf51j2fjw80-sm-9c948461.webp",
    "position": 93,
-   "caption": "Theme manager previewing dark mode styles on UI dashboard cards and forms."
+   "caption": "Theme manager previewing dark mode styles on UI dashboard cards and forms.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Accordion",
+    "Switch",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppg9drps4hggch8t8r-sm-5ae8ac48.webp",
    "position": 94,
-   "caption": "Modal dialog prompting for a theme name with an empty text input over theme customization settings."
+   "caption": "Modal dialog prompting for a theme name with an empty text input over theme customization settings.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pphwhb1a8r9vp6smn9-sm-7817fd30.webp",
    "position": 95,
-   "caption": "Modal dialog with a theme name entered into a text field over theme customization settings."
+   "caption": "Modal dialog with a theme name entered into a text field over theme customization settings.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppnzhntz3z8jp9fef2-sm-f640369e.webp",
    "position": 96,
-   "caption": "Website editor with a themes sidebar, portfolio preview, and a theme created confirmation toast."
+   "caption": "Website editor with a themes sidebar, portfolio preview, and a theme created confirmation toast.",
+   "types": [
+    "Acknowledgement and Success",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppgagnsc7yz88ehq1g-sm-3932c0ae.webp",
    "position": 97,
-   "caption": "Theme manager showing an open dropdown menu with options to import, export, or delete the theme."
+   "caption": "Theme manager showing an open dropdown menu with options to import, export, or delete the theme.",
+   "types": [
+    "Action Option",
+    "Edit"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppnv3p56g3hs16msk6-sm-e6277e2d.webp",
    "position": 98,
-   "caption": "Modal dialog displaying exported theme CSS variables in HSL format with a copy button."
+   "caption": "Modal dialog displaying exported theme CSS variables in HSL format with a copy button.",
+   "types": [
+    "Import and Export"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp10xbwm0d2fwkans1-sm-09fe62bc.webp",
    "position": 99,
-   "caption": "Export CSS modal dialog with a copied confirmation button and a toast notification."
+   "caption": "Export CSS modal dialog with a copied confirmation button and a toast notification.",
+   "types": [
+    "Acknowledgement and Success",
+    "Import and Export"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp3aaxzpvsmczv24mc-sm-93865941.webp",
    "position": 100,
-   "caption": "Visual editor interface with an empty state sidebar and a live website preview on the right."
+   "caption": "Visual editor interface with an empty state sidebar and a live website preview on the right.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pptqkaks3c831e1jk7-sm-c8bd843a.webp",
    "position": 101,
-   "caption": "Visual inspector sidebar showing typography, color, and spacing properties for a selected button."
+   "caption": "Visual inspector sidebar showing typography, color, and spacing properties for a selected button.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pppenqrv6gz9jccy8q-sm-1806dedd.webp",
    "position": 102,
-   "caption": "Inspector panel with updated text content and an unsaved changes alert bar at the bottom."
+   "caption": "Inspector panel with updated text content and an unsaved changes alert bar at the bottom.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppes880f5gy17wy3m4-sm-1f4bf25a.webp",
    "position": 103,
-   "caption": "Color picker dropdown menu open over the inspector panel showing theme color tokens."
+   "caption": "Color picker dropdown menu open over the inspector panel showing theme color tokens.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": [
+    "Color Picker",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp7j5g66rkqvc0hkhw-sm-48b17549.webp",
    "position": 104,
-   "caption": "Component inspector with updated margins, padding, and font styling applied to selected text."
+   "caption": "Component inspector with updated margins, padding, and font styling applied to selected text.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppb28zd456wh5krspd-sm-1ee7ad79.webp",
    "position": 105,
-   "caption": "Visual editor view displaying a green toast notification confirming changes saved successfully."
+   "caption": "Visual editor view displaying a green toast notification confirming changes saved successfully.",
+   "types": [
+    "Acknowledgement and Success",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppddx1zmrj4fg6d2z5-sm-45fbdf00.webp",
    "position": 106,
-   "caption": "Canvas showing the updated portfolio webpage after deleting the logo button."
+   "caption": "Canvas showing the updated portfolio webpage after deleting the logo button.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp10170m3z15v37qdw-sm-8328e449.webp",
    "position": 107,
-   "caption": "Visual editor showing a selected button element with an inline AI prompt bar for styling updates."
+   "caption": "Visual editor showing a selected button element with an inline AI prompt bar for styling updates.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppsmys1dp0fsf1hb1j-sm-c0ca788f.webp",
    "position": 108,
-   "caption": "Visual editor with a text prompt entered to reset the selected button's color to default."
+   "caption": "Visual editor with a text prompt entered to reset the selected button's color to default.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppx3k70e4t16gxa6x9-sm-2cbec32d.webp",
    "position": 109,
-   "caption": "Visual editing canvas with an instruction prompt to select an element to begin editing."
+   "caption": "Visual editing canvas with an instruction prompt to select an element to begin editing.",
+   "types": [
+    "Empty State",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp5eh49tvv5jevhkjs-sm-369929f5.webp",
    "position": 110,
-   "caption": "Empty analytics screen indicating that the project must be published to track visitor data."
+   "caption": "Empty analytics screen indicating that the project must be published to track visitor data.",
+   "types": [
+    "Empty State",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppcc6c5bvfcy7qwgfd-sm-3ee6c0b2.webp",
    "position": 111,
-   "caption": "Analytics dashboard with visitor stat cards, a line graph, and breakdown tables for source and country."
+   "caption": "Analytics dashboard with visitor stat cards, a line graph, and breakdown tables for source and country.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp24aj6732zd4e6yp4-sm-39608ce9.webp",
    "position": 112,
-   "caption": "Analytics chart showing a hover tooltip with visitor numbers on a specific date."
+   "caption": "Analytics chart showing a hover tooltip with visitor numbers on a specific date.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Tab",
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppnhbhgzv8fwnjhket-sm-21065104.webp",
    "position": 113,
-   "caption": "Analytics overview featuring a dark tooltip explaining the views per visit metric card."
+   "caption": "Analytics overview featuring a dark tooltip explaining the views per visit metric card.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppe3q2rp5ewd49d9dv-sm-6cf1af99.webp",
    "position": 114,
-   "caption": "Analytics dashboard displaying the views per visit trend chart and visitor demographic data."
+   "caption": "Analytics dashboard displaying the views per visit trend chart and visitor demographic data.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp625sprkghbsh1yct-sm-cb4fe910.webp",
    "position": 115,
-   "caption": "AI web builder workspace with chat panel, preview canvas, and an open tools dropdown menu."
+   "caption": "AI web builder workspace with chat panel, preview canvas, and an open tools dropdown menu.",
+   "types": [
+    "Multi-Column Layout"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp63hcekgn2ymkjcby-sm-0f3b6cfb.webp",
    "position": 116,
-   "caption": "AI website builder with preview canvas and open dropdown menu displaying pinned tool items."
+   "caption": "AI website builder with preview canvas and open dropdown menu displaying pinned tool items.",
+   "types": [
+    "Multi-Column Layout"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppdqta82hygrxvn2ym-sm-7989e459.webp",
    "position": 117,
-   "caption": "Security scan report with detected issues table alongside AI assistant project summary scores."
+   "caption": "Security scan report with detected issues table alongside AI assistant project summary scores.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppn1bw1t8rwpvs50s5-sm-d7345634.webp",
    "position": 118,
-   "caption": "Expanded security finding details with row-level security explanation and inline fix prompt input."
+   "caption": "Expanded security finding details with row-level security explanation and inline fix prompt input.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": [
+    "Accordion",
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp4q2tatepth9as1ey-sm-49439aed.webp",
    "position": 119,
-   "caption": "Speed audit dashboard displaying performance metrics, issues cards, and a website screenshot."
+   "caption": "Speed audit dashboard displaying performance metrics, issues cards, and a website screenshot.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp2k8cfxy7phw8tbqp-sm-6f1192ab.webp",
    "position": 120,
-   "caption": "Speed dashboard showing lighthouse scores and expanded list of performance issues with action buttons."
+   "caption": "Speed dashboard showing lighthouse scores and expanded list of performance issues with action buttons.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pphq1gbmyhr68mn97n-sm-f4c3f17f.webp",
    "position": 121,
-   "caption": "Performance report scrolled to mobile viewport screenshot with resolved issue cards above."
+   "caption": "Performance report scrolled to mobile viewport screenshot with resolved issue cards above.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp613r4t5fsed4vd73-sm-efc11809.webp",
    "position": 122,
-   "caption": "AI web builder with a chat sidebar and a desktop preview of a generated portfolio website."
+   "caption": "AI web builder with a chat sidebar and a desktop preview of a generated portfolio website.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppg9rxf5yergp7z4hq-sm-a4fe01fb.webp",
    "position": 123,
-   "caption": "AI website editor with a chat assistant sidebar and a mobile viewport preview of the generated site."
+   "caption": "AI website editor with a chat assistant sidebar and a mobile viewport preview of the generated site.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp799wf3h0w17vxz6q-sm-1c6eb9ed.webp",
    "position": 124,
-   "caption": "Share popover displaying project access list, invite link options, and publish controls."
+   "caption": "Share popover displaying project access list, invite link options, and publish controls.",
+   "types": [
+    "Invite Teammates",
+    "Share"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppfm4g2vq13f7jw6t2-sm-cd992e9c.webp",
    "position": 125,
-   "caption": "Share project panel with an input field to invite collaborators by email."
+   "caption": "Share project panel with an input field to invite collaborators by email.",
+   "types": [
+    "Invite Teammates",
+    "Share"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppdwc2c7vx7669ahj4-sm-6548f376.webp",
    "position": 126,
-   "caption": "Collaborator invite form with an entered email, role selector dropdown, and invite button."
+   "caption": "Collaborator invite form with an entered email, role selector dropdown, and invite button.",
+   "types": [
+    "Invite Teammates",
+    "Share"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppf87126j000exxmwq-sm-affaf055.webp",
    "position": 127,
-   "caption": "Share panel showing a pending collaborator invite sent via email."
+   "caption": "Share panel showing a pending collaborator invite sent via email.",
+   "types": [
+    "Invite Teammates",
+    "Share"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pptx4s2f4779vvf4fq-sm-5ce56f3e.webp",
    "position": 128,
-   "caption": "Project sharing popover with an open dropdown menu for invite link permissions over the website preview."
+   "caption": "Project sharing popover with an open dropdown menu for invite link permissions over the website preview.",
+   "types": [
+    "Invite Teammates",
+    "Share"
+   ],
+   "elements": [
+    "Dropdown Menu",
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppxhzc1ej6bd79cmp3-sm-ac7f9bb9.webp",
    "position": 129,
-   "caption": "Share project popover with access settings and a Copy invite link button over the generated website preview."
+   "caption": "Share project popover with access settings and a Copy invite link button over the generated website preview.",
+   "types": [
+    "Invite Teammates",
+    "Share"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppdnw66m9dazn06s5e-sm-8aaa474b.webp",
    "position": 130,
-   "caption": "Share project popover showing Copied confirmation on the invite link button."
+   "caption": "Share project popover showing Copied confirmation on the invite link button.",
+   "types": [
+    "Acknowledgement and Success",
+    "Share"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppjg1k2vyhajqr9mye-sm-be123563.webp",
    "position": 131,
-   "caption": "Share preview popover displaying a thumbnail preview of the site and a Copy preview link button."
+   "caption": "Share preview popover displaying a thumbnail preview of the site and a Copy preview link button.",
+   "types": [
+    "Share"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp3xpcjwpgrxsmwb9f-sm-18b02c82.webp",
    "position": 132,
-   "caption": "Share preview popover with a Copied confirmation state on the link button."
+   "caption": "Share preview popover with a Copied confirmation state on the link button.",
+   "types": [
+    "Acknowledgement and Success",
+    "Share"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppr8sxnkmb1typmd11-sm-84610588.webp",
    "position": 133,
-   "caption": "AI web builder workspace with a live site preview and an open publish app settings popover."
+   "caption": "AI web builder workspace with a live site preview and an open publish app settings popover.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppy4j3qgvhk0hktjah-sm-976977f6.webp",
    "position": 134,
-   "caption": "Publish settings popover showing an editable project URL field with discard and save buttons."
+   "caption": "Publish settings popover showing an editable project URL field with discard and save buttons.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppqwcp3rqp4avkcds2-sm-d9b178b1.webp",
    "position": 135,
-   "caption": "Publish popover displaying updated URL and custom domain options alongside a success toast."
+   "caption": "Publish popover displaying updated URL and custom domain options alongside a success toast.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppzyemaxjt8vc4jgwf-sm-7b93a0cf.webp",
    "position": 136,
-   "caption": "Publish panel with expanded website info inputs for site title, description, and share image."
+   "caption": "Publish panel with expanded website info inputs for site title, description, and share image.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pptmxyh93jw0g6rcw9-sm-f2e43abd.webp",
    "position": 137,
-   "caption": "Publish panel with edited website description and a loading spinner on the image upload box."
+   "caption": "Publish panel with edited website description and a loading spinner on the image upload box.",
+   "types": [
+    "Loading",
+    "Edit"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppp7gw07v57vscjy1n-sm-ad5453e9.webp",
    "position": 138,
-   "caption": "Publish panel displaying uploaded social preview image alongside an image uploaded toast."
+   "caption": "Publish panel displaying uploaded social preview image alongside an image uploaded toast.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp4xqd7tc64eagge5m-sm-61dba419.webp",
    "position": 139,
-   "caption": "Publish panel ready for deployment with a site info updated successfully toast notification."
+   "caption": "Publish panel ready for deployment with a site info updated successfully toast notification.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppzc2kk2hj7j0sbx8v-sm-477e864b.webp",
    "position": 140,
-   "caption": "Publish panel showing a building loading state on the deployment action button."
+   "caption": "Publish panel showing a building loading state on the deployment action button.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp55qjsf7m3aptykv6-sm-438b1e5e.webp",
    "position": 141,
-   "caption": "Website builder with AI chat assistant, live preview canvas, and a publish settings popover panel."
+   "caption": "Website builder with AI chat assistant, live preview canvas, and a publish settings popover panel.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp5epgsncsdyn77b1f-sm-be93d361.webp",
    "position": 142,
-   "caption": "Website builder workspace with an open project menu and an AI prompt panel."
+   "caption": "Website builder workspace with an open project menu and an AI prompt panel.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppmep04sv2s45em0n6-sm-27afeb9d.webp",
    "position": 143,
-   "caption": "Discovery profile introduction modal explaining the benefits of showcasing a project."
+   "caption": "Discovery profile introduction modal explaining the benefits of showcasing a project.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppwf14zc28qn9ffggh-sm-348b3a55.webp",
    "position": 144,
-   "caption": "Modal form for entering project details such as logo, name, tagline, and category."
+   "caption": "Modal form for entering project details such as logo, name, tagline, and category.",
+   "types": [],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppe2v0hn37vbmpy8sz-sm-10baedda.webp",
    "position": 145,
-   "caption": "Completed project details form showing filled metadata and an updated preview card."
+   "caption": "Completed project details form showing filled metadata and an updated preview card.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp0bz640hw00q5r782-sm-3d1b1fd4.webp",
    "position": 146,
-   "caption": "Modal step for uploading media images and toggling live preview for the project profile."
+   "caption": "Modal step for uploading media images and toggling live preview for the project profile.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp6689z57yvwmkad1g-sm-64dd449d.webp",
    "position": 147,
-   "caption": "Media upload step displaying uploaded project screenshots and an upload success toast notification."
+   "caption": "Media upload step displaying uploaded project screenshots and an upload success toast notification.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppfchc5jbr3s9tpw3s-sm-e63ec54f.webp",
    "position": 148,
-   "caption": "Media step with live preview hidden and an enlarged image thumbnail displayed in the preview panel."
+   "caption": "Media step with live preview hidden and an enlarged image thumbnail displayed in the preview panel.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppm8fv7jebe53tjxtm-sm-7ae65252.webp",
    "position": 149,
-   "caption": "Final step of project profile creation with a rich text description editor and publisher radio options."
+   "caption": "Final step of project profile creation with a rich text description editor and publisher radio options.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppxqkz11abe9gas3s2-sm-3be3c600.webp",
    "position": 150,
-   "caption": "Modal dialog prompting the user to set a permanent username over the discovery profile setup modal."
+   "caption": "Modal dialog prompting the user to set a permanent username over the discovery profile setup modal.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppyp243k9y5m8bxq6j-sm-d2452623.webp",
    "position": 151,
-   "caption": "Username entry dialog with a name filled into the text input field."
+   "caption": "Username entry dialog with a name filled into the text input field.",
+   "types": [
+    "Account Setup",
+    "Set"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pptc4rb5h6j455dj7z-sm-45e51d37.webp",
    "position": 152,
-   "caption": "Discovery profile setup modal with about text area, publisher selection, and a success toast notification."
+   "caption": "Discovery profile setup modal with about text area, publisher selection, and a success toast notification.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Radio Button",
+    "Text Field",
+    "Tile",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppjbf5bcg0h42btnah-sm-5c419ab3.webp",
    "position": 153,
-   "caption": "Discovery profile modal displaying launching state with a success notification at the bottom."
+   "caption": "Discovery profile modal displaying launching state with a success notification at the bottom.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp0t7g9na46ey0xwnj-sm-43cb8a90.webp",
    "position": 154,
-   "caption": "Public project discovery page showing app preview, creator details, views count, and referral callout."
+   "caption": "Public project discovery page showing app preview, creator details, views count, and referral callout.",
+   "types": [
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppv26gbxg9ffgpdrcb-sm-c1c427e9.webp",
    "position": 155,
-   "caption": "Lower section of a published project page featuring thumbnail gallery and creator info."
+   "caption": "Lower section of a published project page featuring thumbnail gallery and creator info.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp4zdxkjv0ywb3hdrj-sm-36dcb44b.webp",
    "position": 156,
-   "caption": "Discovery profile media manager with context menu open to set an image as primary or remove it."
+   "caption": "Discovery profile media manager with context menu open to set an image as primary or remove it.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppkyrfzdng4kw1gg4c-sm-d943f574.webp",
    "position": 157,
-   "caption": "Media management tab in profile modal showing updated primary media with a star badge."
+   "caption": "Media management tab in profile modal showing updated primary media with a star badge.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pptjmmj4ja1f8zjzf2-sm-c477e63d.webp",
    "position": 158,
-   "caption": "Project settings modal displaying overview metrics, visibility options, and project customization settings."
+   "caption": "Project settings modal displaying overview metrics, visibility options, and project customization settings.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Tab",
+    "Divider",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp2hgqat038td1f5za-sm-d2c37531.webp",
    "position": 159,
-   "caption": "Domains tab in project settings modal with options to connect or purchase custom domains."
+   "caption": "Domains tab in project settings modal with options to connect or purchase custom domains.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppmmx66dh6n605r57f-sm-664661e3.webp",
    "position": 160,
-   "caption": "Knowledge section in project settings with a text area for instructions and guidelines."
+   "caption": "Knowledge section in project settings with a text area for instructions and guidelines.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp59gs2g879fqekt44-sm-dddadc5e.webp",
    "position": 161,
-   "caption": "Dialog prompt to edit the project's URL subdomain with an input field."
+   "caption": "Dialog prompt to edit the project's URL subdomain with an input field.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppg96vb683a5kt4b5s-sm-d03c05e0.webp",
    "position": 162,
-   "caption": "Dialog prompt to edit the project URL subdomain with an update button."
+   "caption": "Dialog prompt to edit the project URL subdomain with an update button.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp5v9w8d3633watm3f-sm-9f2c4e6a.webp",
    "position": 163,
-   "caption": "Project settings modal showing a success toast notification confirming the URL subdomain update."
+   "caption": "Project settings modal showing a success toast notification confirming the URL subdomain update.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppdg05hp12ffct2raa-sm-b3f32194.webp",
    "position": 164,
-   "caption": "Project settings modal with workspace, domain, category, badge, and management options."
+   "caption": "Project settings modal with workspace, domain, category, badge, and management options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppwheb77e80khw8v61-sm-3dc3cb84.webp",
    "position": 165,
-   "caption": "Transfer project dialog open over project settings showing source workspace and target selection."
+   "caption": "Transfer project dialog open over project settings showing source workspace and target selection.",
+   "types": [
+    "Settings and Preferences",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppmjvtwydwatnsg3be-sm-dd84fcba.webp",
    "position": 166,
-   "caption": "Workspace dropdown menu open inside the transfer project dialog."
+   "caption": "Workspace dropdown menu open inside the transfer project dialog.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppmhza5d759tnwj5jn-sm-24f0d956.webp",
    "position": 167,
-   "caption": "Transfer confirmation dialog showing a warning banner that the project will become private."
+   "caption": "Transfer confirmation dialog showing a warning banner that the project will become private.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppnmqyqrp79td8wq6n-sm-0afa114c.webp",
    "position": 168,
-   "caption": "Project settings view displaying a success toast indicating the project moved to a new workspace."
+   "caption": "Project settings view displaying a success toast indicating the project moved to a new workspace.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp8ym1n7w6kc6b5faq-sm-f172cda3.webp",
    "position": 169,
-   "caption": "Project settings view with analytics disabled toggle and a confirmation toast message."
+   "caption": "Project settings view with analytics disabled toggle and a confirmation toast message.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppja678y6gm9p5j7wf-sm-81ae8600.webp",
    "position": 170,
-   "caption": "Custom domain dialog with an input field to enter a domain name for the project."
+   "caption": "Custom domain dialog with an input field to enter a domain name for the project.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppekr6fdbeh8a6s1sg-sm-72e73264.webp",
    "position": 171,
-   "caption": "Dialog prompt to enter a custom domain name to link to the project."
+   "caption": "Dialog prompt to enter a custom domain name to link to the project.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppg9k3g376d8szysc4-sm-e72b3c1f.webp",
    "position": 172,
-   "caption": "Integration dialog explaining automated domain setup and security details."
+   "caption": "Integration dialog explaining automated domain setup and security details.",
+   "types": [
+    "Settings and Preferences",
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppm1zacrb7q1hwxa8s-sm-656a2db1.webp",
    "position": 173,
-   "caption": "Domains management panel displaying domain connection status and setup options."
+   "caption": "Domains management panel displaying domain connection status and setup options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp1rjs1y76ad1k4j1v-sm-493cde4f.webp",
    "position": 174,
-   "caption": "Project knowledge settings with an editable text area for custom AI guidelines."
+   "caption": "Project knowledge settings with an editable text area for custom AI guidelines.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppsa94xejbq5azqyvf-sm-739c16e9.webp",
    "position": 175,
-   "caption": "Project knowledge settings showing a toast confirming updated custom instructions."
+   "caption": "Project knowledge settings showing a toast confirming updated custom instructions.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp9bxayvz6y3xrct92-sm-5e5091e3.webp",
    "position": 176,
-   "caption": "Event platform template preview modal with a Use template action button."
+   "caption": "Event platform template preview modal with a Use template action button.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppd0n0tdyvpgh7cnth-sm-61cc4166.webp",
    "position": 177,
-   "caption": "Remix project confirmation dialog with a project history toggle option."
+   "caption": "Remix project confirmation dialog with a project history toggle option.",
+   "types": [
+    "Action Option",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppg5dm1qf01fn7yc07-sm-f167978b.webp",
    "position": 178,
-   "caption": "Workspace with an AI assistant chat panel loading the remixed project preview."
+   "caption": "Workspace with an AI assistant chat panel loading the remixed project preview.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppj93zypy3kn2ca7ww-sm-e51e1689.webp",
    "position": 179,
-   "caption": "Split workspace showing an AI chat assistant on the left and a live web app preview on the right."
+   "caption": "Split workspace showing an AI chat assistant on the left and a live web app preview on the right.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp8jjqs4654bgbk7eq-sm-d59cbb71.webp",
    "position": 180,
-   "caption": "Workspace with an AI chat side panel and an active sign-in drawer in the live preview canvas."
+   "caption": "Workspace with an AI chat side panel and an active sign-in drawer in the live preview canvas.",
+   "types": [],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppwpkhcfmzz55ajp0q-sm-21051157.webp",
    "position": 181,
-   "caption": "Gift card purchase form with card design selection, preset amounts, delivery methods, and recipient fields."
+   "caption": "Gift card purchase form with card design selection, preset amounts, delivery methods, and recipient fields.",
+   "types": [
+    "Checkout",
+    "Shop and Storefront"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp92c1mt89g6sm93t8-sm-ea499714.webp",
    "position": 182,
-   "caption": "Gift card configuration page with a selected card design, amount options, and delivery method radios."
+   "caption": "Gift card configuration page with a selected card design, amount options, and delivery method radios.",
+   "types": [
+    "Checkout",
+    "Shop and Storefront",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button",
+    "Tile",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppa9hs5x1cwa3hkthj-sm-02a2c094.webp",
    "position": 183,
-   "caption": "Gift card purchase form entering a custom amount with recipient details and card artwork."
+   "caption": "Gift card purchase form entering a custom amount with recipient details and card artwork.",
+   "types": [
+    "Checkout",
+    "Shop and Storefront"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppvxthfxhmvbrh493k-sm-44a5843f.webp",
    "position": 184,
-   "caption": "Gift card purchase form with self-delivery option selected and an optional gift message text box."
+   "caption": "Gift card purchase form with self-delivery option selected and an optional gift message text box.",
+   "types": [
+    "Checkout",
+    "Shop and Storefront"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pphfr3wjacdsy51dx8-sm-d2970bb5.webp",
    "position": 185,
-   "caption": "Gift card checkout form with billing workspace selector and a continue button at the bottom."
+   "caption": "Gift card checkout form with billing workspace selector and a continue button at the bottom.",
+   "types": [
+    "Checkout",
+    "Shop and Storefront"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppke6592yfdaezen2s-sm-612a0fe4.webp",
    "position": 186,
-   "caption": "Gift card order form showing an error notification toast and inline validation for minimum amount."
+   "caption": "Gift card order form showing an error notification toast and inline validation for minimum amount.",
+   "types": [
+    "Error",
+    "Shop and Storefront"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppnjer3132ymgvtx7e-sm-1756342d.webp",
    "position": 187,
-   "caption": "AI prompt dashboard with collapsed icon sidebar and colorful gradient background."
+   "caption": "AI prompt dashboard with collapsed icon sidebar and colorful gradient background.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Side Navigation"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp0g3cc7htsatjdn39-sm-651b251c.webp",
    "position": 188,
-   "caption": "Search modal dialog showing recent projects over a blurred background."
+   "caption": "Search modal dialog showing recent projects over a blurred background.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Stacked List",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppr9yjca6j3nhjek1a-sm-4d3ef1fb.webp",
    "position": 189,
-   "caption": "Command palette search input with an option to create a project from a prompt."
+   "caption": "Command palette search input with an option to create a project from a prompt.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppt75m6811z1a91rve-sm-842a1b5d.webp",
    "position": 190,
-   "caption": "Projects dashboard showing filter dropdowns and project cards in a grid."
+   "caption": "Projects dashboard showing filter dropdowns and project cards in a grid.",
+   "types": [
+    "Browse and Discover",
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp00q5s87w4an1ezky-sm-c5bbd932.webp",
    "position": 191,
-   "caption": "Projects dashboard grid populated with multiple project preview cards."
+   "caption": "Projects dashboard grid populated with multiple project preview cards.",
+   "types": [
+    "Browse and Discover",
+    "Dashboard"
+   ],
+   "elements": [
+    "Card",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp2cw0m7s3wjyqj7xr-sm-eaae4e08.webp",
    "position": 192,
-   "caption": "Projects grid showing an outline star icon on hover over a project card."
+   "caption": "Projects grid showing an outline star icon on hover over a project card.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppvvndh0kzkqrxejwm-sm-9523b4f8.webp",
    "position": 193,
-   "caption": "Projects grid displaying a filled gold star on a favorite project card."
+   "caption": "Projects grid displaying a filled gold star on a favorite project card.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppfc5zd8a29ep3s2gp-sm-77f4fc3d.webp",
    "position": 194,
-   "caption": "Project dashboard with a grid of project cards, filter dropdowns, and a sidebar navigation."
+   "caption": "Project dashboard with a grid of project cards, filter dropdowns, and a sidebar navigation.",
+   "types": [
+    "Browse and Discover",
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp1sqzryeebgz4x1re-sm-d59511b7.webp",
    "position": 195,
-   "caption": "Dropdown context menu open on a project card with options to select, rename, and delete."
+   "caption": "Dropdown context menu open on a project card with options to select, rename, and delete.",
+   "types": [
+    "Action Option",
+    "Dashboard"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppehgcz63kw6171v1q-sm-59f3912c.webp",
    "position": 196,
-   "caption": "Projects dashboard in multi-select mode with one project selected and a floating bottom action toolbar."
+   "caption": "Projects dashboard in multi-select mode with one project selected and a floating bottom action toolbar.",
+   "types": [
+    "Select",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppdz3jgyc2bga8waat-sm-8ff8adff.webp",
    "position": 197,
-   "caption": "Projects list with two items selected via checkboxes and bulk action buttons in a floating toolbar."
+   "caption": "Projects list with two items selected via checkboxes and bulk action buttons in a floating toolbar.",
+   "types": [
+    "Action Option",
+    "Select",
+    "Dashboard"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp655pedwm50mrq0hq-sm-542b39f9.webp",
    "position": 198,
-   "caption": "Confirmation dialog to delete two projects requiring typing a confirmation phrase to proceed."
+   "caption": "Confirmation dialog to delete two projects requiring typing a confirmation phrase to proceed.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp23d1wjkdbh6x5mf8-sm-a5658ba0.webp",
    "position": 199,
-   "caption": "Delete confirmation modal with the required confirmation text filled in and the delete button enabled."
+   "caption": "Delete confirmation modal with the required confirmation text filled in and the delete button enabled.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp0neje66h00tsm7q3-sm-0c31d53c.webp",
    "position": 200,
-   "caption": "Projects dashboard showing a green toast notification acknowledging that two projects were deleted."
+   "caption": "Projects dashboard showing a green toast notification acknowledging that two projects were deleted.",
+   "types": [
+    "Acknowledgement and Success",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppwh2p1vr8fe639pes-sm-891cac21.webp",
    "position": 201,
-   "caption": "Modal dialog to select or create a folder to move a project into."
+   "caption": "Modal dialog to select or create a folder to move a project into.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppq3m4r5zveq3ca4vh-sm-c6c0fd13.webp",
    "position": 202,
-   "caption": "Modal dialog with a text field to name and create a new folder."
+   "caption": "Modal dialog with a text field to name and create a new folder.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppvsmrdhc9190vaj9j-sm-21f3b7db.webp",
    "position": 203,
-   "caption": "Modal dialog with an entered folder name ready to be confirmed."
+   "caption": "Modal dialog with an entered folder name ready to be confirmed.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppm7cp030mp1s32d9q-sm-81d48635.webp",
    "position": 204,
-   "caption": "Modal dialog with the new folder selected and a success toast at the bottom."
+   "caption": "Modal dialog with the new folder selected and a success toast at the bottom.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp5waj6n7hg9vm7apq-sm-ac182495.webp",
    "position": 205,
-   "caption": "Projects dashboard showing project cards and a toast confirming move completion."
+   "caption": "Projects dashboard showing project cards and a toast confirming move completion.",
+   "types": [
+    "Acknowledgement and Success",
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppc8e8qf0590yawjh0-sm-b8a1de9d.webp",
    "position": 206,
-   "caption": "Folder view displaying the moved project card and folder navigation."
+   "caption": "Folder view displaying the moved project card and folder navigation.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppye5p9rv6w9tczv6g-sm-3b42d43e.webp",
    "position": 207,
-   "caption": "Modal dialog to rename a project with a display name text field."
+   "caption": "Modal dialog to rename a project with a display name text field.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppm0zc538jbdhj7qz3-sm-e17f2f40.webp",
    "position": 208,
-   "caption": "Modal dialog with a modified project name entered in the text field."
+   "caption": "Modal dialog with a modified project name entered in the text field.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppmjgmy1qpzy9t9jrw-sm-0b5deaf3.webp",
    "position": 209,
-   "caption": "Projects dashboard showing project cards and a success toast notification."
+   "caption": "Projects dashboard showing project cards and a success toast notification.",
+   "types": [
+    "Acknowledgement and Success",
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp891pspka82kzja99-sm-c4a484c5.webp",
    "position": 210,
-   "caption": "Projects grid with an open sorting dropdown menu."
+   "caption": "Projects grid with an open sorting dropdown menu.",
+   "types": [
+    "Home",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp4p251q825apc2z69-sm-f58802a0.webp",
    "position": 211,
-   "caption": "Projects grid showing sorting options with alphabetical selected."
+   "caption": "Projects grid showing sorting options with alphabetical selected.",
+   "types": [
+    "Home",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppnvv1fteyd4efbev9-sm-784cfa7d.webp",
    "position": 212,
-   "caption": "Filtered projects view with visibility chips applied."
+   "caption": "Filtered projects view with visibility chips applied.",
+   "types": [
+    "Home",
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppz9agq9ep5a44ywz2-sm-568a2e63.webp",
    "position": 213,
-   "caption": "Creator filter dropdown menu open over the filtered projects view."
+   "caption": "Creator filter dropdown menu open over the filtered projects view.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppzwv1sxgpt2cev6v0-sm-392343c2.webp",
    "position": 214,
-   "caption": "Empty state encouraging the user to build their first project."
+   "caption": "Empty state encouraging the user to build their first project.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp1nnenh1zmt54t7gc-sm-e04e4636.webp",
    "position": 215,
-   "caption": "Projects list view with search, filter dropdowns, and project metadata in rows."
+   "caption": "Projects list view with search, filter dropdowns, and project metadata in rows.",
+   "types": [
+    "Browse and Discover",
+    "Dashboard",
+    "Date and Time"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppfww1r0tegpwf25mt-sm-d4013513.webp",
    "position": 216,
-   "caption": "Shared projects grid showing a single project card with search and filter controls."
+   "caption": "Shared projects grid showing a single project card with search and filter controls.",
+   "types": [
+    "Browse and Discover",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppdd594427fxqt9ta2-sm-c9a34014.webp",
    "position": 217,
-   "caption": "Discover feed showing featured apps and apps for builders in card grids."
+   "caption": "Discover feed showing featured apps and apps for builders in card grids.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppjw89tjdp5ed0am5s-sm-11f241c3.webp",
    "position": 218,
-   "caption": "Discover page scrolled to show community favorites and entertainment apps."
+   "caption": "Discover page scrolled to show community favorites and entertainment apps.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppn9zzyym35nqc9rt0-sm-203dfe2e.webp",
    "position": 219,
-   "caption": "Discover feed displaying personal apps, entertainment, and marketing content cards."
+   "caption": "Discover feed displaying personal apps, entertainment, and marketing content cards.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppj6dkkahebapyq174-sm-a764711f.webp",
    "position": 220,
-   "caption": "App detail page showcasing Narva with title, action buttons, and preview screen."
+   "caption": "App detail page showcasing Narva with title, action buttons, and preview screen.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp17jajhdjdwmv1b47-sm-faf66d87.webp",
    "position": 221,
-   "caption": "App preview screen with multiple thumbnail screenshots lined up at the bottom."
+   "caption": "App preview screen with multiple thumbnail screenshots lined up at the bottom.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp49xypbzk09zznqnq-sm-7454c00a.webp",
    "position": 222,
-   "caption": "App detail section featuring an about description, feature list, and creator profile."
+   "caption": "App detail section featuring an about description, feature list, and creator profile.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pphq2phx3p3d95962z-sm-d6ad4745.webp",
    "position": 223,
-   "caption": "Showcase page for an architecture AI app with like count, share option, and a live web preview."
+   "caption": "Showcase page for an architecture AI app with like count, share option, and a live web preview.",
+   "types": [
+    "Like and Upvote"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppwshcxbzh8zj7n638-sm-bd37e97f.webp",
    "position": 224,
-   "caption": "Grid of starter website templates displayed with image previews and category titles."
+   "caption": "Grid of starter website templates displayed with image previews and category titles.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pprx9792dg302a3z0w-sm-4743b387.webp",
    "position": 225,
-   "caption": "Scrolled view of website template cards for portfolios, blogs, and landing pages."
+   "caption": "Scrolled view of website template cards for portfolios, blogs, and landing pages.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppksjt0mb6xskeq4s6-sm-e660355b.webp",
    "position": 226,
-   "caption": "Preview modal showing the hero section of an event discovery template."
+   "caption": "Preview modal showing the hero section of an event discovery template.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppd8pe5b8pwnqq5pzn-sm-9bba81a1.webp",
    "position": 227,
-   "caption": "Event template preview modal scrolled to featured event photo columns."
+   "caption": "Event template preview modal scrolled to featured event photo columns.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppgk4fa0d6yqmhhj7r-sm-711ad2dd.webp",
    "position": 228,
-   "caption": "Event template preview modal showing a mini calendar date picker alongside event listings."
+   "caption": "Event template preview modal showing a mini calendar date picker alongside event listings.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppvmnmvwxmtk8t71d8-sm-43d19e0c.webp",
    "position": 229,
-   "caption": "Referral dialog with reward details and a shareable invitation link field."
+   "caption": "Referral dialog with reward details and a shareable invitation link field.",
+   "types": [
+    "Promotions and Rewards",
+    "Invite and Refer Friends"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppss93g1bw2n5rzemn-sm-9eae337b.webp",
    "position": 230,
-   "caption": "Referral dialog showing link copied confirmation with floating heart confetti effects."
+   "caption": "Referral dialog showing link copied confirmation with floating heart confetti effects.",
+   "types": [
+    "Acknowledgement and Success",
+    "Invite and Refer Friends"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pps5y4v3qdwpar47wg-sm-d817af50.webp",
    "position": 231,
-   "caption": "Modal displaying plan pricing options and credit status with upgrade buttons."
+   "caption": "Modal displaying plan pricing options and credit status with upgrade buttons.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pppz7snxmzbv7j49v1-sm-068d27f7.webp",
    "position": 232,
-   "caption": "Blank page with a centered spinner and a referral promo banner in the corner."
+   "caption": "Blank page with a centered spinner and a referral promo banner in the corner.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppq0g070f72jm04014-sm-36bc87b3.webp",
    "position": 233,
-   "caption": "Modal showing active Pro plan details, credit balances, and higher tier upgrades."
+   "caption": "Modal showing active Pro plan details, credit balances, and higher tier upgrades.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp47qt0dwd7r71eczg-sm-0d206970.webp",
    "position": 234,
-   "caption": "Confirmation dialog announcing successful subscription to Pro with an action button."
+   "caption": "Confirmation dialog announcing successful subscription to Pro with an action button.",
+   "types": [
+    "Acknowledgement and Success",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp1vmp9xt5yqx058y6-sm-ec398d65.webp",
    "position": 235,
-   "caption": "Dashboard with a vibrant colorful background, prompt input bar, and template gallery."
+   "caption": "Dashboard with a vibrant colorful background, prompt input bar, and template gallery.",
+   "types": [
+    "Home",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp59mactk5ctvvfgxc-sm-c74c4646.webp",
    "position": 236,
-   "caption": "Subscription management modal displaying the current plan with an option to downgrade to free."
+   "caption": "Subscription management modal displaying the current plan with an option to downgrade to free.",
+   "types": [
+    "Billing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppdm6thb85s81pv9k1-sm-cf6f9b35.webp",
    "position": 237,
-   "caption": "Modal offering a switch to a cheaper Lite plan instead of downgrading completely."
+   "caption": "Modal offering a switch to a cheaper Lite plan instead of downgrading completely.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppqj4j1gq25rcc1jxz-sm-ce325408.webp",
    "position": 238,
-   "caption": "Cancellation survey modal asking why the user is downgrading with radio options."
+   "caption": "Cancellation survey modal asking why the user is downgrading with radio options.",
+   "types": [
+    "Feedback",
+    "Cancel"
+   ],
+   "elements": [
+    "Radio Button",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp9pq4vrwa56shkmyv-sm-f6df9546.webp",
    "position": 239,
-   "caption": "Cancellation survey modal with the 'It's too expensive' option selected."
+   "caption": "Cancellation survey modal with the 'It's too expensive' option selected.",
+   "types": [
+    "Feedback",
+    "Cancel"
+   ],
+   "elements": [
+    "Radio Button",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppv6w7w1p7ezdxqvkd-sm-045a0040.webp",
    "position": 240,
-   "caption": "Retention modal with an embedded video encouraging the user to keep their subscription."
+   "caption": "Retention modal with an embedded video encouraging the user to keep their subscription.",
+   "types": [
+    "Feature Info",
+    "Cancel"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp4p9z1jad5vfxkd7x-sm-2b6e6c4f.webp",
    "position": 241,
-   "caption": "Confirmation dialog listing lost features before confirming the subscription downgrade."
+   "caption": "Confirmation dialog listing lost features before confirming the subscription downgrade.",
+   "types": [
+    "Confirmation",
+    "Cancel"
+   ],
+   "elements": [
+    "Button",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppm4gmxdzhjtxmzdy9-sm-36af142b.webp",
    "position": 242,
-   "caption": "Plans page showing a pending downgrade banner and a subscription canceled toast notification."
+   "caption": "Plans page showing a pending downgrade banner and a subscription canceled toast notification.",
+   "types": [
+    "Billing",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppbfgezfcmz34k0pzc-sm-28c79507.webp",
    "position": 243,
-   "caption": "Dialog for redeeming a gift card code and selecting a workspace to apply credit."
+   "caption": "Dialog for redeeming a gift card code and selecting a workspace to apply credit.",
+   "types": [
+    "Billing",
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pprd5hb36340avm52r-sm-ceafe050.webp",
    "position": 244,
-   "caption": "Gift card redemption modal with entered code and selected workspace."
+   "caption": "Gift card redemption modal with entered code and selected workspace.",
+   "types": [
+    "Billing",
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp12vvbh4rsh3jr8fr-sm-65fb357c.webp",
    "position": 245,
-   "caption": "Gift card redemption dialog displaying an invalid code error message."
+   "caption": "Gift card redemption dialog displaying an invalid code error message.",
+   "types": [
+    "Error",
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp8q4gxpvcp3mtfc91-sm-35345b96.webp",
    "position": 246,
-   "caption": "Home dashboard with an open workspace menu showing plans, credits, and workspaces."
+   "caption": "Home dashboard with an open workspace menu showing plans, credits, and workspaces.",
+   "types": [
+    "Action Option",
+    "Home"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp1xmhsdscc9hn47mx-sm-da4d47a4.webp",
    "position": 247,
-   "caption": "Workspace settings modal open to the People section with a member list table and invite field."
+   "caption": "Workspace settings modal open to the People section with a member list table and invite field.",
+   "types": [
+    "Settings and Preferences",
+    "Invite Teammates"
+   ],
+   "elements": [
+    "Dialog",
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppg06f05j7rpk8sz8z-sm-cd2b25a4.webp",
    "position": 248,
-   "caption": "Workspace members modal with an email address typed into the invite field."
+   "caption": "Workspace members modal with an email address typed into the invite field.",
+   "types": [
+    "Settings and Preferences",
+    "Invite Teammates"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppp3dt39zrmgj8z5y3-sm-33d6952b.webp",
    "position": 249,
-   "caption": "Role selector dropdown open in the workspace invite modal showing Admin, Editor, and Viewer options."
+   "caption": "Role selector dropdown open in the workspace invite modal showing Admin, Editor, and Viewer options.",
+   "types": [
+    "Invite Teammates",
+    "Select",
+    "Set"
+   ],
+   "elements": [
+    "Dialog",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp6tjv6yj3sbtxjpf1-sm-15d762ad.webp",
    "position": 250,
-   "caption": "Tooltip displayed over the Admin role option stating it is included in the Pro plan."
+   "caption": "Tooltip displayed over the Admin role option stating it is included in the Pro plan.",
+   "types": [
+    "Feature Info",
+    "Invite Teammates"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp7bhjn0jsw0552csx-sm-aa7b1d10.webp",
    "position": 251,
-   "caption": "Workspace invite modal with the Admin role selected for the entered email address."
+   "caption": "Workspace invite modal with the Admin role selected for the entered email address.",
+   "types": [
+    "Settings and Preferences",
+    "Invite Teammates"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppsvj3np4pb1e2h113-sm-8dc1ac1d.webp",
    "position": 252,
-   "caption": "Workspace members table displaying a newly invited member with pending status."
+   "caption": "Workspace members table displaying a newly invited member with pending status.",
+   "types": [
+    "Settings and Preferences",
+    "Invite Teammates"
+   ],
+   "elements": [
+    "Dialog",
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppthtb44by3tm759xn-sm-cf9ed14b.webp",
    "position": 253,
-   "caption": "Workspace home screen with left sidebar navigation, project categories, and an AI chat prompt box."
+   "caption": "Workspace home screen with left sidebar navigation, project categories, and an AI chat prompt box.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp9b0easg1p7dcsham-sm-b2362789.webp",
    "position": 254,
-   "caption": "Workspace creation form with an empty text field for the workspace name."
+   "caption": "Workspace creation form with an empty text field for the workspace name.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp1zq1hvxvh0mv7xsf-sm-58c4d2c7.webp",
    "position": 255,
-   "caption": "Workspace creation step with a name entered in the input field."
+   "caption": "Workspace creation step with a name entered in the input field.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp397gs49masppqn3c-sm-bdb01ecb.webp",
    "position": 256,
-   "caption": "Subscription plan selection displaying Pro and Business plan cards."
+   "caption": "Subscription plan selection displaying Pro and Business plan cards.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall",
+    "Select"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppg27gg7fvq8zavt0y-sm-b6ff1cba.webp",
    "position": 257,
-   "caption": "Dashboard with an open user profile dropdown menu highlighting the Appearance option."
+   "caption": "Dashboard with an open user profile dropdown menu highlighting the Appearance option.",
+   "types": [
+    "Settings and Preferences",
+    "Home"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppwq8m5n9vtampt980-sm-87e8b747.webp",
    "position": 258,
-   "caption": "Dashboard showing an Appearance flyout menu with background themes and light or dark options."
+   "caption": "Dashboard showing an Appearance flyout menu with background themes and light or dark options.",
+   "types": [
+    "Settings and Preferences",
+    "Home",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppnyngw76d816dzsr7-sm-d08147f9.webp",
    "position": 259,
-   "caption": "Dashboard showing the updated starry background theme alongside the Appearance menu."
+   "caption": "Dashboard showing the updated starry background theme alongside the Appearance menu.",
+   "types": [
+    "Settings and Preferences",
+    "Home"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppangy9snmqzbynpjm-sm-9820563d.webp",
    "position": 260,
-   "caption": "Home screen with an open profile popup showing an appearance submenu to select light, dark, or system mode."
+   "caption": "Home screen with an open profile popup showing an appearance submenu to select light, dark, or system mode.",
+   "types": [
+    "Settings and Preferences",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppkrzhr77nfws51y2q-sm-2ffbae3d.webp",
    "position": 261,
-   "caption": "Projects grid in dark mode displaying existing prototypes and an option to create a new project."
+   "caption": "Projects grid in dark mode displaying existing prototypes and an option to create a new project.",
+   "types": [
+    "Browse and Discover",
+    "Home",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp25tfqmggw9crkv2w-sm-841d24cb.webp",
    "position": 262,
-   "caption": "Editor interface displaying an AI assistant chat sidebar alongside an interactive web portfolio preview."
+   "caption": "Editor interface displaying an AI assistant chat sidebar alongside an interactive web portfolio preview.",
+   "types": [
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppsr00rh0q4j66rw0s-sm-747b4b94.webp",
    "position": 263,
-   "caption": "Templates gallery in dark mode showcasing diverse starter project designs."
+   "caption": "Templates gallery in dark mode showcasing diverse starter project designs.",
+   "types": [
+    "Browse and Discover",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Grid List"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppesmy161gnwapjxx3-sm-0f3054df.webp",
    "position": 264,
-   "caption": "Home screen showing an open inbox popover with project collaboration invitations."
+   "caption": "Home screen showing an open inbox popover with project collaboration invitations.",
+   "types": [
+    "Notifications",
+    "Home"
+   ],
+   "elements": [
+    "Button",
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppx6ryr124h5mtkkqw-sm-93de1683.webp",
    "position": 265,
-   "caption": "Home screen featuring an open inbox popover viewing the What's new changelog tab."
+   "caption": "Home screen featuring an open inbox popover viewing the What's new changelog tab.",
+   "types": [
+    "Notifications"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp1zdxapr4hrn2bcde-sm-ec566f8c.webp",
    "position": 266,
-   "caption": "Blank canvas loading state displaying a toast confirmation for an accepted invitation."
+   "caption": "Blank canvas loading state displaying a toast confirmation for an accepted invitation.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppk8pqx6vw3zvbmhgz-sm-e50b02af.webp",
    "position": 267,
-   "caption": "Project builder displaying an AI assistant sidebar alongside an analytics dashboard preview."
+   "caption": "Project builder displaying an AI assistant sidebar alongside an analytics dashboard preview.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppwd8m7xazs4c8zqts-sm-d1527653.webp",
    "position": 268,
-   "caption": "Account settings modal with edit activity stats and user profile form fields."
+   "caption": "Account settings modal with edit activity stats and user profile form fields.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences",
+    "Dashboard"
+   ],
+   "elements": [
+    "Dialog",
+    "Link"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp0945etzky05yb5m5-sm-2bc9000a.webp",
    "position": 269,
-   "caption": "Workspace settings modal with avatar, workspace name, description, and leave workspace button."
+   "caption": "Workspace settings modal with avatar, workspace name, description, and leave workspace button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppncbkbhee0k908jys-sm-594785cf.webp",
    "position": 270,
-   "caption": "Workspace people management modal displaying team members in a table with search and invite options."
+   "caption": "Workspace people management modal displaying team members in a table with search and invite options.",
+   "types": [
+    "Settings and Preferences",
+    "Invite Teammates"
+   ],
+   "elements": [
+    "Dialog",
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp8s55enq25p8edjnk-sm-7dd6ab6d.webp",
    "position": 271,
-   "caption": "Plans and credits modal showing remaining credits, current subscription, and available pricing tiers."
+   "caption": "Plans and credits modal showing remaining credits, current subscription, and available pricing tiers.",
+   "types": [
+    "Billing",
+    "Pricing",
+    "Subscription and Paywall",
+    "Progress"
+   ],
+   "elements": [
+    "Card",
+    "Progress Indicator",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppxnj0madev9rt5fv9-sm-d66edc12.webp",
    "position": 272,
-   "caption": "Cloud and AI balance modal detailing usage, top-up balances, and project breakdown."
+   "caption": "Cloud and AI balance modal detailing usage, top-up balances, and project breakdown.",
+   "types": [
+    "Billing",
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppkwfhbfrrgq3xmbqr-sm-43180ddd.webp",
    "position": 273,
-   "caption": "Privacy and security settings modal with visibility options and toggle controls for workspace features."
+   "caption": "Privacy and security settings modal with visibility options and toggle controls for workspace features.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppvgct2nnbtbszjqch-sm-ab2fee2b.webp",
    "position": 274,
-   "caption": "Connectors settings modal listing shared and personal third-party integrations with setup buttons."
+   "caption": "Connectors settings modal listing shared and personal third-party integrations with setup buttons.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pptjwqgq953jhypxn3-sm-67724a12.webp",
    "position": 275,
-   "caption": "GitHub integration settings modal with an option to connect an account to manage organizations."
+   "caption": "GitHub integration settings modal with an option to connect an account to manage organizations.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp2m1453xth35eh89r-sm-3eec99fd.webp",
    "position": 276,
-   "caption": "Account settings modal with edit activity heatmap, streak stats, and personal detail fields."
+   "caption": "Account settings modal with edit activity heatmap, streak stats, and personal detail fields.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog",
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp8fw386c4hrpqmf66-sm-79eb8633.webp",
    "position": 277,
-   "caption": "Public profile page displaying username, avatar, and published projects."
+   "caption": "Public profile page displaying username, avatar, and published projects.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": [
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp3j4ap4yh10w6dca7-sm-b3a54cd7.webp",
    "position": 278,
-   "caption": "Account settings dialog with profile form fields for name, description, location, and link."
+   "caption": "Account settings dialog with profile form fields for name, description, location, and link.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp639etezvjcd3c94n-sm-8bb41630.webp",
    "position": 279,
-   "caption": "Profile settings modal with updated input fields and active Cancel and Update buttons."
+   "caption": "Profile settings modal with updated input fields and active Cancel and Update buttons.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppxr4nd6kx5ygm9wcc-sm-774e6c52.webp",
    "position": 280,
-   "caption": "Profile settings dialog displaying a success toast notification confirming updated settings."
+   "caption": "Profile settings dialog displaying a success toast notification confirming updated settings.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppmtpm80bp0vfrrepp-sm-9654553e.webp",
    "position": 281,
-   "caption": "Account settings modal with user profile fields, preferences, and a delete account button."
+   "caption": "Account settings modal with user profile fields, preferences, and a delete account button.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp668a37efq62vwcdk-sm-c0faf7bd.webp",
    "position": 282,
-   "caption": "Confirmation dialog prompting to type the workspace name to confirm workspace deletion."
+   "caption": "Confirmation dialog prompting to type the workspace name to confirm workspace deletion.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp87b2w7mtq9e672r0-sm-562d356e.webp",
    "position": 283,
-   "caption": "Workspace deletion confirmation dialog with the workspace name entered and continue button enabled."
+   "caption": "Workspace deletion confirmation dialog with the workspace name entered and continue button enabled.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppe1mr2kcq1fmz177c-sm-0654b1c4.webp",
    "position": 284,
-   "caption": "Email confirmation dialog asking to type the account email address to confirm deletion."
+   "caption": "Email confirmation dialog asking to type the account email address to confirm deletion.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppf2hcr3k2p1mbntxh-sm-ab664108.webp",
    "position": 285,
-   "caption": "Email confirmation dialog with email address entered and continue button highlighted."
+   "caption": "Email confirmation dialog with email address entered and continue button highlighted.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp5bd90va1785yh073-sm-707452c8.webp",
    "position": 286,
-   "caption": "Account deletion dialog with warning message, deletion schedule, and exit survey radio buttons."
+   "caption": "Account deletion dialog with warning message, deletion schedule, and exit survey radio buttons.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Feedback"
+   ],
+   "elements": [
+    "Radio Button",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp3kpggrsyavd7cmgc-sm-ce88584a.webp",
    "position": 287,
-   "caption": "Account deletion survey dialog with other option selected, showing an optional text field."
+   "caption": "Account deletion survey dialog with other option selected, showing an optional text field.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Feedback"
+   ],
+   "elements": [
+    "Radio Button",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppemvnk5z6yqa1t1qq-sm-76fe7fbb.webp",
    "position": 288,
-   "caption": "Account deletion survey dialog with feedback entered and delete account button enabled."
+   "caption": "Account deletion survey dialog with feedback entered and delete account button enabled.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation",
+    "Feedback"
+   ],
+   "elements": [
+    "Banner",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp00ewfscw2fqakptq-sm-c29f6902.webp",
    "position": 289,
-   "caption": "Public homepage with a chat prompt input and a toast confirming account deletion scheduled in 2 days."
+   "caption": "Public homepage with a chat prompt input and a toast confirming account deletion scheduled in 2 days.",
+   "types": [
+    "Acknowledgement and Success",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp6xcaz9rzzwahxzjs-sm-bb986dc5.webp",
    "position": 290,
-   "caption": "Cloud and AI balance settings modal with cards showing balances and a skeleton project breakdown table."
+   "caption": "Cloud and AI balance settings modal with cards showing balances and a skeleton project breakdown table.",
+   "types": [
+    "Settings and Preferences",
+    "Loading",
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Skeleton",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppxvztv66mzrhzshfv-sm-b1acf9d5.webp",
    "position": 291,
-   "caption": "Cloud and AI balance management modal displaying balance metrics and a project breakdown list."
+   "caption": "Cloud and AI balance management modal displaying balance metrics and a project breakdown list.",
+   "types": [
+    "Settings and Preferences",
+    "Wallet and Balance",
+    "Dashboard"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp4ch2b2mvmgh427cf-sm-8d5b418a.webp",
    "position": 292,
-   "caption": "Modal dialog to add Cloud and AI balance with preset amount chips and balance summary."
+   "caption": "Modal dialog to add Cloud and AI balance with preset amount chips and balance summary.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppbcsxxzhjpa3s7v8r-sm-149a56fe.webp",
    "position": 293,
-   "caption": "Balance top-up dialog with $10 selected from preset chips and an updated order summary."
+   "caption": "Balance top-up dialog with $10 selected from preset chips and an updated order summary.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppd0vq8et97tb72z0g-sm-9c299cee.webp",
    "position": 294,
-   "caption": "Cloud and AI balance page showing a toast confirmation that the top-up was initiated."
+   "caption": "Cloud and AI balance page showing a toast confirmation that the top-up was initiated.",
+   "types": [
+    "Acknowledgement and Success",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppkbq0mqpwdwvkqca4-sm-4609c5b3.webp",
    "position": 295,
-   "caption": "Modal dialog to configure automatic balance top-up with disabled toggle."
+   "caption": "Modal dialog to configure automatic balance top-up with disabled toggle.",
+   "types": [
+    "Wallet and Balance",
+    "Set"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppbrxw43n56bqffwmx-sm-0d73f285.webp",
    "position": 296,
-   "caption": "Automatic top-up settings dialog with the toggle switched on."
+   "caption": "Automatic top-up settings dialog with the toggle switched on.",
+   "types": [
+    "Wallet and Balance",
+    "Set"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp463r77pz4rfcpcp1-sm-b9121cf2.webp",
    "position": 297,
-   "caption": "Automatic top-up modal showing validation warning on the monthly charge limit field."
+   "caption": "Automatic top-up modal showing validation warning on the monthly charge limit field.",
+   "types": [
+    "Error",
+    "Wallet and Balance",
+    "Set"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppcvhacc82k6h67aa0-sm-fdd959d6.webp",
    "position": 298,
-   "caption": "Configured automatic top-up dialog with matching top-up amount and monthly limit."
+   "caption": "Configured automatic top-up dialog with matching top-up amount and monthly limit.",
+   "types": [
+    "Wallet and Balance",
+    "Set"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppdmcawb56bym1wegp-sm-1b20b274.webp",
    "position": 299,
-   "caption": "Settings dialog displaying updated top-up details and a success toast notification."
+   "caption": "Settings dialog displaying updated top-up details and a success toast notification.",
+   "types": [
+    "Acknowledgement and Success",
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppt7p30eqem084pf0a-sm-941bc1ac.webp",
    "position": 300,
-   "caption": "Workspace settings modal with options to upload an avatar and edit workspace name and description."
+   "caption": "Workspace settings modal with options to upload an avatar and edit workspace name and description.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppyys8jxw7aa0t1jq7-sm-150a3073.webp",
    "position": 301,
-   "caption": "Workspace settings modal showing team profile details and an upload button for the workspace icon."
+   "caption": "Workspace settings modal showing team profile details and an upload button for the workspace icon.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp7j3cwg1swjg5gmzm-sm-3b90ece8.webp",
    "position": 302,
-   "caption": "Workspace settings modal with a toast notification confirming successful avatar upload."
+   "caption": "Workspace settings modal with a toast notification confirming successful avatar upload.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp8y1zqybsgkw14gfn-sm-63730fb9.webp",
    "position": 303,
-   "caption": "Workspace settings form with action buttons to save or cancel modifications."
+   "caption": "Workspace settings form with action buttons to save or cancel modifications.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppagh25e5zc4cb25bq-sm-046cca63.webp",
    "position": 304,
-   "caption": "Workspace settings modal displaying a success toast confirming settings were updated."
+   "caption": "Workspace settings modal displaying a success toast confirming settings were updated.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppab8t0csp5hz7v00f-sm-b1dc7413.webp",
    "position": 305,
-   "caption": "Plans and credits modal displaying current subscription details, credit usage, and pricing tiers."
+   "caption": "Plans and credits modal displaying current subscription details, credit usage, and pricing tiers.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppm57vv9r1shc8fkdz-sm-41d87310.webp",
    "position": 306,
-   "caption": "Scrolled plan comparison modal listing feature details, gift card options, and compliance badges."
+   "caption": "Scrolled plan comparison modal listing feature details, gift card options, and compliance badges.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppxe8qtbw85g1pqa1r-sm-1a5dff67.webp",
    "position": 307,
-   "caption": "Connectors settings page with lists of shared and personal connectors and a request button."
+   "caption": "Connectors settings page with lists of shared and personal connectors and a request button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp0b97bxj4jvzy6wpv-sm-9fc493c1.webp",
    "position": 308,
-   "caption": "Integration request dialog over the connectors settings page with an empty input field."
+   "caption": "Integration request dialog over the connectors settings page with an empty input field.",
+   "types": [
+    "Settings and Preferences",
+    "Feedback"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppse9v1k2pjccerj20-sm-c072a4c6.webp",
    "position": 309,
-   "caption": "Integration request dialog with a tool name entered in the text field."
+   "caption": "Integration request dialog with a tool name entered in the text field.",
+   "types": [
+    "Settings and Preferences",
+    "Feedback"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppmmnemc1sr1yhtef7-sm-b052d154.webp",
    "position": 310,
-   "caption": "Connectors settings page displaying a request submitted toast notification at bottom right."
+   "caption": "Connectors settings page displaying a request submitted toast notification at bottom right.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppvjvhqhtw1c37h71y-sm-f3962717.webp",
    "position": 311,
-   "caption": "GitHub OAuth authorization page requesting permissions for an external application."
+   "caption": "GitHub OAuth authorization page requesting permissions for an external application.",
+   "types": [
+    "Verification",
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp1jphvz984ma3jza9-sm-e400f9a4.webp",
    "position": 312,
-   "caption": "GitHub connector settings page showing the connected account username."
+   "caption": "GitHub connector settings page showing the connected account username.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppxecj1ym1f15ajr9n-sm-82d535cd.webp",
    "position": 313,
-   "caption": "Login page with social authentication buttons, email text field, and an interactive prompt card."
+   "caption": "Login page with social authentication buttons, email text field, and an interactive prompt card.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppx6fahywd207aaphm-sm-77cf38b8.webp",
    "position": 314,
-   "caption": "Login page with an entered email address and a continue button."
+   "caption": "Login page with an entered email address and a continue button.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppqrr15gtw4p5xnj1q-sm-eb640df0.webp",
    "position": 315,
-   "caption": "Account registration screen with prefilled email, social signup buttons, and terms agreement."
+   "caption": "Account registration screen with prefilled email, social signup buttons, and terms agreement.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp7h49mg5j1pr3tvkz-sm-d9923104.webp",
    "position": 316,
-   "caption": "Password creation step during signup showing required character criteria."
+   "caption": "Password creation step during signup showing required character criteria.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppsm6px6kkx3q2v1am-sm-e1b5516e.webp",
    "position": 317,
-   "caption": "Password field filled with validation confirmation and a create account button."
+   "caption": "Password field filled with validation confirmation and a create account button.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppmpy0m5047pb667ae-sm-8c5f953c.webp",
    "position": 318,
-   "caption": "Email verification prompt with an Open Gmail shortcut and resend link."
+   "caption": "Email verification prompt with an Open Gmail shortcut and resend link.",
+   "types": [
+    "Verification"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppbmgtdcxj840xqyb3-sm-99c08b04.webp",
    "position": 319,
-   "caption": "Email verified confirmation state showing a toast notification in the corner."
+   "caption": "Email verified confirmation state showing a toast notification in the corner.",
+   "types": [
+    "Verification",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pptt2vdxdp6q4ccwzh-sm-515e4b5f.webp",
    "position": 320,
-   "caption": "Onboarding step to pick light or dark mode theme with card preview selectors."
+   "caption": "Onboarding step to pick light or dark mode theme with card preview selectors.",
+   "types": [
+    "Account Setup",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp964a45ba2p3214kh-sm-4a5088b1.webp",
    "position": 321,
-   "caption": "Name input field with a placeholder and a Next button on a dark gradient background."
+   "caption": "Name input field with a placeholder and a Next button on a dark gradient background.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp7ps0dxt5606h9wg1-sm-057825c3.webp",
    "position": 322,
-   "caption": "Full name entered into the text field with an active Next button."
+   "caption": "Full name entered into the text field with an active Next button.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppg9p3dp44rw9m79as-sm-41597ae8.webp",
    "position": 323,
-   "caption": "Grid of role options including Founder, Product, Designer, and Engineer."
+   "caption": "Grid of role options including Founder, Product, Designer, and Engineer.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppx4qdytvt076yzbd9-sm-cec043e1.webp",
    "position": 324,
-   "caption": "Dashboard with an open inbox dropdown showing pending workspace invitations."
+   "caption": "Dashboard with an open inbox dropdown showing pending workspace invitations.",
+   "types": [
+    "Notifications",
+    "Home"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppwtda3x7wn4kyn8cn-sm-5cfc8fb1.webp",
    "position": 325,
-   "caption": "Dashboard with inbox dropdown and a toast confirmation indicating workspace joined."
+   "caption": "Dashboard with inbox dropdown and a toast confirmation indicating workspace joined.",
+   "types": [
+    "Acknowledgement and Success",
+    "Notifications"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp5nw065fh2bjv2n4p-sm-04398a37.webp",
    "position": 326,
-   "caption": "Login dialog with Google, GitHub, and email options displayed over the landing page."
+   "caption": "Login dialog with Google, GitHub, and email options displayed over the landing page.",
+   "types": [
+    "Login",
+    "Action Option"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppypqj5axndfnnk6n2-sm-f938a0c9.webp",
    "position": 327,
-   "caption": "Split-layout login page featuring social login buttons, an email input, and a prompt demo."
+   "caption": "Split-layout login page featuring social login buttons, an email input, and a prompt demo.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppt19qcgbwhjx2x6e7-sm-81f26749.webp",
    "position": 328,
-   "caption": "Login page with an email address typed into the input field and a continue button."
+   "caption": "Login page with an email address typed into the input field and a continue button.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp5gvxwgesqty5mz37-sm-475cd5f2.webp",
    "position": 329,
-   "caption": "Password entry step with an empty password field, forgot password link, and edit email button."
+   "caption": "Password entry step with an empty password field, forgot password link, and edit email button.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppdxzvw7kv4880dp0q-sm-97a122b5.webp",
    "position": 330,
-   "caption": "Password entry step with hidden characters entered into the password input field."
+   "caption": "Password entry step with hidden characters entered into the password input field.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppn073e29ybrxf4r4f-sm-ebcb6155.webp",
    "position": 331,
-   "caption": "New feature announcement modal highlighting dashboard enhancements over the app workspace."
+   "caption": "New feature announcement modal highlighting dashboard enhancements over the app workspace.",
+   "types": [
+    "Feature Info",
+    "Home"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppe3k4yh8vtexxnpdr-sm-eef9de73.webp",
    "position": 332,
-   "caption": "Dialog overlay to request a password reset link by entering an email address."
+   "caption": "Dialog overlay to request a password reset link by entering an email address.",
+   "types": [
+    "Forgot Password"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp3b5r2chmfy4bgg0w-sm-bd910298.webp",
    "position": 333,
-   "caption": "Dialog confirming that a password reset link has been sent to the email address."
+   "caption": "Dialog confirming that a password reset link has been sent to the email address.",
+   "types": [
+    "Confirmation",
+    "Forgot Password"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppvdq6dt1bd710taap-sm-c41dad15.webp",
    "position": 334,
-   "caption": "Password reset page with blank input fields for entering and confirming a new password."
+   "caption": "Password reset page with blank input fields for entering and confirming a new password.",
+   "types": [
+    "Forgot Password"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp7gjdffs4grgnvnbq-sm-de39b5b1.webp",
    "position": 335,
-   "caption": "Password reset form showing character length requirement helper text under the input."
+   "caption": "Password reset form showing character length requirement helper text under the input.",
+   "types": [
+    "Forgot Password"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp0033gqvraweq4zgw-sm-cbf83339.webp",
    "position": 336,
-   "caption": "Password reset form displaying validation confirmation that requirements are met."
+   "caption": "Password reset form displaying validation confirmation that requirements are met.",
+   "types": [
+    "Forgot Password"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp24hryx1avr9wmprt-sm-612fb64b.webp",
    "position": 337,
-   "caption": "Password reset form displaying an error notice that the entered passwords do not match."
+   "caption": "Password reset form displaying an error notice that the entered passwords do not match.",
+   "types": [
+    "Error",
+    "Forgot Password"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppqdk5xxtcx1s5y9zz-sm-97cf89ee.webp",
    "position": 338,
-   "caption": "Completed password reset form with matching passwords ready for submission."
+   "caption": "Completed password reset form with matching passwords ready for submission.",
+   "types": [
+    "Forgot Password"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppvdxzcche7r751nw7-sm-78e6c96d.webp",
    "position": 339,
-   "caption": "Password reset page with a toast notification confirming the password has been updated."
+   "caption": "Password reset page with a toast notification confirming the password has been updated.",
+   "types": [
+    "Acknowledgement and Success",
+    "Forgot Password"
+   ],
+   "elements": []
   }
  ]
 }

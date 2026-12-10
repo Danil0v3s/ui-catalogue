@@ -14,697 +14,1517 @@
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp839xxk1s6jnmdq6h-lg-721706c2.webp",
    "position": 1,
-   "caption": "Red wordmark logo centered on a plain off-white background during app launch."
+   "caption": "Red wordmark logo centered on a plain off-white background during app launch.",
+   "types": [],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp9yygh4aw2v206tkg-lg-a5f1690f.webp",
    "position": 2,
-   "caption": "Welcome page with a red ring logo, headline, Sign in with Apple button and other sign up options."
+   "caption": "Welcome page with a red ring logo, headline, Sign in with Apple button and other sign up options.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Button",
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppayngepyczbszyr6t-lg-f32bd4e7.webp",
    "position": 3,
-   "caption": "Sign up options with Apple, Facebook and Google buttons plus an empty email field."
+   "caption": "Sign up options with Apple, Facebook and Google buttons plus an empty email field.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppdn6cm1wq9xt704be-lg-5a020c65.webp",
    "position": 4,
-   "caption": "Sign up options with social login buttons, a filled email field and an enabled Sign Up button."
+   "caption": "Sign up options with social login buttons, a filled email field and an enabled Sign Up button.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Button",
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pps3054f5sv7p1ktyq-lg-e606d89b.webp",
    "position": 5,
-   "caption": "Create password step with an empty password field, requirements hint and disabled Next button."
+   "caption": "Create password step with an empty password field, requirements hint and disabled Next button.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp203069k6bcztv6nf-lg-565b2234.webp",
    "position": 6,
-   "caption": "Create password step with a filled password field and an enabled Next button."
+   "caption": "Create password step with a filled password field and an enabled Next button.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppjnaqm27g0nvjdqp9-lg-18124884.webp",
    "position": 7,
-   "caption": "Personal details form for name, sex and birthdate with the keyboard open on the first name field."
+   "caption": "Personal details form for name, sex and birthdate with the keyboard open on the first name field.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppsqa54gma3me40dae-lg-a31a0e6e.webp",
    "position": 8,
-   "caption": "Personal details form with first and last name filled, sex optional and birthdate still required."
+   "caption": "Personal details form with first and last name filled, sex optional and birthdate still required.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pprt3m12qcb34wheek-lg-b6315e13.webp",
    "position": 9,
-   "caption": "Bottom sheet with a sex picker wheel set to Female over a details form, with Reset and Save buttons."
+   "caption": "Bottom sheet with a sex picker wheel set to Female over a details form, with Reset and Save buttons.",
+   "types": [
+    "Account Setup",
+    "Select",
+    "Set"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppg9765ed42rt3y2p3-lg-9a65b345.webp",
    "position": 10,
-   "caption": "Bottom sheet with a sex picker wheel scrolled to Male, with Reset and Save Changes buttons."
+   "caption": "Bottom sheet with a sex picker wheel scrolled to Male, with Reset and Save Changes buttons.",
+   "types": [
+    "Account Setup",
+    "Select",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp6zd9fkpngw3w1rnw-lg-1eba94ac.webp",
    "position": 11,
-   "caption": "Confirm details form with name, sex and a required birthdate row above a disabled Finish button."
+   "caption": "Confirm details form with name, sex and a required birthdate row above a disabled Finish button.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppkew28ydvyynyaztn-lg-6cdbaca9.webp",
    "position": 12,
-   "caption": "Bottom sheet with a month, day and year wheel picker for entering a birthdate."
+   "caption": "Bottom sheet with a month, day and year wheel picker for entering a birthdate.",
+   "types": [
+    "Account Setup",
+    "Set",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp6c8br341q5zf2k6e-lg-b9f85d98.webp",
    "position": 13,
-   "caption": "Birthdate wheel picker in a bottom sheet with the year scrolled to 1995 and a Save Changes button."
+   "caption": "Birthdate wheel picker in a bottom sheet with the year scrolled to 1995 and a Save Changes button.",
+   "types": [
+    "Account Setup",
+    "Set",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppf914a6v00yrmztde-lg-a3ff7c44.webp",
    "position": 14,
-   "caption": "Completed details form showing name, sex and birthdate with age, and an active Finish button."
+   "caption": "Completed details form showing name, sex and birthdate with age, and an active Finish button.",
+   "types": [
+    "Account Setup",
+    "Confirmation"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppnq0vqshv8250sb7d-lg-90509a46.webp",
    "position": 15,
-   "caption": "Welcome intro slide with a flat illustration of a person holding their belly, page dots and a Next button."
+   "caption": "Welcome intro slide with a flat illustration of a person holding their belly, page dots and a Next button.",
+   "types": [
+    "Guided Tour and Tutorial"
+   ],
+   "elements": [
+    "Button",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppxbty035338sm6y0g-lg-5d561922.webp",
    "position": 16,
-   "caption": "Intro slide comparing success rates of restrictive diets and the app with orange bars and page dots."
+   "caption": "Intro slide comparing success rates of restrictive diets and the app with orange bars and page dots.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppm856g8fcxyqagm7t-lg-ddcc36e5.webp",
    "position": 17,
-   "caption": "Intro slide with a descending weight line and fireworks marking the weight goal, plus page dots and Next."
+   "caption": "Intro slide with a descending weight line and fireworks marking the weight goal, plus page dots and Next.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pprxa091s8c8av4zjf-lg-357e517e.webp",
    "position": 18,
-   "caption": "Intro slide with an orange ring graphic describing fasting as a gateway habit, with page dots and Next."
+   "caption": "Intro slide with an orange ring graphic describing fasting as a gateway habit, with page dots and Next.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp2v7e3k6z62j3vsjp-lg-23ecd43e.webp",
    "position": 19,
-   "caption": "Intro slide with a colorful ring of four pillars of health: eat, move, sleep, restore, and a Next button."
+   "caption": "Intro slide with a colorful ring of four pillars of health: eat, move, sleep, restore, and a Next button.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppqqdfd17be1an53nt-lg-c3d55254.webp",
    "position": 20,
-   "caption": "Goals question with a progress bar and selectable cards for weight, gut health, energy and more."
+   "caption": "Goals question with a progress bar and selectable cards for weight, gut health, energy and more.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox",
+    "Tile",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pphaf4cay0zd90825c-sm-e270bb00.webp",
    "position": 21,
-   "caption": "Goals question with two goal cards checked, a progress bar and an enabled Next button."
+   "caption": "Goals question with two goal cards checked, a progress bar and an enabled Next button.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppmcbk4cnhd87mw0p8-sm-0dbe1c89.webp",
    "position": 22,
-   "caption": "Follow-up question asking which chosen goal matters most, with two tappable goal rows."
+   "caption": "Follow-up question asking which chosen goal matters most, with two tappable goal rows.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp0vbkcz9hxqv67cqj-sm-00b2c7d7.webp",
    "position": 23,
-   "caption": "Bottom sheet with a bell icon urging users to enable notifications, with Maybe Later and Continue."
+   "caption": "Bottom sheet with a bell icon urging users to enable notifications, with Maybe Later and Continue.",
+   "types": [
+    "Permission",
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp6kmjx1yt9cyfzafq-sm-ecd2160e.webp",
    "position": 24,
-   "caption": "System alert asking permission to send notifications with Don't Allow and Allow options."
+   "caption": "System alert asking permission to send notifications with Don't Allow and Allow options.",
+   "types": [
+    "Permission"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp357rhe32ddxmbv3h-sm-5f66c974.webp",
    "position": 25,
-   "caption": "Goals intro about increasing life span, with a lab and DNA illustration, progress bar and Next button."
+   "caption": "Goals intro about increasing life span, with a lab and DNA illustration, progress bar and Next button.",
+   "types": [
+    "Account Setup",
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Button",
+    "Illustration",
+    "Animation and Video"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppywjzk4xd38d5ewag-sm-5028162e.webp",
    "position": 26,
-   "caption": "Premium paywall listing plan benefits with checkmarks, a yearly price and a subscribe button."
+   "caption": "Premium paywall listing plan benefits with checkmarks, a yearly price and a subscribe button.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Button",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp93c188h1sb9c4t08-sm-be614fed.webp",
    "position": 27,
-   "caption": "Scrolled paywall showing a benefits card with a flag-on-hill drawing and a subscribe button."
+   "caption": "Scrolled paywall showing a benefits card with a flag-on-hill drawing and a subscribe button.",
+   "types": [
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pps8qnfcdghk4a4k63-sm-ec94a982.webp",
    "position": 28,
-   "caption": "Billing options with annual plan selected over monthly and a subscribe button."
+   "caption": "Billing options with annual plan selected over monthly and a subscribe button.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Button",
+    "Radio Button",
+    "Card",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp3dz80ppn044nz92q-sm-bfd9d8ce.webp",
    "position": 29,
-   "caption": "Billing options with the monthly plan selected and renewal note above a subscribe button."
+   "caption": "Billing options with the monthly plan selected and renewal note above a subscribe button.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppkwzk55p8gbbwypy1-sm-ca014a3c.webp",
    "position": 30,
-   "caption": "App Store purchase sheet confirming a monthly subscription with side button confirmation."
+   "caption": "App Store purchase sheet confirming a monthly subscription with side button confirmation.",
+   "types": [
+    "Checkout",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp65v4zv7a8xpk6yff-sm-e73c0868.webp",
    "position": 31,
-   "caption": "Billing options page dimmed with a loading spinner while the purchase processes."
+   "caption": "Billing options page dimmed with a loading spinner while the purchase processes.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppd9ezhjmg61gdy2e0-sm-5ea2e5ad.webp",
    "position": 32,
-   "caption": "Alert saying the purchase was successful with an OK button over the billing options."
+   "caption": "Alert saying the purchase was successful with an OK button over the billing options.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppvr61tw18hecqa7sd-sm-cd9d6fe4.webp",
    "position": 33,
-   "caption": "Bottom sheet asking whether the user is new to fasting or experienced, over a fast plan picker."
+   "caption": "Bottom sheet asking whether the user is new to fasting or experienced, over a fast plan picker.",
+   "types": [
+    "Account Setup",
+    "Other Action",
+    "Select"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppma7j4vpj2tjee321-sm-d4e5ff93.webp",
    "position": 34,
-   "caption": "Grid of colored fasting plan tiles with a toast confirming the fasting experience was updated."
+   "caption": "Grid of colored fasting plan tiles with a toast confirming the fasting experience was updated.",
+   "types": [
+    "Acknowledgement and Success",
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppd3qfk4hdcgpdfe3t-sm-d18bba9e.webp",
    "position": 35,
-   "caption": "Today view with a shortcuts tip, weekday streak circles and a 16-hour upcoming fast ring."
+   "caption": "Today view with a shortcuts tip, weekday streak circles and a 16-hour upcoming fast ring.",
+   "types": [
+    "Home",
+    "Dashboard",
+    "Timer and Clock"
+   ],
+   "elements": [
+    "Button",
+    "Banner",
+    "Card",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pptkw1gnxaps7g1v45-sm-8b8a94da.webp",
    "position": 36,
-   "caption": "Terms of Use web page in an in-app browser with a cookie consent banner at the bottom."
+   "caption": "Terms of Use web page in an in-app browser with a cookie consent banner at the bottom.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppqdg5a895avpp46v6-sm-240be9ef.webp",
    "position": 37,
-   "caption": "Privacy policy web page in an in-app browser with a padlock icon and legal text."
+   "caption": "Privacy policy web page in an in-app browser with a padlock icon and legal text.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp0g1pyg9hr8smx3r1-sm-2c100f97.webp",
    "position": 38,
-   "caption": "Home with weekday streak circles, a 16-hour upcoming fast ring, Start Fasting button and meal log card."
+   "caption": "Home with weekday streak circles, a 16-hour upcoming fast ring, Start Fasting button and meal log card.",
+   "types": [
+    "Home",
+    "Timer and Clock"
+   ],
+   "elements": [
+    "Card",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppt8drhdybsv3m2pzm-sm-9b0e676e.webp",
    "position": 39,
-   "caption": "Scrolled home showing the fast ring, a meal logging card and a Today's Article card with a photo."
+   "caption": "Scrolled home showing the fast ring, a meal logging card and a Today's Article card with a photo.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp6g8zvke1p2jtcxk4-sm-0b77baa6.webp",
    "position": 40,
-   "caption": "Active fast timer ring showing elapsed time, start and goal times with edit links and an End Fast button."
+   "caption": "Active fast timer ring showing elapsed time, start and goal times with edit links and an End Fast button.",
+   "types": [
+    "Progress",
+    "Date and Time",
+    "Timer and Clock"
+   ],
+   "elements": [
+    "Button",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppjrjcnrfp7c2s8rqs-sm-4d8e8c57.webp",
    "position": 41,
-   "caption": "Lifestyle question asking about a typical day, with Sedentary and Active option cards and a disabled Next button."
+   "caption": "Lifestyle question asking about a typical day, with Sedentary and Active option cards and a disabled Next button.",
+   "types": [
+    "Account Setup",
+    "Other Action",
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppv13ry4ar787bbz49-sm-e9fe4a38.webp",
    "position": 42,
-   "caption": "Lifestyle question with the Active option card selected and the Next button enabled."
+   "caption": "Lifestyle question with the Active option card selected and the Next button enabled.",
+   "types": [
+    "Account Setup",
+    "Other Action",
+    "Select"
+   ],
+   "elements": [
+    "Button",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppnzm4dd8yeea2rg6c-sm-0f7acbc3.webp",
    "position": 43,
-   "caption": "Diet preference question listing Ketogenic, Low Carb and Balanced eating style cards with icons."
+   "caption": "Diet preference question listing Ketogenic, Low Carb and Balanced eating style cards with icons.",
+   "types": [
+    "Account Setup",
+    "Other Action",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppzstahvagskppnfxn-sm-9790fc04.webp",
    "position": 44,
-   "caption": "Eating style question with the Balanced diet card selected and the Next button active."
+   "caption": "Eating style question with the Balanced diet card selected and the Next button active.",
+   "types": [
+    "Account Setup",
+    "Other Action",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppxc7hdjkrmaqnxw2x-sm-274e351d.webp",
    "position": 45,
-   "caption": "Biometrics review listing sex, birthdate, height and weight with edit links, height and weight not set."
+   "caption": "Biometrics review listing sex, birthdate, height and weight with edit links, height and weight not set.",
+   "types": [
+    "Account Setup",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppxhw15gg811zyjkfs-sm-ad0198cb.webp",
    "position": 46,
-   "caption": "Bottom sheet with a feet and inches scroll wheel picker to confirm height and a Save Changes button."
+   "caption": "Bottom sheet with a feet and inches scroll wheel picker to confirm height and a Save Changes button.",
+   "types": [
+    "Account Setup",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppadzcd8d9jbt0xzfc-sm-3cd48892.webp",
    "position": 47,
-   "caption": "Bottom sheet with a pounds scroll wheel picker for updating weight and a Save Changes button."
+   "caption": "Bottom sheet with a pounds scroll wheel picker for updating weight and a Save Changes button.",
+   "types": [
+    "Account Setup",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppddezpyyrp7dkktny-sm-92448b16.webp",
    "position": 48,
-   "caption": "Completed biometrics list with height and weight filled in and an enabled Calculate My Zones button."
+   "caption": "Completed biometrics list with height and weight filled in and an enabled Calculate My Zones button.",
+   "types": [
+    "Account Setup",
+    "Confirmation",
+    "Other Action"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppxpzpjg9fmvpp3mn1-sm-7a798bf4.webp",
    "position": 49,
-   "caption": "Loading message about forecasting fasting zones above a large flame illustration."
+   "caption": "Loading message about forecasting fasting zones above a large flame illustration.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppb9k440q2tyk0vbwn-sm-32ecc16f.webp",
    "position": 50,
-   "caption": "Personalized result calling the user a fat burning fanatic, with a flame drawing and a call-to-action button."
+   "caption": "Personalized result calling the user a fat burning fanatic, with a flame drawing and a call-to-action button.",
+   "types": [
+    "Acknowledgement and Success",
+    "Feature Info",
+    "Progress"
+   ],
+   "elements": [
+    "Button",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppkvspdhzvb83fzhsw-sm-9aefa258.webp",
    "position": 51,
-   "caption": "Anabolic fasting zone details with zone tabs, timing stats, a progress bar and a body diagram."
+   "caption": "Anabolic fasting zone details with zone tabs, timing stats, a progress bar and a body diagram.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Tab",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppsts3s5hqs9kzbjrc-sm-d0737860.webp",
    "position": 52,
-   "caption": "Fat Burning zone details with standard versus personal length stats, a body diagram and an explore list."
+   "caption": "Fat Burning zone details with standard versus personal length stats, a body diagram and an explore list.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Tab"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp5x92stxwbh3ngt56-sm-e8633627.webp",
    "position": 53,
-   "caption": "Scrolled Fat Burning zone details showing a numbered list of what happens in the body."
+   "caption": "Scrolled Fat Burning zone details showing a numbered list of what happens in the body.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pprjsqw8nve9wxvth9-sm-551eec18.webp",
    "position": 54,
-   "caption": "Deep Ketosis zone details with final zone stats, a body diagram and a numbered list of effects."
+   "caption": "Deep Ketosis zone details with final zone stats, a body diagram and a numbered list of effects.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Tab"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppk25x7mp4hnbm74zd-sm-80958ede.webp",
    "position": 55,
-   "caption": "Long-form Deep Ketosis article with a summary and deep dive text under zone tabs."
+   "caption": "Long-form Deep Ketosis article with a summary and deep dive text under zone tabs.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp9b56bqmc41fp24dn-sm-ed0c3135.webp",
    "position": 56,
-   "caption": "End of the Deep Ketosis article with research notes and a medical disclaimer."
+   "caption": "End of the Deep Ketosis article with research notes and a medical disclaimer.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppy5d9h725bzg2y2sh-sm-01b7c4d0.webp",
    "position": 57,
-   "caption": "Bottom sheet prompting to add a Siri shortcut for ending fasts over a dimmed completed-fast timer."
+   "caption": "Bottom sheet prompting to add a Siri shortcut for ending fasts over a dimmed completed-fast timer.",
+   "types": [
+    "Action Option",
+    "Feature Info",
+    "Other Action"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppaaq9ehkvvnq5yarb-sm-913c2298.webp",
    "position": 58,
-   "caption": "Completed fast summary with a large checkmark ring, duration, start and finish times and a meal prompt."
+   "caption": "Completed fast summary with a large checkmark ring, duration, start and finish times and a meal prompt.",
+   "types": [
+    "Home",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppwf36t4d2yr7nbmmq-sm-0ffb98d6.webp",
    "position": 59,
-   "caption": "Fast goal picker with colorful tiles for fasting plans in hours and a custom presets section."
+   "caption": "Fast goal picker with colorful tiles for fasting plans in hours and a custom presets section.",
+   "types": [
+    "Goal and Task",
+    "Edit",
+    "Select"
+   ],
+   "elements": [
+    "Button",
+    "Tile",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppzp0v8yjanwdvatrd-sm-4d18aec6.webp",
    "position": 60,
-   "caption": "Bottom sheet asking to confirm changing the ongoing fast over the fast goal tiles."
+   "caption": "Bottom sheet asking to confirm changing the ongoing fast over the fast goal tiles.",
+   "types": [
+    "Confirmation",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppy16dhm34tzfr6e7v-sm-a32a5519.webp",
    "position": 61,
-   "caption": "Active fast timer with circular progress ring, elapsed time, start and goal times and an End Fast button."
+   "caption": "Active fast timer with circular progress ring, elapsed time, start and goal times and an End Fast button.",
+   "types": [
+    "Home",
+    "Timer and Clock"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp02neakb4qqzgj4e1-sm-78fd8c9f.webp",
    "position": 62,
-   "caption": "Add preset form with an empty title field, a scrolling hour duration picker and the keyboard open."
+   "caption": "Add preset form with an empty title field, a scrolling hour duration picker and the keyboard open.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp9fne3snrxcmzy82c-sm-21953caa.webp",
    "position": 63,
-   "caption": "Add preset form with title field, 16-hour duration picker and a row of color swatches for style."
+   "caption": "Add preset form with title field, 16-hour duration picker and a row of color swatches for style.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Color Picker"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp7qkjpfzwy6wsrb5w-sm-c0e51a9f.webp",
    "position": 64,
-   "caption": "Add preset form with a pink color swatch selected and a 16-hour duration chosen."
+   "caption": "Add preset form with a pink color swatch selected and a 16-hour duration chosen.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Color Picker"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppb3p23n6rg38t5pvq-sm-d60c8e74.webp",
    "position": 65,
-   "caption": "Add preset form with \"Gut rest\" typed as the title, a character counter and the Save button enabled."
+   "caption": "Add preset form with \"Gut rest\" typed as the title, a character counter and the Save button enabled.",
+   "types": [
+    "Invite and Refer Friends"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppjnfnk4f4k4fpwg7k-sm-e7a2d0de.webp",
    "position": 66,
-   "caption": "Fast goal picker with a grid of colored fasting plan tiles and a saved custom preset below."
+   "caption": "Fast goal picker with a grid of colored fasting plan tiles and a saved custom preset below.",
+   "types": [
+    "Edit",
+    "Select",
+    "Set"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp5c78cjkt1fsdqkff-sm-9564ea5f.webp",
    "position": 67,
-   "caption": "Monthly calendar of recent fasts with green bars marking fast durations and monthly hour totals."
+   "caption": "Monthly calendar of recent fasts with green bars marking fast durations and monthly hour totals.",
+   "types": [
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp2ewd12w5mzcry7de-sm-05137b16.webp",
    "position": 68,
-   "caption": "List of recent fasts with start and end times and the total duration of each."
+   "caption": "List of recent fasts with start and end times and the total duration of each.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp0ks63v6b86tqjtzv-sm-5b955ea8.webp",
    "position": 69,
-   "caption": "Quick-add menu of stacked colored options like Weight, Start Fasting, Mood Journal and Sleep over a dimmed home."
+   "caption": "Quick-add menu of stacked colored options like Weight, Start Fasting, Mood Journal and Sleep over a dimmed home.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppx9gz21mejwvztmkd-sm-91093349.webp",
    "position": 70,
-   "caption": "Mood check-in asking how you are feeling with five emoji faces, a note field and a disabled Save button."
+   "caption": "Mood check-in asking how you are feeling with five emoji faces, a note field and a disabled Save button.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppyrab692fbn0y831k-sm-2b88ad24.webp",
    "position": 71,
-   "caption": "Mood check-in with the neutral emoji face selected, other faces faded, and an active Save button."
+   "caption": "Mood check-in with the neutral emoji face selected, other faces faded, and an active Save button.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp746mbmv3wkhy9mey-sm-72b47abe.webp",
    "position": 72,
-   "caption": "Mood entry with neutral face selected and the note \"Hungry\" typed in the text field above Save."
+   "caption": "Mood entry with neutral face selected and the note \"Hungry\" typed in the text field above Save.",
+   "types": [],
+   "elements": [
+    "Button",
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pprs69ac48g0xvv0w3-sm-3b59327f.webp",
    "position": 73,
-   "caption": "Today feed with cards for an upcoming 20h fast, today's article and active challenges."
+   "caption": "Today feed with cards for an upcoming 20h fast, today's article and active challenges.",
+   "types": [
+    "Home",
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppdbbpb3y1ava6334r-sm-ceb61776.webp",
    "position": 74,
-   "caption": "Meal logging sheet with portion size toggle, diet type chips, name field and save meal button."
+   "caption": "Meal logging sheet with portion size toggle, diet type chips, name field and save meal button.",
+   "types": [],
+   "elements": [
+    "Button",
+    "Text Field",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppjpyr2b5wrppyf1qd-sm-d7b925a5.webp",
    "position": 75,
-   "caption": "Meal entry form with a meal name being typed, portion size toggle, diet chips and keyboard open."
+   "caption": "Meal entry form with a meal name being typed, portion size toggle, diet chips and keyboard open.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp1f1gbr0gvjp6r4n6-sm-c0f8f660.webp",
    "position": 76,
-   "caption": "Action sheet offering to take a new photo or pick one from the camera roll for a meal entry."
+   "caption": "Action sheet offering to take a new photo or pick one from the camera roll for a meal entry.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppay4zqm5pkyz5v1wm-sm-7e05d1c5.webp",
    "position": 77,
-   "caption": "System photo picker showing a grid of camera roll images with Photos and Albums tabs and search."
+   "caption": "System photo picker showing a grid of camera roll images with Photos and Albums tabs and search.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppv7tg40m78rez7qsg-sm-535f7796.webp",
    "position": 78,
-   "caption": "Meal entry form with an attached food photo thumbnail, meal name filled in and keyboard open."
+   "caption": "Meal entry form with an attached food photo thumbnail, meal name filled in and keyboard open.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppe9g9ge2q12bccqgh-sm-c6895e66.webp",
    "position": 79,
-   "caption": "Badge award popup for completing the first fast, with confetti, collect badge and share buttons."
+   "caption": "Badge award popup for completing the first fast, with confetti, collect badge and share buttons.",
+   "types": [
+    "Acknowledgement and Success",
+    "Achievements and Awards"
+   ],
+   "elements": [
+    "Button",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp44m63jmct4b1s27t-sm-e2c75f31.webp",
    "position": 80,
-   "caption": "Today feed of cards showing the logged meal, an upcoming 16h fast timer and a daily article."
+   "caption": "Today feed of cards showing the logged meal, an upcoming 16h fast timer and a daily article.",
+   "types": [
+    "Home",
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pppxezmv3cnfz6dvjb-sm-13bba7b3.webp",
    "position": 81,
-   "caption": "Article header with title, author name and a video thumbnail with a play button above intro text."
+   "caption": "Article header with title, author name and a video thumbnail with a play button above intro text.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppvvzxk35jsw1f2zh6-sm-6005e080.webp",
    "position": 82,
-   "caption": "Scrolled article transcript explaining time-restricted feeding and prolonged fasting in bold terms."
+   "caption": "Scrolled article transcript explaining time-restricted feeding and prolonged fasting in bold terms.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppcx36fn0zqfq11vjd-sm-ce7c5b37.webp",
    "position": 83,
-   "caption": "Article text on alternate day fasting and OMAD, ending with a red Share link."
+   "caption": "Article text on alternate day fasting and OMAD, ending with a red Share link.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppedbkxwetng26zswf-sm-ba8becd0.webp",
    "position": 84,
-   "caption": "Article end with a Share link and a \"Was this helpful?\" prompt with thumbs up and down."
+   "caption": "Article end with a Share link and a \"Was this helpful?\" prompt with thumbs up and down.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppqzvv0xdwtxk5xsb9-sm-f4ecdd30.webp",
    "position": 85,
-   "caption": "Video article header with the bookmark icon filled red after saving it."
+   "caption": "Video article header with the bookmark icon filled red after saving it.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp5yetnyfkb4cfq5te-sm-fcd2804f.webp",
    "position": 86,
-   "caption": "iOS share sheet with AirDrop, Messages, Mail and copy options over a video article."
+   "caption": "iOS share sheet with AirDrop, Messages, Mail and copy options over a video article.",
+   "types": [
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp5vx84bga1vyjx760-sm-8124d175.webp",
    "position": 87,
-   "caption": "Full-screen video player opening with a blurred \"Fasting Terms\" title card and a mute toggle."
+   "caption": "Full-screen video player opening with a blurred \"Fasting Terms\" title card and a mute toggle.",
+   "types": [],
+   "elements": [
+    "Button",
+    "Animation and Video"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppdq81sy4hn16haqh6-sm-7340e56d.webp",
    "position": 88,
-   "caption": "Full-screen video of a doctor speaking to camera with remaining time and a sound toggle."
+   "caption": "Full-screen video of a doctor speaking to camera with remaining time and a sound toggle.",
+   "types": [],
+   "elements": [
+    "Button",
+    "Animation and Video"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppq4efvdzqq0wspn91-sm-0df5ad02.webp",
    "position": 89,
-   "caption": "Article about fasting types ending with a share link and a thank-you note for submitted feedback."
+   "caption": "Article about fasting types ending with a share link and a thank-you note for submitted feedback.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppgef5xe03ye63xxpq-sm-6358d9bc.webp",
    "position": 90,
-   "caption": "Explore home with a featured fasting article banner, a challenge card carousel and popular content."
+   "caption": "Explore home with a featured fasting article banner, a challenge card carousel and popular content.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Tab",
+    "Card",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppxzwf78z7pdgyhwq2-sm-07e6e8b1.webp",
    "position": 91,
-   "caption": "Explore home with the challenge carousel scrolled to sleep and journaling challenge cards."
+   "caption": "Explore home with the challenge carousel scrolled to sleep and journaling challenge cards.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp4m9gvzpvpch2f3ke-sm-e5be7312.webp",
    "position": 92,
-   "caption": "Grid of illustrated and video content cards about fasting with author names."
+   "caption": "Grid of illustrated and video content cards about fasting with author names.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppm75g3ptawqjypqnc-sm-adfccbca.webp",
    "position": 93,
-   "caption": "Learn tab with content type filter chips, a featured article and trending content cards."
+   "caption": "Learn tab with content type filter chips, a featured article and trending content cards.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Tab",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppcyj2mdsb1ttc4af2-sm-91b2be04.webp",
    "position": 94,
-   "caption": "Learn tab filtered to videos with a featured diet video and a row of myth-busting video cards."
+   "caption": "Learn tab filtered to videos with a featured diet video and a row of myth-busting video cards.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Tab",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppqbp2f2b9sjgdxbt1-sm-ede54c03.webp",
    "position": 95,
-   "caption": "Learn tab filtered to audio with a featured episode and a list of fasting meditations."
+   "caption": "Learn tab filtered to audio with a featured episode and a list of fasting meditations.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Tab",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppewfvk8ap1xd2s7d1-sm-11a63e6c.webp",
    "position": 96,
-   "caption": "Learn tab filtered to articles with a featured illustrated article and an Ask Zero card row."
+   "caption": "Learn tab filtered to articles with a featured illustrated article and an Ask Zero card row.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Tab",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppwd9ct0mcf6e4yqyn-sm-180dda8f.webp",
    "position": 97,
-   "caption": "List of premium articles with illustrated thumbnails, titles and author names."
+   "caption": "List of premium articles with illustrated thumbnails, titles and author names.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppat5ebhtreztwqmqt-sm-7e81a728.webp",
    "position": 98,
-   "caption": "Grid of fast breaker recipe cards with food photos and author names under a Learn tab."
+   "caption": "Grid of fast breaker recipe cards with food photos and author names under a Learn tab.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pprn9768yeejbf2cgy-sm-367c16ed.webp",
    "position": 99,
-   "caption": "Challenges tab with a featured spring challenge banner and a list of fasting challenges with badges."
+   "caption": "Challenges tab with a featured spring challenge banner and a list of fasting challenges with badges.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Tab",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppnyxh9fpkqxvdfnep-sm-8a7acc39.webp",
    "position": 100,
-   "caption": "Scrolling list of fasting, sleep and journal challenges with hexagon badges and active participant counts."
+   "caption": "Scrolling list of fasting, sleep and journal challenges with hexagon badges and active participant counts.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppjbmnbs74cqyag1hx-sm-b0c6f51e.webp",
    "position": 101,
-   "caption": "Recipe page header with title, dietitian author, large yogurt bowl photo and intro text."
+   "caption": "Recipe page header with title, dietitian author, large yogurt bowl photo and intro text.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp0aepfjyf7ar7q3w3-sm-b2f7c008.webp",
    "position": 102,
-   "caption": "Numbered ingredient list for a coconut yogurt granola recipe."
+   "caption": "Numbered ingredient list for a coconut yogurt granola recipe.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp9xav7a0tz2c9b8z0-sm-37fa42e5.webp",
    "position": 103,
-   "caption": "Recipe directions with a photo of baked granola on a tray and bulleted cooking steps."
+   "caption": "Recipe directions with a photo of baked granola on a tray and bulleted cooking steps.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppd3hg1hfpr7vvsrqz-sm-38c69e06.webp",
    "position": 104,
-   "caption": "End of recipe with author bio, a share link and a thumbs up or down helpfulness prompt."
+   "caption": "End of recipe with author bio, a share link and a thumbs up or down helpfulness prompt.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppkgyq3g5faayrnrd0-sm-188c042a.webp",
    "position": 105,
-   "caption": "Mindfulness challenge detail with a badge, duration, goal, participant count and a Join Challenge button."
+   "caption": "Mindfulness challenge detail with a badge, duration, goal, participant count and a Join Challenge button.",
+   "types": [
+    "Goal and Task",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pptghrph2xj4rw5y10-sm-a2a6727b.webp",
    "position": 106,
-   "caption": "Joined challenge detail showing a 0 of 5 mood logs progress bar and an End Challenge button."
+   "caption": "Joined challenge detail showing a 0 of 5 mood logs progress bar and an End Challenge button.",
+   "types": [
+    "Goal and Task",
+    "Progress"
+   ],
+   "elements": [
+    "Card",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp3ty0w9fxqhp3brf6-sm-55befca5.webp",
    "position": 107,
-   "caption": "Bookmarks list with a single saved meditation item, thumbnail and play button."
+   "caption": "Bookmarks list with a single saved meditation item, thumbnail and play button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp4jg545ab26qxc942-sm-101c5a7f.webp",
    "position": 108,
-   "caption": "Profile with avatar, fasting stats, a two-week activity calendar and weekly metrics cards."
+   "caption": "Profile with avatar, fasting stats, a two-week activity calendar and weekly metrics cards.",
+   "types": [
+    "My Account and Profile",
+    "Dashboard"
+   ],
+   "elements": [
+    "Card",
+    "Progress Indicator",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pppn8x733026vhxve6-sm-2711914b.webp",
    "position": 109,
-   "caption": "Weekly trends with empty fasting zones and weight charts prompting to log fasts."
+   "caption": "Weekly trends with empty fasting zones and weight charts prompting to log fasts.",
+   "types": [
+    "Empty State",
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppnb85gapks59da1ve-sm-65a05841.webp",
    "position": 110,
-   "caption": "Monthly trends with fasting zones bar chart and weight line chart averaging 146.5 lb."
+   "caption": "Monthly trends with fasting zones bar chart and weight line chart averaging 146.5 lb.",
+   "types": [
+    "Charts",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppk4chkzeyehqh5ttb-sm-f29f991b.webp",
    "position": 111,
-   "caption": "Monthly sleep chart with Log Sleep button and custom chart comparing active minutes and weight."
+   "caption": "Monthly sleep chart with Log Sleep button and custom chart comparing active minutes and weight.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp2k77jbefy6a1hd53-sm-db6367fc.webp",
    "position": 112,
-   "caption": "Yearly sleep chart by month with Log Sleep button and a custom weight chart below."
+   "caption": "Yearly sleep chart by month with Log Sleep button and a custom weight chart below.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp9mrjwsq62tnm1mym-sm-8f9a9f13.webp",
    "position": 113,
-   "caption": "Achievements page with a challenge promo card and a grid of fasting milestone badges, some locked."
+   "caption": "Achievements page with a challenge promo card and a grid of fasting milestone badges, some locked.",
+   "types": [
+    "Achievements and Awards"
+   ],
+   "elements": [
+    "Button",
+    "Card",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pptrqwkhes3jeakb85-sm-b8b08aed.webp",
    "position": 114,
-   "caption": "Dashboard customization list of health metrics with toggles and drag handles for reordering."
+   "caption": "Dashboard customization list of health metrics with toggles and drag handles for reordering.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp60eps1v24des189q-sm-52376ba8.webp",
    "position": 115,
-   "caption": "Dashboard customization list with Total Fasting Hours now toggled on among other metrics."
+   "caption": "Dashboard customization list with Total Fasting Hours now toggled on among other metrics.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppfyh46cqm1k6mjfte-sm-89e886df.webp",
    "position": 116,
-   "caption": "Dashboard customization list after moving Weight above Total Fasting Hours using drag handles."
+   "caption": "Dashboard customization list after moving Weight above Total Fasting Hours using drag handles.",
+   "types": [],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppq3asc2f2v2rjvge9-sm-33af9c6e.webp",
    "position": 117,
-   "caption": "Weekly trends with a stacked bar chart of fasting zones and a weight line chart."
+   "caption": "Weekly trends with a stacked bar chart of fasting zones and a weight line chart.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppa9rygs6h4s5crvm5-sm-e1b30ae1.webp",
    "position": 118,
-   "caption": "Monthly trends view of fasting zones bar chart and weight versus fast average line chart."
+   "caption": "Monthly trends view of fasting zones bar chart and weight versus fast average line chart.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppwgsde0w5zz8z7a58-sm-9c063bde.webp",
    "position": 119,
-   "caption": "Yearly trends view with fasting zones and weight charts plotted across months."
+   "caption": "Yearly trends view with fasting zones and weight charts plotted across months.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppcrdn3esyk2nsyk1c-sm-e64a69a0.webp",
    "position": 120,
-   "caption": "Yearly sleep chart with Log Sleep button and a custom chart comparing active minutes and weight."
+   "caption": "Yearly sleep chart with Log Sleep button and a custom chart comparing active minutes and weight.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppnt4y5pqm69zz2g6r-sm-acb1354e.webp",
    "position": 121,
-   "caption": "Settings list with segmented toggles for timer direction, weight and glucose units, plus dark mode and notifications rows."
+   "caption": "Settings list with segmented toggles for timer direction, weight and glucose units, plus dark mode and notifications rows.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch",
+    "Card",
+    "Divider",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppqafp989qmk5vnd61-sm-451ffb87.webp",
    "position": 122,
-   "caption": "Settings list with account options such as profile, data, subscription status and log out, then community links."
+   "caption": "Settings list with account options such as profile, data, subscription status and log out, then community links.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppqvrq2fdb0wy0cqn8-sm-5144369a.webp",
    "position": 123,
-   "caption": "Settings list with community links to rate, share and download apps, plus help, terms and privacy rows."
+   "caption": "Settings list with community links to rate, share and download apps, plus help, terms and privacy rows.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pppawtvz7mc006ajky-sm-f8cc5bff.webp",
    "position": 124,
-   "caption": "Bottom of a settings list with help, terms, privacy and open source rows and the app version number."
+   "caption": "Bottom of a settings list with help, terms, privacy and open source rows and the app version number.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppgtrz80ws56db53vr-sm-6fb2b774.webp",
    "position": 125,
-   "caption": "Connected apps list with toggles for Apple Health, Fitbit, Oura and Biosense, all switched off."
+   "caption": "Connected apps list with toggles for Apple Health, Fitbit, Oura and Biosense, all switched off.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pps2f1gnerdjyet0c7-sm-244728aa.webp",
    "position": 126,
-   "caption": "Bottom sheet prompting to sync with Apple Health and turn all categories on, with a Continue button."
+   "caption": "Bottom sheet prompting to sync with Apple Health and turn all categories on, with a Continue button.",
+   "types": [
+    "Confirmation",
+    "Feature Info",
+    "Permission"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp30rq40m3xvsh2wzw-sm-2305dc07.webp",
    "position": 127,
-   "caption": "System Health access request listing data categories to share, all toggles off, with Turn On All."
+   "caption": "System Health access request listing data categories to share, all toggles off, with Turn On All.",
+   "types": [
+    "Permission",
+    "Set"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp44q1rcb1pby1phhm-sm-2b740065.webp",
    "position": 128,
-   "caption": "System Health access request with all data category toggles switched on and Allow enabled."
+   "caption": "System Health access request with all data category toggles switched on and Allow enabled.",
+   "types": [
+    "Permission",
+    "Set"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppbb83184gt75z4556-sm-e6d94dad.webp",
    "position": 129,
-   "caption": "Connected apps list with Apple Health switched on and showing its last sync time."
+   "caption": "Connected apps list with Apple Health switched on and showing its last sync time.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp2xj7pqkewswmmw52-sm-96cccc9b.webp",
    "position": 130,
-   "caption": "Dark mode settings with an enable toggle and mode options for iOS appearance, manual or auto."
+   "caption": "Dark mode settings with an enable toggle and mode options for iOS appearance, manual or auto.",
+   "types": [
+    "Settings and Preferences",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pph61h9pg21eh4959f-sm-12afb540.webp",
    "position": 131,
-   "caption": "Dark mode settings in dark theme with the manual mode option checked and the toggle on."
+   "caption": "Dark mode settings in dark theme with the manual mode option checked and the toggle on.",
+   "types": [
+    "Settings and Preferences",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppjpyk160fea45eb9c-sm-1ff13703.webp",
    "position": 132,
-   "caption": "Fasting timer with circular progress ring, elapsed time, start and goal times, and end fast button."
+   "caption": "Fasting timer with circular progress ring, elapsed time, start and goal times, and end fast button.",
+   "types": [
+    "Home",
+    "Timer and Clock",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp3av2tggd21ak7y3s-sm-603f85f1.webp",
    "position": 133,
-   "caption": "Explore page loading in dark mode with a featured card spinner and challenge cards below."
+   "caption": "Explore page loading in dark mode with a featured card spinner and challenge cards below.",
+   "types": [
+    "Loading",
+    "Browse and Discover",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppwym1wnsda9wwq5z8-sm-a27b1592.webp",
    "position": 134,
-   "caption": "Explore feed with a featured diet article card, swipeable fasting challenges and For You content."
+   "caption": "Explore feed with a featured diet article card, swipeable fasting challenges and For You content.",
+   "types": [
+    "Browse and Discover",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pp04av3z16m24f9yb1-sm-656ac8d4.webp",
    "position": 135,
-   "caption": "Profile with fasting stats, achievement badges, a calendar of daily rings and weekly metrics."
+   "caption": "Profile with fasting stats, achievement badges, a calendar of daily rings and weekly metrics.",
+   "types": [
+    "My Account and Profile",
+    "Progress",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/pppvgjb4qfnavg8na7-sm-d4f9ff56.webp",
    "position": 136,
-   "caption": "Log out confirmation sheet over settings saying active fast continues, with a confirm button."
+   "caption": "Log out confirmation sheet over settings saying active fast continues, with a confirm button.",
+   "types": [
+    "Settings and Preferences",
+    "Confirmation"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppk2z2w3ybs4fjzg08-sm-516e2669.webp",
    "position": 137,
-   "caption": "Sign-in page with Apple, Facebook and Google buttons plus empty email and password fields."
+   "caption": "Sign-in page with Apple, Facebook and Google buttons plus empty email and password fields.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppvbscb1cd90qka436-sm-4fb79367.webp",
    "position": 138,
-   "caption": "Sign-in form scrolled up with filled email and password fields and an active log in button."
+   "caption": "Sign-in form scrolled up with filled email and password fields and an active log in button.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Button",
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623JQTVA74EJQK5FSXEM60F/ppctd98b5e7jq3wshv-sm-d2d20606.webp",
    "position": 139,
-   "caption": "Fasting home with a weekly ring tracker, time since last fast ring and a start fasting button."
+   "caption": "Fasting home with a weekly ring tracker, time since last fast ring and a start fasting button.",
+   "types": [
+    "Home",
+    "Timer and Clock"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   }
  ]
 }

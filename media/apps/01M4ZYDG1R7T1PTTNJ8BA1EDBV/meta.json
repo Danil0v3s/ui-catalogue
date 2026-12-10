@@ -14,1582 +14,3145 @@
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppqys7k8zhvx6yhajg-lg-30f3ab7d.webp",
    "position": 1,
-   "caption": "App splash screen displaying a green mountain logo on a dark background."
+   "caption": "App splash screen displaying a green mountain logo on a dark background.",
+   "types": [],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp2bqqeh01ne4gd69n-lg-e4885993.webp",
    "position": 2,
-   "caption": "Sign-up or log-in landing screen with social authentication options and email sign-up."
+   "caption": "Sign-up or log-in landing screen with social authentication options and email sign-up.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp0ccacp1pfyv003dj-lg-e8fb13b7.webp",
    "position": 3,
-   "caption": "Email input form for creating an account."
+   "caption": "Email input form for creating an account.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppd0t4fzmgy31jezya-lg-5db74589.webp",
    "position": 4,
-   "caption": "Email address entered in the input field with on-screen keyboard visible."
+   "caption": "Email address entered in the input field with on-screen keyboard visible.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp32kf9xjag1zh95mj-lg-4f915265.webp",
    "position": 5,
-   "caption": "Password creation step with a step progress indicator."
+   "caption": "Password creation step with a step progress indicator.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppw5v74ee4c0k8n5cw-lg-df68baeb.webp",
    "position": 6,
-   "caption": "Active password creation step with an enabled continue button."
+   "caption": "Active password creation step with an enabled continue button.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp1srvb6q6gde3xh8w-lg-5dce243a.webp",
    "position": 7,
-   "caption": "Name entry step with first and last name text fields and a progress bar."
+   "caption": "Name entry step with first and last name text fields and a progress bar.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp576fahsahc00s798-lg-1cc1a0e6.webp",
    "position": 8,
-   "caption": "First and last name fields filled out with keyboard displayed and finish button active."
+   "caption": "First and last name fields filled out with keyboard displayed and finish button active.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppjsnwdtaa4ma2xtdd-lg-72d8506b.webp",
    "position": 9,
-   "caption": "Name entry screen with first and last name input fields and a software keyboard."
+   "caption": "Name entry screen with first and last name input fields and a software keyboard.",
+   "types": [
+    "Account Setup",
+    "Signup",
+    "Loading"
+   ],
+   "elements": [
+    "Text Field",
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp29haskp7sadxta8z-lg-bc5f3b30.webp",
    "position": 10,
-   "caption": "Subscription paywall presenting Peak and Plus annual plan options and feature comparisons."
+   "caption": "Subscription paywall presenting Peak and Plus annual plan options and feature comparisons.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Tile",
+    "Badge",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp366zke6dk73ath91-lg-497502ec.webp",
    "position": 11,
-   "caption": "Comparison table of subscription plan features with a free trial button."
+   "caption": "Comparison table of subscription plan features with a free trial button.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Banner",
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppqr7wnctfae06w2a9-lg-2836900c.webp",
    "position": 12,
-   "caption": "Subscription feature comparison screen overlaid with a centered circular loading indicator."
+   "caption": "Subscription feature comparison screen overlaid with a centered circular loading indicator.",
+   "types": [
+    "Loading",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp91yn79bnk4qvv3ys-lg-d410d988.webp",
    "position": 13,
-   "caption": "Minimal transition screen displaying the Peak brand logo and text."
+   "caption": "Minimal transition screen displaying the Peak brand logo and text.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppapx0gdggv6ebcv9z-lg-25ce66f3.webp",
    "position": 14,
-   "caption": "White transition screen with a centered purple arrow icon."
+   "caption": "White transition screen with a centered purple arrow icon.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp6hrt09fr9dkfpeee-lg-131f97cf.webp",
    "position": 15,
-   "caption": "Welcome screen displaying the Peak logo and a welcome message."
+   "caption": "Welcome screen displaying the Peak logo and a welcome message.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppkq0cwvth5m8j990c-lg-c8239079.webp",
    "position": 16,
-   "caption": "Explore feed layout placeholder with gray skeleton loader shapes."
+   "caption": "Explore feed layout placeholder with gray skeleton loader shapes.",
+   "types": [
+    "Loading",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Skeleton"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppb29ya5gt2whj95yx-lg-8d7e0faf.webp",
    "position": 17,
-   "caption": "Pop-up dialog announcing the free trial start with notification reminder options."
+   "caption": "Pop-up dialog announcing the free trial start with notification reminder options.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp4pn0kw0zhapwsrhc-lg-24dcf5a6.webp",
    "position": 18,
-   "caption": "Feature overview list highlighting unlocked Peak membership benefits."
+   "caption": "Feature overview list highlighting unlocked Peak membership benefits.",
+   "types": [
+    "Acknowledgement and Success",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppmshh0950qc3pnvwk-lg-ea850a2c.webp",
    "position": 19,
-   "caption": "Trail explore feed showing cards with photos, route stats, category filter chips, and search bar."
+   "caption": "Trail explore feed showing cards with photos, route stats, category filter chips, and search bar.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Search Bar",
+    "Card",
+    "Chip",
+    "Stacked List",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppcv1ct8p9a5p8bybr-lg-c6dc441e.webp",
    "position": 20,
-   "caption": "Explore feed featuring a promotional banner for a premium subscription alongside trail cards."
+   "caption": "Explore feed featuring a promotional banner for a premium subscription alongside trail cards.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppxc4p2aj59znpat5f-sm-2d98202f.webp",
    "position": 21,
-   "caption": "Promotional carousel slide introducing the Peak subscription with mockup device images."
+   "caption": "Promotional carousel slide introducing the Peak subscription with mockup device images.",
+   "types": [
+    "Feature Info",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppsz08h9t1ssevvck6-sm-92b8d702.webp",
    "position": 22,
-   "caption": "Feature detail slide explaining community heatmaps with a map preview graphic and a free trial CTA."
+   "caption": "Feature detail slide explaining community heatmaps with a map preview graphic and a free trial CTA.",
+   "types": [
+    "Feature Info",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp9cy2nsydkt26bm8h-sm-4812e7a3.webp",
    "position": 23,
-   "caption": "Explore home tab displaying filter chips and a photo card for Hemlock Falls Trail."
+   "caption": "Explore home tab displaying filter chips and a photo card for Hemlock Falls Trail.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pprf2vz7n19zxb0ndv-sm-aff6c0b7.webp",
    "position": 24,
-   "caption": "Explore feed scrolled to Liberty State Park card with download action button."
+   "caption": "Explore feed scrolled to Liberty State Park card with download action button.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp0vkmsgd8ky6j65d4-sm-d3ed0892.webp",
    "position": 25,
-   "caption": "Explore feed showing a satellite map view card for Rahway River Trail with preview actions."
+   "caption": "Explore feed showing a satellite map view card for Rahway River Trail with preview actions.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppvny1gb2gepj5j9r5-sm-45da56e7.webp",
    "position": 26,
-   "caption": "Trail map view showing regional trail counts and filter chips."
+   "caption": "Trail map view showing regional trail counts and filter chips.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp0taj1csqjs5hgzrz-sm-6d3062b8.webp",
    "position": 27,
-   "caption": "Zoomed-in park map view displaying boundary, waypoints, and trail options."
+   "caption": "Zoomed-in park map view displaying boundary, waypoints, and trail options.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Search Bar",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pps2z244kj7wjxmhj8-sm-063b54a6.webp",
    "position": 28,
-   "caption": "Map view displaying a selected trail route with a summary card at the bottom."
+   "caption": "Map view displaying a selected trail route with a summary card at the bottom.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp3g1bz8xt9djc4n3b-sm-7f273d69.webp",
    "position": 29,
-   "caption": "Map view with a bottom sheet open for selecting base map layers."
+   "caption": "Map view with a bottom sheet open for selecting base map layers.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppd5xsx0mh5tmx5ys4-sm-a75ac575.webp",
    "position": 30,
-   "caption": "Full-screen sheet listing base map layer types to select."
+   "caption": "Full-screen sheet listing base map layer types to select.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppea0zq5tytfdq4vmp-sm-32f4bbb4.webp",
    "position": 31,
-   "caption": "Base map selection menu highlighting the satellite layer option."
+   "caption": "Base map selection menu highlighting the satellite layer option.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppp31bhv8wnxms0qm7-sm-3f34226b.webp",
    "position": 32,
-   "caption": "Park trail view rendered with satellite imagery map background."
+   "caption": "Park trail view rendered with satellite imagery map background.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppvew83bvbpgsqc3p2-sm-59979042.webp",
    "position": 33,
-   "caption": "Base map selection modal displaying options like AllTrails, Satellite, Terrain, and Road."
+   "caption": "Base map selection modal displaying options like AllTrails, Satellite, Terrain, and Road.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp50f77hxprc0ky89q-sm-c8a032a7.webp",
    "position": 34,
-   "caption": "Trail map view showing Cranberry Lake Preserve with filter chips and location details."
+   "caption": "Trail map view showing Cranberry Lake Preserve with filter chips and location details.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppenqc7sh2h89fvhjk-sm-4d7151b7.webp",
    "position": 35,
-   "caption": "Zoomed-in terrain map of a park showing trail paths with no trail results popup below."
+   "caption": "Zoomed-in terrain map of a park showing trail paths with no trail results popup below.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppxkvnz6n6a0x98qk2-sm-362fce37.webp",
    "position": 36,
-   "caption": "Map overlays selection modal featuring the community heatmap option with Peak branding."
+   "caption": "Map overlays selection modal featuring the community heatmap option with Peak branding.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp54k0vw3kk3p4p2vq-sm-65292424.webp",
    "position": 37,
-   "caption": "Subscription paywall overlay promoting the Peak plan with free trial timeline and feature breakdown."
+   "caption": "Subscription paywall overlay promoting the Peak plan with free trial timeline and feature breakdown.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppex84g1zq2xdy9gef-sm-c26481e0.webp",
    "position": 38,
-   "caption": "Overlays bottom sheet displaying selected community heatmap card."
+   "caption": "Overlays bottom sheet displaying selected community heatmap card.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppd72y3857b6795vf8-sm-6967fc0c.webp",
    "position": 39,
-   "caption": "Interactive trail map showing purple community heatmap lines and activity density slider."
+   "caption": "Interactive trail map showing purple community heatmap lines and activity density slider.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp1e163r7cayp9n9z9-sm-2252a064.webp",
    "position": 40,
-   "caption": "Survey sheet over a map asking to rate experience with the heatmap using radio options."
+   "caption": "Survey sheet over a map asking to rate experience with the heatmap using radio options.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppv033nj9atybh52am-sm-34c04739.webp",
    "position": 41,
-   "caption": "Survey bottom sheet with a rating selected and an active Next button over a map."
+   "caption": "Survey bottom sheet with a rating selected and an active Next button over a map.",
+   "types": [
+    "Feedback",
+    "Progress"
+   ],
+   "elements": [
+    "Radio Button",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppwxk7sg1mqwrf3ey3-sm-6bc4b121.webp",
    "position": 42,
-   "caption": "Feedback bottom sheet asking for text comments with an empty text box over a map."
+   "caption": "Feedback bottom sheet asking for text comments with an empty text box over a map.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppe70295y8t8x64yqa-sm-e07974d5.webp",
    "position": 43,
-   "caption": "Feedback form with typed comments and an open software keyboard."
+   "caption": "Feedback form with typed comments and an open software keyboard.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppdzdgsj0zeqyz6t6t-sm-0e6d3546.webp",
    "position": 44,
-   "caption": "Survey sheet presenting multiple-choice reasons for using a feature over a map view."
+   "caption": "Survey sheet presenting multiple-choice reasons for using a feature over a map view.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppyqyyn2w1ex8cc835-sm-0630ae66.webp",
    "position": 45,
-   "caption": "Survey sheet with an option selected and an enabled Finish button over a map."
+   "caption": "Survey sheet with an option selected and an enabled Finish button over a map.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppy7py5rm268j4326n-sm-9dad6886.webp",
    "position": 46,
-   "caption": "Thank you confirmation sheet with a dandelion illustration over a map."
+   "caption": "Thank you confirmation sheet with a dandelion illustration over a map.",
+   "types": [
+    "Acknowledgement and Success",
+    "Feedback"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppawajk8e8s07b3bsx-sm-c92de283.webp",
    "position": 47,
-   "caption": "Subscription paywall sheet displaying discounted membership plans over a 3D terrain map."
+   "caption": "Subscription paywall sheet displaying discounted membership plans over a 3D terrain map.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppy7gg1q5vyv6j7csb-sm-2188436f.webp",
    "position": 48,
-   "caption": "Interactive trail map of a preserve with search bar, filter chips, and bottom sheet."
+   "caption": "Interactive trail map of a preserve with search bar, filter chips, and bottom sheet.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppvttyqqrc0y9c56d3-sm-5616456c.webp",
    "position": 49,
-   "caption": "Park detail page featuring a lake photo hero image and an expandable details sheet."
+   "caption": "Park detail page featuring a lake photo hero image and an expandable details sheet.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppsw1jnszswhg5bad3-sm-30ae86be.webp",
    "position": 50,
-   "caption": "Park details sheet expanded showing a list of popular trails with ratings and distances."
+   "caption": "Park details sheet expanded showing a list of popular trails with ratings and distances.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppabgzc1r5vxtepe77-sm-108a5c6f.webp",
    "position": 51,
-   "caption": "Park detail sheet scrolled down to show additional trails and a Plan your visit section."
+   "caption": "Park detail sheet scrolled down to show additional trails and a Plan your visit section.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppp6qfhzsq2jchv4ya-sm-7f671d01.webp",
    "position": 52,
-   "caption": "Confirmation modal to download offline park maps and trail data."
+   "caption": "Confirmation modal to download offline park maps and trail data.",
+   "types": [
+    "Action Option",
+    "Confirmation"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pppf2t58n16k8vk158-sm-659e49e9.webp",
    "position": 53,
-   "caption": "Park overview page with a floating toast notification indicating download progress."
+   "caption": "Park overview page with a floating toast notification indicating download progress.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppvmpf4qj72a6m958j-sm-a2145a97.webp",
    "position": 54,
-   "caption": "Park detail page showing a Downloaded status button and park stats."
+   "caption": "Park detail page showing a Downloaded status button and park stats.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp1r0nr316y7qc3www-sm-b63bbeee.webp",
    "position": 55,
-   "caption": "Action menu over a blurred map offering options like Live share and Download area."
+   "caption": "Action menu over a blurred map offering options like Live share and Download area.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp3n3g6wcp26q5j2vj-sm-f3e5558d.webp",
    "position": 56,
-   "caption": "Feature explanation for live activity sharing with a map preview and Try it now button."
+   "caption": "Feature explanation for live activity sharing with a map preview and Try it now button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppybzdb9d18fhw55r3-sm-8cdc50cf.webp",
    "position": 57,
-   "caption": "Trail map selection interface displaying a toast notice that at least one trail is needed."
+   "caption": "Trail map selection interface displaying a toast notice that at least one trail is needed.",
+   "types": [
+    "Error"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppbmmfyp9y291xnebc-sm-85a2a01d.webp",
    "position": 58,
-   "caption": "Map selector framing a region with trails and a Download 5 trails button."
+   "caption": "Map selector framing a region with trails and a Download 5 trails button.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp43rjk6cj6yw213e4-sm-2314987f.webp",
    "position": 59,
-   "caption": "Bottom sheet prompt to name a custom map area before saving."
+   "caption": "Bottom sheet prompt to name a custom map area before saving.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppdt9gg1fs686pwhw8-sm-227606e6.webp",
    "position": 60,
-   "caption": "Naming a map download area using an onscreen keyboard inside a bottom sheet."
+   "caption": "Naming a map download area using an onscreen keyboard inside a bottom sheet.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppqye3ajb6cqksfqzy-sm-51c64749.webp",
    "position": 61,
-   "caption": "Main map view with a download complete notification toast at the bottom."
+   "caption": "Main map view with a download complete notification toast at the bottom.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppmg6j60v36k8xeyds-sm-6c201b51.webp",
    "position": 62,
-   "caption": "Downloaded area detail page listing trails with photos and statistics."
+   "caption": "Downloaded area detail page listing trails with photos and statistics.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp2wrx3z7emc5vhffs-sm-56aa865b.webp",
    "position": 63,
-   "caption": "Trail map interface with a tooltip prompting to tap two points to start building a custom route."
+   "caption": "Trail map interface with a tooltip prompting to tap two points to start building a custom route.",
+   "types": [],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp9sp9ek4k2ker12j2-sm-752fbd7a.webp",
    "position": 64,
-   "caption": "Custom route map builder showing a popover menu with options to explore a spot or add it to the route."
+   "caption": "Custom route map builder showing a popover menu with options to explore a spot or add it to the route.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppqnjr7rdv0mkrs53q-sm-5875f176.webp",
    "position": 65,
-   "caption": "Map view with a half-expanded bottom sheet showing a photo and details of Cranberry Lake."
+   "caption": "Map view with a half-expanded bottom sheet showing a photo and details of Cranberry Lake.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pps2g8518ebqa9jg0x-sm-31496614.webp",
    "position": 66,
-   "caption": "Expanded bottom sheet displaying lake photo and user reviews with an Add to route button."
+   "caption": "Expanded bottom sheet displaying lake photo and user reviews with an Add to route button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp4wnpgewhf5zve7c8-sm-dd2e5bfb.webp",
    "position": 67,
-   "caption": "Detailed view of Cranberry Lake displaying multiple community reviews and ratings."
+   "caption": "Detailed view of Cranberry Lake displaying multiple community reviews and ratings.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp4xnzm4beq96kpv2x-sm-fd745b1a.webp",
    "position": 68,
-   "caption": "Trail map view showing route planning with a bottom sheet and instructional tooltip banner."
+   "caption": "Trail map view showing route planning with a bottom sheet and instructional tooltip banner.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp9yemne00cf5a7rxr-sm-6c179ecc.webp",
    "position": 69,
-   "caption": "Custom route creation on a map with a selected trail path and bottom sheet controls."
+   "caption": "Custom route creation on a map with a selected trail path and bottom sheet controls.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppk5j8sc90pvnsdryw-sm-e22f278d.webp",
    "position": 70,
-   "caption": "Custom route summary with elevation profile chart and route stats over a map."
+   "caption": "Custom route summary with elevation profile chart and route stats over a map.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppe4az7axnwa0hh7fg-sm-5d0999f5.webp",
    "position": 71,
-   "caption": "Detailed view of a saved custom trail route with elevation graph and action buttons."
+   "caption": "Detailed view of a saved custom trail route with elevation graph and action buttons.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppfwc33q4pk723p5hx-sm-1fbaf483.webp",
    "position": 72,
-   "caption": "Form for naming and describing a custom route with text fields and on-screen keyboard."
+   "caption": "Form for naming and describing a custom route with text fields and on-screen keyboard.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppzzxqya7jgjdbfpv6-sm-3025a015.webp",
    "position": 73,
-   "caption": "Editing route details with filled name and description inputs on an open keyboard sheet."
+   "caption": "Editing route details with filled name and description inputs on an open keyboard sheet.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp7nqa2484443vtprs-sm-b13ea596.webp",
    "position": 74,
-   "caption": "Route summary sheet showing the updated trail name, description, and elevation graph."
+   "caption": "Route summary sheet showing the updated trail name, description, and elevation graph.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppv08mfzz8zv4szbqt-sm-f1faea04.webp",
    "position": 75,
-   "caption": "Trail map editor displaying a route modification popover with directional and path options."
+   "caption": "Trail map editor displaying a route modification popover with directional and path options.",
+   "types": [
+    "Action Option",
+    "Edit"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppjs0ym5wmrvr821w9-sm-9803300e.webp",
    "position": 76,
-   "caption": "Map view displaying an edited hiking path with route metrics and a save button."
+   "caption": "Map view displaying an edited hiking path with route metrics and a save button.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppmffphp2j0s7e3002-sm-16f14ea1.webp",
    "position": 77,
-   "caption": "Trail route creation map showing a tooltip prompting to drag and draw a route."
+   "caption": "Trail route creation map showing a tooltip prompting to drag and draw a route.",
+   "types": [],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppkvh3aefm4y3yndpk-sm-0609a655.webp",
    "position": 78,
-   "caption": "Drawing a custom path directly on a trail map with an active drawn line."
+   "caption": "Drawing a custom path directly on a trail map with an active drawn line.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Draw and Annotate"
+   ],
+   "elements": [
+    "Tooltip",
+    "Coach Marks"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp493tm2hbmp8ncscn-sm-d4f5107d.webp",
    "position": 79,
-   "caption": "Route creation map showing a snapped trail path and updated route metrics in a bottom sheet."
+   "caption": "Route creation map showing a snapped trail path and updated route metrics in a bottom sheet.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppvs9y0z54a66c21mr-sm-5bc4a652.webp",
    "position": 80,
-   "caption": "Expanded route details sheet displaying an elevation profile chart and hiking metrics."
+   "caption": "Expanded route details sheet displaying an elevation profile chart and hiking metrics.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppxn2gekyrdy84e24w-sm-65ab6dde.webp",
    "position": 81,
-   "caption": "Completed custom route overview displaying an elevation graph and action buttons to download or start."
+   "caption": "Completed custom route overview displaying an elevation graph and action buttons to download or start.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppc7v5mxk56vtxars3-sm-ca10f325.webp",
    "position": 82,
-   "caption": "Activity tracker dashboard over a street map with metrics for time, distance, pace, and speed."
+   "caption": "Activity tracker dashboard over a street map with metrics for time, distance, pace, and speed.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp4thbvjtsrwcgmvh3-sm-84f9713f.webp",
    "position": 83,
-   "caption": "Trail details with length, elevation, estimated time, and route type over a scenic photo."
+   "caption": "Trail details with length, elevation, estimated time, and route type over a scenic photo.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppf51jbspha3c87h20-sm-92c2aaeb.webp",
    "position": 84,
-   "caption": "Weather forecast and trail conditions preview showing weekly forecast and temperature."
+   "caption": "Weather forecast and trail conditions preview showing weekly forecast and temperature.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pprc9d9rbkpescz45c-sm-caab8ea2.webp",
    "position": 85,
-   "caption": "Trail conditions card featuring a 3D elevation map and temperature info with a weather map button."
+   "caption": "Trail conditions card featuring a 3D elevation map and temperature info with a weather map button.",
+   "types": [],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppb2jqg363ybpkdjjh-sm-2837838d.webp",
    "position": 86,
-   "caption": "Trail overview with a scenic photo header, difficulty rating, key stats, and action buttons."
+   "caption": "Trail overview with a scenic photo header, difficulty rating, key stats, and action buttons.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": [
+    "Button",
+    "Divider",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pprv29myx9pcsyj4rr-sm-e516452b.webp",
    "position": 87,
-   "caption": "Trail detail view featuring a forest path photo header and navigation controls."
+   "caption": "Trail detail view featuring a forest path photo header and navigation controls.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppv7xmkpk8qxjwtwje-sm-0ac950ac.webp",
    "position": 88,
-   "caption": "Trail description section with key statistics, summary text, and a map preview below."
+   "caption": "Trail description section with key statistics, summary text, and a map preview below.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppnpgcxrjv47x89nze-sm-60b1a5ca.webp",
    "position": 89,
-   "caption": "Interactive trail route map preview with highlighted points of interest and photo spots below."
+   "caption": "Interactive trail route map preview with highlighted points of interest and photo spots below.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppv7yz9gdw0nwmj4xr-sm-9a0ec386.webp",
    "position": 90,
-   "caption": "Trail detail section showing notable spots, action options, and activity tags."
+   "caption": "Trail detail section showing notable spots, action options, and activity tags.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp24s8ghax9k6am2gf-sm-c9a45845.webp",
    "position": 91,
-   "caption": "Trail detail options including route actions, tag chips, waypoints tabs, and a weather strip."
+   "caption": "Trail detail options including route actions, tag chips, waypoints tabs, and a weather strip.",
+   "types": [],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppt3k3gg7xyk7haanb-sm-842645f6.webp",
    "position": 92,
-   "caption": "Waypoints and weather forecast section showing weekly conditions and temperature details."
+   "caption": "Waypoints and weather forecast section showing weekly conditions and temperature details.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": [
+    "Tab"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pptemhq9ek6fg27rcv-sm-b91c186a.webp",
    "position": 93,
-   "caption": "Tips tab selected displaying trail organization information and local weather forecast."
+   "caption": "Tips tab selected displaying trail organization information and local weather forecast.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp265ky7xbyaxjpjd1-sm-114656e3.webp",
    "position": 94,
-   "caption": "Trail weather forecast with temperature, sunrise time, and current conditions card."
+   "caption": "Trail weather forecast with temperature, sunrise time, and current conditions card.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppxkdegd1h99jx8bfs-sm-8ba759ea.webp",
    "position": 95,
-   "caption": "Weather forecast and trail conditions tab on a trail details page."
+   "caption": "Weather forecast and trail conditions tab on a trail details page.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppvnzhp0tk2dymvepc-sm-79e68dba.webp",
    "position": 96,
-   "caption": "Review summary and AI overview on a trail detail page."
+   "caption": "Review summary and AI overview on a trail detail page.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppf2zvmp8asdshz8vj-sm-0ee205fe.webp",
    "position": 97,
-   "caption": "User review feed with tags and conditions listed."
+   "caption": "User review feed with tags and conditions listed.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp508w3aaz4kmnk7nd-sm-dcbb1447.webp",
    "position": 98,
-   "caption": "Photo gallery grid sorted by date with category navigation pill."
+   "caption": "Photo gallery grid sorted by date with category navigation pill.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppw3cqb616xx3402na-sm-c2711902.webp",
    "position": 99,
-   "caption": "Dense photo grid for a single date with floating category navigation."
+   "caption": "Dense photo grid for a single date with floating category navigation.",
+   "types": [
+    "Browse and Discover",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppkpq18t4nc89jp8qr-sm-28d11129.webp",
    "position": 100,
-   "caption": "Full-screen photo view showing user details and report option."
+   "caption": "Full-screen photo view showing user details and report option.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppmwys17x20z3jr2f9-sm-53f10528.webp",
    "position": 101,
-   "caption": "Interactive trail tour view with full photo background and elevation profile overlay."
+   "caption": "Interactive trail tour view with full photo background and elevation profile overlay.",
+   "types": [
+    "Guided Tour and Tutorial"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp2f5qdhe27aj2assy-sm-6df2d6e4.webp",
    "position": 102,
-   "caption": "Full screen photo feed with filter categories and grid toggle button."
+   "caption": "Full screen photo feed with filter categories and grid toggle button.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppeh4dvrr7w32vs60m-sm-58594509.webp",
    "position": 103,
-   "caption": "Interactive trail map with route outline, elevation profile graph, and download options in a bottom sheet."
+   "caption": "Interactive trail map with route outline, elevation profile graph, and download options in a bottom sheet.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppzn6b198teah072a7-sm-0e860da5.webp",
    "position": 104,
-   "caption": "Expanded bottom sheet showing trail elevation graph and a list of route settings and options."
+   "caption": "Expanded bottom sheet showing trail elevation graph and a list of route settings and options.",
+   "types": [
+    "Settings and Preferences",
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp3htjyr7w75610efz-sm-d2562276.webp",
    "position": 105,
-   "caption": "Satellite map view showing a green trail outline looping through a forested area."
+   "caption": "Satellite map view showing a green trail outline looping through a forested area.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppv9b5g022a2gdhg53-sm-3300ad17.webp",
    "position": 106,
-   "caption": "Satellite 3D trail preview playing back route progress with distance and elevation overlay."
+   "caption": "Satellite 3D trail preview playing back route progress with distance and elevation overlay.",
+   "types": [
+    "Dashboard",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp1vd6var3fnbn3cwg-sm-0fb9e7cb.webp",
    "position": 107,
-   "caption": "Paused 3D satellite trail preview showing progress along a loop route with length and elevation stats."
+   "caption": "Paused 3D satellite trail preview showing progress along a loop route with length and elevation stats.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pptfe73aa0zvg975tf-sm-338fae42.webp",
    "position": 108,
-   "caption": "Trail weather map overlay with current temperature, elevation profile, and timeline slider."
+   "caption": "Trail weather map overlay with current temperature, elevation profile, and timeline slider.",
+   "types": [
+    "Charts"
+   ],
+   "elements": [
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pptjh9nnvhjae5rc5b-sm-be7e047a.webp",
    "position": 109,
-   "caption": "Expanded trail weather bottom sheet showing precipitation chance, UV index, and wind details."
+   "caption": "Expanded trail weather bottom sheet showing precipitation chance, UV index, and wind details.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppmz8hdr57n8jxt1mg-sm-3244e0a9.webp",
    "position": 110,
-   "caption": "Trail conditions panel detailing temperature forecast, air quality index, and sun tracking."
+   "caption": "Trail conditions panel detailing temperature forecast, air quality index, and sun tracking.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp20h8jymyya0en1aw-sm-6da3c64d.webp",
    "position": 111,
-   "caption": "Sun and moon cycle view showing daylight hours and lunar illumination percentage."
+   "caption": "Sun and moon cycle view showing daylight hours and lunar illumination percentage.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pphacdk7fampx5tw08-sm-b4e3e70a.webp",
    "position": 112,
-   "caption": "Interactive trail heat map timeline set to afternoon with playing animation controls."
+   "caption": "Interactive trail heat map timeline set to afternoon with playing animation controls.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pprazry0spd6d1t1nn-sm-29d489f2.webp",
    "position": 113,
-   "caption": "Zoomed-out trail weather map with temperature overlay and playback slider control."
+   "caption": "Zoomed-out trail weather map with temperature overlay and playback slider control.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp4x932z1kkjvwx1nx-sm-bef6d7d5.webp",
    "position": 114,
-   "caption": "Subscription paywall bottom sheet offering Plus and Peak plan options with discount pricing."
+   "caption": "Subscription paywall bottom sheet offering Plus and Peak plan options with discount pricing.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp56f7vhzs2kntq7b1-sm-5a86c50b.webp",
    "position": 115,
-   "caption": "Trail overview with waterfall photo, stats on length and elevation gain, and download button."
+   "caption": "Trail overview with waterfall photo, stats on length and elevation gain, and download button.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppve6x0835k5a8mw73-sm-59a3d38c.webp",
    "position": 116,
-   "caption": "Trail overview page showing the downloaded state on the action button."
+   "caption": "Trail overview page showing the downloaded state on the action button.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppyhje5wbhf5avwa36-sm-e09bba9b.webp",
    "position": 117,
-   "caption": "Interactive trail map view with route outline, elevation profile chart, and start navigation options."
+   "caption": "Interactive trail map view with route outline, elevation profile chart, and start navigation options.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppz460t53arnwf0rg8-sm-4d023c3a.webp",
    "position": 118,
-   "caption": "Trail map with elevation profile showing distance and grade tooltip overlay."
+   "caption": "Trail map with elevation profile showing distance and grade tooltip overlay.",
+   "types": [],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp1qhtnvb8ff7s4fdm-sm-f64c2b69.webp",
    "position": 119,
-   "caption": "Trail details sheet showing elevation profile and list of options like activity and alerts."
+   "caption": "Trail details sheet showing elevation profile and list of options like activity and alerts.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppg5n706d9r57dn89n-sm-93c5fc70.webp",
    "position": 120,
-   "caption": "Trail map with an open bottom sheet showing base map style options."
+   "caption": "Trail map with an open bottom sheet showing base map style options.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppwn9300cw8wecnk9j-sm-82d1bc2f.webp",
    "position": 121,
-   "caption": "Expanded bottom sheet displaying base map types with download icons."
+   "caption": "Expanded bottom sheet displaying base map types with download icons.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp39jrxy4swjt45j3d-sm-4bd51f91.webp",
    "position": 122,
-   "caption": "Map overlays list inside a sheet with heatmaps and trail weather conditions."
+   "caption": "Map overlays list inside a sheet with heatmaps and trail weather conditions.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pph9yaae000xpcma8v-sm-92d2e117.webp",
    "position": 123,
-   "caption": "Subscription paywall sheet comparing plan features over a map background."
+   "caption": "Subscription paywall sheet comparing plan features over a map background.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp82m0e2qznf5yn76z-sm-0884d9de.webp",
    "position": 124,
-   "caption": "Map with active weather overlay and a bottom panel showing precipitation chance."
+   "caption": "Map with active weather overlay and a bottom panel showing precipitation chance.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppwevvz7ycx9g0szhj-sm-9518f581.webp",
    "position": 125,
-   "caption": "Detailed weather and conditions panel showing precipitation, temperature, and wind."
+   "caption": "Detailed weather and conditions panel showing precipitation, temperature, and wind.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppscdnr0e1qwr1axha-sm-ea0b6f19.webp",
    "position": 126,
-   "caption": "Trail conditions overview sheet detailing daily precipitation, air quality, and sun info."
+   "caption": "Trail conditions overview sheet detailing daily precipitation, air quality, and sun info.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp6dmwdfcqhvcymvxf-sm-7b0aacd1.webp",
    "position": 127,
-   "caption": "Trail map with weather overlay and an expanded day picker menu showing the weekly forecast."
+   "caption": "Trail map with weather overlay and an expanded day picker menu showing the weekly forecast.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppzxhhj1ptsacvb15y-sm-2af93fe6.webp",
    "position": 128,
-   "caption": "Trail map showing precipitation overlay slider and a loading bottom sheet for forecast details."
+   "caption": "Trail map showing precipitation overlay slider and a loading bottom sheet for forecast details.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Skeleton"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp6ws0vrr52en9nqkw-sm-d20f63ad.webp",
    "position": 129,
-   "caption": "Trail map with precipitation overlay and bottom sheet displaying chance of precipitation and elevation chart."
+   "caption": "Trail map with precipitation overlay and bottom sheet displaying chance of precipitation and elevation chart.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp4k8p855n2cew9sxa-sm-3b958c70.webp",
    "position": 130,
-   "caption": "Trail map editor with tap or draw mode selector, prompt toast, and route summary metrics."
+   "caption": "Trail map editor with tap or draw mode selector, prompt toast, and route summary metrics.",
+   "types": [
+    "Draw and Annotate",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pprwr6bm76tnf76h7y-sm-17bd0921.webp",
    "position": 131,
-   "caption": "Route editing map with quick action menu options to reverse, shorten, or adjust elevation."
+   "caption": "Route editing map with quick action menu options to reverse, shorten, or adjust elevation.",
+   "types": [
+    "Action Option",
+    "Draw and Annotate"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppkwz5vam3y5mdt7mr-sm-0c81ba27.webp",
    "position": 132,
-   "caption": "Route editor showing confirmation toast of reduced elevation gain and recalculated trail path."
+   "caption": "Route editor showing confirmation toast of reduced elevation gain and recalculated trail path.",
+   "types": [
+    "Draw and Annotate",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp88q7g78w8zwrqjkd-sm-0714bfb4.webp",
    "position": 133,
-   "caption": "Updated custom trail route on map with summary card showing length, elevation gain, and estimated time."
+   "caption": "Updated custom trail route on map with summary card showing length, elevation gain, and estimated time.",
+   "types": [
+    "Draw and Annotate"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppj87dd4hdzqcpcqqf-sm-c4ab7142.webp",
    "position": 134,
-   "caption": "Trail activities feed displaying recorded community hikes with route maps and stats."
+   "caption": "Trail activities feed displaying recorded community hikes with route maps and stats.",
+   "types": [
+    "Browse and Discover",
+    "Social Feed"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppjd37d3d6kevtd9x6-sm-fec43d1a.webp",
    "position": 135,
-   "caption": "Activities list with an open action sheet to sort community activity records."
+   "caption": "Activities list with an open action sheet to sort community activity records.",
+   "types": [
+    "Action Option",
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp3fr7hx56gb7jracj-sm-9966d484.webp",
    "position": 136,
-   "caption": "Activity feed sorted by oldest first, showing photos, hike details, and route preview."
+   "caption": "Activity feed sorted by oldest first, showing photos, hike details, and route preview.",
+   "types": [
+    "Browse and Discover",
+    "Social Feed"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp2qcjqwrptg95xpdk-sm-820a95d4.webp",
    "position": 137,
-   "caption": "Searchable list of community reviews featuring star ratings, condition tags, and text comments."
+   "caption": "Searchable list of community reviews featuring star ratings, condition tags, and text comments.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": [
+    "Stacked List",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp2xd99k95m11e2zvf-sm-222b21e0.webp",
    "position": 138,
-   "caption": "Trail details screen showing trail metrics, hero photo, and a confirmation toast notification."
+   "caption": "Trail details screen showing trail metrics, hero photo, and a confirmation toast notification.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp1rqawqr26rqbr508-sm-dee5057c.webp",
    "position": 139,
-   "caption": "Star rating review prompt asking how the trail was, with a bottom progress indicator."
+   "caption": "Star rating review prompt asking how the trail was, with a bottom progress indicator.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pppmv6dkby8mnpe381-sm-7053f939.webp",
    "position": 140,
-   "caption": "Trail review rating step with five stars, tag options, and a progress bar."
+   "caption": "Trail review rating step with five stars, tag options, and a progress bar.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppkd0yqm5cgdsb9y6d-sm-59c0837e.webp",
    "position": 141,
-   "caption": "Star rating with selected attribute tags checked before proceeding."
+   "caption": "Star rating with selected attribute tags checked before proceeding.",
+   "types": [
+    "Feedback",
+    "Progress"
+   ],
+   "elements": [
+    "Chip",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppk5495mtg55d6p10x-sm-4d616b9e.webp",
    "position": 142,
-   "caption": "Empty text entry box for writing detailed trail feedback and tips."
+   "caption": "Empty text entry box for writing detailed trail feedback and tips.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppdph629t4avdsq1qn-sm-b046fc8a.webp",
    "position": 143,
-   "caption": "Trail review screen filled with user feedback in the text box."
+   "caption": "Trail review screen filled with user feedback in the text box.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp2z736y01chs9qcfd-sm-593d3e98.webp",
    "position": 144,
-   "caption": "Thank you confirmation screen with a plant illustration after submitting a review."
+   "caption": "Thank you confirmation screen with a plant illustration after submitting a review.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppyvfpavgfgsshtnwg-sm-22b6ec0b.webp",
    "position": 145,
-   "caption": "Bottom sheet over a trail detail page showing lists to save the trail to."
+   "caption": "Bottom sheet over a trail detail page showing lists to save the trail to.",
+   "types": [],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp16pgr87m2r1cehtg-sm-a54a734f.webp",
    "position": 146,
-   "caption": "Save to list bottom sheet with the Favorites collection checkbox selected."
+   "caption": "Save to list bottom sheet with the Favorites collection checkbox selected.",
+   "types": [],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppm151gw74sw2svsf5-sm-95c56915.webp",
    "position": 147,
-   "caption": "Trail details screen showing a confirmation toast after saving to Favorites."
+   "caption": "Trail details screen showing a confirmation toast after saving to Favorites.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp9bnbqwqznf7vh0q7-sm-7e529e67.webp",
    "position": 148,
-   "caption": "Create list form with an active List name input field and keyboard displayed."
+   "caption": "Create list form with an active List name input field and keyboard displayed.",
+   "types": [
+    "Error"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppkf30hyj2gzt77a6s-sm-afa0ed51.webp",
    "position": 149,
-   "caption": "Create list form with filled name and description fields and active Save button."
+   "caption": "Create list form with filled name and description fields and active Save button.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppwzcmj5ezqbz9rpqy-sm-f780e333.webp",
    "position": 150,
-   "caption": "Privacy level bottom sheet with radio buttons for public, followers, and private."
+   "caption": "Privacy level bottom sheet with radio buttons for public, followers, and private.",
+   "types": [
+    "Action Option",
+    "Set"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp2awc1p3bv588z6fj-sm-34ab609b.webp",
    "position": 151,
-   "caption": "Trail details view displaying a confirmation toast that the trail was saved to a list."
+   "caption": "Trail details view displaying a confirmation toast that the trail was saved to a list.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppntjar1db2bch9gzp-sm-ed5b104e.webp",
    "position": 152,
-   "caption": "Search input field with system keyboard open and current location quick suggestion."
+   "caption": "Search input field with system keyboard open and current location quick suggestion.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppp06vg4cna7mw8nr0-sm-8cd95fc5.webp",
    "position": 153,
-   "caption": "Autocomplete search results list for a query with city, park, and trail suggestions."
+   "caption": "Autocomplete search results list for a query with city, park, and trail suggestions.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppg8dp8z5973xz6ksv-sm-35394244.webp",
    "position": 154,
-   "caption": "Map view displaying numbered trail clusters with category filter chips and a bottom sheet preview."
+   "caption": "Map view displaying numbered trail clusters with category filter chips and a bottom sheet preview.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppqwt1yvbwb7vzzra1-sm-3017487d.webp",
    "position": 155,
-   "caption": "Feed of trail cards with scenery photos, ratings, difficulty, and distance information."
+   "caption": "Feed of trail cards with scenery photos, ratings, difficulty, and distance information.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppt1ea0zywt9v2cndx-sm-29106640.webp",
    "position": 156,
-   "caption": "Trail card featuring a 3D topographic route map with preview and trail details buttons."
+   "caption": "Trail card featuring a 3D topographic route map with preview and trail details buttons.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppa61g2rc02q1p83ts-sm-aefeb90e.webp",
    "position": 157,
-   "caption": "Trail filter modal with sorting radio options, distance slider, and activity choices."
+   "caption": "Trail filter modal with sorting radio options, distance slider, and activity choices.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppe338keatkjj5q633-sm-35c6fa54.webp",
    "position": 158,
-   "caption": "Subscription paywall bottom sheet presenting Plus and Peak membership discount plans."
+   "caption": "Subscription paywall bottom sheet presenting Plus and Peak membership discount plans.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppchg00dd7d4e1dpgc-sm-f70b82a1.webp",
    "position": 159,
-   "caption": "Trail filter modal showing sort options, a distance slider, and activity choices."
+   "caption": "Trail filter modal showing sort options, a distance slider, and activity choices.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp5psr2nvfm3tnbgcw-sm-e4712cba.webp",
    "position": 160,
-   "caption": "Trail filter modal with newly added selected and distance slider adjusted to 60 miles."
+   "caption": "Trail filter modal with newly added selected and distance slider adjusted to 60 miles.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pps6ebv3g73yqetchh-sm-2c623417.webp",
    "position": 161,
-   "caption": "Filter modal showing difficulty checkboxes and length and elevation gain sliders."
+   "caption": "Filter modal showing difficulty checkboxes and length and elevation gain sliders.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppkafpwk2vcw5vz60r-sm-b8851af4.webp",
    "position": 162,
-   "caption": "Filter modal with easy difficulty checked and an updated count on the show trails button."
+   "caption": "Filter modal with easy difficulty checked and an updated count on the show trails button.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp7nz98x8f0e191y54-sm-475a9070.webp",
    "position": 163,
-   "caption": "Interactive map view with trail pins, filter chips, and a bottom sheet previewing results."
+   "caption": "Interactive map view with trail pins, filter chips, and a bottom sheet previewing results.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pphg93dnh79bews5wj-sm-62b7bad2.webp",
    "position": 164,
-   "caption": "Trail feed with large satellite route card, action buttons, and a map toggle button."
+   "caption": "Trail feed with large satellite route card, action buttons, and a map toggle button.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp1f664361ch480ktd-sm-22f8c0c2.webp",
    "position": 165,
-   "caption": "Community feed displaying local activity posts with user info, photo, and trail route inset."
+   "caption": "Community feed displaying local activity posts with user info, photo, and trail route inset.",
+   "types": [
+    "Social Feed"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp8384dw1hh3p2m4gk-sm-360bd5a5.webp",
    "position": 166,
-   "caption": "Community following tab showing an invitation to connect with friends and grow community."
+   "caption": "Community following tab showing an invitation to connect with friends and grow community.",
+   "types": [
+    "Empty State",
+    "Invite and Refer Friends"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp6r188pt9kt55jhk7-sm-00e5412a.webp",
    "position": 167,
-   "caption": "Community feed showing a local hike activity with trail stats, photo, and review."
+   "caption": "Community feed showing a local hike activity with trail stats, photo, and review.",
+   "types": [
+    "Social Feed"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppg62sz6edw3bwc7tx-sm-70d78c52.webp",
    "position": 168,
-   "caption": "Community feed post of a park hike featuring an image, recap button, and trail metrics."
+   "caption": "Community feed post of a park hike featuring an image, recap button, and trail metrics.",
+   "types": [
+    "Social Feed"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppbwvbp582fvngj8ms-sm-9900fd26.webp",
    "position": 169,
-   "caption": "User profile screen showing follower counts, stats cards, follow button, and activity tabs."
+   "caption": "User profile screen showing follower counts, stats cards, follow button, and activity tabs.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppp3qbwpsn9ef76xfn-sm-2c0a0c6e.webp",
    "position": 170,
-   "caption": "List of followers with profile pictures, locations, and follow action buttons."
+   "caption": "List of followers with profile pictures, locations, and follow action buttons.",
+   "types": [
+    "Followers and Following"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppzp8wby9rwa0rfwzv-sm-790ee77e.webp",
    "position": 171,
-   "caption": "User profile page with an updated Following button state and follower count."
+   "caption": "User profile page with an updated Following button state and follower count.",
+   "types": [
+    "User / Group Profile",
+    "Follow and Subscribe"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppsw1fm62erxg8cv55-sm-928d300b.webp",
    "position": 172,
-   "caption": "List of user-saved custom lists and map collections."
+   "caption": "List of user-saved custom lists and map collections.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp2a0cfqf0c62w4sc6-sm-12d13fed.webp",
    "position": 173,
-   "caption": "Saved trail list collection showing a trail card with image, metrics, and floating map button."
+   "caption": "Saved trail list collection showing a trail card with image, metrics, and floating map button.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppge3arefdgeb65vrb-sm-4818a7b4.webp",
    "position": 174,
-   "caption": "Trail list screen with an action sheet offering options to copy to lists or share."
+   "caption": "Trail list screen with an action sheet offering options to copy to lists or share.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppw70s3entdsfhthyv-sm-5ace0fad.webp",
    "position": 175,
-   "caption": "Saved trail list view with trail cards and options to download map or find more trails."
+   "caption": "Saved trail list view with trail cards and options to download map or find more trails.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pptcx50kwccjjwm638-sm-0d6dd1de.webp",
    "position": 176,
-   "caption": "User profile with an action sheet showing options to share profile, report, or block user."
+   "caption": "User profile with an action sheet showing options to share profile, report, or block user.",
+   "types": [
+    "Action Option",
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp492q0j0sbcq7wjb5-sm-36a79abe.webp",
    "position": 177,
-   "caption": "Confirmation dialog prompting the user to confirm blocking an account."
+   "caption": "Confirmation dialog prompting the user to confirm blocking an account.",
+   "types": [
+    "Confirmation",
+    "Ban and Block"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp8199w42ps1276pc9-sm-9ad66122.webp",
    "position": 178,
-   "caption": "Success modal confirming that a user has been blocked."
+   "caption": "Success modal confirming that a user has been blocked.",
+   "types": [
+    "Acknowledgement and Success",
+    "Ban and Block"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppj72braj61nzk4w94-sm-1e873955.webp",
    "position": 179,
-   "caption": "Activity recap screen displaying a hike title, ratings, tags, and photo gallery."
+   "caption": "Activity recap screen displaying a hike title, ratings, tags, and photo gallery.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppwfkvx0mgmcvgn7ws-sm-93d72f2e.webp",
    "position": 180,
-   "caption": "Activity detail stats showing distance, elevation gain, pace, and time."
+   "caption": "Activity detail stats showing distance, elevation gain, pace, and time.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pprwca717g9bqhry02-sm-39f42cc6.webp",
    "position": 181,
-   "caption": "Activity detail view showing a route map with waypoints and captured photos."
+   "caption": "Activity detail view showing a route map with waypoints and captured photos.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppj5dzdk5sqgzbd24j-sm-fd44a853.webp",
    "position": 182,
-   "caption": "Activity splits table showing miles, pace bars, and elevation gain for each mile."
+   "caption": "Activity splits table showing miles, pace bars, and elevation gain for each mile.",
+   "types": [
+    "Charts",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp3pcgfkbfs7162m3e-sm-39a17e4c.webp",
    "position": 183,
-   "caption": "Trail route detail with map view, elevation profile chart, and action buttons."
+   "caption": "Trail route detail with map view, elevation profile chart, and action buttons.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppe72gratqavnpfjfq-sm-ae14d31d.webp",
    "position": 184,
-   "caption": "Full-screen photo view from an activity post overlooking a park pond and skyline."
+   "caption": "Full-screen photo view from an activity post overlooking a park pond and skyline.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppgts0m3k1vx4nz999-sm-7775de46.webp",
    "position": 185,
-   "caption": "Community feed showing a hiking activity post with image carousel and trail details."
+   "caption": "Community feed showing a hiking activity post with image carousel and trail details.",
+   "types": [
+    "Social Feed"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppj5ndt210yf4jhwf7-sm-5f5b73e7.webp",
    "position": 186,
-   "caption": "Community feed with a liked hiking post showing a filled heart icon."
+   "caption": "Community feed with a liked hiking post showing a filled heart icon.",
+   "types": [
+    "Like and Upvote",
+    "Social Feed"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pphwyeta7m2eqth0ad-sm-38f0a275.webp",
    "position": 187,
-   "caption": "Post comments view with an empty state illustration and active keyboard for input."
+   "caption": "Post comments view with an empty state illustration and active keyboard for input.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pphdyfmp36qxca240s-sm-519488ee.webp",
    "position": 188,
-   "caption": "Comment entry field with typed text and send button on an empty comments thread."
+   "caption": "Comment entry field with typed text and send button on an empty comments thread.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pprt47refe5x0rwvpj-sm-72edb082.webp",
    "position": 189,
-   "caption": "Post detail with a newly submitted comment listed below the activity summary."
+   "caption": "Post detail with a newly submitted comment listed below the activity summary.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp9vr59jdx83k883a0-sm-58de0445.webp",
    "position": 190,
-   "caption": "Post detail view showing a confirmation dialog prompting to permanently delete a comment."
+   "caption": "Post detail view showing a confirmation dialog prompting to permanently delete a comment.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp6a243xz937wh5q35-sm-5aa4e5be.webp",
    "position": 191,
-   "caption": "Community following tab with prompts to connect with friends and suggested members to follow."
+   "caption": "Community following tab with prompts to connect with friends and suggested members to follow.",
+   "types": [
+    "Empty State",
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppmj8wf8eerh9fpnas-sm-6677c459.webp",
    "position": 192,
-   "caption": "Following feed displaying an activity post from a friend with a completed trail photo and details."
+   "caption": "Following feed displaying an activity post from a friend with a completed trail photo and details.",
+   "types": [
+    "Followers and Following",
+    "Social Feed"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp1kr6e4pr9fb9480t-sm-2bb43f01.webp",
    "position": 193,
-   "caption": "Connect screen offering Facebook, contacts sync, and a list of suggested members to follow."
+   "caption": "Connect screen offering Facebook, contacts sync, and a list of suggested members to follow.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Invite and Refer Friends"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp49z64ytnr0nznfqz-sm-f09f89e9.webp",
    "position": 194,
-   "caption": "Member search screen with a search bar and a keyboard over matching user profile results."
+   "caption": "Member search screen with a search bar and a keyboard over matching user profile results.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp3t30dxrcbcg1ze85-sm-c2bc11ce.webp",
    "position": 195,
-   "caption": "Permission screen asking the user to allow contact access to find friends."
+   "caption": "Permission screen asking the user to allow contact access to find friends.",
+   "types": [
+    "Feature Info",
+    "Permission"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppqn43nt7bk3164h0a-sm-391f233e.webp",
    "position": 196,
-   "caption": "Empty state screen confirming contacts sync with no connections currently found."
+   "caption": "Empty state screen confirming contacts sync with no connections currently found.",
+   "types": [
+    "Acknowledgement and Success",
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pptbq1y9zgpxq6s399-sm-f3c8fad2.webp",
    "position": 197,
-   "caption": "Connect screen after syncing contacts with suggested members list and Facebook integration option."
+   "caption": "Connect screen after syncing contacts with suggested members list and Facebook integration option.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Invite and Refer Friends"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp9mt9qw5c800sjpva-sm-3fd080ce.webp",
    "position": 198,
-   "caption": "Invite friends screen with scenic header image, referral info, and sharing buttons."
+   "caption": "Invite friends screen with scenic header image, referral info, and sharing buttons.",
+   "types": [
+    "Promotions and Rewards",
+    "Invite and Refer Friends"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppa8x31vmm6954gqn2-sm-745fd06f.webp",
    "position": 199,
-   "caption": "Explanation screen detailing how the invite program works with three numbered steps."
+   "caption": "Explanation screen detailing how the invite program works with three numbered steps.",
+   "types": [
+    "Feature Info",
+    "Invite and Refer Friends"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppsqy37kyxhqda0chs-sm-1071492c.webp",
    "position": 200,
-   "caption": "Invites tracker showing zero trees planted with an invite friends button."
+   "caption": "Invites tracker showing zero trees planted with an invite friends button.",
+   "types": [
+    "Empty State",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppq956gsef9w7fcxmm-sm-dbbfe4dd.webp",
    "position": 201,
-   "caption": "Invites celebration screen with confetti showing one tree planted."
+   "caption": "Invites celebration screen with confetti showing one tree planted.",
+   "types": [
+    "Invite and Refer Friends",
+    "Progress",
+    "Achievements and Awards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppfexe2k7c9zryds3t-sm-3d449dca.webp",
    "position": 202,
-   "caption": "Invites summary displaying a heart tree badge and one tree planted."
+   "caption": "Invites summary displaying a heart tree badge and one tree planted.",
+   "types": [
+    "Progress",
+    "Achievements and Awards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pphya6bprp5560jfxm-sm-5720b0e3.webp",
    "position": 203,
-   "caption": "Empty notifications page with a plant illustration and connect button."
+   "caption": "Empty notifications page with a plant illustration and connect button.",
+   "types": [
+    "Empty State",
+    "Notifications"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppnq9t30we9cx4mctw-sm-815248a4.webp",
    "position": 204,
-   "caption": "Notifications feed showing a new follower alert with a follow back button."
+   "caption": "Notifications feed showing a new follower alert with a follow back button.",
+   "types": [
+    "Notifications",
+    "Followers and Following"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppnhq0axv4y0539gyy-sm-884addce.webp",
    "position": 205,
-   "caption": "Bottom sheet modal introducing free navigation over a map background."
+   "caption": "Bottom sheet modal introducing free navigation over a map background.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp6c58cnk4k28ezezd-sm-ee521650.webp",
    "position": 206,
-   "caption": "Modal sheet with options to select routes from downloads or custom lists."
+   "caption": "Modal sheet with options to select routes from downloads or custom lists.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppfn7rgec687p3h4m1-sm-7f24f9bd.webp",
    "position": 207,
-   "caption": "Trail list showing a card with a photo and details for Eldorado Canyon Trail."
+   "caption": "Trail list showing a card with a photo and details for Eldorado Canyon Trail.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppcf1qxtc41pcngc34-sm-62af3d06.webp",
    "position": 208,
-   "caption": "Topographic map view with route path and elevation profile bottom sheet."
+   "caption": "Topographic map view with route path and elevation profile bottom sheet.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppyhnmrykap4qkvd7g-sm-a5ea352c.webp",
    "position": 209,
-   "caption": "Trail navigation map with a location permission prompt dialog overlay."
+   "caption": "Trail navigation map with a location permission prompt dialog overlay.",
+   "types": [
+    "Permission"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppan3s3gy0eqazx40m-sm-49bfbff2.webp",
    "position": 210,
-   "caption": "Trail map with a dialog asking whether to wait to reach the trail before starting."
+   "caption": "Trail map with a dialog asking whether to wait to reach the trail before starting.",
+   "types": [
+    "Action Option",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppcweycqznnsf2bpyb-sm-01aa2469.webp",
    "position": 211,
-   "caption": "Live GPS navigation tracking screen showing current pace, distance, and elevation profile."
+   "caption": "Live GPS navigation tracking screen showing current pace, distance, and elevation profile.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp42bhgqhpbs22q543-sm-5d21c6b9.webp",
    "position": 212,
-   "caption": "Expanded activity tracking drawer showing settings and route options during a walk."
+   "caption": "Expanded activity tracking drawer showing settings and route options during a walk.",
+   "types": [
+    "Settings and Preferences",
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppth15x1mddjyq2r98-sm-33ac3031.webp",
    "position": 213,
-   "caption": "Paused activity controls with options to resume or finish the tracking session."
+   "caption": "Paused activity controls with options to resume or finish the tracking session.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppd4ryhm73bf35p4sy-sm-e0479082.webp",
    "position": 214,
-   "caption": "Activity settings menu showing route management and a delete activity button."
+   "caption": "Activity settings menu showing route management and a delete activity button.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppfc4d0eheag99dg23-sm-e95e52b3.webp",
    "position": 215,
-   "caption": "Confirmation dialog asking to confirm completion of the activity."
+   "caption": "Confirmation dialog asking to confirm completion of the activity.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp11bk3r5vbhfp5q4x-sm-6aa1b3ed.webp",
    "position": 216,
-   "caption": "Minimal congratulatory screen praising the user for finishing their activity."
+   "caption": "Minimal congratulatory screen praising the user for finishing their activity.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppx6jrsjcd17fhbv15-sm-8b45fffe.webp",
    "position": 217,
-   "caption": "Minimal summary screen displaying recorded distance, elevation gain, and time metrics."
+   "caption": "Minimal summary screen displaying recorded distance, elevation gain, and time metrics.",
+   "types": [
+    "Acknowledgement and Success",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp7ewxp11x63465y32-sm-3c2fa0f2.webp",
    "position": 218,
-   "caption": "Workout stats overview with a bottom sheet prompt asking to rate the trail experience."
+   "caption": "Workout stats overview with a bottom sheet prompt asking to rate the trail experience.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppdc7x97ryx9425cyn-sm-c9801042.webp",
    "position": 219,
-   "caption": "Activity detail post with a photo carousel, title, star rating, tags, and recap banner."
+   "caption": "Activity detail post with a photo carousel, title, star rating, tags, and recap banner.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp1j3zj3bg966gtje2-sm-5284f724.webp",
    "position": 220,
-   "caption": "Activity details with photo header, rating, description text, and persistent recap button."
+   "caption": "Activity details with photo header, rating, description text, and persistent recap button.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": [
+    "Chip",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppprt9wvahhtcxpmcj-sm-fdacb4a1.webp",
    "position": 221,
-   "caption": "Activity summary metrics grid including distance, elevation, moving time, pace, and calories."
+   "caption": "Activity summary metrics grid including distance, elevation, moving time, pace, and calories.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp3e5bnzvfbefkyhdf-sm-853b7b47.webp",
    "position": 222,
-   "caption": "Activity route overview featuring a map showing the completed path and an attached photo gallery."
+   "caption": "Activity route overview featuring a map showing the completed path and an attached photo gallery.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppec1ajqzpjwrm7cwn-sm-35784041.webp",
    "position": 223,
-   "caption": "Bottom sheet list of activity types with radio buttons to select the recorded sport."
+   "caption": "Bottom sheet list of activity types with radio buttons to select the recorded sport.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppz2sn3eaa5zh35r84-sm-595ed76f.webp",
    "position": 224,
-   "caption": "Live share settings sheet with option to enter estimated end time and share link button."
+   "caption": "Live share settings sheet with option to enter estimated end time and share link button.",
+   "types": [
+    "Settings and Preferences",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pptq8fxzp18bd71s8t-sm-3004e507.webp",
    "position": 225,
-   "caption": "Wheel picker overlay to select estimated end date and time for activity live sharing."
+   "caption": "Wheel picker overlay to select estimated end date and time for activity live sharing.",
+   "types": [
+    "Set",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp9r9mgj3atqg280pn-sm-1445cf3d.webp",
    "position": 226,
-   "caption": "Live share bottom sheet with selected end time displayed and confirmation toast at the bottom."
+   "caption": "Live share bottom sheet with selected end time displayed and confirmation toast at the bottom.",
+   "types": [
+    "Acknowledgement and Success",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppz2tth8rzefz7sm2k-sm-93b92386.webp",
    "position": 227,
-   "caption": "Settings sheet for wrong-turn alerts featuring switches for banner and push notifications."
+   "caption": "Settings sheet for wrong-turn alerts featuring switches for banner and push notifications.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pparcb3pgn8gv63ed4-sm-9cfa0699.webp",
    "position": 228,
-   "caption": "Wrong-turn alert settings sheet with both banner and push notification toggles enabled."
+   "caption": "Wrong-turn alert settings sheet with both banner and push notification toggles enabled.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp47asxf0622dj62cd-sm-b89b6036.webp",
    "position": 229,
-   "caption": "Apple Watch pairing screen showing disconnected status and a button to install the watch app."
+   "caption": "Apple Watch pairing screen showing disconnected status and a button to install the watch app.",
+   "types": [
+    "Settings and Preferences",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppcq0xf7pqt9brxj2d-sm-95fb6fa5.webp",
    "position": 230,
-   "caption": "Modal sheet with empty text fields to enter a title and description for a new waypoint."
+   "caption": "Modal sheet with empty text fields to enter a title and description for a new waypoint.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp2q4f95hrknaqtja9-sm-2e2055a9.webp",
    "position": 231,
-   "caption": "Modal sheet with title and address details filled in to save a waypoint."
+   "caption": "Modal sheet with title and address details filled in to save a waypoint.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp3m0jt99ty1kzdhff-sm-62a2e7a0.webp",
    "position": 232,
-   "caption": "Activity menu sheet showing activity options and a toast notification confirming a waypoint was added."
+   "caption": "Activity menu sheet showing activity options and a toast notification confirming a waypoint was added.",
+   "types": [
+    "Acknowledgement and Success",
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppg1a66pcjaqaxked6-sm-c29ff1a6.webp",
    "position": 233,
-   "caption": "GPS details modal listing coordinates, bearing, elevation, battery level, and accuracy."
+   "caption": "GPS details modal listing coordinates, bearing, elevation, battery level, and accuracy.",
+   "types": [
+    "Feature Info",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppn9myvvv9kym9gc6w-sm-fd111201.webp",
    "position": 234,
-   "caption": "Confirmation dialog asking to permanently delete an ongoing activity."
+   "caption": "Confirmation dialog asking to permanently delete an ongoing activity.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppwfrbaaq7v9twqswd-sm-5515fc4d.webp",
    "position": 235,
-   "caption": "Trail review rating step with five stars, feedback tag chips, and a next button."
+   "caption": "Trail review rating step with five stars, feedback tag chips, and a next button.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp6p8gvt2braa55kh9-sm-267cc7c1.webp",
    "position": 236,
-   "caption": "Trail review rating step with five stars selected and multiple amenity chips checked."
+   "caption": "Trail review rating step with five stars selected and multiple amenity chips checked.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppz32esw4xnzyx25k6-sm-e8098430.webp",
    "position": 237,
-   "caption": "Photo sharing step with an add button and empty photo placeholders."
+   "caption": "Photo sharing step with an add button and empty photo placeholders.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppb9h0bg7g3q8vmzp6-sm-7a44f9a4.webp",
    "position": 238,
-   "caption": "Photo upload step showing uploaded images with remove icons and cover photo badge."
+   "caption": "Photo upload step showing uploaded images with remove icons and cover photo badge.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppgqkghfjg54jnmvse-sm-af1fd7e9.webp",
    "position": 239,
-   "caption": "Text review screen with an empty multi-line text input field and placeholder tips."
+   "caption": "Text review screen with an empty multi-line text input field and placeholder tips.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppt8ct95065rfp9zcm-sm-a948029b.webp",
    "position": 240,
-   "caption": "Text review step containing written details about a walk and nearby coffee shop."
+   "caption": "Text review step containing written details about a walk and nearby coffee shop.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp2z736y01chs9qcfd-sm-593d3e98.webp",
    "position": 241,
-   "caption": "Thank you confirmation screen with a dandelion illustration appreciating community reviews."
+   "caption": "Thank you confirmation screen with a dandelion illustration appreciating community reviews.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp36wp41qr7mqyj20z-sm-ba9b85ae.webp",
    "position": 242,
-   "caption": "Intro screen for an activity recap with walk title, date, and share button."
+   "caption": "Intro screen for an activity recap with walk title, date, and share button.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pppzn3pe683194e2e3-sm-00ac9fac.webp",
    "position": 243,
-   "caption": "Activity recap showing 3D satellite route overlay with distance, time, and elevation gain stats."
+   "caption": "Activity recap showing 3D satellite route overlay with distance, time, and elevation gain stats.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppxpms7r9xk52jv39p-sm-0ec0ff7c.webp",
    "position": 244,
-   "caption": "Carousel preview of customizable activity cards with stats and map route to share."
+   "caption": "Carousel preview of customizable activity cards with stats and map route to share.",
+   "types": [
+    "Share"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp5pey1hfe5e6r4yhn-sm-6764e57b.webp",
    "position": 245,
-   "caption": "Activity sharing carousel showing a simplified map style card option with stats."
+   "caption": "Activity sharing carousel showing a simplified map style card option with stats.",
+   "types": [
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppv4q0gwztrqs1stt1-sm-244b8f4d.webp",
    "position": 246,
-   "caption": "Activity detail screen with bottom sheet displaying trail crew members."
+   "caption": "Activity detail screen with bottom sheet displaying trail crew members.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppehew7d5adpaj9855-sm-111e1441.webp",
    "position": 247,
-   "caption": "Activity detail screen with a toast notification confirming link copied."
+   "caption": "Activity detail screen with a toast notification confirming link copied.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp25dnd876q8jn79q4-sm-eff4080e.webp",
    "position": 248,
-   "caption": "Action sheet with options to edit, get directions, navigate, suggest trail, or delete an activity."
+   "caption": "Action sheet with options to edit, get directions, navigate, suggest trail, or delete an activity.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppprs2sqnwk25akdt7-sm-94e1c06a.webp",
    "position": 249,
-   "caption": "Form to edit activity name, activity type, attached photos, notes, and privacy level."
+   "caption": "Form to edit activity name, activity type, attached photos, notes, and privacy level.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp9v00k0zssr9qnt81-sm-99c31ab5.webp",
    "position": 250,
-   "caption": "Scrolled view of activity edit form showing notes, privacy level, and a delete activity option."
+   "caption": "Scrolled view of activity edit form showing notes, privacy level, and a delete activity option.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppk261k6ymxbaq16er-sm-b97780a4.webp",
    "position": 251,
-   "caption": "Confirmation alert asking whether to permanently delete the completed activity."
+   "caption": "Confirmation alert asking whether to permanently delete the completed activity.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppehva647cgm1kmh7e-sm-685858b3.webp",
    "position": 252,
-   "caption": "Saved collections tab displaying lists including Favorites, Custom routes, and saved trails."
+   "caption": "Saved collections tab displaying lists including Favorites, Custom routes, and saved trails.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp8kjgm6eq5m12m8ax-sm-9231bef4.webp",
    "position": 253,
-   "caption": "Areas tab in saved section promoting offline map areas feature with an explore button."
+   "caption": "Areas tab in saved section promoting offline map areas feature with an explore button.",
+   "types": [
+    "Empty State",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppvqst9cx3d40y97k2-sm-16fae860.webp",
    "position": 254,
-   "caption": "Saved areas tab showing a search bar and a card for Liberty State Park with trail count."
+   "caption": "Saved areas tab showing a search bar and a card for Liberty State Park with trail count.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp1v931sfy9ycmgp0m-sm-e3474ec7.webp",
    "position": 255,
-   "caption": "Empty state for saved parks with a tent illustration and a prompt to explore and download parks."
+   "caption": "Empty state for saved parks with a tent illustration and a prompt to explore and download parks.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppqdg9w3nwqcpdkt1n-sm-e7aeb0da.webp",
    "position": 256,
-   "caption": "Saved parks list displaying a search bar and a card for Bromo Tengger Semeru National Park."
+   "caption": "Saved parks list displaying a search bar and a card for Bromo Tengger Semeru National Park.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppfw6qb8bbxhbbfk1g-sm-cfb73349.webp",
    "position": 257,
-   "caption": "Downloaded trails list featuring a completed trail card with rating, distance, and duration."
+   "caption": "Downloaded trails list featuring a completed trail card with rating, distance, and duration.",
+   "types": [],
+   "elements": [
+    "Badge",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pphe5qghaqxxk2eqmx-sm-19dc052d.webp",
    "position": 258,
-   "caption": "Favorites empty state with a backpack icon and a button inviting the user to explore trails."
+   "caption": "Favorites empty state with a backpack icon and a button inviting the user to explore trails.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppfzhx45t2b9mayrbk-sm-b0a9af11.webp",
    "position": 259,
-   "caption": "Custom routes and maps list with a build route shortcut and an existing custom route card."
+   "caption": "Custom routes and maps list with a build route shortcut and an existing custom route card.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppaam2jp5prthg28av-sm-0a6191bc.webp",
    "position": 260,
-   "caption": "Custom routes feed showing interactive map preview cards and a floating map button."
+   "caption": "Custom routes feed showing interactive map preview cards and a floating map button.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppfqha0qqhde6brzr3-sm-285a2bd8.webp",
    "position": 261,
-   "caption": "Trail collection list with saved trails, photos, details, and action buttons."
+   "caption": "Trail collection list with saved trails, photos, details, and action buttons.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp3jh63rzesbet9hv1-sm-1da53abb.webp",
    "position": 262,
-   "caption": "End of a saved trail list with a prompt to explore and add more trails."
+   "caption": "End of a saved trail list with a prompt to explore and add more trails.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppj7hrcpqqtqhjhpc6-sm-fa6eff9f.webp",
    "position": 263,
-   "caption": "Bottom sheet overlay presenting options to invite collaborators or share a view-only list."
+   "caption": "Bottom sheet overlay presenting options to invite collaborators or share a view-only list.",
+   "types": [
+    "Action Option",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp7r4ejpv6ssymphk4-sm-b3220f80.webp",
    "position": 264,
-   "caption": "Modal dialog prompting to invite collaborators to edit and share the list."
+   "caption": "Modal dialog prompting to invite collaborators to edit and share the list.",
+   "types": [
+    "Confirmation",
+    "Invite and Refer Friends"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppecjqp8gws7bwsssz-sm-dd97172f.webp",
    "position": 265,
-   "caption": "Saved trail list showing updated collaborator avatars at the top."
+   "caption": "Saved trail list showing updated collaborator avatars at the top.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppyg470cyx94pxw4c4-sm-7eb89be7.webp",
    "position": 266,
-   "caption": "Bottom sheet listing current collaborators and options to add or manage them."
+   "caption": "Bottom sheet listing current collaborators and options to add or manage them.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppy418yh7sm779rpk9-sm-8e2f11ac.webp",
    "position": 267,
-   "caption": "Confirmation dialog asking to remove a collaborator from the list."
+   "caption": "Confirmation dialog asking to remove a collaborator from the list.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp9p1dhgq6ee177dac-sm-49390dc6.webp",
    "position": 268,
-   "caption": "Collaborators sheet displaying a success toast confirming collaborator removal."
+   "caption": "Collaborators sheet displaying a success toast confirming collaborator removal.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppsecx7cdc2az282rg-sm-e020c48c.webp",
    "position": 269,
-   "caption": "Trail list with a bottom sheet showing sorting options."
+   "caption": "Trail list with a bottom sheet showing sorting options.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppqj7f9bfgqfxbe6cp-sm-21d3ba23.webp",
    "position": 270,
-   "caption": "Trail list showing saved trails with download and map buttons."
+   "caption": "Trail list showing saved trails with download and map buttons.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppp45hz9ybcy6ncc5k-sm-299d643a.webp",
    "position": 271,
-   "caption": "Saved list with an action sheet offering options to edit or share."
+   "caption": "Saved list with an action sheet offering options to edit or share.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppjy9abw2hd233vbsr-sm-be197555.webp",
    "position": 272,
-   "caption": "Form for editing list details including name, description, and privacy level."
+   "caption": "Form for editing list details including name, description, and privacy level.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppavhzmwsv3ndxygk7-sm-0801f8b8.webp",
    "position": 273,
-   "caption": "Form for editing list details with updated description text."
+   "caption": "Form for editing list details with updated description text.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppbqhkesrrvkjeks80-sm-4c9b709d.webp",
    "position": 274,
-   "caption": "Saved trail list displaying updated description and saved items."
+   "caption": "Saved trail list displaying updated description and saved items.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppbv7bs7va7j3ag2c4-sm-c23842dc.webp",
    "position": 275,
-   "caption": "Confirmation dialog asking to confirm list deletion."
+   "caption": "Confirmation dialog asking to confirm list deletion.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pptc1sjnbjs8v49scw-sm-d12bd774.webp",
    "position": 276,
-   "caption": "Trail details view displaying a toast notification that the item was removed from favorites."
+   "caption": "Trail details view displaying a toast notification that the item was removed from favorites.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppk17xrpbrvwch0nx8-sm-83c74bfb.webp",
    "position": 277,
-   "caption": "Full screen map view showing downloaded areas with tab navigation and map layer controls."
+   "caption": "Full screen map view showing downloaded areas with tab navigation and map layer controls.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pprmneny47vq3st93y-sm-792790f9.webp",
    "position": 278,
-   "caption": "User profile screen with stats, follower counts, and an empty trail journal promotion card."
+   "caption": "User profile screen with stats, follower counts, and an empty trail journal promotion card.",
+   "types": [
+    "My Account and Profile",
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppcqtfrg3xgtef7jz3-sm-ec3e2cc0.webp",
    "position": 279,
-   "caption": "Profile detail card showcasing trail tracking stats and a call-to-action button to try Navigator."
+   "caption": "Profile detail card showcasing trail tracking stats and a call-to-action button to try Navigator.",
+   "types": [
+    "My Account and Profile",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pptbjm74d5b3rmdc43-sm-6283a5c4.webp",
    "position": 280,
-   "caption": "User profile with follower count, yearly activity stats, and a feed tab."
+   "caption": "User profile with follower count, yearly activity stats, and a feed tab.",
+   "types": [
+    "My Account and Profile",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppyca9bmmd4xcvx74p-sm-80ed8212.webp",
    "position": 281,
-   "caption": "Activity feed item showing photo, walking stats, recap button, and user note."
+   "caption": "Activity feed item showing photo, walking stats, recap button, and user note.",
+   "types": [
+    "My Account and Profile",
+    "Social Feed"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppb92rzkfpvjfwwjs6-sm-89f3ca17.webp",
    "position": 282,
-   "caption": "Activity stream showing completed trail post with waterfall photo, like, and comment options."
+   "caption": "Activity stream showing completed trail post with waterfall photo, like, and comment options.",
+   "types": [
+    "Social Feed"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp93w944j1mhe077rb-sm-5a793876.webp",
    "position": 283,
-   "caption": "Grid of uploaded user photos under the profile photos tab."
+   "caption": "Grid of uploaded user photos under the profile photos tab.",
+   "types": [
+    "My Account and Profile",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppxed8ferfz630d96n-sm-831f6021.webp",
    "position": 284,
-   "caption": "Profile reviews tab displaying star rating distribution and a written trail review."
+   "caption": "Profile reviews tab displaying star rating distribution and a written trail review.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppq3qb6as84s4d6gdd-sm-de0ee912.webp",
    "position": 285,
-   "caption": "Activities tab displaying a search bar and a logged walking activity card."
+   "caption": "Activities tab displaying a search bar and a logged walking activity card.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp7w8w71hp3szf890w-sm-f1899997.webp",
    "position": 286,
-   "caption": "Completed trails tab featuring a search bar and a completed trail summary card."
+   "caption": "Completed trails tab featuring a search bar and a completed trail summary card.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppzybq4qee9qs7p8h2-sm-36b10899.webp",
    "position": 287,
-   "caption": "User profile with an action sheet menu to take a new photo, select photo, or view in full screen."
+   "caption": "User profile with an action sheet menu to take a new photo, select photo, or view in full screen.",
+   "types": [
+    "My Account and Profile",
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp8smve2p4vfmte4kw-sm-566cd6d5.webp",
    "position": 288,
-   "caption": "Move and scale image crop tool with a circular mask preview."
+   "caption": "Move and scale image crop tool with a circular mask preview.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp8z8bex8anrh5qe3z-sm-a638b801.webp",
    "position": 289,
-   "caption": "User profile showing updated avatar photo, activity stats, and photo feed tabs."
+   "caption": "User profile showing updated avatar photo, activity stats, and photo feed tabs.",
+   "types": [
+    "My Account and Profile",
+    "Dashboard"
+   ],
+   "elements": [
+    "Divider",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp7bzcqa9ncmrw7rb9-sm-434630a3.webp",
    "position": 290,
-   "caption": "Achievements section displaying a tree badge for longest activity above a progress preview sheet."
+   "caption": "Achievements section displaying a tree badge for longest activity above a progress preview sheet.",
+   "types": [
+    "Progress",
+    "Achievements and Awards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppw6k8nd9q4n0v83av-sm-1b0e7a3f.webp",
    "position": 291,
-   "caption": "Achievements carousel showing a leaf badge for most elevation gain."
+   "caption": "Achievements carousel showing a leaf badge for most elevation gain.",
+   "types": [
+    "Progress",
+    "Achievements and Awards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp4thptqzp6v8wtj0f-sm-b946808c.webp",
    "position": 292,
-   "caption": "End of achievements carousel with a prompt to unlock more badges."
+   "caption": "End of achievements carousel with a prompt to unlock more badges.",
+   "types": [
+    "Progress",
+    "Achievements and Awards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp62xzvw1f956ftyt0-sm-adb1c2c4.webp",
    "position": 293,
-   "caption": "Activity progress screen for 2025 with monthly bar charts and summary metric cards."
+   "caption": "Activity progress screen for 2025 with monthly bar charts and summary metric cards.",
+   "types": [
+    "Charts",
+    "Dashboard",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppxw937d048qfgepfh-sm-35450b49.webp",
    "position": 294,
-   "caption": "Activity progress screen for 2024 displaying monthly breakdown and total stats."
+   "caption": "Activity progress screen for 2024 displaying monthly breakdown and total stats.",
+   "types": [
+    "Charts",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp8s6wmnf8x2n0b4pa-sm-e809c3ec.webp",
    "position": 295,
-   "caption": "All-time activity progress dashboard with multi-year bar chart and cumulative metrics."
+   "caption": "All-time activity progress dashboard with multi-year bar chart and cumulative metrics.",
+   "types": [
+    "Charts",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp10xajcmem43yhdpa-sm-a4eb93e9.webp",
    "position": 296,
-   "caption": "User profile with an open action sheet offering options to share or edit profile."
+   "caption": "User profile with an open action sheet offering options to share or edit profile.",
+   "types": [
+    "My Account and Profile",
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppvgez4s6f7x4pymav-sm-d24c8357.webp",
    "position": 297,
-   "caption": "Edit profile form with fields for personal information, location, and favorite activity chips."
+   "caption": "Edit profile form with fields for personal information, location, and favorite activity chips.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp0qys2nacg8hz1heg-sm-bd5e4b99.webp",
    "position": 298,
-   "caption": "Edit profile form showing several activity chips selected."
+   "caption": "Edit profile form showing several activity chips selected.",
+   "types": [
+    "Settings and Preferences",
+    "Edit",
+    "Select"
+   ],
+   "elements": [
+    "Text Field",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pptbjm74d5b3rmdc43-sm-6283a5c4.webp",
    "position": 299,
-   "caption": "Updated user profile showing activity statistics, feed tab, and navigation options."
+   "caption": "Updated user profile showing activity statistics, feed tab, and navigation options.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp978ry45vgttmjb0n-sm-4a5fe196.webp",
    "position": 300,
-   "caption": "Settings menu showing preferences and account options in stacked rows."
+   "caption": "Settings menu showing preferences and account options in stacked rows.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp1jq8agj3yr2dadfn-sm-633352aa.webp",
    "position": 301,
-   "caption": "Account settings list showing connected services, notifications, and subscription options."
+   "caption": "Account settings list showing connected services, notifications, and subscription options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pprthnxhv38448p6fv-sm-c9c5a751.webp",
    "position": 302,
-   "caption": "Settings section displaying data, legal, and support options with a log out button."
+   "caption": "Settings section displaying data, legal, and support options with a log out button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pphzeqvxn9wkkf3twb-sm-9bbf551e.webp",
    "position": 303,
-   "caption": "Radio button options for selecting Imperial or Metric measurement units."
+   "caption": "Radio button options for selecting Imperial or Metric measurement units.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp9t5h8nw25dbn7dhs-sm-5a6f192b.webp",
    "position": 304,
-   "caption": "Units selection screen with Metric option selected via radio button."
+   "caption": "Units selection screen with Metric option selected via radio button.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pptbncgr0va598sr1q-sm-d8cffd5c.webp",
    "position": 305,
-   "caption": "Form with empty text fields for height, weight, and birthday, followed by a save button."
+   "caption": "Form with empty text fields for height, weight, and birthday, followed by a save button.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pps6we98gz8d57cd8b-sm-d0084381.webp",
    "position": 306,
-   "caption": "Calorie info form filled with height, weight, and birthday details above a save button."
+   "caption": "Calorie info form filled with height, weight, and birthday details above a save button.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppz7zb43xmkh6y7bk0-sm-377d597a.webp",
    "position": 307,
-   "caption": "Options to log in with Facebook and sync Facebook friends."
+   "caption": "Options to log in with Facebook and sync Facebook friends.",
+   "types": [
+    "Settings and Preferences",
+    "Invite and Refer Friends"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppfkgmcj070rxaejm3-sm-047c90d4.webp",
    "position": 308,
-   "caption": "Contacts sync settings showing a toggle switch and an option to remove synced contacts."
+   "caption": "Contacts sync settings showing a toggle switch and an option to remove synced contacts.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppbz108k7npvhe45ss-sm-307d4a0e.webp",
    "position": 309,
-   "caption": "Checklist of push notification categories and topics."
+   "caption": "Checklist of push notification categories and topics.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppk254bhknnpx8ws32-sm-cdc5cfcf.webp",
    "position": 310,
-   "caption": "Privacy settings list with dropdown buttons to set visibility for community and content."
+   "caption": "Privacy settings list with dropdown buttons to set visibility for community and content.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppnbx759zva2krmk76-sm-6d63cb41.webp",
    "position": 311,
-   "caption": "Confirmation dialog prompt asking to delete account with warning details."
+   "caption": "Confirmation dialog prompt asking to delete account with warning details.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pprkj4dpggf4sfneps-sm-43fea9bf.webp",
    "position": 312,
-   "caption": "Bottom sheet modal offering multiple sign-in and sign-up options."
+   "caption": "Bottom sheet modal offering multiple sign-in and sign-up options.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppsjazn3yf02wxz6ad-sm-94f4cd70.webp",
    "position": 313,
-   "caption": "Email address input field with a disabled Continue button."
+   "caption": "Email address input field with a disabled Continue button.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppcw63x23js40gkgjp-sm-d089564f.webp",
    "position": 314,
-   "caption": "Email input field filled with an address and the virtual keyboard open."
+   "caption": "Email input field filled with an address and the virtual keyboard open.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppsqqb3m3wx5dhp5dd-sm-a43ead19.webp",
    "position": 315,
-   "caption": "Password entry form with an empty input field and forgot password link."
+   "caption": "Password entry form with an empty input field and forgot password link.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp9fpqb7psj9qy42j1-sm-56e31f5a.webp",
    "position": 316,
-   "caption": "Password input step with an active Continue button."
+   "caption": "Password input step with an active Continue button.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   }
  ]
 }

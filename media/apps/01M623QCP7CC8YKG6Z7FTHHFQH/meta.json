@@ -14,1632 +14,3316 @@
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppxbsqncmwfcyy6v44-lg-81b56e77.webp",
    "position": 1,
-   "caption": "Welcome page with logo, tagline, calendar and phone illustration, and email, Apple and Google sign-in buttons."
+   "caption": "Welcome page with logo, tagline, calendar and phone illustration, and email, Apple and Google sign-in buttons.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Illustration",
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp5pp1ge60xc0s2qsf-lg-b2785429.webp",
    "position": 2,
-   "caption": "Welcome page with a popup menu offering log in or sign up with email above Apple and Google buttons."
+   "caption": "Welcome page with a popup menu offering log in or sign up with email above Apple and Google buttons.",
+   "types": [
+    "Signup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp0ewzwydmf77xrby5-lg-62689be2.webp",
    "position": 3,
-   "caption": "Sign up form with empty email and password fields, a show-password icon and keyboard open."
+   "caption": "Sign up form with empty email and password fields, a show-password icon and keyboard open.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp468j2qrfbshwfqnk-lg-fb72ae0b.webp",
    "position": 4,
-   "caption": "Sign up form with filled email and password fields and a red sign up button."
+   "caption": "Sign up form with filled email and password fields and a red sign up button.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppwm35ng2fy943vs9m-lg-14135fc2.webp",
    "position": 5,
-   "caption": "Sign up form dimmed by a gray overlay with a spinner while the account is created."
+   "caption": "Sign up form dimmed by a gray overlay with a spinner while the account is created.",
+   "types": [
+    "Signup",
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppcbp8xkgv1dew26sr-lg-065f5c3e.webp",
    "position": 6,
-   "caption": "Check your email prompt with an envelope illustration and resend, refresh and change account buttons."
+   "caption": "Check your email prompt with an envelope illustration and resend, refresh and change account buttons.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Button",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppqjhjc2wmrjkprvka-lg-6ac7c651.webp",
    "position": 7,
-   "caption": "Welcome step with a checklist of crossed-off benefits, a progress bar and a Let's go button."
+   "caption": "Welcome step with a checklist of crossed-off benefits, a progress bar and a Let's go button.",
+   "types": [
+    "Account Setup",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pprxm2s50esbm55r79-lg-78617e15.webp",
    "position": 8,
-   "caption": "Name entry step with a profile photo placeholder, camera button, filled name field and progress bar."
+   "caption": "Name entry step with a profile photo placeholder, camera button, filled name field and progress bar.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp60scnnnkkpmw2zsm-lg-63fc3a04.webp",
    "position": 9,
-   "caption": "Empty name field with placeholder text, avatar placeholder with camera button and a disabled Next button."
+   "caption": "Empty name field with placeholder text, avatar placeholder with camera button and a disabled Next button.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppzpyk0rntxw7cbv33-lg-cddaf794.webp",
    "position": 10,
-   "caption": "Name field filled with a full name, clear button, avatar placeholder and an active Next button."
+   "caption": "Name field filled with a full name, clear button, avatar placeholder and an active Next button.",
+   "types": [
+    "Account Setup",
+    "Progress"
+   ],
+   "elements": [
+    "Text Field",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppbnh0515z7ymf1e7w-lg-eb1707c4.webp",
    "position": 11,
-   "caption": "Usage question with two illustrated option cards, For Myself and With My Team, and a disabled Next button."
+   "caption": "Usage question with two illustrated option cards, For Myself and With My Team, and a disabled Next button.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppyp3zmvaj8rxecwh7-lg-a800d3b2.webp",
    "position": 12,
-   "caption": "Usage question with the For Myself option selected and checked, plus an active Next button."
+   "caption": "Usage question with the For Myself option selected and checked, plus an active Next button.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp38vwa46nh18yjc70-lg-f40cb9f3.webp",
    "position": 13,
-   "caption": "Notification setup with a sample alert preview, morning and evening reminders and a daily email toggle."
+   "caption": "Notification setup with a sample alert preview, morning and evening reminders and a daily email toggle.",
+   "types": [
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppada26cthp5h5fr9t-lg-14144fff.webp",
    "position": 14,
-   "caption": "Welcome bottom sheet with an intro video thumbnail, presenter photo and an I'm Ready button."
+   "caption": "Welcome bottom sheet with an intro video thumbnail, presenter photo and an I'm Ready button.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Animation and Video"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp123g489stwe56b5t-lg-4a91dce8.webp",
    "position": 15,
-   "caption": "Empty inbox with a tray illustration, falling confetti, add task button and bottom tab bar."
+   "caption": "Empty inbox with a tray illustration, falling confetti, add task button and bottom tab bar.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp56qebme4d0kxdh06-lg-0ef7974e.webp",
    "position": 16,
-   "caption": "Empty inbox with an illustrated tray, a short tip about quick task capture and a red add button."
+   "caption": "Empty inbox with an illustrated tray, a short tip about quick task capture and a red add button.",
+   "types": [
+    "Empty State",
+    "Home"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp8ftasykcwb1rzmfp-lg-a64a1059.webp",
    "position": 17,
-   "caption": "Morning task overview setting with the notification toggle on and an 8:00 AM send time."
+   "caption": "Morning task overview setting with the notification toggle on and an 8:00 AM send time.",
+   "types": [
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp2yz5bgn5f0va56xf-lg-be0b0a41.webp",
    "position": 18,
-   "caption": "Morning task overview setting with the notification toggle switched off and an 8:00 AM time."
+   "caption": "Morning task overview setting with the notification toggle switched off and an 8:00 AM time.",
+   "types": [
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppf9qze82943xj15pw-lg-303e0826.webp",
    "position": 19,
-   "caption": "Onboarding step for enabling notifications, with a sample alert and morning, evening and email options."
+   "caption": "Onboarding step for enabling notifications, with a sample alert and morning, evening and email options.",
+   "types": [
+    "Account Setup",
+    "Permission",
+    "Notifications"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppb8grk337yg1gyfdb-lg-aad60d42.webp",
    "position": 20,
-   "caption": "Empty quick add task sheet with Date, Deadline, Priority and Reminder chips above the keyboard."
+   "caption": "Empty quick add task sheet with Date, Deadline, Priority and Reminder chips above the keyboard.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp57rqy58129hk6d8k-sm-9b6349e4.webp",
    "position": 21,
-   "caption": "Priority suggestion menu with four colored flag levels above a task entry sheet."
+   "caption": "Priority suggestion menu with four colored flag levels above a task entry sheet.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppf7mm656ahmbh5r7w-sm-c7c7cd69.webp",
    "position": 22,
-   "caption": "Task entry sheet with P1 priority token highlighted in the input and priority chip set."
+   "caption": "Task entry sheet with P1 priority token highlighted in the input and priority chip set.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppw12k0exrvs2vnh0k-sm-bcb528ad.webp",
    "position": 23,
-   "caption": "Label suggestion popup offering to add a college label while typing a task."
+   "caption": "Label suggestion popup offering to add a college label while typing a task.",
+   "types": [],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp3yhmdh96dxx2se9q-sm-d0cceb00.webp",
    "position": 24,
-   "caption": "Typed task with highlighted due date, priority and label tokens parsed into chips."
+   "caption": "Typed task with highlighted due date, priority and label tokens parsed into chips.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp4ggfyh4f7rhhttm7-sm-857d0fc0.webp",
    "position": 25,
-   "caption": "New task sheet with title, description, due date, priority and reminder filled in."
+   "caption": "New task sheet with title, description, due date, priority and reminder filled in.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp03pqeqtf118j48wb-sm-250fcedb.webp",
    "position": 26,
-   "caption": "Toast confirming the task was added to Inbox, with the new task listed and a blank add sheet."
+   "caption": "Toast confirming the task was added to Inbox, with the new task listed and a blank add sheet.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pps9mz68eyc5sjyssg-sm-d39d0a96.webp",
    "position": 27,
-   "caption": "Task detail sheet listing description, project, due date, priority, label and reminder."
+   "caption": "Task detail sheet listing description, project, due date, priority, label and reminder.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppqhd52mjvff4qzmqd-sm-1d3720c3.webp",
    "position": 28,
-   "caption": "Task detail with description, project, due date, priority flag, label, reminder and sub-task section."
+   "caption": "Task detail with description, project, due date, priority flag, label, reminder and sub-task section.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppwvh7snbkft00d7sx-sm-aaa245ae.webp",
    "position": 29,
-   "caption": "Date sheet with quick options like Today and Next Week, a monthly calendar, and time and repeat rows."
+   "caption": "Date sheet with quick options like Today and Next Week, a monthly calendar, and time and repeat rows.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppcg4df0v50zacbk5q-sm-b1b0fa7a.webp",
    "position": 30,
-   "caption": "Expanded date picker with quick date shortcuts, a scrolling calendar, and time and repeat options."
+   "caption": "Expanded date picker with quick date shortcuts, a scrolling calendar, and time and repeat options.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp79psd50e2c61rcz3-sm-8742ab79.webp",
    "position": 31,
-   "caption": "Date picker with Feb 12 selected and highlighted in red, showing the task count for that day."
+   "caption": "Date picker with Feb 12 selected and highlighted in red, showing the task count for that day.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppkqpc5mnt02jwhwde-sm-258579cd.webp",
    "position": 32,
-   "caption": "Date picker with Feb 12 selected and a 2:00–3:00 PM time slot added for the task."
+   "caption": "Date picker with Feb 12 selected and a 2:00–3:00 PM time slot added for the task.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppgkt7wt5mq253cabd-sm-217763bb.webp",
    "position": 33,
-   "caption": "Repeat menu over the calendar offering daily, weekly, weekday, monthly, yearly and custom options."
+   "caption": "Repeat menu over the calendar offering daily, weekly, weekday, monthly, yearly and custom options.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp4dn74mxee223mgzr-sm-c5eb5b16.webp",
    "position": 34,
-   "caption": "Calendar marking repeating weekday dates with dashed circles after an every-weekday repeat is chosen."
+   "caption": "Calendar marking repeating weekday dates with dashed circles after an every-weekday repeat is chosen.",
+   "types": [
+    "Calendar",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppktaa7prq5zcxryjn-sm-d055db5e.webp",
    "position": 35,
-   "caption": "Quick add task sheet with a scheduled recurring date chip, deadline option and keyboard open."
+   "caption": "Quick add task sheet with a scheduled recurring date chip, deadline option and keyboard open.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp0mxegcepp2yksxs5-sm-80ca9e6b.webp",
    "position": 36,
-   "caption": "Date entry with typed text \"Fri\" suggesting Friday Feb 6, a recurring dates tip and a keyboard."
+   "caption": "Date entry with typed text \"Fri\" suggesting Friday Feb 6, a recurring dates tip and a keyboard.",
+   "types": [
+    "Search",
+    "Date and Time"
+   ],
+   "elements": [
+    "Search Bar",
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp4r40y9sf2cb6xyfg-sm-c168f2c5.webp",
    "position": 37,
-   "caption": "Time settings for a task with a set time, an off Add Duration toggle and a time zone row."
+   "caption": "Time settings for a task with a set time, an off Add Duration toggle and a time zone row.",
+   "types": [
+    "Set",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp4d5g8e2xhfg7wv50-sm-3925eba1.webp",
    "position": 38,
-   "caption": "Task time settings with duration on, a 1 hour wheel picker and start and end times shown."
+   "caption": "Task time settings with duration on, a 1 hour wheel picker and start and end times shown.",
+   "types": [
+    "Set",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp427gbmyq5ee35pz2-sm-984b5142.webp",
    "position": 39,
-   "caption": "Duration wheel picker set to 2 hours, updating the task time range to 10:28 AM to 12:28 PM."
+   "caption": "Duration wheel picker set to 2 hours, updating the task time range to 10:28 AM to 12:28 PM.",
+   "types": [
+    "Set",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppm2vwrdw7d1bgx87p-sm-a91cb549.webp",
    "position": 40,
-   "caption": "Task date picker with quick date options, a monthly calendar, a set time range and a repeat option."
+   "caption": "Task date picker with quick date options, a monthly calendar, a set time range and a repeat option.",
+   "types": [
+    "Calendar",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppsw8evrapgd2wjz0p-sm-f0cc9018.webp",
    "position": 41,
-   "caption": "Quick add task sheet with a title field, chips for deadline, priority and reminders, and a keyboard."
+   "caption": "Quick add task sheet with a title field, chips for deadline, priority and reminders, and a keyboard.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp76ypaaeve9ctavv2-sm-f097d8b8.webp",
    "position": 42,
-   "caption": "Reminders sheet listing suggested times like in 5 minutes, later, tomorrow and next week, plus a custom option."
+   "caption": "Reminders sheet listing suggested times like in 5 minutes, later, tomorrow and next week, plus a custom option.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppwf2ddn0k355d1h42-sm-72e4b23f.webp",
    "position": 43,
-   "caption": "Reminders sheet showing one added reminder for tomorrow at 9:00 AM with an option to add another."
+   "caption": "Reminders sheet showing one added reminder for tomorrow at 9:00 AM with an option to add another.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pppxmqfhgv631707s9-sm-7d73346c.webp",
    "position": 44,
-   "caption": "Date and time picker with a monthly calendar, time chip, urgent alert toggle and a natural language field."
+   "caption": "Date and time picker with a monthly calendar, time chip, urgent alert toggle and a natural language field.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp7f9phy712cn0t090-sm-6a21940d.webp",
    "position": 45,
-   "caption": "Calendar date picker with February 19 selected at 2:00 PM and an urgent reminder toggle below."
+   "caption": "Calendar date picker with February 19 selected at 2:00 PM and an urgent reminder toggle below.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": [
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppwh73xefnexrxsxkp-sm-835d170a.webp",
    "position": 46,
-   "caption": "Reminders list with two set reminders, tomorrow 9:00 AM and Feb 19 2:00 PM, and an add option."
+   "caption": "Reminders list with two set reminders, tomorrow 9:00 AM and Feb 19 2:00 PM, and an add option.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp3e332kzqr9by5g7p-sm-7f0dd95d.webp",
    "position": 47,
-   "caption": "Quick add task sheet with a reminders chip showing a count of 2 above the keyboard."
+   "caption": "Quick add task sheet with a reminders chip showing a count of 2 above the keyboard.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppndbdn6cgh3nfxcqj-sm-4b76bed4.webp",
    "position": 48,
-   "caption": "Bottom sheet introducing urgent reminders with a phone mockup of a full-screen alarm and enable button."
+   "caption": "Bottom sheet introducing urgent reminders with a phone mockup of a full-screen alarm and enable button.",
+   "types": [
+    "Feature Info",
+    "Permission"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppk5em58w8mvr6gn8s-sm-72618184.webp",
    "position": 49,
-   "caption": "Date and time picker calendar with a time field and an urgent reminder toggle switched on."
+   "caption": "Date and time picker calendar with a time field and an urgent reminder toggle switched on.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppmt9me0za2bzw2ysn-sm-ef1b5429.webp",
    "position": 50,
-   "caption": "Task entry sheet with keyboard and a menu open showing labels, location and edit task actions options."
+   "caption": "Task entry sheet with keyboard and a menu open showing labels, location and edit task actions options.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppfgphcap6999c2fye-sm-5e3b10f8.webp",
    "position": 51,
-   "caption": "Location reminders sheet with current location option and an address search field with keyboard open."
+   "caption": "Location reminders sheet with current location option and an address search field with keyboard open.",
+   "types": [],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppx5bad8b9v12a6tjf-sm-3680b47d.webp",
    "position": 52,
-   "caption": "Location reminders sheet showing an address search result below the current location option."
+   "caption": "Location reminders sheet showing an address search result below the current location option.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp711d5d3yhky4dwfb-sm-4b563df6.webp",
    "position": 53,
-   "caption": "Selected address with a map showing a pin and radius plus an arriving or leaving toggle."
+   "caption": "Selected address with a map showing a pin and radius plus an arriving or leaving toggle.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp6gxfg2xjwj73kp28-sm-dd66f15c.webp",
    "position": 54,
-   "caption": "Location reminders list with one saved arriving address, a remove icon and an add option."
+   "caption": "Location reminders list with one saved arriving address, a remove icon and an add option.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppvpgzyc1j67aaxhkd-sm-27b04475.webp",
    "position": 55,
-   "caption": "Task entry sheet with keyboard and an attached arriving location reminder chip."
+   "caption": "Task entry sheet with keyboard and an attached arriving location reminder chip.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp664hmz8bw3q2jhcq-sm-b210ef96.webp",
    "position": 56,
-   "caption": "Quick add task sheet with title and description fields, option chips, a voice button and keyboard."
+   "caption": "Quick add task sheet with title and description fields, option chips, a voice button and keyboard.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp4ejpvqc3e07bs1sz-sm-04dbff12.webp",
    "position": 57,
-   "caption": "Voice dictation intro with sample task cards and a button to enable microphone access."
+   "caption": "Voice dictation intro with sample task cards and a button to enable microphone access.",
+   "types": [
+    "Feature Info",
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppcg5ptpped1h616v2-sm-f6a609ae.webp",
    "position": 58,
-   "caption": "Voice listening view with an example prompt, a pause button, a waveform and a confirm button."
+   "caption": "Voice listening view with an example prompt, a pause button, a waveform and a confirm button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppqkxdr0a30ws7wz3j-sm-7a6e29b8.webp",
    "position": 59,
-   "caption": "Voice capture in progress showing a task parsed from speech with its date and time."
+   "caption": "Voice capture in progress showing a task parsed from speech with its date and time.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppn1q152xqcm1yck2k-sm-ff2adbb7.webp",
    "position": 60,
-   "caption": "Paused voice capture with two parsed task cards, a resume button and a save checkmark."
+   "caption": "Paused voice capture with two parsed task cards, a resume button and a save checkmark.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pphbppff4txegszx0j-sm-6160763f.webp",
    "position": 61,
-   "caption": "Inbox task list with a toast confirming two tasks were added and a floating add button."
+   "caption": "Inbox task list with a toast confirming two tasks were added and a floating add button.",
+   "types": [
+    "Acknowledgement and Success",
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp3kvtmj090pe949sh-sm-5a18a207.webp",
    "position": 62,
-   "caption": "Inbox task list with two tasks, their due dates, a floating add button and bottom tab bar."
+   "caption": "Inbox task list with two tasks, their due dates, a floating add button and bottom tab bar.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp7vtnkcxz13vvf910-sm-fabdceab.webp",
    "position": 63,
-   "caption": "Empty comments sheet for a task with a paperclip note illustration and a comment input at the bottom."
+   "caption": "Empty comments sheet for a task with a paperclip note illustration and a comment input at the bottom.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppz9q4ktexctrnmtkp-sm-fc994878.webp",
    "position": 64,
-   "caption": "Comments sheet with a typed note in the comment field and a red send button over an empty state illustration."
+   "caption": "Comments sheet with a typed note in the comment field and a red send button over an empty state illustration.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp6zsgxemxm5qjjrm9-sm-d0f6c9d6.webp",
    "position": 65,
-   "caption": "Task comments list showing one posted comment with author name, timestamp and a more options menu."
+   "caption": "Task comments list showing one posted comment with author name, timestamp and a more options menu.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppfr92t7c3c537y4v4-sm-981e5c24.webp",
    "position": 66,
-   "caption": "Task details with project, due date, priority, label, reminder, sub-tasks and a comment preview."
+   "caption": "Task details with project, due date, priority, label, reminder, sub-tasks and a comment preview.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp8bhbjt1xmbvp6zt7-sm-40e0570d.webp",
    "position": 67,
-   "caption": "Task comments sheet with an attachment menu offering camera, last photo, library, files and audio recording."
+   "caption": "Task comments sheet with an attachment menu offering camera, last photo, library, files and audio recording.",
+   "types": [],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppbns2m5npccwf7dj2-sm-6e3575eb.webp",
    "position": 68,
-   "caption": "Empty task comments with an illustration and an attached JPEG preview above a comment field."
+   "caption": "Empty task comments with an illustration and an attached JPEG preview above a comment field.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppsj140snd1rkn5xka-sm-2bfb0b17.webp",
    "position": 69,
-   "caption": "Comment being typed with an attached photo file ready to send on a task."
+   "caption": "Comment being typed with an attached photo file ready to send on a task.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppjb5q19j8nwrtz3jh-sm-05e89c61.webp",
    "position": 70,
-   "caption": "Task comments thread showing a posted comment with an attached classroom photo."
+   "caption": "Task comments thread showing a posted comment with an attached classroom photo.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppeg6f6hwsv0whjymf-sm-6eeef2c8.webp",
    "position": 71,
-   "caption": "Task detail with date, priority, label, reminder, sub-tasks and a comment containing a photo."
+   "caption": "Task detail with date, priority, label, reminder, sub-tasks and a comment containing a photo.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppa4e8hpyd8ypq0t39-sm-5d62075d.webp",
    "position": 72,
-   "caption": "Comment being written with an attached PDF file on a task's empty comments page."
+   "caption": "Comment being written with an attached PDF file on a task's empty comments page.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp3jvae2nrsxqb23pw-sm-67f63c52.webp",
    "position": 73,
-   "caption": "Task comments thread with a posted comment that includes an attached PDF document."
+   "caption": "Task comments thread with a posted comment that includes an attached PDF document.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppd3gc27gahwdrbjgm-sm-6a3eede8.webp",
    "position": 74,
-   "caption": "Task detail with description, project, due date, priority, label and an audio recording comment."
+   "caption": "Task detail with description, project, due date, priority, label and an audio recording comment.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppaazx3g6vmmrqg92h-sm-ee570cf1.webp",
    "position": 75,
-   "caption": "Dark audio recorder with a zeroed timer, red record button, play control and Retake option."
+   "caption": "Dark audio recorder with a zeroed timer, red record button, play control and Retake option.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppd5dkqv3fmspeeb85-sm-984e547e.webp",
    "position": 76,
-   "caption": "Audio recording in progress with a running timer and a red stop button."
+   "caption": "Audio recording in progress with a running timer and a red stop button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppcjdbykfstsqwxp21-sm-11051e92.webp",
    "position": 77,
-   "caption": "Finished audio recording with playback, Retake option and an active Attach button."
+   "caption": "Finished audio recording with playback, Retake option and an active Attach button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppmfg6abkkeq7c361p-sm-5cbc1f7e.webp",
    "position": 78,
-   "caption": "Empty task comments view with an illustration and an attached audio file ready in the comment box."
+   "caption": "Empty task comments view with an illustration and an attached audio file ready in the comment box.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp3m54mn57q07h3w12-sm-92491eb4.webp",
    "position": 79,
-   "caption": "Task comments thread showing a posted voice note with a playback scrubber."
+   "caption": "Task comments thread showing a posted voice note with a playback scrubber.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppd3gc27gahwdrbjgm-sm-6a3eede8.webp",
    "position": 80,
-   "caption": "Task details with date, priority, label, reminder, sub-tasks and an audio comment attached."
+   "caption": "Task details with date, priority, label, reminder, sub-tasks and an audio comment attached.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp53zk74tc8s7z32cc-sm-66d116ff.webp",
    "position": 81,
-   "caption": "Comment options menu with copy link, add reaction, edit and delete actions."
+   "caption": "Comment options menu with copy link, add reaction, edit and delete actions.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppts74yy94y7p5y9jm-sm-4c8238eb.webp",
    "position": 82,
-   "caption": "Task comment thread with a toast confirming the comment link was copied."
+   "caption": "Task comment thread with a toast confirming the comment link was copied.",
+   "types": [
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppcnn2tcrh699k4ht2-sm-3f441716.webp",
    "position": 83,
-   "caption": "Task comment thread with an emoji reaction picker sheet showing recent emojis and a search field."
+   "caption": "Task comment thread with an emoji reaction picker sheet showing recent emojis and a search field.",
+   "types": [
+    "Like and Upvote"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pps6t2e0c18h58wzgx-sm-0cc2fa0d.webp",
    "position": 84,
-   "caption": "Task comment thread showing a thumbs-up reaction count under a comment and a comment input bar."
+   "caption": "Task comment thread showing a thumbs-up reaction count under a comment and a comment input bar.",
+   "types": [
+    "Like and Upvote"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppr54xq1by7dfrp0zt-sm-a443df66.webp",
    "position": 85,
-   "caption": "Edit comment view with the existing comment text, a disabled check button and the letter keyboard."
+   "caption": "Edit comment view with the existing comment text, a disabled check button and the letter keyboard.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppgnmzhynstvjqf2rh-sm-e5fec337.webp",
    "position": 86,
-   "caption": "Edit comment view with changed text, an active red check button and the number keyboard open."
+   "caption": "Edit comment view with changed text, an active red check button and the number keyboard open.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppqd0dqdst4vtdr1xy-sm-7438090e.webp",
    "position": 87,
-   "caption": "Task comment thread showing the updated comment with a new timestamp and a comment input bar."
+   "caption": "Task comment thread showing the updated comment with a new timestamp and a comment input bar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppm16bzkgx9b4qty54-sm-ae917317.webp",
    "position": 88,
-   "caption": "Task comment with a popover menu offering a red Delete Comment option."
+   "caption": "Task comment with a popover menu offering a red Delete Comment option.",
+   "types": [
+    "Delete"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp8bhbjt1xmbvp6zt7-sm-40e0570d.webp",
    "position": 89,
-   "caption": "Empty comments view with an attachment menu for camera, photos, files and audio recording."
+   "caption": "Empty comments view with an attachment menu for camera, photos, files and audio recording.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp5s6ny5nfdzp0veny-sm-f11ba607.webp",
    "position": 90,
-   "caption": "Edit task sheet with the task title and a description note being typed, keyboard open."
+   "caption": "Edit task sheet with the task title and a description note being typed, keyboard open.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppbj5q98b7b5k1kaq2-sm-8516e991.webp",
    "position": 91,
-   "caption": "Edit task sheet with an updated description and an active red save checkmark above a number keyboard."
+   "caption": "Edit task sheet with an updated description and an active red save checkmark above a number keyboard.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pprcjne8byvwbekjrh-sm-f896a56d.webp",
    "position": 92,
-   "caption": "Task detail with project, date range, priority flag, label, reminder, action chips and a sub-task list."
+   "caption": "Task detail with project, date range, priority flag, label, reminder, action chips and a sub-task list.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppg9wne8n9fh0kvy36-sm-298b7fd0.webp",
    "position": 93,
-   "caption": "Bottom sheet for adding a sub-task with a title, note, date, deadline and priority chips over task detail."
+   "caption": "Bottom sheet for adding a sub-task with a title, note, date, deadline and priority chips over task detail.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppe32tp33v7f3j7eky-sm-d49f8b55.webp",
    "position": 94,
-   "caption": "Task detail showing task properties and a newly added sub-task with an add sub-task row."
+   "caption": "Task detail showing task properties and a newly added sub-task with an add sub-task row.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp9cgrdfnhv3nwxvhm-sm-ec92d307.webp",
    "position": 95,
-   "caption": "Sub-task detail with its note, parent task link, empty date and priority, reminder and label chips."
+   "caption": "Sub-task detail with its note, parent task link, empty date and priority, reminder and label chips.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppexqwahythhv8zwj8-sm-22b29655.webp",
    "position": 96,
-   "caption": "Task detail with an overflow menu of task actions like edit, duplicate, copy link, email and delete."
+   "caption": "Task detail with an overflow menu of task actions like edit, duplicate, copy link, email and delete.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppf77vmjq8zmkzgdzx-sm-12d6d89c.webp",
    "position": 97,
-   "caption": "Task detail with a bottom sheet for emailing to the task while the address loads."
+   "caption": "Task detail with a bottom sheet for emailing to the task while the address loads.",
+   "types": [
+    "Loading",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppnvwfke65mk62gwa8-sm-e1695bc9.webp",
    "position": 98,
-   "caption": "Bottom sheet showing a generated email address with copy icon to forward emails as task comments."
+   "caption": "Bottom sheet showing a generated email address with copy icon to forward emails as task comments.",
+   "types": [
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppekat1epsz8bp119v-sm-f1511977.webp",
    "position": 99,
-   "caption": "Inbox task list with nested sub-tasks, priority circles, due dates and a floating add button."
+   "caption": "Inbox task list with nested sub-tasks, priority circles, due dates and a floating add button.",
+   "types": [
+    "Goal and Task",
+    "Home",
+    "Date and Time"
+   ],
+   "elements": [
+    "Divider",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppetwe0zjvqsrx84df-sm-63b2d1f4.webp",
    "position": 100,
-   "caption": "Scrolled inbox with nested tasks and sub-tasks followed by collapsed project sections."
+   "caption": "Scrolled inbox with nested tasks and sub-tasks followed by collapsed project sections.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppm7c6873gwdwx5wce-sm-8d03ebfd.webp",
    "position": 101,
-   "caption": "Inbox with confetti, a first-task congrats banner and an undo toast after completing a task."
+   "caption": "Inbox with confetti, a first-task congrats banner and an undo toast after completing a task.",
+   "types": [
+    "Acknowledgement and Success",
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppmcxzdr72exvyzd6s-sm-97274336.webp",
    "position": 102,
-   "caption": "Inbox with a single remaining task after another was completed."
+   "caption": "Inbox with a single remaining task after another was completed.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp815xcvn6d3ysbf5y-sm-a8b63781.webp",
    "position": 103,
-   "caption": "Task context menu with options to schedule, move, set deadline, priority, duplicate, copy link or delete."
+   "caption": "Task context menu with options to schedule, move, set deadline, priority, duplicate, copy link or delete.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppgq93qnm1jjmta8rg-sm-d30e9a5c.webp",
    "position": 104,
-   "caption": "Move to sheet listing inbox sections and project folders with a search field at the bottom."
+   "caption": "Move to sheet listing inbox sections and project folders with a search field at the bottom.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppstxfyx34japsm5tq-sm-b5172b6b.webp",
    "position": 105,
-   "caption": "Inbox task list with a toast confirming the task was moved to Inbox."
+   "caption": "Inbox task list with a toast confirming the task was moved to Inbox.",
+   "types": [
+    "Acknowledgement and Success",
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppv94nsk26z7q88e3z-sm-3dd43edc.webp",
    "position": 106,
-   "caption": "Inbox list of tasks grouped into sections with subtasks, due dates and reminders."
+   "caption": "Inbox list of tasks grouped into sections with subtasks, due dates and reminders.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pps4vfj2r6n4f65t66-sm-d902857d.webp",
    "position": 107,
-   "caption": "Inbox showing a duplicated task with its subtasks and a toast saying one task was duplicated."
+   "caption": "Inbox showing a duplicated task with its subtasks and a toast saying one task was duplicated.",
+   "types": [
+    "Acknowledgement and Success",
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp5nf4438vmjaq7ccz-sm-98f265a7.webp",
    "position": 108,
-   "caption": "Inbox list with the original task and its duplicate, each with nested subtasks."
+   "caption": "Inbox list with the original task and its duplicate, each with nested subtasks.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppb1nps3s96cc26qv6-sm-83a5b0fc.webp",
    "position": 109,
-   "caption": "Display options with list, board or calendar layout tiles, completed tasks toggle, sort and filter rows."
+   "caption": "Display options with list, board or calendar layout tiles, completed tasks toggle, sort and filter rows.",
+   "types": [
+    "Settings and Preferences",
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp7s03m1fsz7ss9nfs-sm-e0190239.webp",
    "position": 110,
-   "caption": "Scrolled display options with grouping, sorting, date, deadline, priority and label filters and reset."
+   "caption": "Scrolled display options with grouping, sorting, date, deadline, priority and label filters and reset.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppcp1r77wsw44wp0ka-sm-78ac4278.webp",
    "position": 111,
-   "caption": "Display options with Board layout selected, completed tasks toggle, and grouping, sorting and filter rows."
+   "caption": "Display options with Board layout selected, completed tasks toggle, and grouping, sorting and filter rows.",
+   "types": [
+    "Settings and Preferences",
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp2hmvse6f0hgh2tx8-sm-098c0f4e.webp",
    "position": 112,
-   "caption": "Inbox in board layout with task cards showing due times, subtasks and labels, plus an Add Task button."
+   "caption": "Inbox in board layout with task cards showing due times, subtasks and labels, plus an Add Task button.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": [
+    "Button",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppmq27f2tkayf9w0q0-sm-308474e2.webp",
    "position": 113,
-   "caption": "Display options with Calendar layout selected and an Agenda layout row above completed task settings."
+   "caption": "Display options with Calendar layout selected and an Agenda layout row above completed task settings.",
+   "types": [
+    "Settings and Preferences",
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp8vpdpqgp305mayb9-sm-9da887dc.webp",
    "position": 114,
-   "caption": "Inbox in agenda calendar view with a week date strip and tasks grouped by day."
+   "caption": "Inbox in agenda calendar view with a week date strip and tasks grouped by day.",
+   "types": [
+    "Goal and Task",
+    "Calendar"
+   ],
+   "elements": [
+    "Stacked List",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppxk6gaeaydkqhhg80-sm-b655cc04.webp",
    "position": 115,
-   "caption": "Calendar layout options listing Agenda, checked, and Week."
+   "caption": "Calendar layout options listing Agenda, checked, and Week.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppazh1978vsrf5kwyj-sm-b2cc0513.webp",
    "position": 116,
-   "caption": "Display options with Calendar layout selected and its sub-layout set to Week."
+   "caption": "Display options with Calendar layout selected and its sub-layout set to Week.",
+   "types": [
+    "Settings and Preferences",
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppy76vr1pngdaa3t51-sm-5f1b6c08.webp",
    "position": 117,
-   "caption": "Inbox in week calendar view with hourly grid, colored task blocks and a current-time line."
+   "caption": "Inbox in week calendar view with hourly grid, colored task blocks and a current-time line.",
+   "types": [
+    "Goal and Task",
+    "Calendar"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppaf57x89wax0c19br-sm-ce805f62.webp",
    "position": 118,
-   "caption": "Bottom sheet listing unscheduled 'No Date' tasks over a weekly calendar view, with a Schedule button."
+   "caption": "Bottom sheet listing unscheduled 'No Date' tasks over a weekly calendar view, with a Schedule button.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppcd3cpp20bd0p0n3d-sm-e6a7b3f9.webp",
    "position": 119,
-   "caption": "Date picker sheet with quick options like Today and Next Week, a month calendar, time and repeat rows."
+   "caption": "Date picker sheet with quick options like Today and Next Week, a month calendar, time and repeat rows.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp6wbqdpxedjcb3wzs-sm-8e12d2d3.webp",
    "position": 120,
-   "caption": "Inbox in calendar layout with a week strip and tasks grouped by day, including the newly scheduled task."
+   "caption": "Inbox in calendar layout with a week strip and tasks grouped by day, including the newly scheduled task.",
+   "types": [
+    "Goal and Task",
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp0zw953hx8j905n6r-sm-01683fbe.webp",
    "position": 121,
-   "caption": "Display options with list, board and calendar layouts, a completed tasks toggle, sort and filter rows."
+   "caption": "Display options with list, board and calendar layouts, a completed tasks toggle, sort and filter rows.",
+   "types": [
+    "Settings and Preferences",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppqkds1mhn5q1h4xp4-sm-91065217.webp",
    "position": 122,
-   "caption": "Inbox task list with subtasks, due dates, and a completed task shown with strikethrough at the bottom."
+   "caption": "Inbox task list with subtasks, due dates, and a completed task shown with strikethrough at the bottom.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppfvwwwewyxq0zan1g-sm-c2a6a27d.webp",
    "position": 123,
-   "caption": "Grouping options list with None, Date, Added Date, Deadline, Priority and Label, None checked."
+   "caption": "Grouping options list with None, Date, Added Date, Deadline, Priority and Label, None checked.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppvefryne9y8s4snwt-sm-6853ee87.webp",
    "position": 124,
-   "caption": "Display options with grouping set to Priority, layout choices, completed tasks toggle and filters."
+   "caption": "Display options with grouping set to Priority, layout choices, completed tasks toggle and filters.",
+   "types": [
+    "Settings and Preferences",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppznp51gxxr05gma6c-sm-b584d2c8.webp",
    "position": 125,
-   "caption": "Inbox tasks grouped under Priority 1 to 4 headers, with due times, subtasks and reminders."
+   "caption": "Inbox tasks grouped under Priority 1 to 4 headers, with due times, subtasks and reminders.",
+   "types": [
+    "Goal and Task",
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp57b2he50zysb0g6f-sm-cf630d81.webp",
    "position": 126,
-   "caption": "Sorting options list with Manual checked and Name, Date, Added Date, Deadline and Priority choices."
+   "caption": "Sorting options list with Manual checked and Name, Date, Added Date, Deadline and Priority choices.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp4w4hf1ntr00twx41-sm-2cbe07ab.webp",
    "position": 127,
-   "caption": "Display options sheet with list, board and calendar layouts, a completed tasks toggle, and sort and filter rows."
+   "caption": "Display options sheet with list, board and calendar layouts, a completed tasks toggle, and sort and filter rows.",
+   "types": [
+    "Settings and Preferences",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp2q2msb4c25br51tm-sm-9aa9a2ce.webp",
    "position": 128,
-   "caption": "Inbox task list with due times, reminders, nested subtasks and a red add button above the bottom tabs."
+   "caption": "Inbox task list with due times, reminders, nested subtasks and a red add button above the bottom tabs.",
+   "types": [
+    "Goal and Task",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppc3p691zcejym0vhx-sm-1c7767d0.webp",
    "position": 129,
-   "caption": "Date filter options list from All to No Date with a checkmark on the selected range and a search bar."
+   "caption": "Date filter options list from All to No Date with a checkmark on the selected range and a search bar.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppjft676zxsjmpm760-sm-fe8d059f.webp",
    "position": 130,
-   "caption": "Display options sheet with completed tasks toggle, grouping and sorting, and date, priority and label filters."
+   "caption": "Display options sheet with completed tasks toggle, grouping and sorting, and date, priority and label filters.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppvxw9qvq08n86brtp-sm-cc16efe2.webp",
    "position": 131,
-   "caption": "Priority filter list with colored flags and all four priority checkboxes ticked."
+   "caption": "Priority filter list with colored flags and all four priority checkboxes ticked.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp0y0dks402wt2xep3-sm-fc36d103.webp",
    "position": 132,
-   "caption": "Priority filter list with colored flags where only Priority 1 is checked."
+   "caption": "Priority filter list with colored flags where only Priority 1 is checked.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppb3e21m086nxezzw0-sm-1c4d0bb8.webp",
    "position": 133,
-   "caption": "Display options sheet showing date filter set to next 7 days and priority filter set to P1."
+   "caption": "Display options sheet showing date filter set to next 7 days and priority filter set to P1.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp78na4qn55epvxaf6-sm-7fd61a81.webp",
    "position": 134,
-   "caption": "Inbox task list filtered to two tasks with due times, reminders and a floating add button."
+   "caption": "Inbox task list filtered to two tasks with due times, reminders and a floating add button.",
+   "types": [
+    "Goal and Task",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp43wkhj2m8rrc8xq4-sm-1ae9c009.webp",
    "position": 135,
-   "caption": "Inbox task list with an overflow menu open showing Add Section, Copy Link, Select Tasks and Activity Log."
+   "caption": "Inbox task list with an overflow menu open showing Add Section, Copy Link, Select Tasks and Activity Log.",
+   "types": [
+    "Action Option",
+    "Goal and Task"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppeed04gez70mmmspj-sm-2209d4b4.webp",
    "position": 136,
-   "caption": "Empty section name field in a bottom sheet with keyboard over a dimmed inbox task list."
+   "caption": "Empty section name field in a bottom sheet with keyboard over a dimmed inbox task list.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppx2bcsnafe0f0t1kd-sm-16ab1ef3.webp",
    "position": 137,
-   "caption": "Section name field filled with a brain emoji and \"Deep Work\" above the keyboard, submit button active."
+   "caption": "Section name field filled with a brain emoji and \"Deep Work\" above the keyboard, submit button active.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp1ke90q8eg79xm04j-sm-eff8d3da.webp",
    "position": 138,
-   "caption": "Inbox task list with subtasks, due dates and a new \"Deep Work\" section heading below."
+   "caption": "Inbox task list with subtasks, due dates and a new \"Deep Work\" section heading below.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp36x6hj01xjnjgemf-sm-913ed8cb.webp",
    "position": 139,
-   "caption": "Inbox task list followed by two empty sections, \"Deep Work\" and \"Collaborative\", with emoji titles."
+   "caption": "Inbox task list followed by two empty sections, \"Deep Work\" and \"Collaborative\", with emoji titles.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppemten7pdfz91pxqp-sm-afd46f78.webp",
    "position": 140,
-   "caption": "Task inbox with a section options menu listing rename, reorder, move, copy link, duplicate, archive and delete."
+   "caption": "Task inbox with a section options menu listing rename, reorder, move, copy link, duplicate, archive and delete.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pprhmtve1e1p37bpm3-sm-ad82a563.webp",
    "position": 141,
-   "caption": "Reorder sections sheet listing No Section, Deep Work and Collaborative with a confirm checkmark button."
+   "caption": "Reorder sections sheet listing No Section, Deep Work and Collaborative with a confirm checkmark button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppjf5vw970gfevjj37-sm-0ebbbd4c.webp",
    "position": 142,
-   "caption": "Reorder sections sheet with the Collaborative section lifted and being dragged above Deep Work."
+   "caption": "Reorder sections sheet with the Collaborative section lifted and being dragged above Deep Work.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pphtn8390mzz1f7xtv-sm-f6aecf9d.webp",
    "position": 143,
-   "caption": "Reorder sections sheet showing the new order with Collaborative now placed above Deep Work."
+   "caption": "Reorder sections sheet showing the new order with Collaborative now placed above Deep Work.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppte5kpvg9q7c2xnv4-sm-9346920a.webp",
    "position": 144,
-   "caption": "Inbox task list with nested subtasks, due dates and an \"Inbox link copied\" toast above the tab bar."
+   "caption": "Inbox task list with nested subtasks, due dates and an \"Inbox link copied\" toast above the tab bar.",
+   "types": [
+    "Acknowledgement and Success",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppvre3q9khzzb61a6j-sm-e6f7e2ac.webp",
    "position": 145,
-   "caption": "Sheet for emailing tasks to the inbox with a forwarding address, copy icon, regenerate button and Email Assist toggle."
+   "caption": "Sheet for emailing tasks to the inbox with a forwarding address, copy icon, regenerate button and Email Assist toggle.",
+   "types": [
+    "Feature Info",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppz5z6kmq8e9b7r9qd-sm-d0d7b742.webp",
    "position": 146,
-   "caption": "Task list in multi-select mode with empty circles, a Select All button and a bulk action toolbar."
+   "caption": "Task list in multi-select mode with empty circles, a Select All button and a bulk action toolbar.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppszma7m3hz72mpb51-sm-9eec042d.webp",
    "position": 147,
-   "caption": "Task list with two tasks checked and highlighted, showing 2 selected and a bulk action toolbar."
+   "caption": "Task list with two tasks checked and highlighted, showing 2 selected and a bulk action toolbar.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppfrtwjsxvmvbgyf5w-sm-484380c6.webp",
    "position": 148,
-   "caption": "Menu over selected tasks with options to delete, duplicate, complete or set a deadline."
+   "caption": "Menu over selected tasks with options to delete, duplicate, complete or set a deadline.",
+   "types": [
+    "Action Option",
+    "Delete"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppmx6e0gpp5r1840rh-sm-ef1a1976.webp",
    "position": 149,
-   "caption": "Delete tasks dialog asking to confirm removing selected tasks and subtasks, with Cancel and Delete."
+   "caption": "Delete tasks dialog asking to confirm removing selected tasks and subtasks, with Cancel and Delete.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppef1qhe3n6n87vttc-sm-dca12a67.webp",
    "position": 150,
-   "caption": "Inbox task list with nested subtasks, priority circles, due dates, an add button and a tab bar."
+   "caption": "Inbox task list with nested subtasks, priority circles, due dates, an add button and a tab bar.",
+   "types": [
+    "Goal and Task",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppnnd0m5ysbmd1gvnh-sm-51971f47.webp",
    "position": 151,
-   "caption": "Inbox activity log listing deleted and added tasks with timestamps, avatars and a filter button."
+   "caption": "Inbox activity log listing deleted and added tasks with timestamps, avatars and a filter button.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": [
+    "Badge",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp6k85wh4repbjgscp-sm-249574e3.webp",
    "position": 152,
-   "caption": "Activity log filter sheet with collaborator and action filter rows set to Everyone and All actions."
+   "caption": "Activity log filter sheet with collaborator and action filter rows set to Everyone and All actions.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppy19da277aceh5340-sm-35e8be53.webp",
    "position": 153,
-   "caption": "List of action types to filter the activity log, with All actions checked and colored icons."
+   "caption": "List of action types to filter the activity log, with All actions checked and colored icons.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pps66rb1kz1knvwesf-sm-a12019b0.webp",
    "position": 154,
-   "caption": "Activity log filter sheet with the action filter changed to Completed tasks and a confirm button."
+   "caption": "Activity log filter sheet with the action filter changed to Completed tasks and a confirm button.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp7hrxv3127tkqmm2g-sm-a811db8b.webp",
    "position": 155,
-   "caption": "Filtered activity log listing completed tasks with avatars, times and project labels for today."
+   "caption": "Filtered activity log listing completed tasks with avatars, times and project labels for today.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp0ajkg1kgc7s6h0eb-sm-50eb56f3.webp",
    "position": 156,
-   "caption": "Today view showing overdue task cards with due dates, project tags and a reschedule link."
+   "caption": "Today view showing overdue task cards with due dates, project tags and a reschedule link.",
+   "types": [
+    "Goal and Task",
+    "Home"
+   ],
+   "elements": [
+    "Card",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppqbdkaxvfxmhrkg3s-sm-f1adc8d2.webp",
    "position": 157,
-   "caption": "Upcoming view with a weekly date strip above overdue and scheduled tasks grouped by day."
+   "caption": "Upcoming view with a weekly date strip above overdue and scheduled tasks grouped by day.",
+   "types": [
+    "Goal and Task",
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp53aawbkk7vm586tv-sm-ec9246c0.webp",
    "position": 158,
-   "caption": "Upcoming view with the expanded monthly calendar above tasks grouped by date."
+   "caption": "Upcoming view with the expanded monthly calendar above tasks grouped by date.",
+   "types": [
+    "Goal and Task",
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp4ab54bw2ryvbzda4-sm-2c210bf9.webp",
    "position": 159,
-   "caption": "Monthly calendar with Feb 7 selected, showing that day's tasks and the following days below."
+   "caption": "Monthly calendar with Feb 7 selected, showing that day's tasks and the following days below.",
+   "types": [
+    "Goal and Task",
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppnj8ztpags4rbkq6x-sm-8e384c39.webp",
    "position": 160,
-   "caption": "Browse menu with search, filters and labels, completed tasks, a projects list and team and template links."
+   "caption": "Browse menu with search, filters and labels, completed tasks, a projects list and team and template links.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp036patdm7mh9851t-sm-da09632c.webp",
    "position": 161,
-   "caption": "Search page with an empty search field and a list of recently viewed tasks and projects."
+   "caption": "Search page with an empty search field and a list of recently viewed tasks and projects.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppjcd2wr41sxk8bd50-sm-ce5f9a58.webp",
    "position": 162,
-   "caption": "Search results for \"laundry\" showing one matching task, with filter chips for result categories."
+   "caption": "Search results for \"laundry\" showing one matching task, with filter chips for result categories.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppp177tcw1m1wchtk3-sm-723be0fa.webp",
    "position": 163,
-   "caption": "No search matches for \"laundry\" in descriptions, with a sock illustration and a refine search button."
+   "caption": "No search matches for \"laundry\" in descriptions, with a sock illustration and a refine search button.",
+   "types": [
+    "Empty State",
+    "Search"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp6mgm9ka3ntvs1j66-sm-70115764.webp",
    "position": 164,
-   "caption": "Tooltip over an empty search result giving filter query tips like p1, @work and assigned to me."
+   "caption": "Tooltip over an empty search result giving filter query tips like p1, @work and assigned to me.",
+   "types": [
+    "Help and Support",
+    "Search"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp6qqzpn8w94txhk5k-sm-ef82c8e5.webp",
    "position": 165,
-   "caption": "Filters and labels list with saved filters like Assigned to me and Priority 1, plus a college label."
+   "caption": "Filters and labels list with saved filters like Assigned to me and Priority 1, plus a college label.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppcweecm65bhpe48rx-sm-733a3f5f.webp",
    "position": 166,
-   "caption": "Empty add filter form with name and query fields, location, color, favorite toggle and AI assist entry."
+   "caption": "Empty add filter form with name and query fields, location, color, favorite toggle and AI assist entry.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pprq45yzzefw93v46c-sm-9941bb62.webp",
    "position": 167,
-   "caption": "Add filter form filled with a name and an overdue query, with the confirm checkmark now active."
+   "caption": "Add filter form filled with a name and an overdue query, with the confirm checkmark now active.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Text Field",
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp31xdzqheesfr10gs-sm-c8dcc0df.webp",
    "position": 168,
-   "caption": "Filters and labels list showing saved filters, including the newly added one, and a label."
+   "caption": "Filters and labels list showing saved filters, including the newly added one, and a label.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppcycvds4rrp2eqjva-sm-a2219145.webp",
    "position": 169,
-   "caption": "AI filter request with a text field, example prompts and the keyboard open."
+   "caption": "AI filter request with a text field, example prompts and the keyboard open.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppya94dg9j5amh1ch2-sm-84af90ad.webp",
    "position": 170,
-   "caption": "Loading state with an abstract illustration and spinner while a filter is generated from a request."
+   "caption": "Loading state with an abstract illustration and spinner while a filter is generated from a request.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppw35t7kbzwsp02cv9-sm-c803faa3.webp",
    "position": 171,
-   "caption": "Generated filter result with name, query, empty preview, location, color and favorite toggle before adding."
+   "caption": "Generated filter result with name, query, empty preview, location, color and favorite toggle before adding.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppp8xc44r2p38qq0kt-sm-a051ebf6.webp",
    "position": 172,
-   "caption": "New empty filter view with a funnel illustration and a toast confirming the filter was created."
+   "caption": "New empty filter view with a funnel illustration and a toast confirming the filter was created.",
+   "types": [
+    "Acknowledgement and Success",
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppepmsjcee9nf9q9fv-sm-e13bf6f3.webp",
    "position": 173,
-   "caption": "Empty filter view with a funnel illustration, explanation text and a tip button about using filters."
+   "caption": "Empty filter view with a funnel illustration, explanation text and a tip button about using filters.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppz0ag7fg9kbhs5t2j-sm-82cb96fa.webp",
    "position": 174,
-   "caption": "Filter result form with a popup menu asking if the AI filter result was useful, with thumbs up and down."
+   "caption": "Filter result form with a popup menu asking if the AI filter result was useful, with thumbs up and down.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp6ad5b2yjpk27b3vz-sm-ffcd5726.webp",
    "position": 175,
-   "caption": "Filter result form with a toast thanking the user for feedback at the top."
+   "caption": "Filter result form with a toast thanking the user for feedback at the top.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppw35t7kbzwsp02cv9-sm-c803faa3.webp",
    "position": 176,
-   "caption": "New filter form with name, query, preview, location, color and favorite toggle and an Add button."
+   "caption": "New filter form with name, query, preview, location, color and favorite toggle and an Add button.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppmpff8g1qagkka4q8-sm-2a643315.webp",
    "position": 177,
-   "caption": "Empty new label form with name field, color option, favorite toggle and keyboard open."
+   "caption": "Empty new label form with name field, color option, favorite toggle and keyboard open.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppfban4pw4we7vx6d4-sm-706e6c61.webp",
    "position": 178,
-   "caption": "New label form with the name Household typed in and an active checkmark save button."
+   "caption": "New label form with the name Household typed in and an active checkmark save button.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppx5b4rvnjnetq4taa-sm-2aa364ec.webp",
    "position": 179,
-   "caption": "Filters and labels list showing saved filters and labels, including the new Household label."
+   "caption": "Filters and labels list showing saved filters and labels, including the new Household label.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp7twd0fn94cnhc32e-sm-662878cb.webp",
    "position": 180,
-   "caption": "My Projects list with one Getting Started project, an active projects filter and a search bar."
+   "caption": "My Projects list with one Getting Started project, an active projects filter and a search bar.",
+   "types": [
+    "Browse and Discover",
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppanjrsfe4pyqxqn4a-sm-dd72d7e3.webp",
    "position": 181,
-   "caption": "My Projects list with three projects, Getting Started, Fitness and Work, and a search bar."
+   "caption": "My Projects list with three projects, Getting Started, Fitness and Work, and a search bar.",
+   "types": [
+    "Browse and Discover",
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppvhc1dvbrtj87azwj-sm-1466fdce.webp",
    "position": 182,
-   "caption": "Project search results showing one matching Fitness project with a filled search bar at the bottom."
+   "caption": "Project search results showing one matching Fitness project with a filled search bar at the bottom.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp1xh57hgc1s4ae7q0-sm-b119d432.webp",
    "position": 183,
-   "caption": "No search results for \"household\" with an illustration of hands holding mismatched socks."
+   "caption": "No search results for \"household\" with an illustration of hands holding mismatched socks.",
+   "types": [
+    "Empty State",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp15n9xqvvwxg5p3xm-sm-2fa3fb37.webp",
    "position": 184,
-   "caption": "Project list with an open dropdown to choose between active and archived projects."
+   "caption": "Project list with an open dropdown to choose between active and archived projects.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp956yhgbze2n70z5n-sm-12ee7bf1.webp",
    "position": 185,
-   "caption": "My Projects list filtered to archived projects, showing one Household chores project."
+   "caption": "My Projects list filtered to archived projects, showing one Household chores project.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppz8c9fsq783bffnqg-sm-96f536ca.webp",
    "position": 186,
-   "caption": "Getting Started project with sectioned task checklists, due dates and a floating add button."
+   "caption": "Getting Started project with sectioned task checklists, due dates and a floating add button.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pppvacrtd5zpa9dwyb-sm-746a0fdb.webp",
    "position": 187,
-   "caption": "Project share sheet with an invite link button, restricted access setting and an invite by name or email option."
+   "caption": "Project share sheet with an invite link button, restricted access setting and an invite by name or email option.",
+   "types": [
+    "Invite Teammates",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pphyy71dxkr5w6644n-sm-97735591.webp",
    "position": 188,
-   "caption": "Invite people form with a name or email field and a dark tooltip asking to allow contact access."
+   "caption": "Invite people form with a name or email field and a dark tooltip asking to allow contact access.",
+   "types": [
+    "Permission",
+    "Invite Teammates"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppqmkbckhq318zpj68-sm-d4991992.webp",
    "position": 189,
-   "caption": "Invite people form with a recipient entered in the To field and an active Invite button."
+   "caption": "Invite people form with a recipient entered in the To field and an active Invite button.",
+   "types": [
+    "Invite Teammates"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp64ngh715sbg4fghy-sm-aaf0d569.webp",
    "position": 190,
-   "caption": "Project share sheet with an Invite sent toast and a pending invitee listed under project members."
+   "caption": "Project share sheet with an Invite sent toast and a pending invitee listed under project members.",
+   "types": [
+    "Acknowledgement and Success",
+    "Invite Teammates"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppr2khm8z6mgqhswhf-sm-b97954df.webp",
    "position": 191,
-   "caption": "Project share sheet listing two members with avatars, plus leave and remove icons beside each name."
+   "caption": "Project share sheet listing two members with avatars, plus leave and remove icons beside each name.",
+   "types": [
+    "Invite Teammates",
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp688a6prkkzjmh2s9-sm-057d128d.webp",
    "position": 192,
-   "caption": "Project share sheet with a popover asking to confirm leaving the project."
+   "caption": "Project share sheet with a popover asking to confirm leaving the project.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppc1dz1wnddxccbep2-sm-22a64ac2.webp",
    "position": 193,
-   "caption": "Browse tab with search, filters, completed tasks, favorites and a My Projects list with task counts."
+   "caption": "Browse tab with search, filters, completed tasks, favorites and a My Projects list with task counts.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppxrnda4658qe1471q-sm-9ad4c636.webp",
    "position": 194,
-   "caption": "Project share sheet with a popover asking to confirm removing a collaborator from the project."
+   "caption": "Project share sheet with a popover asking to confirm removing a collaborator from the project.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pppvacrtd5zpa9dwyb-sm-746a0fdb.webp",
    "position": 195,
-   "caption": "Project share settings with an invite link button, restricted access and an invite by name or email row."
+   "caption": "Project share settings with an invite link button, restricted access and an invite by name or email row.",
+   "types": [
+    "Invite Teammates",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppyhd2zjs6yh8w0tpp-sm-dbdd12dc.webp",
    "position": 196,
-   "caption": "Project task list with an open overflow menu offering edit, duplicate, select tasks and save as template."
+   "caption": "Project task list with an open overflow menu offering edit, duplicate, select tasks and save as template.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pphxptgp7wg5fd0s34-sm-de471862.webp",
    "position": 197,
-   "caption": "New template preview listing the project's sections and tasks, with Preview and About tabs."
+   "caption": "New template preview listing the project's sections and tasks, with Preview and About tabs.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppy757ex5emc7ct5ta-sm-ace603a3.webp",
    "position": 198,
-   "caption": "Template details form with name, color, required description, AI generate option, access and author."
+   "caption": "Template details form with name, color, required description, AI generate option, access and author.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp7653qdhkpxj1v8gx-sm-0ba8a051.webp",
    "position": 199,
-   "caption": "Template details form while AI assist generates the description, shown with a spinner."
+   "caption": "Template details form while AI assist generates the description, shown with a spinner.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp2fbyz1d956vzxpn7-sm-f0c96d85.webp",
    "position": 200,
-   "caption": "Template form filled with an AI-generated description, a regenerate option and an active save checkmark."
+   "caption": "Template form filled with an AI-generated description, a regenerate option and an active save checkmark.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp38f0czgx6k1m966y-sm-11d1edff.webp",
    "position": 201,
-   "caption": "Template form dimmed with a centered spinner while the new template saves."
+   "caption": "Template form dimmed with a centered spinner while the new template saves.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp2mtxa74exswmr2tz-sm-0d22a534.webp",
    "position": 202,
-   "caption": "Template gallery with category chips, featured and popular illustrated cards, and a Template saved toast."
+   "caption": "Template gallery with category chips, featured and popular illustrated cards, and a Template saved toast.",
+   "types": [
+    "Acknowledgement and Success",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pptxqqn7azh665ymjc-sm-bad2b4ed.webp",
    "position": 203,
-   "caption": "My Templates tab showing the newly saved private project template as a card."
+   "caption": "My Templates tab showing the newly saved private project template as a card.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppyt2mxytevyjwgwdx-sm-3d0385f9.webp",
    "position": 204,
-   "caption": "Projects list with a dropdown menu offering Add Project and Browse Templates options."
+   "caption": "Projects list with a dropdown menu offering Add Project and Browse Templates options.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppye4rjsmz775brd8w-sm-e11100c6.webp",
    "position": 205,
-   "caption": "Empty new project form with name, color, parent project, favorite toggle and layout options."
+   "caption": "Empty new project form with name, color, parent project, favorite toggle and layout options.",
+   "types": [],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppxwr6e80kbenw6hpv-sm-f62056b2.webp",
    "position": 206,
-   "caption": "Filled new project form named Fitness with red color, favorite toggled on and list layout selected."
+   "caption": "Filled new project form named Fitness with red color, favorite toggled on and list layout selected.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppekhzv6ds1bvwtgb7-sm-40dabdf5.webp",
    "position": 207,
-   "caption": "Browse menu listing search, filters, favorites and projects including the new Fitness project."
+   "caption": "Browse menu listing search, filters, favorites and projects including the new Fitness project.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp5745bm80efjg9yb5-sm-952f169c.webp",
    "position": 208,
-   "caption": "Color picker grid of round swatches with the charcoal color checked."
+   "caption": "Color picker grid of round swatches with the charcoal color checked.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Color Picker",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppy65v83682va8jexc-sm-b6e21f93.webp",
    "position": 209,
-   "caption": "New project form showing the Fitness project with red color selected and list layout."
+   "caption": "New project form showing the Fitness project with red color selected and list layout.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppx35erwn4ewa8w6me-sm-861cdc26.webp",
    "position": 210,
-   "caption": "Parent project picker list with No Parent checked and a search field at the bottom."
+   "caption": "Parent project picker list with No Parent checked and a search field at the bottom.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp98p6g1t6rps524mq-sm-4ff40830.webp",
    "position": 211,
-   "caption": "New project form with Getting Started set as the parent project for Fitness."
+   "caption": "New project form with Getting Started set as the parent project for Fitness.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppwatfdvn05h0k9n4c-sm-5d173ba8.webp",
    "position": 212,
-   "caption": "Empty team name field with a step progress bar and a disabled Next button."
+   "caption": "Empty team name field with a step progress bar and a disabled Next button.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppq9jtfyx8axc3kcqh-sm-36e60c7b.webp",
    "position": 213,
-   "caption": "Team name field filled with \"Design Team\" and an active red Next button below a progress bar."
+   "caption": "Team name field filled with \"Design Team\" and an active red Next button below a progress bar.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp9sf4jwf4htvwtx7d-sm-eae8b791.webp",
    "position": 214,
-   "caption": "Organization size question with five range options and a disabled Create Team button."
+   "caption": "Organization size question with five range options and a disabled Create Team button.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppe8t43aqeccrkh54n-sm-0a0bb969.webp",
    "position": 215,
-   "caption": "Organization size list with the 2-10 option selected and a red Create Team button."
+   "caption": "Organization size list with the 2-10 option selected and a red Create Team button.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppfnx3cckygg2j1jpe-sm-550576b9.webp",
    "position": 216,
-   "caption": "Prompt to invite teammates to the new team with share link and invite people buttons."
+   "caption": "Prompt to invite teammates to the new team with share link and invite people buttons.",
+   "types": [
+    "Invite Teammates"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppspkp1rxt9r9jns3g-sm-2213d6e7.webp",
    "position": 217,
-   "caption": "Desktop onboarding promo with an illustration of hikers reaching a flag and a Sounds Good button."
+   "caption": "Desktop onboarding promo with an illustration of hikers reaching a flag and a Sounds Good button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppscsyybj6pr5rp3tr-sm-ffc3c626.webp",
    "position": 218,
-   "caption": "Design Team page listing one joined project with filter chips, sort option and a search bar."
+   "caption": "Design Team page listing one joined project with filter chips, sort option and a search bar.",
+   "types": [],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppmq3g0766p0ta0x2j-sm-786d854b.webp",
    "position": 219,
-   "caption": "Design Team project list showing a setup guide project and a new Q4 2026 folder."
+   "caption": "Design Team project list showing a setup guide project and a new Q4 2026 folder.",
+   "types": [],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppm06sjz4xh28z85jh-sm-335cb01f.webp",
    "position": 220,
-   "caption": "Project list with a dark tooltip explaining the team workspace, with Got it and Try it buttons."
+   "caption": "Project list with a dark tooltip explaining the team workspace, with Got it and Try it buttons.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Tooltip",
+    "Coach Marks"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppbzfmfjve65dkmkp7-sm-523f9dfb.webp",
    "position": 221,
-   "caption": "Browse tab listing personal projects, a Design Team section, and a Browse Templates link."
+   "caption": "Browse tab listing personal projects, a Design Team section, and a Browse Templates link.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp7n99520vjx7franp-sm-8feda549.webp",
    "position": 222,
-   "caption": "Invite to team form with an email field and a tooltip asking to allow contact access."
+   "caption": "Invite to team form with an email field and a tooltip asking to allow contact access.",
+   "types": [
+    "Permission",
+    "Invite Teammates"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppn67k8ggkrv2vbhtn-sm-296b820b.webp",
    "position": 223,
-   "caption": "Invite to team form with a name or email field and a team role row set to Admin."
+   "caption": "Invite to team form with a name or email field and a team role row set to Admin.",
+   "types": [
+    "Invite Teammates"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppy89acmhh5rggxj92-sm-aed498e5.webp",
    "position": 224,
-   "caption": "Invite form with a typed email, a suggested person to select, and a keyboard open."
+   "caption": "Invite form with a typed email, a suggested person to select, and a keyboard open.",
+   "types": [
+    "Invite Teammates",
+    "Select"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp39vyg4y38d2jqdkd-sm-51c8b560.webp",
    "position": 225,
-   "caption": "Invite form with a recipient added, Admin role chosen, and the Invite button now active."
+   "caption": "Invite form with a recipient added, Admin role chosen, and the Invite button now active.",
+   "types": [
+    "Invite Teammates"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppvwkg10ez65vb8t83-sm-1417024d.webp",
    "position": 226,
-   "caption": "Team setup step with share link and invite options, and a toast confirming the invitation was sent."
+   "caption": "Team setup step with share link and invite options, and a toast confirming the invitation was sent.",
+   "types": [
+    "Acknowledgement and Success",
+    "Invite Teammates"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppqtbbmfaer7jy8apb-sm-2c8fb0e0.webp",
    "position": 227,
-   "caption": "Team role picker listing Member and Admin options with descriptions, Admin checked."
+   "caption": "Team role picker listing Member and Admin options with descriptions, Admin checked.",
+   "types": [
+    "Invite Teammates",
+    "Select",
+    "Set"
+   ],
+   "elements": [
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppkqtmb0e7tnt8xjam-sm-7d2c6377.webp",
    "position": 228,
-   "caption": "Upgrade prompt dialog about limited permission levels on the free plan, with Learn more button."
+   "caption": "Upgrade prompt dialog about limited permission levels on the free plan, with Learn more button.",
+   "types": [
+    "Feature Info",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Button",
+    "Dialog",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pppjmpzkmxvm93kvea-sm-8729534b.webp",
    "position": 229,
-   "caption": "Team projects list with a sorting dropdown offering Manual, A-Z and Z-A options."
+   "caption": "Team projects list with a sorting dropdown offering Manual, A-Z and Z-A options.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppz8tk2pw93zg0qzph-sm-67b5b131.webp",
    "position": 230,
-   "caption": "Team workspace project list sorted Z-A, showing a folder and a joined project with filter chips."
+   "caption": "Team workspace project list sorted Z-A, showing a folder and a joined project with filter chips.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp7fv4c4d0bgzaprpb-sm-f67c9586.webp",
    "position": 231,
-   "caption": "Add menu with options to add a project, browse templates or add a folder in a team workspace."
+   "caption": "Add menu with options to add a project, browse templates or add a folder in a team workspace.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppz5gc290xv37ea50d-sm-7a1d9c20.webp",
    "position": 232,
-   "caption": "Empty new project form with name, color, workspace, access, favorite toggle and layout options."
+   "caption": "Empty new project form with name, color, workspace, access, favorite toggle and layout options.",
+   "types": [],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppgkg4h0bbqfy2vsdb-sm-a3ed0127.webp",
    "position": 233,
-   "caption": "New project form filled with name, Sky Blue color, team access and list layout ready to save."
+   "caption": "New project form filled with name, Sky Blue color, team access and list layout ready to save.",
+   "types": [],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp2qz6pfbtf3jjm73x-sm-e83a219b.webp",
    "position": 234,
-   "caption": "Browse tab listing personal projects and team projects including the newly added Brand guideline."
+   "caption": "Browse tab listing personal projects and team projects including the newly added Brand guideline.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppyc02cj3kzq77a3zc-sm-87cbb453.webp",
    "position": 235,
-   "caption": "Project access options with Restricted checked and a Team option for everyone in Design Team."
+   "caption": "Project access options with Restricted checked and a Team option for everyone in Design Team.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp82wgfsmpttgfwyz6-sm-109fbf96.webp",
    "position": 236,
-   "caption": "New project form with name, color, workspace, folder, access, favorite toggle and list, board or calendar layouts."
+   "caption": "New project form with name, color, workspace, folder, access, favorite toggle and list, board or calendar layouts.",
+   "types": [],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppd7x3t07rtcq9x9dv-sm-b2c5b2ba.webp",
    "position": 237,
-   "caption": "New folder form with an empty name field, include projects row and an open keyboard."
+   "caption": "New folder form with an empty name field, include projects row and an open keyboard.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp083tc6418x6zwxaw-sm-219c305a.webp",
    "position": 238,
-   "caption": "New folder form with the name Q4 2026 entered and an option to include projects."
+   "caption": "New folder form with the name Q4 2026 entered and an option to include projects.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppdb0e2yqkgm5ca77n-sm-d06d2f2f.webp",
    "position": 239,
-   "caption": "Project picker listing two projects with unchecked checkboxes and a search bar at the bottom."
+   "caption": "Project picker listing two projects with unchecked checkboxes and a search bar at the bottom.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppzmx71ce103sz78s2-sm-faa96b80.webp",
    "position": 240,
-   "caption": "Project picker with Brand guideline checked and Team Setup Guide left unchecked."
+   "caption": "Project picker with Brand guideline checked and Team Setup Guide left unchecked.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppxyqyp2km23xfjv68-sm-d5a22619.webp",
    "position": 241,
-   "caption": "New folder form named Q4 2026 showing one included project, ready to save."
+   "caption": "New folder form named Q4 2026 showing one included project, ready to save.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppxp6tpqnk2cbgrq3g-sm-fa81cf6c.webp",
    "position": 242,
-   "caption": "Team project list with a toast confirming the Q4 2026 folder was created, plus filter chips."
+   "caption": "Team project list with a toast confirming the Q4 2026 folder was created, plus filter chips.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp8bj1sne9rhkfhzts-sm-c843e78d.webp",
    "position": 243,
-   "caption": "Design Team project list with an expanded Q4 2026 folder holding the Brand guideline project."
+   "caption": "Design Team project list with an expanded Q4 2026 folder holding the Brand guideline project.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppc92ma9679c7wtsgy-sm-73af5f4d.webp",
    "position": 244,
-   "caption": "Templates gallery with category chips, a learn-more card and popular template cards with illustrations."
+   "caption": "Templates gallery with category chips, a learn-more card and popular template cards with illustrations.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Search Bar",
+    "Banner",
+    "Card",
+    "Chip",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppz80kcg0svchaa6r4-sm-f4003db5.webp",
    "position": 245,
-   "caption": "Grid of user setup template cards with portrait photos, short descriptions and category chips."
+   "caption": "Grid of user setup template cards with portrait photos, short descriptions and category chips.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppa374vsmf9f84nk9w-sm-8f6c1d0c.webp",
    "position": 246,
-   "caption": "Template search results for \"Project\" shown as a grid of illustrated cards with a search field below."
+   "caption": "Template search results for \"Project\" shown as a grid of illustrated cards with a search field below.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppj6avrf40mnegm2th-sm-45d1ad54.webp",
    "position": 247,
-   "caption": "Setup template preview listing included projects and filters, with summary chips and a Copy Setup button."
+   "caption": "Setup template preview listing included projects and filters, with summary chips and a Copy Setup button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppt953kc20t2rw2svg-sm-80099c56.webp",
    "position": 248,
-   "caption": "About tab of a setup template with a video thumbnail, overview text, instructions and a Copy Setup button."
+   "caption": "About tab of a setup template with a video thumbnail, overview text, instructions and a Copy Setup button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp7qyg77bj4hyeb8td-sm-61b126fc.webp",
    "position": 249,
-   "caption": "Scrolled About tab of a setup template showing numbered instructions, author and a Copy Setup button."
+   "caption": "Scrolled About tab of a setup template showing numbered instructions, author and a Copy Setup button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppq09prqdk1ckbvze4-sm-c97477ce.webp",
    "position": 250,
-   "caption": "Copy setup confirmation dialog listing the projects, filters and label to be added over a template preview."
+   "caption": "Copy setup confirmation dialog listing the projects, filters and label to be added over a template preview.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp79kv66h747kfzmaf-sm-04d71e83.webp",
    "position": 251,
-   "caption": "Template preview dimmed with a loading spinner while the setup is being copied."
+   "caption": "Template preview dimmed with a loading spinner while the setup is being copied.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppfs5zz1qcvefn7mwr-sm-e83444b9.webp",
    "position": 252,
-   "caption": "Read Me project task list with a toast confirming the setup was copied successfully."
+   "caption": "Read Me project task list with a toast confirming the setup was copied successfully.",
+   "types": [
+    "Acknowledgement and Success",
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp1a1wnd8ej1wnffm9-sm-c2b9a2ff.webp",
    "position": 253,
-   "caption": "Read Me project with checkable tasks, collapsible subtasks, add button and bottom tab bar."
+   "caption": "Read Me project with checkable tasks, collapsible subtasks, add button and bottom tab bar.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppa0jktv9g57gqww3d-sm-544cddcb.webp",
    "position": 254,
-   "caption": "Daily productivity stats with goal progress ring, streak count and a bar chart of the last seven days."
+   "caption": "Daily productivity stats with goal progress ring, streak count and a bar chart of the last seven days.",
+   "types": [
+    "Charts",
+    "Dashboard",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppxdadfjtaj13vmrgk-sm-360da1c4.webp",
    "position": 255,
-   "caption": "Weekly productivity tab showing weekly goal ring, streak and tasks completed over four weeks."
+   "caption": "Weekly productivity tab showing weekly goal ring, streak and tasks completed over four weeks.",
+   "types": [
+    "Charts",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppj6sfs5grqbybnd14-sm-af42c494.webp",
    "position": 256,
-   "caption": "Karma tab with level progress ring and a line chart of karma trend over the past week."
+   "caption": "Karma tab with level progress ring and a line chart of karma trend over the past week.",
+   "types": [
+    "Charts",
+    "Progress",
+    "Achievements and Awards"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppcaskr1khsj3x3tza-sm-c6e45eb7.webp",
    "position": 257,
-   "caption": "Notifications list with All and Unread tabs showing one unread karma level message."
+   "caption": "Notifications list with All and Unread tabs showing one unread karma level message.",
+   "types": [
+    "Notifications",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppy8nr2bvnr03g6jfm-sm-b397e63d.webp",
    "position": 258,
-   "caption": "Karma level badge announcing the Novice level reached with 500 points and a share icon."
+   "caption": "Karma level badge announcing the Novice level reached with 500 points and a share icon.",
+   "types": [
+    "Achievements and Awards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppjphb6242rrq0a95s-sm-31ade6f3.webp",
    "position": 259,
-   "caption": "Mark all as read dialog over the notifications list with don't ask again, confirm and cancel buttons."
+   "caption": "Mark all as read dialog over the notifications list with don't ask again, confirm and cancel buttons.",
+   "types": [
+    "Confirmation",
+    "Notifications"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppk9cgfgaqbnvqxj2y-sm-6e3fe280.webp",
    "position": 260,
-   "caption": "Notifications list after marking all read, with Unread count at zero and the item no longer highlighted."
+   "caption": "Notifications list after marking all read, with Unread count at zero and the item no longer highlighted.",
+   "types": [
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppr1b1c49sqk1k11tf-sm-99f55774.webp",
    "position": 261,
-   "caption": "Settings list with an Upgrade to Pro banner and grouped account, general and personalization rows."
+   "caption": "Settings list with an Upgrade to Pro banner and grouped account, general and personalization rows.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp1xe342xvep7616mm-sm-6ee1b840.webp",
    "position": 262,
-   "caption": "Settings list showing an active Pro plan row, account and personalization options and team settings."
+   "caption": "Settings list showing an active Pro plan row, account and personalization options and team settings.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppb7r3v7pnjbnsw245-sm-900baebe.webp",
    "position": 263,
-   "caption": "Scrolled settings list with team, productivity, reminders, notifications, Siri, help and sync rows."
+   "caption": "Scrolled settings list with team, productivity, reminders, notifications, Siri, help and sync rows.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp04j3kvvpbvg01qbx-sm-b7018389.webp",
    "position": 264,
-   "caption": "Bottom of the settings list with help, about, what's new, sync rows and a Log Out button."
+   "caption": "Bottom of the settings list with help, about, what's new, sync rows and a Log Out button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp9apn3jc75k9qxz6f-sm-2da16013.webp",
    "position": 265,
-   "caption": "Pro plan upgrade page with a feature carousel illustration and yearly or monthly price cards."
+   "caption": "Pro plan upgrade page with a feature carousel illustration and yearly or monthly price cards.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp64avc25tj99pp0hn-sm-c3e21f7c.webp",
    "position": 266,
-   "caption": "Pro plan paywall showing a more-projects benefit slide above yearly and monthly price options."
+   "caption": "Pro plan paywall showing a more-projects benefit slide above yearly and monthly price options.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppd5tkyxm2c3x2bp3v-sm-9475e70a.webp",
    "position": 267,
-   "caption": "Pro plan paywall with the monthly price card selected and a continue button."
+   "caption": "Pro plan paywall with the monthly price card selected and a continue button.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall",
+    "Select"
+   ],
+   "elements": [
+    "Tile",
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppv6ksx0n5mnzq748c-sm-f750b74c.webp",
    "position": 268,
-   "caption": "Welcome to Pro success sheet with a gift box illustration and a start using Pro button."
+   "caption": "Welcome to Pro success sheet with a gift box illustration and a start using Pro button.",
+   "types": [
+    "Acknowledgement and Success",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppmsc72473h2rsy4zw-sm-68d9f542.webp",
    "position": 269,
-   "caption": "Settings list with an active Pro plan banner and account, theme and navigation options."
+   "caption": "Settings list with an active Pro plan banner and account, theme and navigation options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp17zmwh9sbrfa3bn8-sm-8162ae8b.webp",
    "position": 270,
-   "caption": "Account page with initials avatar, name field, email, password, 2FA toggle and delete account."
+   "caption": "Account page with initials avatar, name field, email, password, 2FA toggle and delete account.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppav74xwd0cj6jr7p6-sm-b6570d20.webp",
    "position": 271,
-   "caption": "Account page with a popup menu offering to take a photo or choose one from photos for the avatar."
+   "caption": "Account page with a popup menu offering to take a photo or choose one from photos for the avatar.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppm5f3hxjwwecqfg9p-sm-76770f9e.webp",
    "position": 272,
-   "caption": "Account page showing the newly added profile photo above name, email and security options."
+   "caption": "Account page showing the newly added profile photo above name, email and security options.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp3axhybxxt8vvt8ks-sm-5e5e89de.webp",
    "position": 273,
-   "caption": "Change password form with current, new and confirm fields, visibility toggles and a forgot password link."
+   "caption": "Change password form with current, new and confirm fields, visibility toggles and a forgot password link.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp935zyynyevtbsfya-sm-8e32b15a.webp",
    "position": 274,
-   "caption": "Change password form with filled fields and an active red confirm checkmark button."
+   "caption": "Change password form with filled fields and an active red confirm checkmark button.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppdez2tgyaw152432s-sm-75b0f1c2.webp",
    "position": 275,
-   "caption": "Dialog saying login credentials could not be validated, offering retype password or log out, under a toast."
+   "caption": "Dialog saying login credentials could not be validated, offering retype password or log out, under a toast.",
+   "types": [
+    "Action Option",
+    "Error"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppws5wywgxhv7zxhx0-sm-b79a530a.webp",
    "position": 276,
-   "caption": "Dialog asking to retype the password with a text field and Cancel and OK buttons over account settings."
+   "caption": "Dialog asking to retype the password with a text field and Cancel and OK buttons over account settings.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp26ddcp5g7e8hgr7f-sm-85a31fb8.webp",
    "position": 277,
-   "caption": "Small dialog saying you're back in with a Great button over the account settings page."
+   "caption": "Small dialog saying you're back in with a Great button over the account settings page.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp0q54vb9dz0zkkr5c-sm-aeb8954a.webp",
    "position": 278,
-   "caption": "Account page with avatar, name and email fields, change password button, 2FA toggle and delete account."
+   "caption": "Account page with avatar, name and email fields, change password button, 2FA toggle and delete account.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppgxbd3n0gdrfeqag6-sm-379af56f.webp",
    "position": 279,
-   "caption": "Two-factor setup sheet with a secret code to copy and an empty verification code field."
+   "caption": "Two-factor setup sheet with a secret code to copy and an empty verification code field.",
+   "types": [
+    "Verification",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pprvca1rzp5mbznshv-sm-a4f2fd9e.webp",
    "position": 280,
-   "caption": "Toast confirming two-factor authentication is enabled above a verified code and recovery codes."
+   "caption": "Toast confirming two-factor authentication is enabled above a verified code and recovery codes.",
+   "types": [
+    "Verification",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp8em0scqvaydstm4w-sm-a4ef1ea4.webp",
    "position": 281,
-   "caption": "Two-factor setup sheet showing successful verification and a list of recovery codes to save."
+   "caption": "Two-factor setup sheet showing successful verification and a list of recovery codes to save.",
+   "types": [
+    "Verification",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppfx1hd2cvbweymhva-sm-6664bc2b.webp",
    "position": 282,
-   "caption": "Recovery codes list with copy icons and a Copy All Codes button in a two-factor setup sheet."
+   "caption": "Recovery codes list with copy icons and a Copy All Codes button in a two-factor setup sheet.",
+   "types": [
+    "Verification"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp9h1g72za3dkzrqxt-sm-74d098d7.webp",
    "position": 283,
-   "caption": "Account settings with avatar, name, email, password, a Require 2FA toggle switched on and delete account."
+   "caption": "Account settings with avatar, name, email, password, a Require 2FA toggle switched on and delete account.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppv0pyatkny0w9h3g3-sm-81d06581.webp",
    "position": 284,
-   "caption": "Account profile page with a delete account popover warning that deletion is permanent and a Continue button."
+   "caption": "Account profile page with a delete account popover warning that deletion is permanent and a Continue button.",
+   "types": [
+    "Delete and Deactivate Account",
+    "My Account and Profile",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp0xa55hh1t3fs5mj4-sm-a7f00fac.webp",
    "position": 285,
-   "caption": "Delete account dialog asking for a password with Cancel and Delete buttons over account settings."
+   "caption": "Delete account dialog asking for a password with Cancel and Delete buttons over account settings.",
+   "types": [
+    "Verification",
+    "Delete and Deactivate Account"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppfsek30am0wejhqdn-sm-435679cc.webp",
    "position": 286,
-   "caption": "Delete account dialog with the password field filled and Cancel and Delete buttons."
+   "caption": "Delete account dialog with the password field filled and Cancel and Delete buttons.",
+   "types": [
+    "Verification",
+    "Delete and Deactivate Account"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pptg3krrfr741hdrdq-sm-524029eb.webp",
    "position": 287,
-   "caption": "Dimmed account settings page with a spinner while the account deletion is processed."
+   "caption": "Dimmed account settings page with a spinner while the account deletion is processed.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppdkyh87e0r9h0cyaq-sm-ad3dcfa3.webp",
    "position": 288,
-   "caption": "Welcome page with logo, tagline, desk illustration and continue with Email, Apple or Google buttons."
+   "caption": "Welcome page with logo, tagline, desk illustration and continue with Email, Apple or Google buttons.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp5vjmwf2yw1g594hf-sm-66f68a25.webp",
    "position": 289,
-   "caption": "General settings list with home view, smart date recognition, sub-task and shared project toggles."
+   "caption": "General settings list with home view, smart date recognition, sub-task and shared project toggles.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppnfnz11qb1ct9zv36-sm-8321914b.webp",
    "position": 290,
-   "caption": "General settings scrolled to date interpretation, web links, sound, swipe actions and experimental toggle."
+   "caption": "General settings scrolled to date interpretation, web links, sound, swipe actions and experimental toggle.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pptehxtwq34dapbkcv-sm-be856184.webp",
    "position": 291,
-   "caption": "Calendar integration page with Google and Outlook connect buttons and preview cards of synced events and tasks."
+   "caption": "Calendar integration page with Google and Outlook connect buttons and preview cards of synced events and tasks.",
+   "types": [
+    "Settings and Preferences",
+    "Feature Info"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp0wh1epnpvf1y738z-sm-8ecf12d7.webp",
    "position": 292,
-   "caption": "Calendar settings with a toast confirming the account was added and toggles for events and task sync."
+   "caption": "Calendar settings with a toast confirming the account was added and toggles for events and task sync.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp5pz8384c9ct9pnb5-sm-98ecf90f.webp",
    "position": 293,
-   "caption": "Connected calendar settings listing visible calendars with eye icons and task sync toggles."
+   "caption": "Connected calendar settings listing visible calendars with eye icons and task sync toggles.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppwsnsn3zkfxrk1yg6-sm-8c9d2f2a.webp",
    "position": 294,
-   "caption": "Scrolled calendar settings with a blurred header, calendar visibility list and task sync toggles."
+   "caption": "Scrolled calendar settings with a blurred header, calendar visibility list and task sync toggles.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppn87bnrn6hz7r51g6-sm-0b990779.webp",
    "position": 295,
-   "caption": "Theme picker in light mode with sync and auto dark mode toggles above preview cards for each color theme."
+   "caption": "Theme picker in light mode with sync and auto dark mode toggles above preview cards for each color theme.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Switch",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppw1b8xvq6g7c1t4tm-sm-503dd504.webp",
    "position": 296,
-   "caption": "Theme picker switched to dark with the Dark theme checked and other color theme previews below."
+   "caption": "Theme picker switched to dark with the Dark theme checked and other color theme previews below.",
+   "types": [
+    "Settings and Preferences",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pphdr54qv0qccw2jhv-sm-c936f00f.webp",
    "position": 297,
-   "caption": "Scrolled theme list in dark mode showing Pro themes Lavender, Blueberry, Kale and Raspberry previews."
+   "caption": "Scrolled theme list in dark mode showing Pro themes Lavender, Blueberry, Kale and Raspberry previews.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pprdrn66z21wztsezh-sm-2adac2ce.webp",
    "position": 298,
-   "caption": "Dark settings menu with Pro plan row, account options and personalization rows for theme and app icon."
+   "caption": "Dark settings menu with Pro plan row, account options and personalization rows for theme and app icon.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppwa4ae4sr8b50d0h3-sm-104ed26e.webp",
    "position": 299,
-   "caption": "Dark browse page with search, filters, favorites and a list of projects above a floating tab bar."
+   "caption": "Dark browse page with search, filters, favorites and a list of projects above a floating tab bar.",
+   "types": [
+    "Browse and Discover",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppd2pqfeya0danjgyf-sm-e5278b42.webp",
    "position": 300,
-   "caption": "Dark inbox task list with nested subtasks, due times, priorities and reminder icons."
+   "caption": "Dark inbox task list with nested subtasks, due times, priorities and reminder icons.",
+   "types": [
+    "Goal and Task",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppf5n7z1sg7fp4stnf-sm-3ffec839.webp",
    "position": 301,
-   "caption": "Dark Today view in board layout with overdue task cards and a reschedule link."
+   "caption": "Dark Today view in board layout with overdue task cards and a reschedule link.",
+   "types": [
+    "Goal and Task",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppfndq6nnrxszkky34-sm-61816d09.webp",
    "position": 302,
-   "caption": "Dark upcoming view with a weekly date strip, overdue tasks and today's tasks below."
+   "caption": "Dark upcoming view with a weekly date strip, overdue tasks and today's tasks below.",
+   "types": [
+    "Goal and Task",
+    "Calendar",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp4rew25cx92sxp442-sm-22c18a5e.webp",
    "position": 303,
-   "caption": "App icon picker listing colored icon variants with a checkmark on the current one and a Pro icons section."
+   "caption": "App icon picker listing colored icon variants with a checkmark on the current one and a Pro icons section.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp31ge5x7sgf4j2v8f-sm-91d008f3.webp",
    "position": 304,
-   "caption": "System alert confirming the app icon was changed, shown over the app icon picker list."
+   "caption": "System alert confirming the app icon was changed, shown over the app icon picker list.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppyktne29vr9hbkc5p-sm-dbc13bc7.webp",
    "position": 305,
-   "caption": "App icon list with the orange Tangerine icon now selected and marked with a green checkmark."
+   "caption": "App icon list with the orange Tangerine icon now selected and marked with a green checkmark.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppdhstbg2j5hs9kcmt-sm-ce830e67.webp",
    "position": 306,
-   "caption": "Navigation settings with tab bar slots and a checklist of menu items to show or hide."
+   "caption": "Navigation settings with tab bar slots and a checklist of menu items to show or hide.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppvqeff52ypyy7084t-sm-ad7c0e25.webp",
    "position": 307,
-   "caption": "Navigation settings scrolled down to menu item checkmarks and a Show Task Count toggle."
+   "caption": "Navigation settings scrolled down to menu item checkmarks and a Show Task Count toggle.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppe0vdn20mab3n1g7s-sm-bcc52db4.webp",
    "position": 308,
-   "caption": "Tab bar destination picker listing views and a team, with used items greyed out and a search field."
+   "caption": "Tab bar destination picker listing views and a team, with used items greyed out and a search field.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppmxa51paax9hy8ynj-sm-55ad2e9a.webp",
    "position": 309,
-   "caption": "Navigation settings with Design Team added as a tab bar slot above the menu items checklist."
+   "caption": "Navigation settings with Design Team added as a tab bar slot above the menu items checklist.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppr636bffn6a1w2bwv-sm-33039112.webp",
    "position": 310,
-   "caption": "Browse page with search, filters, favorites and projects, and a tab bar now including a Team tab."
+   "caption": "Browse page with search, filters, favorites and projects, and a tab bar now including a Team tab.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppfebefkn11p0h6qb0-sm-4a58c0e9.webp",
    "position": 311,
-   "caption": "Quick add settings with a show action labels toggle, labeled example chips and a reorderable list of task actions."
+   "caption": "Quick add settings with a show action labels toggle, labeled example chips and a reorderable list of task actions.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppz4e45c0cz1s4qd4f-sm-e3582625.webp",
    "position": 312,
-   "caption": "Quick add settings with action labels off, showing an icon-only preview above included and extra task actions."
+   "caption": "Quick add settings with action labels off, showing an icon-only preview above included and extra task actions.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pppyzqk1d0r9w2vw6a-sm-dc727ca6.webp",
    "position": 313,
-   "caption": "Reminders row being dragged upward in the included task actions list of quick add settings."
+   "caption": "Reminders row being dragged upward in the included task actions list of quick add settings.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppsfc449hyyth6ask6-sm-780a399b.webp",
    "position": 314,
-   "caption": "Quick add settings after reordering, with Reminders now second and the icon preview updated to match."
+   "caption": "Quick add settings after reordering, with Reminders now second and the icon preview updated to match.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppvet1naehqacp0twb-sm-653b1109.webp",
    "position": 315,
-   "caption": "Quick add settings with Labels added to the included task actions, leaving only Location under more actions."
+   "caption": "Quick add settings with Labels added to the included task actions, leaving only Location under more actions.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppabrmnfrewwektmqx-sm-31df305c.webp",
    "position": 316,
-   "caption": "Team settings card with a desktop illustration and numbered steps for managing teams on the web."
+   "caption": "Team settings card with a desktop illustration and numbered steps for managing teams on the web.",
+   "types": [
+    "Settings and Preferences",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppy45r4wkyr4nh8nym-sm-b5d0cb6d.webp",
    "position": 317,
-   "caption": "Productivity settings with karma and goal toggles, daily and weekly task goals, and a days off weekday picker."
+   "caption": "Productivity settings with karma and goal toggles, daily and weekly task goals, and a days off weekday picker.",
+   "types": [
+    "Settings and Preferences",
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppnyyhec6j01jnhhy8-sm-06c27332.webp",
    "position": 318,
-   "caption": "Productivity settings with Friday, Saturday and Sunday selected as days off in the weekday picker."
+   "caption": "Productivity settings with Friday, Saturday and Sunday selected as days off in the weekday picker.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": [
+    "Switch",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppsj3h4wjanad9xag9-sm-8bd21164.webp",
    "position": 319,
-   "caption": "Settings list with a Log Out confirmation popover rising above the Log Out button."
+   "caption": "Settings list with a Log Out confirmation popover rising above the Log Out button.",
+   "types": [
+    "Settings and Preferences",
+    "Confirmation"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pps735ne8x89jh61dh-sm-da914595.webp",
    "position": 320,
-   "caption": "Welcome page with logo, productivity illustration, email login options, and Apple and Google sign-in buttons."
+   "caption": "Welcome page with logo, productivity illustration, email login options, and Apple and Google sign-in buttons.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/ppmcw2a0zkfx8h8q8a-sm-400789f2.webp",
    "position": 321,
-   "caption": "Login form with empty email and password fields, a red Log In button and the keyboard open."
+   "caption": "Login form with empty email and password fields, a red Log In button and the keyboard open.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pph3nqmrk7ptpq4gnn-sm-60b57ec5.webp",
    "position": 322,
-   "caption": "Login form with a blurred email and a filled password field above a red Log In button."
+   "caption": "Login form with a blurred email and a filled password field above a red Log In button.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp5qajdkw90h1zqzp1-sm-843b3ea8.webp",
    "position": 323,
-   "caption": "Inbox task list with subtasks, due times and priority circles, a red add button and bottom tabs."
+   "caption": "Inbox task list with subtasks, due times and priority circles, a red add button and bottom tabs.",
+   "types": [
+    "Goal and Task",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp5z71scxmmxfjepb2-sm-e16be4af.webp",
    "position": 324,
-   "caption": "Large, medium and small Today home screen widgets listing overdue tasks with due dates."
+   "caption": "Large, medium and small Today home screen widgets listing overdue tasks with due dates.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pp2g371vvwhy5r86aw-sm-9fd9111d.webp",
    "position": 325,
-   "caption": "Today task widgets in three sizes with one overdue task checked off from the home screen."
+   "caption": "Today task widgets in three sizes with one overdue task checked off from the home screen.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M623QCP7CC8YKG6Z7FTHHFQH/pprna40rqfg8gstwq0-sm-34cfa626.webp",
    "position": 326,
-   "caption": "Home screen widgets for daily and weekly goal progress, karma, voice Ramble and quick Add Task."
+   "caption": "Home screen widgets for daily and weekly goal progress, karma, voice Ramble and quick Add Task.",
+   "types": [
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   }
  ]
 }

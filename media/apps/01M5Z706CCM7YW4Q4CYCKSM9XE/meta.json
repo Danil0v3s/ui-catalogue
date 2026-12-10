@@ -14,1627 +14,3248 @@
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppjd56188rvfdcqbvq-lg-045b7472.webp",
    "position": 1,
-   "caption": "Splash screen featuring the brand running logo on a black background."
+   "caption": "Splash screen featuring the brand running logo on a black background.",
+   "types": [],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppx2t7gr7hm1n4d4bv-lg-fcbadfee.webp",
    "position": 2,
-   "caption": "Welcome screen with a background photo of a runner and buttons to join or sign in."
+   "caption": "Welcome screen with a background photo of a runner and buttons to join or sign in.",
+   "types": [],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppgf6jwp63p2537kj2-lg-f5adaf71.webp",
    "position": 3,
-   "caption": "Email entry screen in an in-app browser to sign in or create an account."
+   "caption": "Email entry screen in an in-app browser to sign in or create an account.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppm8y95crdgeez0qd9-lg-ad9e1e9b.webp",
    "position": 4,
-   "caption": "Email entry screen with a filled email address field."
+   "caption": "Email entry screen with a filled email address field.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppnjb1c8sh7g3vejds-lg-9a2950fb.webp",
    "position": 5,
-   "caption": "Registration form with verification code, name, and password entry fields."
+   "caption": "Registration form with verification code, name, and password entry fields.",
+   "types": [
+    "Signup",
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp7dphc2q34p9ecpvx-lg-ee513d43.webp",
    "position": 6,
-   "caption": "Registration form filled with verification code, user name, and valid password."
+   "caption": "Registration form filled with verification code, user name, and valid password.",
+   "types": [
+    "Signup",
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp42w7czew2v8v771x-lg-4021146f.webp",
    "position": 7,
-   "caption": "Account creation form showing date of birth inputs, terms checkboxes, and create account button."
+   "caption": "Account creation form showing date of birth inputs, terms checkboxes, and create account button.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pprfxbswgtm6tg3m0p-lg-f6f01ab4.webp",
    "position": 8,
-   "caption": "Registration form with completed date of birth and accepted terms checkbox."
+   "caption": "Registration form with completed date of birth and accepted terms checkbox.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp8xp1d1b1th4z57g8-lg-21cbb1b4.webp",
    "position": 9,
-   "caption": "In-app browser confirmation showing a successful sign-in message with a continue button."
+   "caption": "In-app browser confirmation showing a successful sign-in message with a continue button.",
+   "types": [
+    "Login",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppv7b4kt89g147hnnm-lg-afbbf0fc.webp",
    "position": 10,
-   "caption": "Bottom sheet explaining app tracking transparency for personalized ads before iOS prompt."
+   "caption": "Bottom sheet explaining app tracking transparency for personalized ads before iOS prompt.",
+   "types": [
+    "Feature Info",
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp60bh9vrtprh5a1hb-lg-1f60934b.webp",
    "position": 11,
-   "caption": "Welcome screen with user greeting, profile picture upload placeholder, and a get started button."
+   "caption": "Welcome screen with user greeting, profile picture upload placeholder, and a get started button.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppnht3a8ze20pa3bp0-lg-19f9b2dc.webp",
    "position": 12,
-   "caption": "Photo cropping and selection screen with cancel and choose buttons."
+   "caption": "Photo cropping and selection screen with cancel and choose buttons.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp9zd9b203mdsdrx5y-lg-73942573.webp",
    "position": 13,
-   "caption": "Welcome screen displaying the uploaded profile photo and a get started button."
+   "caption": "Welcome screen displaying the uploaded profile photo and a get started button.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp76q8ekg7dvgavwvj-lg-3dc4bec4.webp",
    "position": 14,
-   "caption": "Apple Health integration prompt explaining fitness data syncing with an allow access button."
+   "caption": "Apple Health integration prompt explaining fitness data syncing with an allow access button.",
+   "types": [
+    "Feature Info",
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp73k721e0dsj63qeh-lg-44427706.webp",
    "position": 15,
-   "caption": "Shopping preferences selection screen with options for Men's and Women's gear."
+   "caption": "Shopping preferences selection screen with options for Men's and Women's gear.",
+   "types": [
+    "Account Setup",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pps5ejktk0ypy255xc-lg-1a744777.webp",
    "position": 16,
-   "caption": "Body measurements prompt with buttons to enter height and weight or select default values."
+   "caption": "Body measurements prompt with buttons to enter height and weight or select default values.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppeq8191b1rjfykjjd-lg-dc3fdc2d.webp",
    "position": 17,
-   "caption": "Height selection screen with a scroll picker for feet and inches."
+   "caption": "Height selection screen with a scroll picker for feet and inches.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppjphjzfxnmcgx2y4s-lg-174838d9.webp",
    "position": 18,
-   "caption": "Height picker sheet allowing the user to select feet and inches."
+   "caption": "Height picker sheet allowing the user to select feet and inches.",
+   "types": [
+    "Account Setup",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppw7s0h0xyhm6vy6zw-lg-60b38bde.webp",
    "position": 19,
-   "caption": "Weight picker sheet allowing the user to select pounds."
+   "caption": "Weight picker sheet allowing the user to select pounds.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppknez0ez936wbz4q1-lg-3c7a19a4.webp",
    "position": 20,
-   "caption": "Weight picker sheet with 135 pounds selected on the wheel."
+   "caption": "Weight picker sheet with 135 pounds selected on the wheel.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp7amhey3rpms0shh0-sm-6f3fbe4d.webp",
    "position": 21,
-   "caption": "Personal details form for height and weight with a default values checkbox."
+   "caption": "Personal details form for height and weight with a default values checkbox.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp8xf9fbm2dcc5ck5x-sm-541a1f17.webp",
    "position": 22,
-   "caption": "Run tab with a start run button, guided runs carousel, and a map background."
+   "caption": "Run tab with a start run button, guided runs carousel, and a map background.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppbs0fj8cnv8hf3ng0-sm-22976cd8.webp",
    "position": 23,
-   "caption": "Start run dashboard showing a street map, weather UV index card, and a prominent orange start button."
+   "caption": "Start run dashboard showing a street map, weather UV index card, and a prominent orange start button.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Tab",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp4ejns8vfcr1zszh8-sm-26097ea5.webp",
    "position": 24,
-   "caption": "Guided runs hub featuring category tiles and a featured audio guided run carousel card."
+   "caption": "Guided runs hub featuring category tiles and a featured audio guided run carousel card.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp5naqq9scmq0bwrm2-sm-df1b87ce.webp",
    "position": 25,
-   "caption": "Guided runs page showing completed and downloaded run tiles and a featured workout card."
+   "caption": "Guided runs page showing completed and downloaded run tiles and a featured workout card.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppbzgrxywnn0jhgn23-sm-47f6574f.webp",
    "position": 26,
-   "caption": "Guided runs feed showing a 6K run card and the get started collection."
+   "caption": "Guided runs feed showing a 6K run card and the get started collection.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppny44c5zhaq55hh87-sm-82967174.webp",
    "position": 27,
-   "caption": "Guided runs feed displaying a 20-minute recovery run card and training collections."
+   "caption": "Guided runs feed displaying a 20-minute recovery run card and training collections.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp2b6c2dq9vw60ejeg-sm-ff525617.webp",
    "position": 28,
-   "caption": "Browse list displaying beginner runs in the get started collection."
+   "caption": "Browse list displaying beginner runs in the get started collection.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pptns60yztwxyj79p3-sm-31a49309.webp",
    "position": 29,
-   "caption": "Workout catalog displaying interval speed runs and fartlek workouts."
+   "caption": "Workout catalog displaying interval speed runs and fartlek workouts.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp3dws3zrsv16pf4sq-sm-f885b810.webp",
    "position": 30,
-   "caption": "Bottom sheet to select running shoes with a horizontal list of shoes and mileage tracked."
+   "caption": "Bottom sheet to select running shoes with a horizontal list of shoes and mileage tracked.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppxvwydga6f62gpnvj-sm-f1271e96.webp",
    "position": 31,
-   "caption": "Bottom sheet showing shoe selection cards including options for no shoes and adding new shoes."
+   "caption": "Bottom sheet showing shoe selection cards including options for no shoes and adding new shoes.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pptb5qzkj0fbyhqayk-sm-4982deea.webp",
    "position": 32,
-   "caption": "Brand selection list with a top search input for adding running shoes."
+   "caption": "Brand selection list with a top search input for adding running shoes.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp6jcyxj5vxcdz7qjy-sm-e5939721.webp",
    "position": 33,
-   "caption": "List of shoe models with photo thumbnails under the search bar."
+   "caption": "List of shoe models with photo thumbnails under the search bar.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pphj15wa3jv8h65g91-sm-a2c843e0.webp",
    "position": 34,
-   "caption": "Search results displaying running shoe options matching the query."
+   "caption": "Search results displaying running shoe options matching the query.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp05fyz9hw5tpwcg4p-sm-29687500.webp",
    "position": 35,
-   "caption": "Shoe setup form to configure nickname, color, and mileage goal before saving."
+   "caption": "Shoe setup form to configure nickname, color, and mileage goal before saving.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp8a06jxz3qaryba8h-sm-9dca1b5e.webp",
    "position": 36,
-   "caption": "Shoe customization form with an entered nickname and options for color and distance goal."
+   "caption": "Shoe customization form with an entered nickname and options for color and distance goal.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppef9ajrges03hf3d6-sm-558b6aec.webp",
    "position": 37,
-   "caption": "Two-column grid gallery of shoe colorway photos to choose from."
+   "caption": "Two-column grid gallery of shoe colorway photos to choose from.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppmc3749qtdv077k3k-sm-190621be.webp",
    "position": 38,
-   "caption": "Grid of running shoe colorways with a checkmark on the selected option."
+   "caption": "Grid of running shoe colorways with a checkmark on the selected option.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Color Picker",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppb9vhrn7ppckj77s2-sm-8e2d2eed.webp",
    "position": 39,
-   "caption": "Shoe setup form showing the selected model with options for nickname, color, and mileage goal."
+   "caption": "Shoe setup form showing the selected model with options for nickname, color, and mileage goal.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp4q1kp1m8fx4bf6ew-sm-4ff22f04.webp",
    "position": 40,
-   "caption": "Distance picker wheel in a bottom sheet to set a target mileage for running shoes."
+   "caption": "Distance picker wheel in a bottom sheet to set a target mileage for running shoes.",
+   "types": [
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppwvej9gs1793vmyrd-sm-d2304078.webp",
    "position": 41,
-   "caption": "Mileage wheel picker in an overlay sheet set to 200 miles with a Save button."
+   "caption": "Mileage wheel picker in an overlay sheet set to 200 miles with a Save button.",
+   "types": [
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp3y85rt1mjgkw2vy3-sm-70f28a4c.webp",
    "position": 42,
-   "caption": "Shoe details form with mileage target configured and an active Save Shoes button."
+   "caption": "Shoe details form with mileage target configured and an active Save Shoes button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp9mxjyk1jk3qnxcp0-sm-6a3fb1e7.webp",
    "position": 43,
-   "caption": "Run start dashboard with a map background, quick settings, guided run card, and a yellow start button."
+   "caption": "Run start dashboard with a map background, quick settings, guided run card, and a yellow start button.",
+   "types": [
+    "Goal and Task",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp26pgw54tz9jfyg4b-sm-7b38f510.webp",
    "position": 44,
-   "caption": "Bottom sheet explaining live location sharing with an opt-out checkbox and share button."
+   "caption": "Bottom sheet explaining live location sharing with an opt-out checkbox and share button.",
+   "types": [
+    "Feature Info",
+    "Permission",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppzm8aze0per6ddadp-sm-50d78774.webp",
    "position": 45,
-   "caption": "Run start screen displaying an active live tracking beacon indicator centered on the map."
+   "caption": "Run start screen displaying an active live tracking beacon indicator centered on the map.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppzed53q5he0br6vgh-sm-62d04ef6.webp",
    "position": 46,
-   "caption": "Run settings options organized into Tracking, Display & Audio, and Devices categories."
+   "caption": "Run settings options organized into Tracking, Display & Audio, and Devices categories.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppa879qq0j5eckegnw-sm-c039badc.webp",
    "position": 47,
-   "caption": "Run settings screen displaying configuration options for tracking, display, audio, and devices."
+   "caption": "Run settings screen displaying configuration options for tracking, display, audio, and devices.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppcvhtdpkdfevvcytk-sm-25768a9f.webp",
    "position": 48,
-   "caption": "Run settings with tracking mode switched to indoor and auto-pause disabled."
+   "caption": "Run settings with tracking mode switched to indoor and auto-pause disabled.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp5e6bvmzxb91qfb81-sm-a70013a1.webp",
    "position": 49,
-   "caption": "Audio feedback settings with toggles for metrics and radio buttons for voice type."
+   "caption": "Audio feedback settings with toggles for metrics and radio buttons for voice type.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppprjj2xkfhnzjn5v4-sm-202feb71.webp",
    "position": 50,
-   "caption": "Audio feedback preferences with male voice option selected."
+   "caption": "Audio feedback preferences with male voice option selected.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Radio Button",
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppz3j2f5wbv1sf7dqe-sm-af136b1c.webp",
    "position": 51,
-   "caption": "Audio feedback settings with a bottom picker sheet for feedback frequency."
+   "caption": "Audio feedback settings with a bottom picker sheet for feedback frequency.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppac2y71wev4d7bm9m-sm-33508c7e.webp",
    "position": 52,
-   "caption": "Feedback frequency picker scrolled to end of run only option."
+   "caption": "Feedback frequency picker scrolled to end of run only option.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppk2y9k12pcq9rhab6-sm-9b12badc.webp",
    "position": 53,
-   "caption": "Audio feedback settings showing updated frequency and preview voice over controls."
+   "caption": "Audio feedback settings showing updated frequency and preview voice over controls.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppv1p64v4npbpytzbn-sm-45f68e9a.webp",
    "position": 54,
-   "caption": "Audio cheers section with a toggle to notify friends and receive cheers."
+   "caption": "Audio cheers section with a toggle to notify friends and receive cheers.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppes8msmeg4te7cjz3-sm-b9d67b66.webp",
    "position": 55,
-   "caption": "Audio cheers section with the cheers toggle enabled."
+   "caption": "Audio cheers section with the cheers toggle enabled.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppv1rssx8ncge928sj-sm-90d29d15.webp",
    "position": 56,
-   "caption": "Run settings menu with grid tiles for tracking, display, audio, and devices."
+   "caption": "Run settings menu with grid tiles for tracking, display, audio, and devices.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppngy8d438mkzam4jn-sm-b32febc7.webp",
    "position": 57,
-   "caption": "Run settings screen with icon tiles for tracking, audio, and display preferences."
+   "caption": "Run settings screen with icon tiles for tracking, audio, and display preferences.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pps1wksp8kmy0pfe0g-sm-e6c636c2.webp",
    "position": 58,
-   "caption": "Heart rate settings toggle with step-by-step instructions to connect a device."
+   "caption": "Heart rate settings toggle with step-by-step instructions to connect a device.",
+   "types": [
+    "Settings and Preferences",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppgg9rc1wn184qgb2x-sm-82404ed5.webp",
    "position": 59,
-   "caption": "Full-screen countdown displaying the number three before starting a run."
+   "caption": "Full-screen countdown displaying the number three before starting a run.",
+   "types": [
+    "Timer and Clock"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppdkn84hqr9hpeqkgd-sm-aae02fbc.webp",
    "position": 60,
-   "caption": "Full-screen countdown displaying the number two before starting a run."
+   "caption": "Full-screen countdown displaying the number two before starting a run.",
+   "types": [
+    "Timer and Clock"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppcwk5dbc9y8y4k1tr-sm-143b0037.webp",
    "position": 61,
-   "caption": "Full-screen countdown displaying the number one before starting a run."
+   "caption": "Full-screen countdown displaying the number one before starting a run.",
+   "types": [
+    "Timer and Clock"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppfsv2xm0tvv574j51-sm-e4d9bbe7.webp",
    "position": 62,
-   "caption": "Active workout tracker showing zero miles, timer, pace metrics, and media controls."
+   "caption": "Active workout tracker showing zero miles, timer, pace metrics, and media controls.",
+   "types": [
+    "Progress",
+    "Timer and Clock"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp8gp1fwvvcy51y1b5-sm-bf0c7d30.webp",
    "position": 63,
-   "caption": "Live run tracker displaying 1.41 miles distance, pace, elapsed time, and music controls."
+   "caption": "Live run tracker displaying 1.41 miles distance, pace, elapsed time, and music controls.",
+   "types": [
+    "Progress",
+    "Timer and Clock"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppn92r80b8mgme7pwm-sm-f6b4c154.webp",
    "position": 64,
-   "caption": "Paused workout screen showing summary statistics with resume and stop buttons."
+   "caption": "Paused workout screen showing summary statistics with resume and stop buttons.",
+   "types": [
+    "Progress",
+    "Timer and Clock"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp6ew3bhz6xfrsyg7p-sm-50ccdcc2.webp",
    "position": 65,
-   "caption": "Completed run summary showing distance, pace, workout metrics, and a route map."
+   "caption": "Completed run summary showing distance, pace, workout metrics, and a route map.",
+   "types": [
+    "Dashboard",
+    "Progress",
+    "Date and Time"
+   ],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppnrbtq067y92751db-sm-fd2006c9.webp",
    "position": 66,
-   "caption": "Workout controls screen with map, camera options, and an auto-pause toggle switch."
+   "caption": "Workout controls screen with map, camera options, and an auto-pause toggle switch.",
+   "types": [
+    "Settings and Preferences",
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppn46e63ptj0z1qqx0-sm-79502dac.webp",
    "position": 67,
-   "caption": "Workout controls list featuring toggles for auto-pause, audio feedback, and lock run screen."
+   "caption": "Workout controls list featuring toggles for auto-pause, audio feedback, and lock run screen.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pphgygrr9e7sv8z4h9-sm-329c40d1.webp",
    "position": 68,
-   "caption": "GPS route map displaying the user's running path through city streets."
+   "caption": "GPS route map displaying the user's running path through city streets.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppg9w18spnqmwbm2mt-sm-e56fd820.webp",
    "position": 69,
-   "caption": "Running splits table listing mile intervals, average pace, and pace differences."
+   "caption": "Running splits table listing mile intervals, average pace, and pace differences.",
+   "types": [
+    "Dashboard",
+    "Progress"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp9czcja7np8mczt6s-sm-417c1895.webp",
    "position": 70,
-   "caption": "Post-workout summary presenting pace, time, calories, elevation gain, and route map."
+   "caption": "Post-workout summary presenting pace, time, calories, elevation gain, and route map.",
+   "types": [
+    "Dashboard",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp99k2s3sfpb18pnsv-sm-69b80eff.webp",
    "position": 71,
-   "caption": "Workout breakdown showing mile splits and a card with logged running shoes."
+   "caption": "Workout breakdown showing mile splits and a card with logged running shoes.",
+   "types": [
+    "Charts",
+    "Dashboard",
+    "Progress"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppx5ybkf59vb12fr9f-sm-6347a5be.webp",
    "position": 72,
-   "caption": "Run detail screen with logged shoes and expandable sections for effort, route, and notes."
+   "caption": "Run detail screen with logged shoes and expandable sections for effort, route, and notes.",
+   "types": [
+    "Edit",
+    "Progress"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp62c7d6pxnqrnj84e-sm-8712d8ca.webp",
    "position": 73,
-   "caption": "Map route with a bottom card showing average pace and pace chart metrics."
+   "caption": "Map route with a bottom card showing average pace and pace chart metrics.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppxwjhp645gv32tk3f-sm-4ce5fbfb.webp",
    "position": 74,
-   "caption": "Map route with elevation stats selected and an elevation chart."
+   "caption": "Map route with elevation stats selected and an elevation chart.",
+   "types": [
+    "Charts",
+    "Dashboard",
+    "Progress"
+   ],
+   "elements": [
+    "Tab"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppvxmp2ev67n23anpz-sm-7cc77f67.webp",
    "position": 75,
-   "caption": "Map route with heart rate selected displaying a chart unavailable message."
+   "caption": "Map route with heart rate selected displaying a chart unavailable message.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppy12ks5fz4ybssfe2-sm-44f335b6.webp",
    "position": 76,
-   "caption": "Detailed summary list of run statistics including distance, pace, and time."
+   "caption": "Detailed summary list of run statistics including distance, pace, and time.",
+   "types": [
+    "Dashboard",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppvnk0ccfgfccxane8-sm-032dbde9.webp",
    "position": 77,
-   "caption": "Effort rating prompt asking how difficult the run was with a slider indicator."
+   "caption": "Effort rating prompt asking how difficult the run was with a slider indicator.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feedback",
+    "Edit"
+   ],
+   "elements": [
+    "Coach Marks"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppa0f2j8rh7qe1exme-sm-cfb55afe.webp",
    "position": 78,
-   "caption": "Perceived effort rating screen displaying a level 6 challenging rating slider."
+   "caption": "Perceived effort rating screen displaying a level 6 challenging rating slider.",
+   "types": [
+    "Feedback",
+    "Edit",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp7frjftxayz3vzkxp-sm-c599ae97.webp",
    "position": 79,
-   "caption": "Run details displaying tagged shoe gear, effort score, and running notes."
+   "caption": "Run details displaying tagged shoe gear, effort score, and running notes.",
+   "types": [
+    "Edit",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppwj85pces4ty76rry-sm-d39c9965.webp",
    "position": 80,
-   "caption": "Bottom sheet asking where you ran with options for road, track, and trail."
+   "caption": "Bottom sheet asking where you ran with options for road, track, and trail.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppd1smwjt39x2jq7bt-sm-0e621e43.webp",
    "position": 81,
-   "caption": "Bottom sheet with the trail option highlighted as the selected run terrain."
+   "caption": "Bottom sheet with the trail option highlighted as the selected run terrain.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppvf4zhz436454zmz0-sm-d65378e8.webp",
    "position": 82,
-   "caption": "Post-run activity details showing selected running shoes and trail terrain tag."
+   "caption": "Post-run activity details showing selected running shoes and trail terrain tag.",
+   "types": [
+    "Edit",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp4k5ys1ayw17qfgg6-sm-75cd9046.webp",
    "position": 83,
-   "caption": "Empty notes screen with navigation bar actions to cancel or save."
+   "caption": "Empty notes screen with navigation bar actions to cancel or save.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppttewjj0xrtd86dp8-sm-dc7cbe47.webp",
    "position": 84,
-   "caption": "Note editor with entered text reflecting on workout breathing."
+   "caption": "Note editor with entered text reflecting on workout breathing.",
+   "types": [],
+   "elements": [
+    "Text Field",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp808x0nc13prxk146-sm-f03121b2.webp",
    "position": 85,
-   "caption": "Post-run summary displaying shoe details, terrain, and a saved workout note."
+   "caption": "Post-run summary displaying shoe details, terrain, and a saved workout note.",
+   "types": [
+    "Edit",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppbz9a5tsf1aymdefn-sm-d9a1b3d1.webp",
    "position": 86,
-   "caption": "Service picker overlay prompting selection between Apple Music and Spotify."
+   "caption": "Service picker overlay prompting selection between Apple Music and Spotify.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pphxc8e9zg8m1d817y-sm-426b4e81.webp",
    "position": 87,
-   "caption": "Run dashboard featuring a large start button over a map with guided runs carousel."
+   "caption": "Run dashboard featuring a large start button over a map with guided runs carousel.",
+   "types": [
+    "Home",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppa6rbpz9h6rxxsk08-sm-5ad67c3b.webp",
    "position": 88,
-   "caption": "Run setup screen with a bottom sheet menu to select Distance, Time, or Speed."
+   "caption": "Run setup screen with a bottom sheet menu to select Distance, Time, or Speed.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp4xdpsnqp1hqt1c6n-sm-26dc713c.webp",
    "position": 89,
-   "caption": "Run start screen showing a 3.10 miles distance target with a prominent start button over a map."
+   "caption": "Run start screen showing a 3.10 miles distance target with a prominent start button over a map.",
+   "types": [
+    "Goal and Task",
+    "Other Action"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppp5dfhqq533jt36s5-sm-bdd69334.webp",
    "position": 90,
-   "caption": "Distance goal setup with a numeric keypad and input showing 3.10 miles."
+   "caption": "Distance goal setup with a numeric keypad and input showing 3.10 miles.",
+   "types": [
+    "Goal and Task",
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp4dsam9cf9y5xvhvg-sm-d70ff19e.webp",
    "position": 91,
-   "caption": "Distance goal setup with a numeric keypad showing 5 miles entered."
+   "caption": "Distance goal setup with a numeric keypad showing 5 miles entered.",
+   "types": [
+    "Goal and Task",
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp8f71rm1x0xbvd48y-sm-9acc0529.webp",
    "position": 92,
-   "caption": "Run start screen updated with a 5.00 miles distance goal and a start button."
+   "caption": "Run start screen updated with a 5.00 miles distance goal and a start button.",
+   "types": [
+    "Goal and Task",
+    "Other Action"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp2p3qf6990sbeyjmb-sm-7e848863.webp",
    "position": 93,
-   "caption": "Active workout tracker screen showing zero miles elapsed, duration, BPM, pace, and music controls."
+   "caption": "Active workout tracker screen showing zero miles elapsed, duration, BPM, pace, and music controls.",
+   "types": [
+    "Progress",
+    "Timer and Clock"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppze0ydsqe53yrjprc-sm-e30f9a5e.webp",
    "position": 94,
-   "caption": "Running workout tracking screen displaying 1.41 miles, duration, pace, and a pause button."
+   "caption": "Running workout tracking screen displaying 1.41 miles, duration, pace, and a pause button.",
+   "types": [
+    "Progress",
+    "Timer and Clock"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pprhmt8px2sev36mmf-sm-1ccf57d7.webp",
    "position": 95,
-   "caption": "Run start screen displaying a map background with a prominent start button and lap marking tip."
+   "caption": "Run start screen displaying a map background with a prominent start button and lap marking tip.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp306krkpfrxfmwfvc-sm-cdb1408d.webp",
    "position": 96,
-   "caption": "Active run tracking screen showing meters run, pace, interval, elapsed time, and lap button."
+   "caption": "Active run tracking screen showing meters run, pace, interval, elapsed time, and lap button.",
+   "types": [
+    "Progress",
+    "Timer and Clock"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppknnqhy5xfx7cy2r4-sm-5b76d040.webp",
    "position": 97,
-   "caption": "Active run tracking screen displaying 24 meters run, music playback controls, and interval stats."
+   "caption": "Active run tracking screen displaying 24 meters run, music playback controls, and interval stats.",
+   "types": [
+    "Progress",
+    "Timer and Clock"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp9w4qvj62t4n8rd1c-sm-eedca9e2.webp",
    "position": 98,
-   "caption": "Active run interval screen showing reset metrics for interval 2 with lap and pause buttons."
+   "caption": "Active run interval screen showing reset metrics for interval 2 with lap and pause buttons.",
+   "types": [
+    "Progress",
+    "Timer and Clock"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppgay64973hxm835gv-sm-905308e6.webp",
    "position": 99,
-   "caption": "Guided run detail screen with full-width hero photo, workout title, and download button."
+   "caption": "Guided run detail screen with full-width hero photo, workout title, and download button.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppxztx1034e4zv3pxe-sm-e18d21f0.webp",
    "position": 100,
-   "caption": "Guided run detail view displaying overview and run distance details beneath a workout photo."
+   "caption": "Guided run detail view displaying overview and run distance details beneath a workout photo.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp9c6tryrkqeqm1trv-sm-2f79a122.webp",
    "position": 101,
-   "caption": "Guided run details showing suggested music playlist with toggle switch and coach bio."
+   "caption": "Guided run details showing suggested music playlist with toggle switch and coach bio.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp4h89kyvpht1vemep-sm-84f34607.webp",
    "position": 102,
-   "caption": "Guided run detail view displaying a circular download progress indicator around a pause button."
+   "caption": "Guided run detail view displaying a circular download progress indicator around a pause button.",
+   "types": [
+    "Loading",
+    "Class and Lesson Detail"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp2xw1zqqajme9yj0m-sm-642df64f.webp",
    "position": 103,
-   "caption": "Guided run detail screen with a ready start button and an expandable overview sheet."
+   "caption": "Guided run detail screen with a ready start button and an expandable overview sheet.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppntgnbvv5t23d2vrc-sm-25e73b86.webp",
    "position": 104,
-   "caption": "Countdown screen showing the number three before starting a run."
+   "caption": "Countdown screen showing the number three before starting a run.",
+   "types": [
+    "Timer and Clock"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppkrtgh9r6m8mqetk2-sm-20c16d01.webp",
    "position": 105,
-   "caption": "Countdown screen showing the number two before starting a run."
+   "caption": "Countdown screen showing the number two before starting a run.",
+   "types": [
+    "Timer and Clock"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppr1ysb4hz9ch6qy9p-sm-4d2e1d74.webp",
    "position": 106,
-   "caption": "Countdown screen showing the number one before starting a run."
+   "caption": "Countdown screen showing the number one before starting a run.",
+   "types": [
+    "Timer and Clock"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pphc58qhntdrvt8fy9-sm-1a8d68a7.webp",
    "position": 107,
-   "caption": "Active run tracking screen displaying distance, pace, and audio playback controls."
+   "caption": "Active run tracking screen displaying distance, pace, and audio playback controls.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp3zfw7hg1ns81ejyn-sm-e975a534.webp",
    "position": 108,
-   "caption": "Active run tracking screen showing distance covered, average pace, and audio player controls."
+   "caption": "Active run tracking screen showing distance covered, average pace, and audio player controls.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp0vcq6144vtd86re4-sm-8f5b603d.webp",
    "position": 109,
-   "caption": "Paused run tracking screen showing completed miles, pace, elapsed time, and a stop button."
+   "caption": "Paused run tracking screen showing completed miles, pace, elapsed time, and a stop button.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppjxfx9xjqqffxkmmy-sm-756b9c3d.webp",
    "position": 110,
-   "caption": "Feedback bottom sheet asking for a rating of the guided run with thumbs up and thumbs down options."
+   "caption": "Feedback bottom sheet asking for a rating of the guided run with thumbs up and thumbs down options.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppna25a6x0ym41zb46-sm-c81ca3ab.webp",
    "position": 111,
-   "caption": "Workout summary showing run distance, pace, time, calories, elevation gain, and a GPS map route."
+   "caption": "Workout summary showing run distance, pace, time, calories, elevation gain, and a GPS map route.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppmzz9d666qzq69m61-sm-e798cecd.webp",
    "position": 112,
-   "caption": "Feedback bottom sheet for a guided run with thumbs up rating and selectable praise tags."
+   "caption": "Feedback bottom sheet for a guided run with thumbs up rating and selectable praise tags.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp61th9a1bjjak3exg-sm-91608c8b.webp",
    "position": 113,
-   "caption": "Guided run rating sheet with thumbs up selected and category tags before submitting."
+   "caption": "Guided run rating sheet with thumbs up selected and category tags before submitting.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Tile",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppw20m5r9c85hn69mh-sm-1700edc2.webp",
    "position": 114,
-   "caption": "Run activity summary screen with statistics and map overlaid with a thank you confirmation."
+   "caption": "Run activity summary screen with statistics and map overlaid with a thank you confirmation.",
+   "types": [
+    "Acknowledgement and Success",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp4njkwvhhjx3656v0-sm-7db37eca.webp",
    "position": 115,
-   "caption": "Guided run detail view with runner photography and an added to saved runs confirmation toast."
+   "caption": "Guided run detail view with runner photography and an added to saved runs confirmation toast.",
+   "types": [
+    "Acknowledgement and Success",
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp5r3ypfebdnpkz0qj-sm-3b8f41f6.webp",
    "position": 116,
-   "caption": "Home feed showing What's New section with a featured Just Do It playlist card."
+   "caption": "Home feed showing What's New section with a featured Just Do It playlist card.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppwzejz6pfk8vzsn78-sm-91e7d06b.webp",
    "position": 117,
-   "caption": "Home screen feed displaying a vibrant red marathon training hub promo card."
+   "caption": "Home screen feed displaying a vibrant red marathon training hub promo card.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp28pt6ees5g8zh0q7-sm-ae0b584f.webp",
    "position": 118,
-   "caption": "Home feed footer prompting the user to start a run with a black CTA button."
+   "caption": "Home feed footer prompting the user to start a run with a black CTA button.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppwt0fger9wv1b8p6j-sm-c883e67e.webp",
    "position": 119,
-   "caption": "Training plan catalogue with a featured card for a six-week 10K running plan."
+   "caption": "Training plan catalogue with a featured card for a six-week 10K running plan.",
+   "types": [
+    "Browse and Discover",
+    "Class and Lesson Detail"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppbsyvjprw6b65ag3e-sm-9ea66aaa.webp",
    "position": 120,
-   "caption": "Feature highlights for running training plans alongside an introduction to training philosophy."
+   "caption": "Feature highlights for running training plans alongside an introduction to training philosophy.",
+   "types": [
+    "Feature Info",
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppzhgdmtr2p34m58gn-sm-22eba2ba.webp",
    "position": 121,
-   "caption": "Training philosophy details featuring a playable video preview and informational text."
+   "caption": "Training philosophy details featuring a playable video preview and informational text.",
+   "types": [
+    "Feature Info",
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pparm9p47rwwk9jja8-sm-869d1b37.webp",
    "position": 122,
-   "caption": "Training plan header with a video trailer button, key specifications, and a start button."
+   "caption": "Training plan header with a video trailer button, key specifications, and a start button.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp916e60h3jexqde4y-sm-21f5e16d.webp",
    "position": 123,
-   "caption": "Plan overview and required experience level details with a button to start."
+   "caption": "Plan overview and required experience level details with a button to start.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppz9dycb8e3sg2m9t5-sm-2826cdb2.webp",
    "position": 124,
-   "caption": "Horizontal carousel of run types with illustrated cards explaining workout formats."
+   "caption": "Horizontal carousel of run types with illustrated cards explaining workout formats.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppx7a128t867hyvv22-sm-6ba65e25.webp",
    "position": 125,
-   "caption": "Run types carousel scrolled to speed and long runs with vibrant graphic cards."
+   "caption": "Run types carousel scrolled to speed and long runs with vibrant graphic cards.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppsyadgqp2dd8kd4cf-sm-202ba9de.webp",
    "position": 126,
-   "caption": "Weekly overview detailing workouts and schedule for week one of the plan."
+   "caption": "Weekly overview detailing workouts and schedule for week one of the plan.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppr6k45d8ndcrqejb3-sm-9a06f7ac.webp",
    "position": 127,
-   "caption": "Workout schedule for upcoming weeks with a view all button and start action."
+   "caption": "Workout schedule for upcoming weeks with a view all button and start action.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppn9mw6bhx200m5j3v-sm-d02fe775.webp",
    "position": 128,
-   "caption": "Coach profile section with a portrait photo, biography, and profile link."
+   "caption": "Coach profile section with a portrait photo, biography, and profile link.",
+   "types": [
+    "User / Group Profile",
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppkvm4fvvjjsf2hd07-sm-9be6026e.webp",
    "position": 129,
-   "caption": "Race date setup screen with a date selector row, description text, and a continue button."
+   "caption": "Race date setup screen with a date selector row, description text, and a continue button.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp0pfg4ewnmztbarad-sm-a8c37b53.webp",
    "position": 130,
-   "caption": "Calendar pop-up dialog for choosing a race date over the training setup screen."
+   "caption": "Calendar pop-up dialog for choosing a race date over the training setup screen.",
+   "types": [
+    "Calendar",
+    "Date and Time"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppfsb7n2evdh4hkrsy-sm-5a0bab86.webp",
    "position": 131,
-   "caption": "Race date entry with selected target date shown and a continue action button."
+   "caption": "Race date entry with selected target date shown and a continue action button.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp921jet4y3n43981b-sm-f9bbd3e3.webp",
    "position": 132,
-   "caption": "Bold typographic announcement card introducing week one on a vibrant pink background."
+   "caption": "Bold typographic announcement card introducing week one on a vibrant pink background.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppkm162cxmf6zybhfk-sm-4002c0ff.webp",
    "position": 133,
-   "caption": "Coach profile and welcome audio greeting featuring a photo and playback waveform graphic."
+   "caption": "Coach profile and welcome audio greeting featuring a photo and playback waveform graphic.",
+   "types": [
+    "Feature Info",
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppft977wt4cs8n0dyw-sm-c098059d.webp",
    "position": 134,
-   "caption": "Weekly plan overview with a workout completion tracker and day-by-day running schedule."
+   "caption": "Weekly plan overview with a workout completion tracker and day-by-day running schedule.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": [
+    "Progress Indicator",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp77pvh73qckerfcj4-sm-cdc03972.webp",
    "position": 135,
-   "caption": "Bottom of the weekly schedule list with workout guidance and action buttons for progress."
+   "caption": "Bottom of the weekly schedule list with workout guidance and action buttons for progress.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp1bnazcwf4vgf51cz-sm-ef1c97f0.webp",
    "position": 136,
-   "caption": "Training plan dashboard with a horizontal carousel of weekly video tips and workout guides."
+   "caption": "Training plan dashboard with a horizontal carousel of weekly video tips and workout guides.",
+   "types": [
+    "Browse and Discover",
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp2sgah23gpjgj7gmj-sm-5ac15094.webp",
    "position": 137,
-   "caption": "Training plan overview for week one featuring an intro banner and FAQ links."
+   "caption": "Training plan overview for week one featuring an intro banner and FAQ links.",
+   "types": [
+    "Class and Lesson Detail",
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppjbher6xbp71ar8bh-sm-8e7ab296.webp",
    "position": 138,
-   "caption": "Workout details for a recovery run with distance, pace info, and a get started button."
+   "caption": "Workout details for a recovery run with distance, pace info, and a get started button.",
+   "types": [
+    "Class and Lesson Detail",
+    "Goal and Task"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppqpfhyhfk8vjs7gyq-sm-8983368f.webp",
    "position": 139,
-   "caption": "Bottom sheet prompt offering guided or non-guided run options for the day's workout."
+   "caption": "Bottom sheet prompt offering guided or non-guided run options for the day's workout.",
+   "types": [
+    "Action Option",
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp377p30yb65b67nx2-sm-aa5a0242.webp",
    "position": 140,
-   "caption": "Run start screen over a map with target distance, GPS indicator, and start button."
+   "caption": "Run start screen over a map with target distance, GPS indicator, and start button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppc3es9xscjb098p5h-sm-44ec862d.webp",
    "position": 141,
-   "caption": "Weekly training schedule listing rest days and long runs with progress navigation buttons."
+   "caption": "Weekly training schedule listing rest days and long runs with progress navigation buttons.",
+   "types": [
+    "Goal and Task",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppcm1mpgfw7xbwthz4-sm-e6d183a5.webp",
    "position": 142,
-   "caption": "Training plan progress screen displaying run count, remaining weeks, pace, distance, and time."
+   "caption": "Training plan progress screen displaying run count, remaining weeks, pace, distance, and time.",
+   "types": [
+    "Dashboard",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppjh2ztaaz2demmx6d-sm-dd2b89d6.webp",
    "position": 143,
-   "caption": "Week one training plan details showing workout list and a progress bar of completed runs."
+   "caption": "Week one training plan details showing workout list and a progress bar of completed runs.",
+   "types": [
+    "Goal and Task",
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppf0z15f98mhc5pnt8-sm-adb2f483.webp",
    "position": 144,
-   "caption": "Final week breakdown of a training plan listing scheduled runs and a workout progress bar."
+   "caption": "Final week breakdown of a training plan listing scheduled runs and a workout progress bar.",
+   "types": [
+    "Goal and Task",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pprjj40kjc4ha3xzxp-sm-1acf58d9.webp",
    "position": 145,
-   "caption": "Informational guide explaining pace charts and how to determine personal running targets."
+   "caption": "Informational guide explaining pace charts and how to determine personal running targets.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppv0hytvkjpt9515nq-sm-e63fa81f.webp",
    "position": 146,
-   "caption": "List of pace target headers with collapsed accordions for different mile times."
+   "caption": "List of pace target headers with collapsed accordions for different mile times.",
+   "types": [],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppqtsvxt7tyct7cxvj-sm-5e901d2e.webp",
    "position": 147,
-   "caption": "Expanded accordion row detailing race and workout paces for a five minute mile target."
+   "caption": "Expanded accordion row detailing race and workout paces for a five minute mile target.",
+   "types": [],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp37z9t6twcv2knxv7-sm-950e6ed6.webp",
    "position": 148,
-   "caption": "Article about recovery runs with a blue runner illustration and a close button."
+   "caption": "Article about recovery runs with a blue runner illustration and a close button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppawmft7n63xvdw2na-sm-f261a999.webp",
    "position": 149,
-   "caption": "Coach profile article featuring a portrait photo, biographical summary, and personal quote."
+   "caption": "Coach profile article featuring a portrait photo, biographical summary, and personal quote.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp3z5cr8t068j0h4h3-sm-0b5aa549.webp",
    "position": 150,
-   "caption": "Scrolled view of a coach's profile displaying their coaching background and full quote."
+   "caption": "Scrolled view of a coach's profile displaying their coaching background and full quote.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppmrfgptmgnrahv1db-sm-a9a595ce.webp",
    "position": 151,
-   "caption": "Challenges tab featuring a 100K running challenge card, create challenge button, and joinable challenges."
+   "caption": "Challenges tab featuring a 100K running challenge card, create challenge button, and joinable challenges.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppdtppfvp9vmhygw3b-sm-fb972a80.webp",
    "position": 152,
-   "caption": "List of active weekly, monthly, and marathon challenges with distance requirements and time remaining."
+   "caption": "List of active weekly, monthly, and marathon challenges with distance requirements and time remaining.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppxt73ckf8qb68w8hc-sm-181c513e.webp",
    "position": 153,
-   "caption": "Friends leaderboard invite screen with an action photo of runners and a Find & Invite Friends button."
+   "caption": "Friends leaderboard invite screen with an action photo of runners and a Find & Invite Friends button.",
+   "types": [
+    "Invite and Refer Friends",
+    "Leaderboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppwegqze0sgqej7mz7-sm-5d2f95b5.webp",
    "position": 154,
-   "caption": "Leaderboard display showing current rank, total miles run this month, and a friends ranking list."
+   "caption": "Leaderboard display showing current rank, total miles run this month, and a friends ranking list.",
+   "types": [
+    "Progress",
+    "Leaderboard"
+   ],
+   "elements": [
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppzvp80tm1mk7p9f0t-sm-a0b1b781.webp",
    "position": 155,
-   "caption": "Challenge creation form with an image carousel header and fields for name, distance, and dates."
+   "caption": "Challenge creation form with an image carousel header and fields for name, distance, and dates.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp2qct1phx3c461agz-sm-948933b8.webp",
    "position": 156,
-   "caption": "Challenge creation screen showing carousel of cover images with name, distance, and date options."
+   "caption": "Challenge creation screen showing carousel of cover images with name, distance, and date options.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppj2hy61wv1q58jb3n-sm-0932dfc3.webp",
    "position": 157,
-   "caption": "Challenge creation form with selected dirt photo and fields to enter name, distance, and dates."
+   "caption": "Challenge creation form with selected dirt photo and fields to enter name, distance, and dates.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pprz44vk6fntdcpdja-sm-05c18c24.webp",
    "position": 158,
-   "caption": "Challenge creation form with name entered as October training, distance, and date selection rows."
+   "caption": "Challenge creation form with name entered as October training, distance, and date selection rows.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppb6ctdybdpdf18tjz-sm-ced6c5a7.webp",
    "position": 159,
-   "caption": "Distance input screen with a custom number pad showing zero miles."
+   "caption": "Distance input screen with a custom number pad showing zero miles.",
+   "types": [
+    "Goal and Task",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pps7vczpqafmjna9vs-sm-b4093fa3.webp",
    "position": 160,
-   "caption": "Number entry screen displaying 100 miles with a custom keypad and save button."
+   "caption": "Number entry screen displaying 100 miles with a custom keypad and save button.",
+   "types": [
+    "Goal and Task",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppxdnkea862gjarh0w-sm-ea579303.webp",
    "position": 161,
-   "caption": "Challenge setup form displaying entered name and 100 miles distance, with option to select dates."
+   "caption": "Challenge setup form displaying entered name and 100 miles distance, with option to select dates.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp75jye8n14bv3wyrz-sm-82020618.webp",
    "position": 162,
-   "caption": "Date selection screen with rows to pick a start date and an end date."
+   "caption": "Date selection screen with rows to pick a start date and an end date.",
+   "types": [
+    "Set",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp1w1dnqpwqj4mn61g-sm-26af0336.webp",
    "position": 163,
-   "caption": "Date selection screen with a scrollable date wheel picker to set start and end dates."
+   "caption": "Date selection screen with a scrollable date wheel picker to set start and end dates.",
+   "types": [
+    "Set",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppw84tqt9t7kwf4kkx-sm-5cea3e6d.webp",
    "position": 164,
-   "caption": "Date confirmation screen showing selected start and end dates with a save button."
+   "caption": "Date confirmation screen showing selected start and end dates with a save button.",
+   "types": [
+    "Set",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppkwv35mv8zdq0jxfs-sm-67b95a89.webp",
    "position": 165,
-   "caption": "Challenge creation form with cover photo selector, title, distance goal, and dates."
+   "caption": "Challenge creation form with cover photo selector, title, distance goal, and dates.",
+   "types": [
+    "Goal and Task",
+    "Select"
+   ],
+   "elements": [
+    "Text Field",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppxz5saz0wx8ceesdf-sm-851c0c7f.webp",
    "position": 166,
-   "caption": "Success screen displaying a checkmark icon with a challenge created message."
+   "caption": "Success screen displaying a checkmark icon with a challenge created message.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp16yw9a317nzcxqv7-sm-610b8074.webp",
    "position": 167,
-   "caption": "Challenge overview screen featuring a full-bleed background image with title and goal."
+   "caption": "Challenge overview screen featuring a full-bleed background image with title and goal.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppe3en2wn31dzhmfzf-sm-f0d8f3be.webp",
    "position": 168,
-   "caption": "Challenge details screen listing distance, duration, participants, and reward medals."
+   "caption": "Challenge details screen listing distance, duration, participants, and reward medals.",
+   "types": [
+    "Achievements and Awards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppd7mb650b7f48v1vw-sm-94a1e64b.webp",
    "position": 169,
-   "caption": "Rewards list showing medal achievements to unlock for completing the challenge."
+   "caption": "Rewards list showing medal achievements to unlock for completing the challenge.",
+   "types": [
+    "Achievements and Awards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp6yyn5thczda79vkg-sm-dd3bf2c5.webp",
    "position": 170,
-   "caption": "September 100k Challenge overview with a 100K badge graphic and a join challenge button."
+   "caption": "September 100k Challenge overview with a 100K badge graphic and a join challenge button.",
+   "types": [
+    "Goal and Task",
+    "Date and Time"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp17qqeqdwdzp2jnnm-sm-66d580bf.webp",
    "position": 171,
-   "caption": "Challenge details listing distance, duration, participant count, and rewards."
+   "caption": "Challenge details listing distance, duration, participant count, and rewards.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppbv4e35md8hpvachb-sm-d30f1439.webp",
    "position": 172,
-   "caption": "Purple confirmation screen displaying a checkmark and Challenge accepted text."
+   "caption": "Purple confirmation screen displaying a checkmark and Challenge accepted text.",
+   "types": [
+    "Acknowledgement and Success",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppbd5d1f265gjydbyn-sm-2494bfa1.webp",
    "position": 173,
-   "caption": "Active challenge screen showing distance completed, progress bar, and leaderboard link."
+   "caption": "Active challenge screen showing distance completed, progress bar, and leaderboard link.",
+   "types": [
+    "Goal and Task",
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp2m6x4sbk9ejqh8tz-sm-3644d58e.webp",
    "position": 174,
-   "caption": "Details and participant count for an active challenge with a view leaderboard option."
+   "caption": "Details and participant count for an active challenge with a view leaderboard option.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp1cg9zbtg8bdg4ha2-sm-91a120e1.webp",
    "position": 175,
-   "caption": "Action sheet displaying share and about options over the challenge screen."
+   "caption": "Action sheet displaying share and about options over the challenge screen.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp6jf5gycm4etq0jbd-sm-98458e93.webp",
    "position": 176,
-   "caption": "About challenges informational page detailing participation, tracking, and rules."
+   "caption": "About challenges informational page detailing participation, tracking, and rules.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppk0nbk0n51hnk4srm-sm-ff0f84db.webp",
    "position": 177,
-   "caption": "Ranked leaderboard of challenge participants displaying total miles logged."
+   "caption": "Ranked leaderboard of challenge participants displaying total miles logged.",
+   "types": [
+    "Leaderboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppfcgtbzscsdj298qc-sm-f63560b5.webp",
    "position": 178,
-   "caption": "Empty activity screen with a walking character illustration and a call to action to start running."
+   "caption": "Empty activity screen with a walking character illustration and a call to action to start running.",
+   "types": [
+    "Empty State",
+    "Progress"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppx75jdgewk6agshr2-sm-0a7afd37.webp",
    "position": 179,
-   "caption": "Activity overview displaying monthly mileage stats, running time, pace, and an activity bar chart."
+   "caption": "Activity overview displaying monthly mileage stats, running time, pace, and an activity bar chart.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppqdgnhx8zw3633gvq-sm-bc1c24e9.webp",
    "position": 180,
-   "caption": "Recent activity list showing completed runs with distance, pace, time, and earned badges."
+   "caption": "Recent activity list showing completed runs with distance, pace, time, and earned badges.",
+   "types": [
+    "Dashboard",
+    "Progress",
+    "Date and Time"
+   ],
+   "elements": [
+    "Card",
+    "Divider",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppjmfbwp9es8vgkvp3-sm-7dc9bace.webp",
    "position": 181,
-   "caption": "List of recent runs including training plan sessions and an all activity button."
+   "caption": "List of recent runs including training plan sessions and an all activity button.",
+   "types": [],
+   "elements": [
+    "Badge",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp4bh34j41mk4y4swn-sm-5c01f49e.webp",
    "position": 182,
-   "caption": "Achievements section listing running streaks, monthly mileage badges, and a view all button."
+   "caption": "Achievements section listing running streaks, monthly mileage badges, and a view all button.",
+   "types": [
+    "Achievements and Awards"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp3x48hegz6wj70abe-sm-79197629.webp",
    "position": 183,
-   "caption": "Run level status card displaying total miles, current tier color, and progress to the next milestone."
+   "caption": "Run level status card displaying total miles, current tier color, and progress to the next milestone.",
+   "types": [
+    "Progress",
+    "Achievements and Awards"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp0nmp8p0j4q4gtaxf-sm-43d8f147.webp",
    "position": 184,
-   "caption": "Activity dashboard showing weekly running distance, average pace, time, and empty chart."
+   "caption": "Activity dashboard showing weekly running distance, average pace, time, and empty chart.",
+   "types": [
+    "Dashboard",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppxrd11t95m12y7jnr-sm-a6fd8e76.webp",
    "position": 185,
-   "caption": "Activity dashboard with an open bottom sheet wheel picker to choose a week."
+   "caption": "Activity dashboard with an open bottom sheet wheel picker to choose a week.",
+   "types": [
+    "Select",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp58wddnqa6x80a1n1-sm-3650b659.webp",
    "position": 186,
-   "caption": "Week selection bottom sheet with Last Week selected on the wheel picker."
+   "caption": "Week selection bottom sheet with Last Week selected on the wheel picker.",
+   "types": [
+    "Select",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pph7awsmgvxf7xy8sn-sm-93db59a4.webp",
    "position": 187,
-   "caption": "Activity dashboard displaying Last Week stats with a daily mileage bar chart and recent activity."
+   "caption": "Activity dashboard displaying Last Week stats with a daily mileage bar chart and recent activity.",
+   "types": [
+    "Charts",
+    "Dashboard",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppzddptcm49z6m1m2x-sm-d1a38868.webp",
    "position": 188,
-   "caption": "List of run activities for September with workout cards showing distance, pace, time, and badges."
+   "caption": "List of run activities for September with workout cards showing distance, pace, time, and badges.",
+   "types": [
+    "Progress"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppp8kfvkjwfddxkx3h-sm-687a3676.webp",
    "position": 189,
-   "caption": "Scrollable history of completed runs including training plan workouts and achievement badges."
+   "caption": "Scrollable history of completed runs including training plan workouts and achievement badges.",
+   "types": [
+    "Progress"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppc55qkgqfc39spk5h-sm-5cf9425d.webp",
    "position": 190,
-   "caption": "Activity history view grouped by month with past outdoor and treadmill run summaries."
+   "caption": "Activity history view grouped by month with past outdoor and treadmill run summaries.",
+   "types": [
+    "Progress"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pph32tykz57p6r55cg-sm-f64494aa.webp",
    "position": 191,
-   "caption": "Filter and sort options modal with sort criteria radio buttons and run type checkboxes."
+   "caption": "Filter and sort options modal with sort criteria radio buttons and run type checkboxes.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Checkbox",
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppjpk5pn9ba2xxthxp-sm-c552c8a4.webp",
    "position": 192,
-   "caption": "Filter modal showing longest distance selected among sort by radio options."
+   "caption": "Filter modal showing longest distance selected among sort by radio options.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Checkbox",
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppagnmmcs6g8vx6753-sm-d4f84bba.webp",
    "position": 193,
-   "caption": "Activity history list displaying past runs sorted by longest distance in individual cards."
+   "caption": "Activity history list displaying past runs sorted by longest distance in individual cards.",
+   "types": [
+    "Progress"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppw7635f61rq4jgf2q-sm-6a0d65c2.webp",
    "position": 194,
-   "caption": "Filter modal with Audio Guided Run checkbox selected under the run type section."
+   "caption": "Filter modal with Audio Guided Run checkbox selected under the run type section.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Checkbox",
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppjaq0wkfbp46y091r-sm-45fe6b6c.webp",
    "position": 195,
-   "caption": "Scrolled filter options list displaying terrain checkboxes and a year selector."
+   "caption": "Scrolled filter options list displaying terrain checkboxes and a year selector.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Checkbox",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppg7chcq9qvbhb35k1-sm-bd814b02.webp",
    "position": 196,
-   "caption": "Filter modal showing terrain checkbox options including outdoor, road, trail, and year field."
+   "caption": "Filter modal showing terrain checkbox options including outdoor, road, trail, and year field.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Checkbox",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppc4rjxk8y95pdqcrk-sm-5ef2d122.webp",
    "position": 197,
-   "caption": "Activity history showing filtered run results for September 2025 in a single workout card."
+   "caption": "Activity history showing filtered run results for September 2025 in a single workout card.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp6rgcqqndf4zkp53k-sm-283f1035.webp",
    "position": 198,
-   "caption": "Achievements dashboard with a carousel of recent badges and personal running records."
+   "caption": "Achievements dashboard with a carousel of recent badges and personal running records.",
+   "types": [
+    "Achievements and Awards"
+   ],
+   "elements": [
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pprpb94mtqznwzq6z1-sm-077e6001.webp",
    "position": 199,
-   "caption": "Carousel showing earned milestone awards and a list of personal records below."
+   "caption": "Carousel showing earned milestone awards and a list of personal records below.",
+   "types": [
+    "Achievements and Awards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp6jtsxna6j8cw12c1-sm-0d698c22.webp",
    "position": 200,
-   "caption": "Grid of personal running records including farthest run, longest run, and race distances."
+   "caption": "Grid of personal running records including farthest run, longest run, and race distances.",
+   "types": [
+    "Achievements and Awards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppfqep3axn591cgj6q-sm-710f2c95.webp",
    "position": 201,
-   "caption": "Grid of marathon and city run challenge badges displayed on a white background."
+   "caption": "Grid of marathon and city run challenge badges displayed on a white background.",
+   "types": [
+    "Achievements and Awards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp1bpz52y40arb9x3q-sm-f0f392c3.webp",
    "position": 202,
-   "caption": "Full-screen view of a streak achievement badge on a neon lime background with a share button."
+   "caption": "Full-screen view of a streak achievement badge on a neon lime background with a share button.",
+   "types": [
+    "Achievements and Awards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp55tyc0x3e8xv5v0v-sm-07b3b4e7.webp",
    "position": 203,
-   "caption": "Filter sheet with radio options for selecting categories of achievements."
+   "caption": "Filter sheet with radio options for selecting categories of achievements.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp5dcn47hztjaptabg-sm-1d0a2078.webp",
    "position": 204,
-   "caption": "Streak achievements view showing an unlocked 3x streak badge and locked milestones."
+   "caption": "Streak achievements view showing an unlocked 3x streak badge and locked milestones.",
+   "types": [
+    "Achievements and Awards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppwfgaefkng7q5gbwx-sm-fbeef1fa.webp",
    "position": 205,
-   "caption": "Run level status showing current badge tier, distance to next milestone, and a list of milestone tiers."
+   "caption": "Run level status showing current badge tier, distance to next milestone, and a list of milestone tiers.",
+   "types": [
+    "Progress",
+    "Achievements and Awards"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pprwkfvt01y31brv2p-sm-e8a54e28.webp",
    "position": 206,
-   "caption": "List of running level tiers from Yellow to Volt with corresponding total mileage requirements."
+   "caption": "List of running level tiers from Yellow to Volt with corresponding total mileage requirements.",
+   "types": [
+    "Progress",
+    "Achievements and Awards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp7eh2dqhstm2k1x90-sm-356c3f9e.webp",
    "position": 207,
-   "caption": "Add run form with fields for name, date, distance, duration, pace, and an indoor toggle."
+   "caption": "Add run form with fields for name, date, distance, duration, pace, and an indoor toggle.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppmnjg063kkh4fprec-sm-68765ec3.webp",
    "position": 208,
-   "caption": "Add run form showing an entered workout name alongside run detail fields."
+   "caption": "Add run form showing an entered workout name alongside run detail fields.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppnfbbhcx5z6mhc4n9-sm-f0823731.webp",
    "position": 209,
-   "caption": "Bottom sheet for selecting the date and time of an activity."
+   "caption": "Bottom sheet for selecting the date and time of an activity.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppsz2mm9a8c8h96fyx-sm-826e7a8f.webp",
    "position": 210,
-   "caption": "Calendar date picker popover displayed over the date adjustment sheet."
+   "caption": "Calendar date picker popover displayed over the date adjustment sheet.",
+   "types": [
+    "Calendar",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppf1m6721x4q4c4nw0-sm-f043da39.webp",
    "position": 211,
-   "caption": "Date selection bottom sheet showing the updated date pill before time adjustment."
+   "caption": "Date selection bottom sheet showing the updated date pill before time adjustment.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppdj3scckmn4dpkn64-sm-bb780ad4.webp",
    "position": 212,
-   "caption": "Time picker wheel popover displayed to select the workout start time."
+   "caption": "Time picker wheel popover displayed to select the workout start time.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppjvc9b0affktf1tgr-sm-45483c90.webp",
    "position": 213,
-   "caption": "Date and time selection sheet with updated date and time values."
+   "caption": "Date and time selection sheet with updated date and time values.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppfm939es0h40v78qs-sm-244c4bd0.webp",
    "position": 214,
-   "caption": "Add run form displaying the updated workout date and time."
+   "caption": "Add run form displaying the updated workout date and time.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pphzwp7an19w64w5vs-sm-36a8a80a.webp",
    "position": 215,
-   "caption": "Manual run entry form with an open distance picker bottom sheet."
+   "caption": "Manual run entry form with an open distance picker bottom sheet.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppvw9ngv7bqx3jaady-sm-2e1bd2f4.webp",
    "position": 216,
-   "caption": "Run log form displaying an open duration wheel picker sheet."
+   "caption": "Run log form displaying an open duration wheel picker sheet.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppgj21nyrjccgvd8sy-sm-d1e4d584.webp",
    "position": 217,
-   "caption": "Form for manually entering run details with a disabled save button at the bottom."
+   "caption": "Form for manually entering run details with a disabled save button at the bottom.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppa5gvhhb6cvqdkjrx-sm-10256e82.webp",
    "position": 218,
-   "caption": "Completed manual run form showing pace and indoor run toggle enabled."
+   "caption": "Completed manual run form showing pace and indoor run toggle enabled.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pph5hrp5m83wyhzdbz-sm-8be52583.webp",
    "position": 219,
-   "caption": "Run summary view with distance, pace, time metrics, and an add shoes card."
+   "caption": "Run summary view with distance, pace, time metrics, and an add shoes card.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppg45q4qjs5qfrhnzm-sm-e08e39af.webp",
    "position": 220,
-   "caption": "Lower section of run summary with expandable options for effort, location, and notes."
+   "caption": "Lower section of run summary with expandable options for effort, location, and notes.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppea9yd6h0mjbs3bw1-sm-4208aaf2.webp",
    "position": 221,
-   "caption": "User profile with avatar, shortcut icons, inbox links, and an add friends section."
+   "caption": "User profile with avatar, shortcut icons, inbox links, and an add friends section.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": [
+    "Divider",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppavg55eweg4pbdgax-sm-5924d87f.webp",
    "position": 222,
-   "caption": "Member profile screen showing account shortcuts and a friend avatar in the friends section."
+   "caption": "Member profile screen showing account shortcuts and a friend avatar in the friends section.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppx45w85mc67h9cf6k-sm-8a8c1b44.webp",
    "position": 223,
-   "caption": "Profile editing form with inputs for name, hometown, and bio text area."
+   "caption": "Profile editing form with inputs for name, hometown, and bio text area.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppxc77mwgdfa8y9jnn-sm-35da03ce.webp",
    "position": 224,
-   "caption": "Profile editing form filled with updated hometown and bio details."
+   "caption": "Profile editing form filled with updated hometown and bio details.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppnkqt81za00enqt99-sm-6459d6b1.webp",
    "position": 225,
-   "caption": "User profile page displaying personal details, photo, and quick actions."
+   "caption": "User profile page displaying personal details, photo, and quick actions.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp663dyqp3byrbrn99-sm-4c6eab8f.webp",
    "position": 226,
-   "caption": "Feature intro explaining how to add running shoes and track mileage."
+   "caption": "Feature intro explaining how to add running shoes and track mileage.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp31af905a1jw85sny-sm-c88b0369.webp",
    "position": 227,
-   "caption": "Shoes collection list displaying active pairs with mileage and retired gear."
+   "caption": "Shoes collection list displaying active pairs with mileage and retired gear.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppgdjbpqgstp05b49b-sm-49ed8b14.webp",
    "position": 228,
-   "caption": "Shoe details screen displaying total mileage, goal progress, and run stats."
+   "caption": "Shoe details screen displaying total mileage, goal progress, and run stats.",
+   "types": [
+    "Dashboard",
+    "Progress"
+   ],
+   "elements": [
+    "Button",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pptkvbz93bm2bepvpm-sm-687e2628.webp",
    "position": 229,
-   "caption": "Shoe details with an alert dialog asking for confirmation to retire the shoe."
+   "caption": "Shoe details with an alert dialog asking for confirmation to retire the shoe.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pphabmew6gsw8r7aq2-sm-1af4afd2.webp",
    "position": 230,
-   "caption": "Shoe details displaying mileage progress and a button to un-retire the shoes."
+   "caption": "Shoe details displaying mileage progress and a button to un-retire the shoes.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppn6wt92nzwx3qk2ep-sm-e5495331.webp",
    "position": 231,
-   "caption": "Shoe list displaying retired pairs and a prompt to add current shoes."
+   "caption": "Shoe list displaying retired pairs and a prompt to add current shoes.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp000nmav4g26k7v9j-sm-dc65afa3.webp",
    "position": 232,
-   "caption": "Member pass screen featuring a QR code for check-in at stores and events."
+   "caption": "Member pass screen featuring a QR code for check-in at stores and events.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppmy4vdntzcb5sn4a7-sm-1947e58e.webp",
    "position": 233,
-   "caption": "Events directory with category tabs and a grid of upcoming experiences."
+   "caption": "Events directory with category tabs and a grid of upcoming experiences.",
+   "types": [
+    "Browse and Discover",
+    "Date and Time"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pprvhq47t2hcn0entc-sm-53dacfd4.webp",
    "position": 234,
-   "caption": "Events directory filtered to golf experiences with a single event card."
+   "caption": "Events directory filtered to golf experiences with a single event card.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppf0w6gjf33b21bhqm-sm-0363066f.webp",
    "position": 235,
-   "caption": "Country selection list presented in a bottom sheet overlay."
+   "caption": "Country selection list presented in a bottom sheet overlay.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp1svwmqtgxxqne33t-sm-f9db12c9.webp",
    "position": 236,
-   "caption": "City selection list within a bottom sheet overlay."
+   "caption": "City selection list within a bottom sheet overlay.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp2mmyg0f3x7sqx12j-sm-885de529.webp",
    "position": 237,
-   "caption": "Browse running events and experiences in Singapore with category tabs."
+   "caption": "Browse running events and experiences in Singapore with category tabs.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppbbh60xhj766rtc8h-sm-7de57cf2.webp",
    "position": 238,
-   "caption": "Running event details screen header with graphic artwork and title."
+   "caption": "Running event details screen header with graphic artwork and title.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp25nxtszc7hv08ksy-sm-e22fc094.webp",
    "position": 239,
-   "caption": "Event details showing schedule, location, skill level, and a join button."
+   "caption": "Event details showing schedule, location, skill level, and a join button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppf1xnb8c5prh3448r-sm-b2574ba3.webp",
    "position": 240,
-   "caption": "Event location details featuring a map and starting instructions."
+   "caption": "Event location details featuring a map and starting instructions.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppq5j74wy9envk77n7-sm-6543b725.webp",
    "position": 241,
-   "caption": "Event guidelines, requirements, and policy with a sticky join button."
+   "caption": "Event guidelines, requirements, and policy with a sticky join button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppfcj6tt2862gr7vn2-sm-c6799603.webp",
    "position": 242,
-   "caption": "Event registration sheet with terms checkboxes and inactive register button."
+   "caption": "Event registration sheet with terms checkboxes and inactive register button.",
+   "types": [],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppa7x7hfa1ah69adz5-sm-b0fbdfeb.webp",
    "position": 243,
-   "caption": "Event registration sheet with checked agreement boxes and an active register button."
+   "caption": "Event registration sheet with checked agreement boxes and an active register button.",
+   "types": [],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp927b6gw1z0rchnqa-sm-5343a08b.webp",
    "position": 244,
-   "caption": "Registration confirmed sheet showing event date, location, and an invite friends button."
+   "caption": "Registration confirmed sheet showing event date, location, and an invite friends button.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppp0zq0q2jtmkex5hj-sm-880e0341.webp",
    "position": 245,
-   "caption": "Event details page displaying registration confirmation, ticket access, and schedule."
+   "caption": "Event details page displaying registration confirmation, ticket access, and schedule.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp3f4rq66m5vkq9gny-sm-011bea46.webp",
    "position": 246,
-   "caption": "Event description screen with activity info, date, location, and a cancel registration option."
+   "caption": "Event description screen with activity info, date, location, and a cancel registration option.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppxj5yyht535nh23jm-sm-7e6bcebb.webp",
    "position": 247,
-   "caption": "Event location section with an embedded map and attendance instructions."
+   "caption": "Event location section with an embedded map and attendance instructions.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppgxcb4axxrs7gqek9-sm-0362306c.webp",
    "position": 248,
-   "caption": "Guidelines and rules section for an event with a cancel registration button."
+   "caption": "Guidelines and rules section for an event with a cancel registration button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp027vmeqmd9622srh-sm-58bcf76d.webp",
    "position": 249,
-   "caption": "Digital entry ticket screen displaying a large QR code and attendee details."
+   "caption": "Digital entry ticket screen displaying a large QR code and attendee details.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppa5ske21tm6nczptw-sm-4e4980de.webp",
    "position": 250,
-   "caption": "Event detail overlay prompting confirmation to cancel attendance registration."
+   "caption": "Event detail overlay prompting confirmation to cancel attendance registration.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp5prdpnzkyzv1et2x-sm-8782caa9.webp",
    "position": 251,
-   "caption": "Event details page displaying a banner confirming the registration was canceled."
+   "caption": "Event details page displaying a banner confirming the registration was canceled.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppb2773jwdt2cetr53-sm-f2a745d9.webp",
    "position": 252,
-   "caption": "Empty state screen indicating no registered upcoming experiences with a button to explore."
+   "caption": "Empty state screen indicating no registered upcoming experiences with a button to explore.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp2926ye7s5tbmx7m1-sm-57d907a9.webp",
    "position": 253,
-   "caption": "List of upcoming experiences displaying an event card with title, date, and venue details."
+   "caption": "List of upcoming experiences displaying an event card with title, date, and venue details.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppnzjgvwfgvvek5ckc-sm-7feba546.webp",
    "position": 254,
-   "caption": "Inbox activity feed showing friend requests with accept and decline buttons and welcome updates."
+   "caption": "Inbox activity feed showing friend requests with accept and decline buttons and welcome updates.",
+   "types": [
+    "Notifications"
+   ],
+   "elements": [
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppge66m39dz6cbf01h-sm-c4ecf7af.webp",
    "position": 255,
-   "caption": "Inbox screen updated after accepting a friend request, showing confirmed friendship status."
+   "caption": "Inbox screen updated after accepting a friend request, showing confirmed friendship status.",
+   "types": [
+    "Acknowledgement and Success",
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pptnefsm209s8fy8j4-sm-069d2d29.webp",
    "position": 256,
-   "caption": "Member benefits page showing a placeholder message that more unlocks are coming soon."
+   "caption": "Member benefits page showing a placeholder message that more unlocks are coming soon.",
+   "types": [
+    "Empty State",
+    "Promotions and Rewards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppn78xck7t906x2y08-sm-93bda46a.webp",
    "position": 257,
-   "caption": "Prompt to enable contacts access in device settings to find friends on the platform."
+   "caption": "Prompt to enable contacts access in device settings to find friends on the platform.",
+   "types": [
+    "Empty State",
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppqvwcn5svg5rkcnps-sm-a7660317.webp",
    "position": 258,
-   "caption": "List of contacts registered on the app, showing a contact name and avatar."
+   "caption": "List of contacts registered on the app, showing a contact name and avatar.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Followers and Following"
+   ],
+   "elements": [
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppcrexaavwbq56cttz-sm-c251ce99.webp",
    "position": 259,
-   "caption": "Empty state indicating no suggested friends, prompting to add contacts or search."
+   "caption": "Empty state indicating no suggested friends, prompting to add contacts or search.",
+   "types": [
+    "Empty State",
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppzgnf37vevdybz3sc-sm-222b741a.webp",
    "position": 260,
-   "caption": "Search screen with a search bar prompting to search for friends by name or email."
+   "caption": "Search screen with a search bar prompting to search for friends by name or email.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp7mmqb0jcw82282q2-sm-b20fe798.webp",
    "position": 261,
-   "caption": "Search results showing a matching user profile with an add friend button."
+   "caption": "Search results showing a matching user profile with an add friend button.",
+   "types": [
+    "Invite and Refer Friends",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppxr9drxnkxk8b44pg-sm-189e6123.webp",
    "position": 262,
-   "caption": "Search results displaying an invite sent confirmation for the selected user."
+   "caption": "Search results displaying an invite sent confirmation for the selected user.",
+   "types": [
+    "Acknowledgement and Success",
+    "Invite and Refer Friends",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp0ysad1sxfaqska43-sm-dcb4171a.webp",
    "position": 263,
-   "caption": "Friends list displaying connected users and an add friend icon in the header."
+   "caption": "Friends list displaying connected users and an add friend icon in the header.",
+   "types": [
+    "Followers and Following"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp2pmgff6mg6e4tkv1-sm-61085122.webp",
    "position": 264,
-   "caption": "User profile screen showing avatar, name, friendship status, and friends list."
+   "caption": "User profile screen showing avatar, name, friendship status, and friends list.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppgs9cmagzkvew1fsy-sm-79cfcc92.webp",
    "position": 265,
-   "caption": "User profile displaying an unfriend confirmation dialog overlay."
+   "caption": "User profile displaying an unfriend confirmation dialog overlay.",
+   "types": [
+    "Confirmation",
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppcc8cp929zc6y6bwv-sm-013459c8.webp",
    "position": 266,
-   "caption": "User profile screen showing an Add Friend button."
+   "caption": "User profile screen showing an Add Friend button.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppes4m1vynj5h5ppb5-sm-329adff5.webp",
    "position": 267,
-   "caption": "User profile with an action sheet overlay showing block and flag options."
+   "caption": "User profile with an action sheet overlay showing block and flag options.",
+   "types": [
+    "Action Option",
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppt7ny9a9ewr0ns8xy-sm-db86d18d.webp",
    "position": 268,
-   "caption": "Confirmation dialog asking to confirm blocking a user on their profile."
+   "caption": "Confirmation dialog asking to confirm blocking a user on their profile.",
+   "types": [
+    "Confirmation",
+    "Ban and Block"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppkv3qj0bjsbjtg3fa-sm-52638680.webp",
    "position": 269,
-   "caption": "Blocked user profile displaying an unblock button and status notice."
+   "caption": "Blocked user profile displaying an unblock button and status notice.",
+   "types": [
+    "User / Group Profile",
+    "Ban and Block"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp1xp9t6j1pg2zwg0f-sm-98e6c038.webp",
    "position": 270,
-   "caption": "Empty saved runs screen with an invitation to explore guided runs."
+   "caption": "Empty saved runs screen with an invitation to explore guided runs.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppac6qtcxh8awmq8g8-sm-93f3f688.webp",
    "position": 271,
-   "caption": "List of saved guided runs with thumbnails, run durations, and bookmark icons."
+   "caption": "List of saved guided runs with thumbnails, run durations, and bookmark icons.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp4rtxm5jzsw0xfsfb-sm-cc6e63a7.webp",
    "position": 272,
-   "caption": "List of app settings including email, run settings, and privacy preferences."
+   "caption": "List of app settings including email, run settings, and privacy preferences.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppfzfzh1bvbhggkpc0-sm-4b8161f9.webp",
    "position": 273,
-   "caption": "Settings menu showing privacy choices, workout info, and language options."
+   "caption": "Settings menu showing privacy choices, workout info, and language options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp6cmk2hezzwbrfd3m-sm-d18f816d.webp",
    "position": 274,
-   "caption": "Lower settings menu with terms of use, contact us, and delete account options."
+   "caption": "Lower settings menu with terms of use, contact us, and delete account options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pprppqa2prst95nmzg-sm-46ab4d32.webp",
    "position": 275,
-   "caption": "Form to update account email address with new and confirm email fields."
+   "caption": "Form to update account email address with new and confirm email fields.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppsrvmvbh82nqmbfqc-sm-d1e2b59b.webp",
    "position": 276,
-   "caption": "Completed email address form with active Done button."
+   "caption": "Completed email address form with active Done button.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppnpdn7dssxekvj143-sm-b9ab7c0d.webp",
    "position": 277,
-   "caption": "Settings menu showing account email, personal details, and workout preferences."
+   "caption": "Settings menu showing account email, personal details, and workout preferences.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppvp8kz22fea3mekrj-sm-ffcded36.webp",
    "position": 278,
-   "caption": "Personal body measurements page displaying height and weight values."
+   "caption": "Personal body measurements page displaying height and weight values.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppjk08tvkj50h1g9df-sm-909aafef.webp",
    "position": 279,
-   "caption": "Units of measure settings with radio button options for Imperial and Metric."
+   "caption": "Units of measure settings with radio button options for Imperial and Metric.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppdz1g1kzy75xc8vk9-sm-1b19a617.webp",
    "position": 280,
-   "caption": "Units of measure settings with Metric selected via radio button."
+   "caption": "Units of measure settings with Metric selected via radio button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppf9q6hdfsb06bg302-sm-fea35d4e.webp",
    "position": 281,
-   "caption": "List of partner apps and services available to connect with external accounts."
+   "caption": "List of partner apps and services available to connect with external accounts.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp77whynreykfb2fx7-sm-00650ac0.webp",
    "position": 282,
-   "caption": "Account connection confirmation screen explaining data sharing permissions with Strava."
+   "caption": "Account connection confirmation screen explaining data sharing permissions with Strava.",
+   "types": [
+    "Confirmation",
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppat6ntwyq34rr60wa-sm-5001da6b.webp",
    "position": 283,
-   "caption": "Privacy settings screen detailing account data settings and iOS tracking permissions."
+   "caption": "Privacy settings screen detailing account data settings and iOS tracking permissions.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppav506hzvtn2z2x9k-sm-68054713.webp",
    "position": 284,
-   "caption": "Notification preferences screen with active toggles for reminders, friends, and shoes."
+   "caption": "Notification preferences screen with active toggles for reminders, friends, and shoes.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppemggr4jre7h4g6ca-sm-4311ce12.webp",
    "position": 285,
-   "caption": "Notification preferences screen with all alert toggles switched off."
+   "caption": "Notification preferences screen with all alert toggles switched off.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppw4bk2khsyff5cm06-sm-17525ee6.webp",
    "position": 286,
-   "caption": "Radio button list to choose profile visibility privacy settings."
+   "caption": "Radio button list to choose profile visibility privacy settings.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp9t316z3yta5gj7w1-sm-aee90ad0.webp",
    "position": 287,
-   "caption": "Confirmation dialog over profile visibility settings asking to confirm switching to public."
+   "caption": "Confirmation dialog over profile visibility settings asking to confirm switching to public.",
+   "types": [
+    "Settings and Preferences",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppamzs89wn10mrerx5-sm-2a8899fa.webp",
    "position": 288,
-   "caption": "Profile visibility options showing everyone (public) selected."
+   "caption": "Profile visibility options showing everyone (public) selected.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppbhwmnftzes7cym5c-sm-a41e5634.webp",
    "position": 289,
-   "caption": "Empty state indicating no blocked users with instructions on how to block someone."
+   "caption": "Empty state indicating no blocked users with instructions on how to block someone.",
+   "types": [
+    "Empty State",
+    "Ban and Block"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppxjtqtgd90rxmmx1m-sm-45f54b7c.webp",
    "position": 290,
-   "caption": "List of blocked users displaying a member name and avatar."
+   "caption": "List of blocked users displaying a member name and avatar.",
+   "types": [
+    "Settings and Preferences",
+    "Ban and Block"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppjptde3mbdm91y952-sm-9499ffda.webp",
    "position": 291,
-   "caption": "Data sharing preference toggle with an explanation of workout info usage benefits."
+   "caption": "Data sharing preference toggle with an explanation of workout info usage benefits.",
+   "types": [
+    "Settings and Preferences",
+    "Feature Info"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp0zf008gj8jncn74r-sm-06757a4c.webp",
    "position": 292,
-   "caption": "Guide explaining run location sharing setup and instructions."
+   "caption": "Guide explaining run location sharing setup and instructions.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppp9cv4kva84sfq99z-sm-41003dcc.webp",
    "position": 293,
-   "caption": "Frequently asked questions list about live run location sharing features and troubleshooting."
+   "caption": "Frequently asked questions list about live run location sharing features and troubleshooting.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp92w0dzwb3jrz7807-sm-19bf0aaa.webp",
    "position": 294,
-   "caption": "Country and region selection list with a search bar at the top."
+   "caption": "Country and region selection list with a search bar at the top.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppwaqps1fnqcck6ekx-sm-0d4b59b3.webp",
    "position": 295,
-   "caption": "Country search results showing Singapore matching the search query."
+   "caption": "Country search results showing Singapore matching the search query.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppq4fk7636jzg9chhv-sm-91906244.webp",
    "position": 296,
-   "caption": "Terms and conditions bottom sheet prompt with Agree and Cancel buttons."
+   "caption": "Terms and conditions bottom sheet prompt with Agree and Cancel buttons.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pprs2s32r1qkdwx401-sm-484e687d.webp",
    "position": 297,
-   "caption": "Country selection list showing Singapore marked with a checkmark."
+   "caption": "Country selection list showing Singapore marked with a checkmark.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp81pgmcay745bj72g-sm-8ea3b6b5.webp",
    "position": 298,
-   "caption": "Language selection prompt with a brand logo, dropdown field, and confirm button."
+   "caption": "Language selection prompt with a brand logo, dropdown field, and confirm button.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppwsn8vtxker7kh1eg-sm-44083c3a.webp",
    "position": 299,
-   "caption": "Language picker displayed in a bottom sheet with a Done confirmation button."
+   "caption": "Language picker displayed in a bottom sheet with a Done confirmation button.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp81pgmcay745bj72g-sm-8ea3b6b5.webp",
    "position": 300,
-   "caption": "Language selection confirmation screen showing English chosen."
+   "caption": "Language selection confirmation screen showing English chosen.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppfzfzh1bvbhggkpc0-sm-4b8161f9.webp",
    "position": 301,
-   "caption": "App settings menu with options for privacy, notifications, country, and language."
+   "caption": "App settings menu with options for privacy, notifications, country, and language.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppmf4wmb1ww6mdkp7x-sm-a5a73fdc.webp",
    "position": 302,
-   "caption": "Shopping preference options with gender selection radio buttons, checkboxes, and shoe size button."
+   "caption": "Shopping preference options with gender selection radio buttons, checkboxes, and shoe size button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Checkbox",
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppggkbkabwq3pfp49s-sm-2af66676.webp",
    "position": 303,
-   "caption": "Shopping preferences screen with Girl's and Boy's category checkboxes selected."
+   "caption": "Shopping preferences screen with Girl's and Boy's category checkboxes selected.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppdyxzbvnksvwawmek-sm-73fbc18a.webp",
    "position": 304,
-   "caption": "Shoe size selection list displayed in an open bottom sheet overlay."
+   "caption": "Shoe size selection list displayed in an open bottom sheet overlay.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppmrta103n1jkqh350-sm-2b46856d.webp",
    "position": 305,
-   "caption": "Shopping settings screen displaying selected gender preferences and selected shoe size."
+   "caption": "Shopping settings screen displaying selected gender preferences and selected shoe size.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Checkbox",
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppgc2tzwhc9wtq41ym-sm-a176a69c.webp",
    "position": 306,
-   "caption": "About this version screen displaying app icon logo, version number, build info, and copyright."
+   "caption": "About this version screen displaying app icon logo, version number, build info, and copyright.",
+   "types": [],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppjmtxvhpwc8jkkyn3-sm-6d0eda8c.webp",
    "position": 307,
-   "caption": "Terms of use document screen displaying legal agreement text and last revision date."
+   "caption": "Terms of use document screen displaying legal agreement text and last revision date.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppfk4bqtdf88m72wna-sm-062f2703.webp",
    "position": 308,
-   "caption": "Scrollable legal terms document displaying limitation of liability clause."
+   "caption": "Scrollable legal terms document displaying limitation of liability clause.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp4dad6ff8fwcf09tm-sm-90a127cb.webp",
    "position": 309,
-   "caption": "Contact Us menu with options for Get Help and Call Support."
+   "caption": "Contact Us menu with options for Get Help and Call Support.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppj277s7hj93d6mpdc-sm-c2c78df9.webp",
    "position": 310,
-   "caption": "Dialog prompt showing a toll-free customer support phone number with Call and Cancel buttons."
+   "caption": "Dialog prompt showing a toll-free customer support phone number with Call and Cancel buttons.",
+   "types": [
+    "Confirmation",
+    "Help and Support"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp6p4e1wsktcr85cr5-sm-08307b59.webp",
    "position": 311,
-   "caption": "Account deletion information listing the consequences across connected services."
+   "caption": "Account deletion information listing the consequences across connected services.",
+   "types": [
+    "Delete and Deactivate Account"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp3tfx1c59nbne4n1g-sm-083dc10b.webp",
    "position": 312,
-   "caption": "Delete account confirmation step with an unchecked acknowledgment checkbox and inactive delete button."
+   "caption": "Delete account confirmation step with an unchecked acknowledgment checkbox and inactive delete button.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppqybt1zqbr8trac20-sm-590c34f0.webp",
    "position": 313,
-   "caption": "Delete account confirmation step with a checked acknowledgment box and active Delete Account button."
+   "caption": "Delete account confirmation step with a checked acknowledgment box and active Delete Account button.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppchzbpcjzsvghqae7-sm-a5e563ba.webp",
    "position": 314,
-   "caption": "Log out confirmation alert overlaid on the settings menu."
+   "caption": "Log out confirmation alert overlaid on the settings menu.",
+   "types": [
+    "Settings and Preferences",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppdgnr5p91yr5k2qfp-sm-062c1177.webp",
    "position": 315,
-   "caption": "In-app browser login screen asking to continue with an existing profile."
+   "caption": "In-app browser login screen asking to continue with an existing profile.",
+   "types": [
+    "Login"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp1gz87c64dcpvt0s7-sm-8154ac72.webp",
    "position": 316,
-   "caption": "Lock screen live activity widget displaying current run distance, time, and average pace."
+   "caption": "Lock screen live activity widget displaying current run distance, time, and average pace.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppnzyd0634ctyd0q3h-sm-297069d8.webp",
    "position": 317,
-   "caption": "Lock screen live activity widget showing workout details, thumbnail, miles, elapsed time, and pace."
+   "caption": "Lock screen live activity widget showing workout details, thumbnail, miles, elapsed time, and pace.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppe9ab7f8h6bd35v63-sm-64f88857.webp",
    "position": 318,
-   "caption": "Compact Dynamic Island view showing running distance and a pause status icon."
+   "caption": "Compact Dynamic Island view showing running distance and a pause status icon.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp52mh4sg26mf12wy1-sm-731a50dc.webp",
    "position": 319,
-   "caption": "Expanded Dynamic Island view displaying distance, elapsed time, average pace, and pause button."
+   "caption": "Expanded Dynamic Island view displaying distance, elapsed time, average pace, and pause button.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppprsx9cs7wbe9m330-sm-5f232bb4.webp",
    "position": 320,
-   "caption": "Compact Dynamic Island status displaying completed distance alongside the brand logo."
+   "caption": "Compact Dynamic Island status displaying completed distance alongside the brand logo.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppzm9wr93279kp9qwz-sm-47206e6a.webp",
    "position": 321,
-   "caption": "Expanded Dynamic Island showing completed run metrics and goal achieved notification."
+   "caption": "Expanded Dynamic Island showing completed run metrics and goal achieved notification.",
+   "types": [
+    "Progress",
+    "Achievements and Awards"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppc8n2g7ewpc1grbbm-sm-6ccd3da9.webp",
    "position": 322,
-   "caption": "Home screen widgets displaying total running miles and milestone progress bars."
+   "caption": "Home screen widgets displaying total running miles and milestone progress bars.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp4b11qjyqbp4xqwtn-sm-89a10d36.webp",
    "position": 323,
-   "caption": "Home screen widgets showing monthly run distance and quick start run buttons."
+   "caption": "Home screen widgets showing monthly run distance and quick start run buttons.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/pp04m9b0qz3qzsr0xk-sm-ec8b68a0.webp",
    "position": 324,
-   "caption": "Home screen widgets displaying recent run details, pace, and route map thumbnails."
+   "caption": "Home screen widgets displaying recent run details, pace, and route map thumbnails.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z706CCM7YW4Q4CYCKSM9XE/ppnw7f9tzhw5sqs5h5-sm-7988fbcd.webp",
    "position": 325,
-   "caption": "Home screen widget showing recent run metrics with an elevation and pace graph."
+   "caption": "Home screen widget showing recent run metrics with an elevation and pace graph.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   }
  ]
 }

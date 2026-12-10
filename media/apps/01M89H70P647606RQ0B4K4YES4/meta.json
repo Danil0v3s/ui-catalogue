@@ -14,927 +14,1829 @@
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppzqr31r3s92p3q51f-lg-c0a480f9.webp",
    "position": 1,
-   "caption": "Welcome screen with app logo, tagline, and a continue button."
+   "caption": "Welcome screen with app logo, tagline, and a continue button.",
+   "types": [],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppmk812p7je85mjvqq-lg-3cd246d9.webp",
    "position": 2,
-   "caption": "System permission dialog requesting to sign in using an external website."
+   "caption": "System permission dialog requesting to sign in using an external website.",
+   "types": [
+    "Confirmation",
+    "Permission"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pprpx748zkjyycffbg-lg-379886b8.webp",
    "position": 3,
-   "caption": "In-app browser login screen with social sign-in buttons and email input."
+   "caption": "In-app browser login screen with social sign-in buttons and email input.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp0dvyg0r12bm0m6ct-lg-b0313548.webp",
    "position": 4,
-   "caption": "Account creation screen with social login options and empty input fields for name and email."
+   "caption": "Account creation screen with social login options and empty input fields for name and email.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp7jtz6z5q0j4y63yw-lg-db780630.webp",
    "position": 5,
-   "caption": "Registration form with first name, surname, and email fields filled in."
+   "caption": "Registration form with first name, surname, and email fields filled in.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppn7tzfqm6z6t68ym2-lg-69963c46.webp",
    "position": 6,
-   "caption": "Sign-up step prompting to create a password or continue with an email code."
+   "caption": "Sign-up step prompting to create a password or continue with an email code.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pphzbg8fvze5ebva72-lg-849e0cc5.webp",
    "position": 7,
-   "caption": "Sign-up screen showing an entered password masked with dots."
+   "caption": "Sign-up screen showing an entered password masked with dots.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppz3936s4pa7smxayt-lg-5d8ad1cc.webp",
    "position": 8,
-   "caption": "Verification code screen with six entry boxes and a resend countdown timer."
+   "caption": "Verification code screen with six entry boxes and a resend countdown timer.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppgmhs4syq89bjd4kw-lg-99feae1b.webp",
    "position": 9,
-   "caption": "Email verification code entry step with six-digit input boxes and a numeric keypad."
+   "caption": "Email verification code entry step with six-digit input boxes and a numeric keypad.",
+   "types": [
+    "Signup",
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppztvhtfaptqm6195w-lg-75d5a108.webp",
    "position": 10,
-   "caption": "Six-digit verification code entry with a loading indicator validating the code."
+   "caption": "Six-digit verification code entry with a loading indicator validating the code.",
+   "types": [
+    "Verification",
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp1dy2254bvt6jgen1-lg-bc38d447.webp",
    "position": 11,
-   "caption": "Phone number verification form with country code selector and phone input field."
+   "caption": "Phone number verification form with country code selector and phone input field.",
+   "types": [
+    "Account Setup",
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp4j2gceges7mpna0q-lg-816ecad4.webp",
    "position": 12,
-   "caption": "Phone number entry step with a populated phone number field and verification button."
+   "caption": "Phone number entry step with a populated phone number field and verification button.",
+   "types": [
+    "Account Setup",
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp18h4kft1wa4d7427-lg-761f6604.webp",
    "position": 13,
-   "caption": "Verification code input screen for SMS with six empty code entry boxes."
+   "caption": "Verification code input screen for SMS with six empty code entry boxes.",
+   "types": [
+    "Account Setup",
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp3q7152gtmc1ybe60-lg-458af30a.webp",
    "position": 14,
-   "caption": "SMS code verification screen with entered digits and a loading spinner validating the code."
+   "caption": "SMS code verification screen with entered digits and a loading spinner validating the code.",
+   "types": [
+    "Verification",
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp7em6eyamb5ee7hh4-lg-2e2a6f14.webp",
    "position": 15,
-   "caption": "Welcome screen with app logo, tagline, and an active signing in indicator button."
+   "caption": "Welcome screen with app logo, tagline, and an active signing in indicator button.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppy3rjmqpgcvxvft6c-lg-d3655de9.webp",
    "position": 16,
-   "caption": "Bottom sheet prompt requiring a paid subscription plan to use the app with an upgrade button."
+   "caption": "Bottom sheet prompt requiring a paid subscription plan to use the app with an upgrade button.",
+   "types": [
+    "Feature Info",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppxfrsm2vgs6dc52n2-lg-5e8a4e9e.webp",
    "position": 17,
-   "caption": "Subscription tier details for Cursor Pro with plan features and a subscribe button."
+   "caption": "Subscription tier details for Cursor Pro with plan features and a subscribe button.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Button",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppcq4zk1favyqt5k0g-lg-8691e3db.webp",
    "position": 18,
-   "caption": "Subscription paywall displaying a loading state with a disabled Subscribing button."
+   "caption": "Subscription paywall displaying a loading state with a disabled Subscribing button.",
+   "types": [
+    "Loading",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp7x42stm1554nrk8e-lg-ce2c185c.webp",
    "position": 19,
-   "caption": "Purchase confirmation system alert over the subscription screen stating the purchase was successful."
+   "caption": "Purchase confirmation system alert over the subscription screen stating the purchase was successful.",
+   "types": [
+    "Acknowledgement and Success",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pps40jhw4h9daarzzd-lg-0d3dc4e1.webp",
    "position": 20,
-   "caption": "Subscription screen showing the active Pro plan with an Active badge and Current Plan button."
+   "caption": "Subscription screen showing the active Pro plan with an Active badge and Current Plan button.",
+   "types": [
+    "Billing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp33f7ay783hfp8bqw-sm-40f5f7e4.webp",
    "position": 21,
-   "caption": "Confirmation screen celebrating active Pro status with a green checkmark icon and Done button."
+   "caption": "Confirmation screen celebrating active Pro status with a green checkmark icon and Done button.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppy9gtrfd5m117xwgw-sm-12bf27eb.webp",
    "position": 22,
-   "caption": "Agent workspace screen displaying a web-client repository card and source control connect option."
+   "caption": "Agent workspace screen displaying a web-client repository card and source control connect option.",
+   "types": [
+    "Home",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pppp52gsx52b1qapbh-sm-ae95d391.webp",
    "position": 23,
-   "caption": "Workspaces list showing a mobile-app repository card and a prompt to connect source control."
+   "caption": "Workspaces list showing a mobile-app repository card and a prompt to connect source control.",
+   "types": [
+    "Empty State",
+    "Home",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppxrjb18s1cb3ffhhb-sm-cb38270c.webp",
    "position": 24,
-   "caption": "Workspaces home view featuring a prompt card to connect source control and a bottom prompt input."
+   "caption": "Workspaces home view featuring a prompt card to connect source control and a bottom prompt input.",
+   "types": [
+    "Action Option",
+    "Home"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppy98pzpf3pp63r4ph-sm-a83dc05e.webp",
    "position": 25,
-   "caption": "Workspaces list displaying agent categories, an add workspace option, and a bottom text input bar."
+   "caption": "Workspaces list displaying agent categories, an add workspace option, and a bottom text input bar.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp0j95ksj86hdk0yfd-sm-f4f5ec3b.webp",
    "position": 26,
-   "caption": "Workspaces overview listing active agents and repositories alongside a bottom text input bar."
+   "caption": "Workspaces overview listing active agents and repositories alongside a bottom text input bar.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Top Navigation Bar",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pptez3fq88cfh65e4v-sm-1ea01715.webp",
    "position": 27,
-   "caption": "Integrations settings page listing source control providers like GitHub with connect buttons."
+   "caption": "Integrations settings page listing source control providers like GitHub with connect buttons.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp1y7rh23tb5agn8z7-sm-a2d08e27.webp",
    "position": 28,
-   "caption": "GitHub authorization view requesting read-only account access permissions for the app."
+   "caption": "GitHub authorization view requesting read-only account access permissions for the app.",
+   "types": [
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppay5r9p7wgmb8ygsk-sm-9d506414.webp",
    "position": 29,
-   "caption": "Loading view with a spinner indicating ongoing connection to the GitHub account."
+   "caption": "Loading view with a spinner indicating ongoing connection to the GitHub account.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppxe1dxny9gp7aamdc-sm-2af03f7b.webp",
    "position": 30,
-   "caption": "Integrations page showing a successfully connected GitHub account with a manage button."
+   "caption": "Integrations page showing a successfully connected GitHub account with a manage button.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppc42gw370s5d6sm29-sm-6ebb81be.webp",
    "position": 31,
-   "caption": "Bottom sheet input field for entering a prompt with keyboard displayed over workspaces."
+   "caption": "Bottom sheet input field for entering a prompt with keyboard displayed over workspaces.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppb3ek6v4crzrgzts6-sm-8d0c8567.webp",
    "position": 32,
-   "caption": "Detailed coding prompt entered in a bottom sheet with a send button active above the keyboard."
+   "caption": "Detailed coding prompt entered in a bottom sheet with a send button active above the keyboard.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppcdsg9v30esdjb642-sm-45de7c18.webp",
    "position": 33,
-   "caption": "Workspaces list with a loading spinner in the bottom input bar while generating an agent."
+   "caption": "Workspaces list with a loading spinner in the bottom input bar while generating an agent.",
+   "types": [
+    "Loading",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppmr6rvmbv7xy9xdct-sm-2b7f3d34.webp",
    "position": 34,
-   "caption": "Workspaces screen with a pill notification confirming an agent was created."
+   "caption": "Workspaces screen with a pill notification confirming an agent was created.",
+   "types": [
+    "Acknowledgement and Success",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppn97dr2hgq9wn4fts-sm-8da754dc.webp",
    "position": 35,
-   "caption": "List of all agents displaying a recent coding task currently setting up its environment."
+   "caption": "List of all agents displaying a recent coding task currently setting up its environment.",
+   "types": [
+    "Loading",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp5v4z84k3680b9a4r-sm-7133c85c.webp",
    "position": 36,
-   "caption": "Agent conversation thread showing the user prompt and an environment setup status."
+   "caption": "Agent conversation thread showing the user prompt and an environment setup status.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppnn156gcm2rjmzes3-sm-1217236f.webp",
    "position": 37,
-   "caption": "AI agent chat showing thought duration, execution logs, and planned steps."
+   "caption": "AI agent chat showing thought duration, execution logs, and planned steps.",
+   "types": [
+    "Progress",
+    "Timer and Clock"
+   ],
+   "elements": [
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp7ktz9a385d44nshg-sm-077cb294.webp",
    "position": 38,
-   "caption": "Agent conversation showing an interactive to-do checklist and active execution logs."
+   "caption": "Agent conversation showing an interactive to-do checklist and active execution logs.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppv00gd1ff76kxrmt1-sm-bfe581c4.webp",
    "position": 39,
-   "caption": "AI agent chat showing thought process, checklist of tasks, and edited project files."
+   "caption": "AI agent chat showing thought process, checklist of tasks, and edited project files.",
+   "types": [
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppcqkdch6153n4dan8-sm-f0c66cef.webp",
    "position": 40,
-   "caption": "AI chat message with an architecture outline and an image placeholder waiting for upload."
+   "caption": "AI chat message with an architecture outline and an image placeholder waiting for upload.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppg4y6rt652nyt20zv-sm-7a10b02e.webp",
    "position": 41,
-   "caption": "AI chat message displaying a generated weather card visual preview and architecture notes."
+   "caption": "AI chat message displaying a generated weather card visual preview and architecture notes.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppnvyt1majc2k2kzs0-sm-bae9fddd.webp",
    "position": 42,
-   "caption": "AI coding conversation displaying a table of NPM packages and demo component details."
+   "caption": "AI coding conversation displaying a table of NPM packages and demo component details.",
+   "types": [],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppzwbbhzaamn7g7xd6-sm-b9a26536.webp",
    "position": 43,
-   "caption": "AI assistant message detailing project features, terminal install command, and file diffs."
+   "caption": "AI assistant message detailing project features, terminal install command, and file diffs.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppx3g6jxr6wax4xasq-sm-073b4142.webp",
    "position": 44,
-   "caption": "Agent completion message with terminal commands, modified file list, and a View PR button."
+   "caption": "Agent completion message with terminal commands, modified file list, and a View PR button.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppyd75hcpbwr4ftkxq-sm-d0d7cf71.webp",
    "position": 45,
-   "caption": "Workspace selection sheet with search bar and list of repositories."
+   "caption": "Workspace selection sheet with search bar and list of repositories.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppb7hf00yszjaef5zw-sm-f5722824.webp",
    "position": 46,
-   "caption": "AI prompt input card over workspaces view with open software keyboard."
+   "caption": "AI prompt input card over workspaces view with open software keyboard.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pptbvpkgmvgj4jhshm-sm-5c77bc08.webp",
    "position": 47,
-   "caption": "Workspace selection modal displaying active repository and branch details."
+   "caption": "Workspace selection modal displaying active repository and branch details.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp87j06qts2qh1z2cj-sm-d6b735be.webp",
    "position": 48,
-   "caption": "Branch picker sheet listing default and recent git branches with a search bar."
+   "caption": "Branch picker sheet listing default and recent git branches with a search bar.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppa0vkv5gqf3v3yx85-sm-bb42d22f.webp",
    "position": 49,
-   "caption": "Workspace sheet showing an updated active repository and selected branch."
+   "caption": "Workspace sheet showing an updated active repository and selected branch.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp1qzyz12c22qznhgk-sm-6ed08326.webp",
    "position": 50,
-   "caption": "Coding prompt composer with updated workspace branch pill and visible keyboard."
+   "caption": "Coding prompt composer with updated workspace branch pill and visible keyboard.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppt7kh0p972ksnsm6s-sm-96028e04.webp",
    "position": 51,
-   "caption": "Runtime selection bottom sheet with active cloud option and remote control status."
+   "caption": "Runtime selection bottom sheet with active cloud option and remote control status.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp4ykj56x14r68pemh-sm-3654436e.webp",
    "position": 52,
-   "caption": "Context menu bottom sheet on workspace home with options to select Plan mode or attach media."
+   "caption": "Context menu bottom sheet on workspace home with options to select Plan mode or attach media.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppn28rwez6xrrxdnts-sm-d976f908.webp",
    "position": 53,
-   "caption": "Expanded context options sheet listing modes and media or MCP server attachment sources."
+   "caption": "Expanded context options sheet listing modes and media or MCP server attachment sources.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppqgyeyb3378mjnq8h-sm-c95353e6.webp",
    "position": 54,
-   "caption": "Prompt input field with on-screen keyboard, active Plan mode chip, and model selector."
+   "caption": "Prompt input field with on-screen keyboard, active Plan mode chip, and model selector.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppgdjkkw53v57e1qjz-sm-3e2527cd.webp",
    "position": 55,
-   "caption": "Composed task prompt in an input card over workspace home with a send action ready."
+   "caption": "Composed task prompt in an input card over workspace home with a send action ready.",
+   "types": [],
+   "elements": [
+    "Text Field",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppyhapvkm3tn2kr290-sm-a9f4fed8.webp",
    "position": 56,
-   "caption": "AI coding agent chat thread showing user prompt, reasoning process, and active tool execution."
+   "caption": "AI coding agent chat thread showing user prompt, reasoning process, and active tool execution.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pppbz4kt6jysprhy6t-sm-db6013ae.webp",
    "position": 57,
-   "caption": "AI agent thread showing completed tool actions, search exploration history, and ongoing thinking steps."
+   "caption": "AI agent thread showing completed tool actions, search exploration history, and ongoing thinking steps.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppycfpje47f4gqzsy0-sm-2870fd65.webp",
    "position": 58,
-   "caption": "Chat thread with generated plan confirmation banner and a Build action button."
+   "caption": "Chat thread with generated plan confirmation banner and a Build action button.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppyfg6tc72sscd3gtn-sm-43baa05f.webp",
    "position": 59,
-   "caption": "Codebase exploration prompt and summary of calendar filter findings."
+   "caption": "Codebase exploration prompt and summary of calendar filter findings.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp1s16pzx3tdd6980w-sm-54769cd2.webp",
    "position": 60,
-   "caption": "Code exploration report showing calendar view component paths in a structured table."
+   "caption": "Code exploration report showing calendar view component paths in a structured table.",
+   "types": [],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pppq989dgjgdtgxzkh-sm-63cb5608.webp",
    "position": 61,
-   "caption": "Code analysis view displaying JavaScript snippets and line numbers for calendar task filtering."
+   "caption": "Code analysis view displaying JavaScript snippets and line numbers for calendar task filtering.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppf8k9ajc2z7f5tf28-sm-d0fcdc97.webp",
    "position": 62,
-   "caption": "Code analysis view displaying formatted JavaScript code blocks with an expanded view toggle."
+   "caption": "Code analysis view displaying formatted JavaScript code blocks with an expanded view toggle.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppcrgcm0gztwf1kprf-sm-4d9aedad.webp",
    "position": 63,
-   "caption": "Implementation plan page detailing git base branch and settings store setup with a build button."
+   "caption": "Implementation plan page detailing git base branch and settings store setup with a build button.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp1bqfy9frw6qdgvdh-sm-2b2eade6.webp",
    "position": 64,
-   "caption": "Implementation plan detailing store setup and calendar todo filtering with code snippets."
+   "caption": "Implementation plan detailing store setup and calendar todo filtering with code snippets.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp2kbhxpgh59ptpt9c-sm-025ee854.webp",
    "position": 65,
-   "caption": "Implementation plan listing out-of-scope items and a checklist of to-dos with a build button."
+   "caption": "Implementation plan listing out-of-scope items and a checklist of to-dos with a build button.",
+   "types": [
+    "Confirmation",
+    "Goal and Task"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pppjxsx3n9ptycpgqs-sm-ca89fe01.webp",
    "position": 66,
-   "caption": "AI coding agent chat interface with instructions for executing a plan."
+   "caption": "AI coding agent chat interface with instructions for executing a plan.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppsjvbq6x23p5v8wsx-sm-db0be729.webp",
    "position": 67,
-   "caption": "Agent execution progress showing a checklist of to-do items and agent thoughts."
+   "caption": "Agent execution progress showing a checklist of to-do items and agent thoughts.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppxh3d36yvke99ja50-sm-de9b110a.webp",
    "position": 68,
-   "caption": "Agent checklist showing completed and in-progress tasks during plan execution."
+   "caption": "Agent checklist showing completed and in-progress tasks during plan execution.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppdcj2gfpwh8eaxvw0-sm-aa5faff4.webp",
    "position": 69,
-   "caption": "Completed agent execution summary with PR details, changed files list, and action buttons."
+   "caption": "Completed agent execution summary with PR details, changed files list, and action buttons.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppnqvcxw1gbdy18jdn-sm-0f38dd51.webp",
    "position": 70,
-   "caption": "Bottom sheet input prompt for drafting a new task with keyboard active."
+   "caption": "Bottom sheet input prompt for drafting a new task with keyboard active.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pptjy9m76ntr1p1kr9-sm-6a3463e2.webp",
    "position": 71,
-   "caption": "Drafting a task with multiline instructions in a bottom sheet with keyboard open."
+   "caption": "Drafting a task with multiline instructions in a bottom sheet with keyboard open.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppndzbbqw1mstv60rh-sm-ac9add89.webp",
    "position": 72,
-   "caption": "Agents screen listing drafted tasks and recent agent activity threads."
+   "caption": "Agents screen listing drafted tasks and recent agent activity threads.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppbctn81w3s4qrf8dm-sm-817b75a4.webp",
    "position": 73,
-   "caption": "Drafted task reopened in a bottom sheet over the agents list with keyboard open."
+   "caption": "Drafted task reopened in a bottom sheet over the agents list with keyboard open.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppd8xg94jy2zvcp6xx-sm-0cd385bc.webp",
    "position": 74,
-   "caption": "Empty state modal indicating no MCP servers are available."
+   "caption": "Empty state modal indicating no MCP servers are available.",
+   "types": [
+    "Settings and Preferences",
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pppcgnhxmyrdsta9pf-sm-927c4531.webp",
    "position": 75,
-   "caption": "MCP servers list with Notion server enabled via toggle switch."
+   "caption": "MCP servers list with Notion server enabled via toggle switch.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppev5hpfyrzwb3zmh7-sm-68fee3a0.webp",
    "position": 76,
-   "caption": "MCP servers list with Notion server toggled off."
+   "caption": "MCP servers list with Notion server toggled off.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppta9fsvkapad3ahpc-sm-0fcfbd39.webp",
    "position": 77,
-   "caption": "Context bottom sheet with mode selection and options to add photos, files, and MCP servers."
+   "caption": "Context bottom sheet with mode selection and options to add photos, files, and MCP servers.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp62bjafq4z6d3qban-sm-5cadbc5a.webp",
    "position": 78,
-   "caption": "Model selection bottom sheet with search field and active AI agent models."
+   "caption": "Model selection bottom sheet with search field and active AI agent models.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp4q8wzmat9jak4hez-sm-a0ad4834.webp",
    "position": 79,
-   "caption": "Expanded model picker sheet displaying available AI coding models with a search bar."
+   "caption": "Expanded model picker sheet displaying available AI coding models with a search bar.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppjc3yddsjsf93jtjb-sm-a23d51d6.webp",
    "position": 80,
-   "caption": "Chat prompt input sheet with active keyboard and selected model pill."
+   "caption": "Chat prompt input sheet with active keyboard and selected model pill.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppgmr56mh5zjfdacm9-sm-15e3db9e.webp",
    "position": 81,
-   "caption": "Model settings bottom sheet with toggles for Fast mode and Effort level."
+   "caption": "Model settings bottom sheet with toggles for Fast mode and Effort level.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppjxgpwzs8jh0kzj7f-sm-573de50e.webp",
    "position": 82,
-   "caption": "Model settings sheet with the Fast mode toggle switched off."
+   "caption": "Model settings sheet with the Fast mode toggle switched off.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pppn05a9vtry67q3j6-sm-b8d5b703.webp",
    "position": 83,
-   "caption": "Dropdown menu showing effort level options of Low, Medium, and High over model settings."
+   "caption": "Dropdown menu showing effort level options of Low, Medium, and High over model settings.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppkbns0nxtvtv0rqge-sm-f07b25e6.webp",
    "position": 84,
-   "caption": "Model settings sheet displaying Effort set to Medium and Fast toggle turned off."
+   "caption": "Model settings sheet displaying Effort set to Medium and Fast toggle turned off.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppkp0y9n24bp4fxwd6-sm-d3372457.webp",
    "position": 85,
-   "caption": "Model selection list displaying the active model and available alternatives with a search bar."
+   "caption": "Model selection list displaying the active model and available alternatives with a search bar.",
+   "types": [
+    "Browse and Discover",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp5gb4ca0dpwkf1e27-sm-06f3b61a.webp",
    "position": 86,
-   "caption": "Chat prompt entry with an active keyboard and the updated model selected."
+   "caption": "Chat prompt entry with an active keyboard and the updated model selected.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppa6pqtd1rys4m1g9w-sm-d2ea80e0.webp",
    "position": 87,
-   "caption": "AI prompt input sheet with an active voice recording indicator over workspaces."
+   "caption": "AI prompt input sheet with an active voice recording indicator over workspaces.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp9xgf40g3qj1m95dg-sm-92cd9a06.webp",
    "position": 88,
-   "caption": "AI prompt input sheet showing a loading indicator while processing recorded audio."
+   "caption": "AI prompt input sheet showing a loading indicator while processing recorded audio.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppan3jzrw09b6jcj5g-sm-726e6d7e.webp",
    "position": 89,
-   "caption": "AI prompt input sheet containing transcribed text with a send button."
+   "caption": "AI prompt input sheet containing transcribed text with a send button.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp1s34t615qrmzvtnn-sm-0adb56dd.webp",
    "position": 90,
-   "caption": "Context selection sheet with photo gallery thumbnails and file source options."
+   "caption": "Context selection sheet with photo gallery thumbnails and file source options.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pps63bdem3f92emfae-sm-bed03f8d.webp",
    "position": 91,
-   "caption": "Context image picker with one selected photo thumbnail, markup button, and add button."
+   "caption": "Context image picker with one selected photo thumbnail, markup button, and add button.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp79eh5ebr89b7e46f-sm-2401bfc8.webp",
    "position": 92,
-   "caption": "Context image selection sheet with two photos selected and an Add 2 button."
+   "caption": "Context image selection sheet with two photos selected and an Add 2 button.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp8ne9rcnm3c3t79g3-sm-2c8f08e2.webp",
    "position": 93,
-   "caption": "Chat composer with two attached images and keyboard open for prompt input."
+   "caption": "Chat composer with two attached images and keyboard open for prompt input.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppd9d02fmycs4dcbsh-sm-4e384940.webp",
    "position": 94,
-   "caption": "Prompt input field with typed instructions referring to the attached annotated image."
+   "caption": "Prompt input field with typed instructions referring to the attached annotated image.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp0rb3bs3y4cvm178f-sm-4da989e2.webp",
    "position": 95,
-   "caption": "AI chat conversation displaying thinking steps and file exploration status."
+   "caption": "AI chat conversation displaying thinking steps and file exploration status.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp4srgf2hbh0w0fwhx-sm-eb1d5a7c.webp",
    "position": 96,
-   "caption": "AI response showing completed weather card UI preview and changed file list."
+   "caption": "AI response showing completed weather card UI preview and changed file list.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppht5fws48s709n0ay-sm-2aabf68f.webp",
    "position": 97,
-   "caption": "Image markup canvas with crop tool and done button on a dark background."
+   "caption": "Image markup canvas with crop tool and done button on a dark background.",
+   "types": [
+    "Draw and Annotate"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppr1yr3ky12sjvgd78-sm-e4f48f2a.webp",
    "position": 98,
-   "caption": "Markup canvas showing a hand-drawn red circle and undo and redo options."
+   "caption": "Markup canvas showing a hand-drawn red circle and undo and redo options.",
+   "types": [
+    "Draw and Annotate"
+   ],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp4sz7nr99s6z68h1s-sm-f04bf6a5.webp",
    "position": 99,
-   "caption": "Annotation canvas with a numbered pin and a comment text input field above the keyboard."
+   "caption": "Annotation canvas with a numbered pin and a comment text input field above the keyboard.",
+   "types": [
+    "Draw and Annotate"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppawa0gnmfabj9vaca-sm-94ad281e.webp",
    "position": 100,
-   "caption": "Comment input filled with instructions corresponding to a pin on the image."
+   "caption": "Comment input filled with instructions corresponding to a pin on the image.",
+   "types": [
+    "Draw and Annotate"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp9gb573agpbt3ejg8-sm-db6f6c9d.webp",
    "position": 101,
-   "caption": "Prompt for adding a second comment on top of an annotated image with keyboard visible."
+   "caption": "Prompt for adding a second comment on top of an annotated image with keyboard visible.",
+   "types": [
+    "Draw and Annotate"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp972wa98zqwwb7jap-sm-1aa3d804.webp",
    "position": 102,
-   "caption": "Image canvas displaying a red circle with a placed numbered annotation pin."
+   "caption": "Image canvas displaying a red circle with a placed numbered annotation pin.",
+   "types": [
+    "Draw and Annotate"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppdzg4vj92g4kg8d2w-sm-8f6e4ad9.webp",
    "position": 103,
-   "caption": "Full-screen image preview with close and confirm buttons."
+   "caption": "Full-screen image preview with close and confirm buttons.",
+   "types": [
+    "Other Action"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppzwj66zhskqm6cvg0-sm-5170e5aa.webp",
    "position": 104,
-   "caption": "Image cropping tool with an adjustable bounding box and a reset crop option."
+   "caption": "Image cropping tool with an adjustable bounding box and a reset crop option.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp2hmswmhh2ssr78d2-sm-9e5fac4b.webp",
    "position": 105,
-   "caption": "Image preview showing a crop tool icon and a Done button."
+   "caption": "Image preview showing a crop tool icon and a Done button.",
+   "types": [
+    "Other Action"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppghj0hxvn86qej6vn-sm-c5498b4f.webp",
    "position": 106,
-   "caption": "Pull request overview with status, live demo card, and changed files list."
+   "caption": "Pull request overview with status, live demo card, and changed files list.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp4xsyqn73884x8rep-sm-d48fab65.webp",
    "position": 107,
-   "caption": "Open pull request detail with an option to squash and merge."
+   "caption": "Open pull request detail with an option to squash and merge.",
+   "types": [],
+   "elements": [
+    "Button",
+    "Badge",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp3cv7svy8g790ymhs-sm-0516f953.webp",
    "position": 108,
-   "caption": "Merged pull request view displaying changed file list and demo preview."
+   "caption": "Merged pull request view displaying changed file list and demo preview.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppn9d8p95zxc3fj4ky-sm-d08370d6.webp",
    "position": 109,
-   "caption": "List of modified files in a pull request with line additions and deletions."
+   "caption": "List of modified files in a pull request with line additions and deletions.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp42x999ab9r2xyjdf-sm-69d1a601.webp",
    "position": 110,
-   "caption": "Code diff viewer showing line-by-line additions in a markdown file."
+   "caption": "Code diff viewer showing line-by-line additions in a markdown file.",
+   "types": [],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppqky7s189q5g55m00-sm-85a25513.webp",
    "position": 111,
-   "caption": "Code diff viewer with highlighted line deletions and additions."
+   "caption": "Code diff viewer with highlighted line deletions and additions.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppbn1g12g8zn6q44zz-sm-b35c673c.webp",
    "position": 112,
-   "caption": "Full-width code diff viewer displaying JavaScript modifications."
+   "caption": "Full-width code diff viewer displaying JavaScript modifications.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp3r2gg38q6g0c1krg-sm-a7fc5ba5.webp",
    "position": 113,
-   "caption": "Pull request overview showing draft status, files changed, commit count, and a loading review state."
+   "caption": "Pull request overview showing draft status, files changed, commit count, and a loading review state.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppsfry3qs637er64m9-sm-7b15fe79.webp",
    "position": 114,
-   "caption": "Pull request screen with an open status, toast confirmation, and a squash and merge action button."
+   "caption": "Pull request screen with an open status, toast confirmation, and a squash and merge action button.",
+   "types": [
+    "Acknowledgement and Success",
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp38tpy6w12fs3dj5x-sm-f5907763.webp",
    "position": 115,
-   "caption": "Pull request detail displaying merged status badge and changed files list."
+   "caption": "Pull request detail displaying merged status badge and changed files list.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppgek64p01sd0pan9s-sm-a3aad88c.webp",
    "position": 116,
-   "caption": "Full-screen preview of a demo weather card graphic with share and download buttons."
+   "caption": "Full-screen preview of a demo weather card graphic with share and download buttons.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pphnqc5r4xyaartvkc-sm-014ca016.webp",
    "position": 117,
-   "caption": "Image preview screen with a confirmation badge indicating the image was saved to photos."
+   "caption": "Image preview screen with a confirmation badge indicating the image was saved to photos.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pptzd6rbbfpdp4zvmr-sm-71abc6af.webp",
    "position": 118,
-   "caption": "Pull request view showing a copied link pill notification at the top."
+   "caption": "Pull request view showing a copied link pill notification at the top.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppwt4pnw5q215vxfj9-sm-e41675d0.webp",
    "position": 119,
-   "caption": "Pull request detail view with an options menu showing Open in GitHub and Close PR."
+   "caption": "Pull request detail view with an options menu showing Open in GitHub and Close PR.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp3d8m21dvna7dnp6b-sm-6d5d7de8.webp",
    "position": 120,
-   "caption": "Confirmation alert asking whether to close the pull request without merging."
+   "caption": "Confirmation alert asking whether to close the pull request without merging.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppfdwy5p3nwb6jt4xr-sm-f562c6c8.webp",
    "position": 121,
-   "caption": "Pull request detail view displaying a closed status badge and a temporary confirmation banner."
+   "caption": "Pull request detail view displaying a closed status badge and a temporary confirmation banner.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppy9a480c7ks2h0g25-sm-121bef0e.webp",
    "position": 122,
-   "caption": "Pull request details showing a closed status badge, file changes, and demo previews."
+   "caption": "Pull request details showing a closed status badge, file changes, and demo previews.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppaccpzsz4xkhn0hmf-sm-a19c40a7.webp",
    "position": 123,
-   "caption": "AI agent conversation view with an overflow action menu showing Pin, Rename, and Archive options."
+   "caption": "AI agent conversation view with an overflow action menu showing Pin, Rename, and Archive options.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppz8ab2qxcnegr3da2-sm-513b75be.webp",
    "position": 124,
-   "caption": "Coding agent chat thread displaying a confirmation toast that the agent has been pinned."
+   "caption": "Coding agent chat thread displaying a confirmation toast that the agent has been pinned.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppe114656c3jmfsn8h-sm-7cd4397c.webp",
    "position": 125,
-   "caption": "Agent list screen grouping conversations into Pinned and Recents sections."
+   "caption": "Agent list screen grouping conversations into Pinned and Recents sections.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppet6d7fm8qvhxp5tz-sm-1cb60ea1.webp",
    "position": 126,
-   "caption": "Dialog modal to rename an agent with a text field and virtual keyboard."
+   "caption": "Dialog modal to rename an agent with a text field and virtual keyboard.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppqyqzdn4e0f8hr2je-sm-1d8f786b.webp",
    "position": 127,
-   "caption": "Rename agent modal with modified title text and keyboard active."
+   "caption": "Rename agent modal with modified title text and keyboard active.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppxh4q3em8pfjj0y49-sm-433fdf28.webp",
    "position": 128,
-   "caption": "Coding agent conversation with a pill banner confirming the rename action."
+   "caption": "Coding agent conversation with a pill banner confirming the rename action.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp5ng7rps29rs0q3ye-sm-87bd20a9.webp",
    "position": 129,
-   "caption": "Coding agent chat details displaying updated agent title and code file changes."
+   "caption": "Coding agent chat details displaying updated agent title and code file changes.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppd8k8h7atsd1ndkf5-sm-8103c665.webp",
    "position": 130,
-   "caption": "List of recent coding agents featuring an unread status indicator."
+   "caption": "List of recent coding agents featuring an unread status indicator.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppgxs2c9j9ap7p6qrt-sm-e437c30e.webp",
    "position": 131,
-   "caption": "Confirmation dialog asking to archive the active agent conversation."
+   "caption": "Confirmation dialog asking to archive the active agent conversation.",
+   "types": [
+    "Confirmation",
+    "Cancel"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp2nd7sehfq679w3gv-sm-71271608.webp",
    "position": 132,
-   "caption": "Agent list view displaying a confirmation toast that an agent was archived."
+   "caption": "Agent list view displaying a confirmation toast that an agent was archived.",
+   "types": [
+    "Acknowledgement and Success",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppnkppk3jfasnzk31w-sm-252c6310.webp",
    "position": 133,
-   "caption": "Empty state for cloud agents with a create agent button and a bottom prompt input field."
+   "caption": "Empty state for cloud agents with a create agent button and a bottom prompt input field.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppn61hhas96sg9qpd9-sm-2a224f61.webp",
    "position": 134,
-   "caption": "List of pinned and recent coding agents showing status tags, diff counts, and a prompt bar."
+   "caption": "List of pinned and recent coding agents showing status tags, diff counts, and a prompt bar.",
+   "types": [],
+   "elements": [
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppc77akp54bjdjabxm-sm-145780b4.webp",
    "position": 135,
-   "caption": "Customization options for grouping, filtering, and agent metadata display."
+   "caption": "Customization options for grouping, filtering, and agent metadata display.",
+   "types": [
+    "Settings and Preferences",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppy0ad96z7c3m1s1ft-sm-7efcec87.webp",
    "position": 136,
-   "caption": "Group by dropdown menu open with options for workspace, date, and status."
+   "caption": "Group by dropdown menu open with options for workspace, date, and status.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppew378jgpmqj3ph4d-sm-94db15b5.webp",
    "position": 137,
-   "caption": "Customize view showing group by set to status and a save button."
+   "caption": "Customize view showing group by set to status and a save button.",
+   "types": [
+    "Settings and Preferences",
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp34rwapem7jfsk2e9-sm-0d08a859.webp",
    "position": 138,
-   "caption": "Status filter screen with toggle switches for draft, running, unread, read, and error states."
+   "caption": "Status filter screen with toggle switches for draft, running, unread, read, and error states.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp11qdpww11a771zmh-sm-96df577d.webp",
    "position": 139,
-   "caption": "Status filter options with toggles updated for running, unread, and error states."
+   "caption": "Status filter options with toggles updated for running, unread, and error states.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppcmbqgkn5wf1abkdb-sm-3cf23bfa.webp",
    "position": 140,
-   "caption": "Customize view showing the updated count for status filters."
+   "caption": "Customize view showing the updated count for status filters.",
+   "types": [
+    "Settings and Preferences",
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppb57h42yxn9mg48hs-sm-0059c39d.webp",
    "position": 141,
-   "caption": "Git filter settings with toggle switches for branches and pull request stages."
+   "caption": "Git filter settings with toggle switches for branches and pull request stages.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp52vqp8rejx08k4v6-sm-94c7574f.webp",
    "position": 142,
-   "caption": "Git filter settings with toggles disabled for no branch and closed PRs."
+   "caption": "Git filter settings with toggles disabled for no branch and closed PRs.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp3tfvxyvs1yr8nxny-sm-31c4e5e0.webp",
    "position": 143,
-   "caption": "View customization options with grouping, filtering by status and repo, and metadata switches."
+   "caption": "View customization options with grouping, filtering by status and repo, and metadata switches.",
+   "types": [
+    "Settings and Preferences",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pptk4ppetb2pz50rgd-sm-7a5b8146.webp",
    "position": 144,
-   "caption": "List of pinned and unread agents with status indicators, metadata tags, and bottom prompt bar."
+   "caption": "List of pinned and unread agents with status indicators, metadata tags, and bottom prompt bar.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppvm0gsxw43rny03y6-sm-22e3f419.webp",
    "position": 145,
-   "caption": "Customization settings screen with agent metadata switches toggled off."
+   "caption": "Customization settings screen with agent metadata switches toggled off.",
+   "types": [
+    "Settings and Preferences",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppg275epkgq7v9ngja-sm-0dfffacc.webp",
    "position": 146,
-   "caption": "Agent list showing pinned and recent tasks with timestamps and simplified details."
+   "caption": "Agent list showing pinned and recent tasks with timestamps and simplified details.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppywexbjmqtmj9qy4q-sm-b80ed590.webp",
    "position": 147,
-   "caption": "Workspaces list showing a swiped row revealing a hide action button."
+   "caption": "Workspaces list showing a swiped row revealing a hide action button.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp85khyeje2qrf2hgy-sm-e1cce341.webp",
    "position": 148,
-   "caption": "Workspaces list displaying remaining workspaces after hiding a repository item."
+   "caption": "Workspaces list displaying remaining workspaces after hiding a repository item.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppt12dy6gbed3b8ex7-sm-8f55a323.webp",
    "position": 149,
-   "caption": "All agents screen displaying pinned and recent agent items with a prompt input at the bottom."
+   "caption": "All agents screen displaying pinned and recent agent items with a prompt input at the bottom.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppet1ps7ed9z6fnch2-sm-22cdd737.webp",
    "position": 150,
-   "caption": "Workspace selection sheet listing repositories with a search bar at the top."
+   "caption": "Workspace selection sheet listing repositories with a search bar at the top.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp6fd69r11753x6x8t-sm-15bfa1b5.webp",
    "position": 151,
-   "caption": "Workspaces list showing active projects and a prompt entry bar at the bottom."
+   "caption": "Workspaces list showing active projects and a prompt entry bar at the bottom.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppm0rnaa1pe80ydkpd-sm-e4ba0ffc.webp",
    "position": 152,
-   "caption": "Empty workspace view with a prompt to create an active cloud agent."
+   "caption": "Empty workspace view with a prompt to create an active cloud agent.",
+   "types": [
+    "Empty State",
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppehc2qtea53bq596b-sm-b22e9907.webp",
    "position": 153,
-   "caption": "Search screen with keyboard open, filter chips, and recent agent tasks listed."
+   "caption": "Search screen with keyboard open, filter chips, and recent agent tasks listed.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Tab"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp2854kvxthx4c32qj-sm-846a91f7.webp",
    "position": 154,
-   "caption": "Search results showing matching agent task for query weather."
+   "caption": "Search results showing matching agent task for query weather.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppqrjfcx0qvpcjqgfv-sm-91468baa.webp",
    "position": 155,
-   "caption": "Empty search results state indicating no matches were found for the query."
+   "caption": "Empty search results state indicating no matches were found for the query.",
+   "types": [
+    "Empty State",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppqar7kh430fv1cnpx-sm-adb02a7b.webp",
    "position": 156,
-   "caption": "User profile overview with token and agent counts showing empty activity states."
+   "caption": "User profile overview with token and agent counts showing empty activity states.",
+   "types": [
+    "My Account and Profile",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pph6f0nmaj4crb0q6v-sm-4e91c75f.webp",
    "position": 157,
-   "caption": "User profile screen with monthly token usage bar chart and agent statistics."
+   "caption": "User profile screen with monthly token usage bar chart and agent statistics.",
+   "types": [
+    "My Account and Profile",
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Divider"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pptj1k0n38npfh4j3s-sm-37b10f9f.webp",
    "position": 158,
-   "caption": "Profile section showing streak tracking grid alongside plan and support options."
+   "caption": "Profile section showing streak tracking grid alongside plan and support options.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppwe299d4w3stsgktn-sm-814cba87.webp",
    "position": 159,
-   "caption": "Profile metrics display with cloud agent usage bar chart and yearly activity streak dots."
+   "caption": "Profile metrics display with cloud agent usage bar chart and yearly activity streak dots.",
+   "types": [
+    "My Account and Profile",
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pph8zawcwtet8dj27z-sm-061d8499.webp",
    "position": 160,
-   "caption": "Settings list within profile with support links, sign out, and delete account action."
+   "caption": "Settings list within profile with support links, sign out, and delete account action.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppmc5y9yteh44e6q4s-sm-ddc2f15d.webp",
    "position": 161,
-   "caption": "Plan comparison card displaying the active Pro tier price and included features."
+   "caption": "Plan comparison card displaying the active Pro tier price and included features.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppf6m396cc7chercg2-sm-315b6c5f.webp",
    "position": 162,
-   "caption": "Plan comparison card for the Pro+ tier with price, feature list, and upgrade button."
+   "caption": "Plan comparison card for the Pro+ tier with price, feature list, and upgrade button.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppc57by0tt5wyhjs8x-sm-ea0670bf.webp",
    "position": 163,
-   "caption": "List of open source software libraries and acknowledgements with license types."
+   "caption": "List of open source software libraries and acknowledgements with license types.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppg90qan6npagwt32r-sm-44501772.webp",
    "position": 164,
-   "caption": "Open source license detail screen showing full MIT license agreement text."
+   "caption": "Open source license detail screen showing full MIT license agreement text.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pprqamrmepqn6x2fyc-sm-c01951e8.webp",
    "position": 165,
-   "caption": "Confirmation dialog alerting user about an active subscription when deleting account."
+   "caption": "Confirmation dialog alerting user about an active subscription when deleting account.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp4qpkgjw8wphek9je-sm-90007e4d.webp",
    "position": 166,
-   "caption": "System dialog asking permission to sign in using cursor.com."
+   "caption": "System dialog asking permission to sign in using cursor.com.",
+   "types": [
+    "Login",
+    "Permission"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppvstvcj1tw6smf8mh-sm-2e2dd371.webp",
    "position": 167,
-   "caption": "Sign-in screen with SSO buttons for Google, GitHub, and Apple, and an email input."
+   "caption": "Sign-in screen with SSO buttons for Google, GitHub, and Apple, and an email input.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppjzmp50naktzeykn6-sm-40341803.webp",
    "position": 168,
-   "caption": "Sign-in screen with an entered email address and a continue button."
+   "caption": "Sign-in screen with an entered email address and a continue button.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppjj6j8ehpg7v3gm7d-sm-cb194ab4.webp",
    "position": 169,
-   "caption": "Sign-in screen displaying the user's email and an empty password input."
+   "caption": "Sign-in screen displaying the user's email and an empty password input.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppdasdqvmptk0qhg81-sm-8fbdb52a.webp",
    "position": 170,
-   "caption": "Sign-in screen with a filled password input and a sign in button."
+   "caption": "Sign-in screen with a filled password input and a sign in button.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp7r9ab5rnq4xgd7tv-sm-d74af6b2.webp",
    "position": 171,
-   "caption": "Cloudflare Turnstile verification screen asking to verify that the user is human."
+   "caption": "Cloudflare Turnstile verification screen asking to verify that the user is human.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pptk7tk4zqm4brawsv-sm-0a745c51.webp",
    "position": 172,
-   "caption": "Cloudflare Turnstile verification screen showing a successful check."
+   "caption": "Cloudflare Turnstile verification screen showing a successful check.",
+   "types": [
+    "Verification",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppbm18w9qpkn9x6n2d-sm-07ef3f91.webp",
    "position": 173,
-   "caption": "Verification code entry screen with six input boxes for an email one-time code."
+   "caption": "Verification code entry screen with six input boxes for an email one-time code.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppdpk55883q7bv3ky4-sm-923cfea7.webp",
    "position": 174,
-   "caption": "Six-digit verification code input screen with a numeric keypad overlay."
+   "caption": "Six-digit verification code input screen with a numeric keypad overlay.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp43rs41v3cxy2ad5h-sm-40685cd3.webp",
    "position": 175,
-   "caption": "Verification screen with filled code digits showing a loading spinner."
+   "caption": "Verification screen with filled code digits showing a loading spinner.",
+   "types": [
+    "Verification",
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppz03g7afcknfd8xv5-sm-9689ac07.webp",
    "position": 176,
-   "caption": "Workspaces list screen showing repository folders and a prompt bar."
+   "caption": "Workspaces list screen showing repository folders and a prompt bar.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp1s4p2eg2ba36x0jy-sm-4d70c2c0.webp",
    "position": 177,
-   "caption": "Lock screen displaying a live activity card for an ongoing coding task."
+   "caption": "Lock screen displaying a live activity card for an ongoing coding task.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppbt1rr2zjpse474pj-sm-695dd30c.webp",
    "position": 178,
-   "caption": "Lock screen live activity banner showing a completed task with diff stats."
+   "caption": "Lock screen live activity banner showing a completed task with diff stats.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppjhqzcn9emmyvk3kg-sm-75e5a8c9.webp",
    "position": 179,
-   "caption": "Lock screen displaying an active task live activity widget."
+   "caption": "Lock screen displaying an active task live activity widget.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppp87f36x0m7b2a0fw-sm-29c98ea3.webp",
    "position": 180,
-   "caption": "Compact Dynamic Island state displaying an app icon in the status bar."
+   "caption": "Compact Dynamic Island state displaying an app icon in the status bar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pptrxe4mbhmfdy6bm7-sm-492b29da.webp",
    "position": 181,
-   "caption": "Compact Dynamic Island state displaying a completion checkmark and elapsed time."
+   "caption": "Compact Dynamic Island state displaying a completion checkmark and elapsed time.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppp9brkb38nrx8p9jt-sm-e34d29df.webp",
    "position": 182,
-   "caption": "Compact Dynamic Island state displaying active task count and elapsed time."
+   "caption": "Compact Dynamic Island state displaying active task count and elapsed time.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp9gjyhbgmfj1m2fj4-sm-b61c7a9a.webp",
    "position": 183,
-   "caption": "Expanded Dynamic Island view displaying active progress on a coding task with a timer."
+   "caption": "Expanded Dynamic Island view displaying active progress on a coding task with a timer.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/pp8z9wennr0457etkr-sm-b53dd59b.webp",
    "position": 184,
-   "caption": "Expanded Dynamic Island showing a completed coding task with file stats and a review button."
+   "caption": "Expanded Dynamic Island showing a completed coding task with file stats and a review button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89H70P647606RQ0B4K4YES4/ppyefe7kb7hn03aewh-sm-8776da0b.webp",
    "position": 185,
-   "caption": "Expanded Dynamic Island showing a list of active and completed coding tasks."
+   "caption": "Expanded Dynamic Island showing a list of active and completed coding tasks.",
+   "types": [],
+   "elements": []
   }
  ]
 }
