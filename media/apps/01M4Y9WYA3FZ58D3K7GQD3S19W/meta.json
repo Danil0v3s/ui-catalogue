@@ -14,1127 +14,2255 @@
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pphf462d3bsdd8hx8r-lg-50787e36.webp",
    "position": 1,
-   "caption": "Minimal splash screen featuring a red initial logo centered on a black background."
+   "caption": "Minimal splash screen featuring a red initial logo centered on a black background.",
+   "types": [],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppwj3qcqmwpad2jsbx-lg-80a0d76c.webp",
    "position": 2,
-   "caption": "Full wordmark logo displayed in red across a solid black screen."
+   "caption": "Full wordmark logo displayed in red across a solid black screen.",
+   "types": [],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp3f6164d3ba7593sv-lg-a81802e6.webp",
    "position": 3,
-   "caption": "Welcome screen showcasing a movie poster collage, starting price, and a Get Started button."
+   "caption": "Welcome screen showcasing a movie poster collage, starting price, and a Get Started button.",
+   "types": [
+    "Pricing"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp8ppef229asptm34y-lg-f7a02d72.webp",
    "position": 4,
-   "caption": "Onboarding feature overview highlighting offline viewing, weekly releases, and cancellation policy."
+   "caption": "Onboarding feature overview highlighting offline viewing, weekly releases, and cancellation policy.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp4pkpne74fv7dx3gn-lg-422791a7.webp",
    "position": 5,
-   "caption": "Sign-in screen prompting for email address or mobile number with an empty text input field."
+   "caption": "Sign-in screen prompting for email address or mobile number with an empty text input field.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppeapdm5eydsgs8024-lg-db53de3b.webp",
    "position": 6,
-   "caption": "Sign-in form with an entered email address and an active red Continue button."
+   "caption": "Sign-in form with an entered email address and an active red Continue button.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppd976qjqvhrezjd20-lg-2666ed8c.webp",
    "position": 7,
-   "caption": "Verification code entry screen with four empty digit boxes and a numeric keyboard displayed."
+   "caption": "Verification code entry screen with four empty digit boxes and a numeric keyboard displayed.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pps977ta3rh0zzphtc-lg-a7b5783a.webp",
    "position": 8,
-   "caption": "One-time code verification step showing two digits entered and a numeric keypad open."
+   "caption": "One-time code verification step showing two digits entered and a numeric keypad open.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppt5fsrr1rmwja7yb9-lg-20c9cff2.webp",
    "position": 9,
-   "caption": "Code verification screen with a 4-digit input code and loading indicator."
+   "caption": "Code verification screen with a 4-digit input code and loading indicator.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppxr74tg9xvq2w2yzb-lg-559cdbd7.webp",
    "position": 10,
-   "caption": "Onboarding feature tour slide introducing user profiles with an illustration."
+   "caption": "Onboarding feature tour slide introducing user profiles with an illustration.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppqdjntm9sf1cp45tm-lg-5877d3eb.webp",
    "position": 11,
-   "caption": "Information slide explaining profile limits per account with an illustration."
+   "caption": "Information slide explaining profile limits per account with an illustration.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppzfcfkb6p22jy6xk1-lg-fe5e2b23.webp",
    "position": 12,
-   "caption": "Profile selection screen displaying available user avatars and edit options."
+   "caption": "Profile selection screen displaying available user avatars and edit options.",
+   "types": [
+    "My Account and Profile",
+    "Select"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pptwp39wx9zq4ffhe8-lg-53a51452.webp",
    "position": 13,
-   "caption": "Loading screen showing the selected profile icon and a spinner."
+   "caption": "Loading screen showing the selected profile icon and a spinner.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp177p628afzq3sg69-lg-78cdc2be.webp",
    "position": 14,
-   "caption": "Streaming app home feed featuring a hero banner and curated carousels."
+   "caption": "Streaming app home feed featuring a hero banner and curated carousels.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppa1sak12e64dmyg5s-lg-f13a2748.webp",
    "position": 15,
-   "caption": "Modal announcement explaining the offline download feature with an icon and call to action."
+   "caption": "Modal announcement explaining the offline download feature with an icon and call to action.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog",
+    "Coach Marks"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppd4yks8r6pw5fqhm3-lg-e602971e.webp",
    "position": 16,
-   "caption": "Home screen showing featured TV series hero card with play button, filter chips, and game row."
+   "caption": "Home screen showing featured TV series hero card with play button, filter chips, and game row.",
+   "types": [
+    "Loading",
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Card",
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppe60knz205xj61avx-lg-756982fc.webp",
    "position": 17,
-   "caption": "Home feed displaying continue watching list with progress bars and categorized content carousels."
+   "caption": "Home feed displaying continue watching list with progress bars and categorized content carousels.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppt9ew782zwhgjdxa9-lg-9d0c0d9a.webp",
    "position": 18,
-   "caption": "Content feed featuring Top 10 series with large numbered posters, weekend picks, and podcasts."
+   "caption": "Content feed featuring Top 10 series with large numbered posters, weekend picks, and podcasts.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppnb5m7frgsd8zdb6g-lg-f13bb7f2.webp",
    "position": 19,
-   "caption": "Top 10 series carousel scrolled to later ranks alongside weekend watching and podcast rows."
+   "caption": "Top 10 series carousel scrolled to later ranks alongside weekend watching and podcast rows.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp4nadj9096a1na8sm-lg-e1ffc7f1.webp",
    "position": 20,
-   "caption": "Feed showing curated storytelling collections, mobile games row, and recommendation carousels."
+   "caption": "Feed showing curated storytelling collections, mobile games row, and recommendation carousels.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp907kbbekz7y86f1b-sm-3ea4ea67.webp",
    "position": 21,
-   "caption": "Feed displaying live and upcoming sports events, reality competition TV, and favorite series."
+   "caption": "Feed displaying live and upcoming sports events, reality competition TV, and favorite series.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppa3d5na5jp4shdgqb-sm-1d39380a.webp",
    "position": 22,
-   "caption": "Featured series card on home feed with category and genre filter chips."
+   "caption": "Featured series card on home feed with category and genre filter chips.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp2zscwmgyr7kbrtbm-sm-eb74a335.webp",
    "position": 23,
-   "caption": "Full-screen list of category filter options with a close button at the bottom."
+   "caption": "Full-screen list of category filter options with a close button at the bottom.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppqyv1mbk5z5hpj8s4-sm-60fdf108.webp",
    "position": 24,
-   "caption": "Black History Month curated category feed with hero card and content rows."
+   "caption": "Black History Month curated category feed with hero card and content rows.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppvzafp2c6pg6g2vnp-sm-2e019b01.webp",
    "position": 25,
-   "caption": "Sci-Fi & Fantasy filtered home screen displaying a featured show banner."
+   "caption": "Sci-Fi & Fantasy filtered home screen displaying a featured show banner.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp6vd33v5hjmfd74cz-sm-dad04001.webp",
    "position": 26,
-   "caption": "Bottom sheet menu showing action options for a selected title."
+   "caption": "Bottom sheet menu showing action options for a selected title.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppzth5xtw4rsw4nfrc-sm-c8db0737.webp",
    "position": 27,
-   "caption": "Confirmation dialog asking to remove title from Continue Watching."
+   "caption": "Confirmation dialog asking to remove title from Continue Watching.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp5943b72jbybk76yt-sm-43bdf0a6.webp",
    "position": 28,
-   "caption": "Home screen showing updated Continue Watching row after item removal."
+   "caption": "Home screen showing updated Continue Watching row after item removal.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppv42983608hbt6jhf-sm-2d9aca4c.webp",
    "position": 29,
-   "caption": "Show details page displaying video preview, action buttons, and a tooltip pointing to the share button."
+   "caption": "Show details page displaying video preview, action buttons, and a tooltip pointing to the share button.",
+   "types": [],
+   "elements": [
+    "Tooltip",
+    "Coach Marks"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppnpvn8fgg7v3pvhc3-sm-ab942f30.webp",
    "position": 30,
-   "caption": "TV show details screen featuring video preview header, play and download buttons, and episode tabs."
+   "caption": "TV show details screen featuring video preview header, play and download buttons, and episode tabs.",
+   "types": [],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppge0zhthghs9j1xyk-sm-05b052c6.webp",
    "position": 31,
-   "caption": "TV show details screen with video playback preview at the top and metadata below."
+   "caption": "TV show details screen with video playback preview at the top and metadata below.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppmz5yystbcwm4y41d-sm-f52cbb3f.webp",
    "position": 32,
-   "caption": "Show details screen with an active video playback preview and progress bar indicating current watch time."
+   "caption": "Show details screen with an active video playback preview and progress bar indicating current watch time.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppx7m8t95v3y19km28-sm-83c6b97e.webp",
    "position": 33,
-   "caption": "Show details screen displaying a replay overlay button on top of the finished preview video."
+   "caption": "Show details screen displaying a replay overlay button on top of the finished preview video.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp37sz8kj359nv9mcd-sm-829f7c5b.webp",
    "position": 34,
-   "caption": "Documentary series details page showing Top 10 ranking badge, video preview, and episode list."
+   "caption": "Documentary series details page showing Top 10 ranking badge, video preview, and episode list.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppcb34f2f6ghqbezb4-sm-f96ad515.webp",
    "position": 35,
-   "caption": "Show details page displaying resume button and episode watch progress bar."
+   "caption": "Show details page displaying resume button and episode watch progress bar.",
+   "types": [
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppc1s3dkxtms0c8ckw-sm-c7924edf.webp",
    "position": 36,
-   "caption": "Episodes list tab on a TV show page featuring season selector and episode thumbnails."
+   "caption": "Episodes list tab on a TV show page featuring season selector and episode thumbnails.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppyy22z2f6z5nbhtwn-sm-b985884b.webp",
    "position": 37,
-   "caption": "TV show details page showing an episode list with thumbnails, descriptions, and season picker."
+   "caption": "TV show details page showing an episode list with thumbnails, descriptions, and season picker.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pprjgx6q3y2zwgtjvm-sm-b58d23c7.webp",
    "position": 38,
-   "caption": "Grid of similar recommended titles under the More Like This tab for a TV series."
+   "caption": "Grid of similar recommended titles under the More Like This tab for a TV series.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppyybnvyd9d3n0g9zc-sm-1d1406dd.webp",
    "position": 39,
-   "caption": "Trailers and extra video clips list for a TV series under the Trailers & More tab."
+   "caption": "Trailers and extra video clips list for a TV series under the Trailers & More tab.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppkdjm2a5vvxk06z6c-sm-8aa45a25.webp",
    "position": 40,
-   "caption": "Landscape video player overlay with playback controls, timeline bar, and a skip intro button."
+   "caption": "Landscape video player overlay with playback controls, timeline bar, and a skip intro button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp0hmgyznakktbwyp8-sm-9a47fffa.webp",
    "position": 41,
-   "caption": "Landscape video player interface with play controls, volume and brightness slider, and episode options."
+   "caption": "Landscape video player interface with play controls, volume and brightness slider, and episode options.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pppkr7fgdyxtsr47be-sm-cef15867.webp",
    "position": 42,
-   "caption": "Video player scrubber preview showing a frame thumbnail along the playback progress timeline."
+   "caption": "Video player scrubber preview showing a frame thumbnail along the playback progress timeline.",
+   "types": [],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppgmq4dt21m3qfy351-sm-21539410.webp",
    "position": 43,
-   "caption": "Video playback screen paused at midway point with interactive playback and audio controls overlay."
+   "caption": "Video playback screen paused at midway point with interactive playback and audio controls overlay.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppb54sa2epp3ys0tx5-sm-0b4ae5fe.webp",
    "position": 44,
-   "caption": "Video player screen with center play button and control icons over black background."
+   "caption": "Video player screen with center play button and control icons over black background.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppqxe7vfp5sqcbbjcg-sm-cbf11dd5.webp",
    "position": 45,
-   "caption": "Video player screen showing a central loading spinner and rewind indicators."
+   "caption": "Video player screen showing a central loading spinner and rewind indicators.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppnfzvp8r3vmndmr83-sm-17f9691a.webp",
    "position": 46,
-   "caption": "End-of-episode overlay with options to watch credits or jump to the next episode."
+   "caption": "End-of-episode overlay with options to watch credits or jump to the next episode.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pphf3d594ymg28k2zk-sm-b9373f14.webp",
    "position": 47,
-   "caption": "Minimal brightness adjustment slider overlay on a dark video player background."
+   "caption": "Minimal brightness adjustment slider overlay on a dark video player background.",
+   "types": [
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppqdp7jfeyzm2p004t-sm-70b84c61.webp",
    "position": 48,
-   "caption": "Brightness slider adjusted higher with an active sun icon on a black player view."
+   "caption": "Brightness slider adjusted higher with an active sun icon on a black player view.",
+   "types": [
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppeth952mn41g03kx5-sm-725cc195.webp",
    "position": 49,
-   "caption": "Video trimming interface with timeline thumbnails, playback preview, and start and end timestamps."
+   "caption": "Video trimming interface with timeline thumbnails, playback preview, and start and end timestamps.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppnzmmbv6ah5tfz43n-sm-8e7fce1c.webp",
    "position": 50,
-   "caption": "Clip editor showing a loading indicator in the preview window alongside video trim handles."
+   "caption": "Clip editor showing a loading indicator in the preview window alongside video trim handles.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppkbkm6axsjff5efrb-sm-5c992b4a.webp",
    "position": 51,
-   "caption": "Share modal for a saved clip showing preview card and sharing options."
+   "caption": "Share modal for a saved clip showing preview card and sharing options.",
+   "types": [
+    "Action Option",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppj3zxr9wkgq9memna-sm-67ae6d09.webp",
    "position": 52,
-   "caption": "Toast notification confirming clip was saved, overlaid on a black video player."
+   "caption": "Toast notification confirming clip was saved, overlaid on a black video player.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp011vv0decfxnvg6w-sm-f850fcb1.webp",
    "position": 53,
-   "caption": "Playback speed selection slider overlay with discrete speed options from 0.5x to 1.5x."
+   "caption": "Playback speed selection slider overlay with discrete speed options from 0.5x to 1.5x.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp5cs8pe227n384n6t-sm-b7af9b5e.webp",
    "position": 54,
-   "caption": "Playback speed slider adjusted to 1.5x speed in an overlay panel."
+   "caption": "Playback speed slider adjusted to 1.5x speed in an overlay panel.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppg54awwjy7pnh9h69-sm-0c1fafc3.webp",
    "position": 55,
-   "caption": "Video player interface with playback controls, timeline scrubber, and action buttons."
+   "caption": "Video player interface with playback controls, timeline scrubber, and action buttons.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppkzx3a3mhgpbcv9k5-sm-208add4d.webp",
    "position": 56,
-   "caption": "Episodes list sheet with episode thumbnails, descriptions, and download buttons."
+   "caption": "Episodes list sheet with episode thumbnails, descriptions, and download buttons.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card",
+    "Divider",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pptyhpnegr39w83w5w-sm-7e8a12d1.webp",
    "position": 57,
-   "caption": "Audio and subtitles language selection list overlay in two columns."
+   "caption": "Audio and subtitles language selection list overlay in two columns.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp15ckzfj2cjvx32gk-sm-dd53b707.webp",
    "position": 58,
-   "caption": "Audio and subtitles selection overlay with English CC selected."
+   "caption": "Audio and subtitles selection overlay with English CC selected.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppwj23vvxs0y3m66pt-sm-51167d29.webp",
    "position": 59,
-   "caption": "Video playback screen displaying enabled subtitle text at the bottom."
+   "caption": "Video playback screen displaying enabled subtitle text at the bottom.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppvfgg98y2eknpga7m-sm-f5af3376.webp",
    "position": 60,
-   "caption": "Issue reporting menu with options for buffering, subtitles, audio and video."
+   "caption": "Issue reporting menu with options for buffering, subtitles, audio and video.",
+   "types": [
+    "Help and Support",
+    "Flag and Report"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppc23nndtzg229d9m1-sm-a7110bf6.webp",
    "position": 61,
-   "caption": "Checklist for audio and video issues with an additional text entry field."
+   "caption": "Checklist for audio and video issues with an additional text entry field.",
+   "types": [
+    "Feedback",
+    "Flag and Report"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppkdxkyvy1h7neqx9b-sm-d9172f09.webp",
    "position": 62,
-   "caption": "Checklist of audio and video issues with selected checkboxes."
+   "caption": "Checklist of audio and video issues with selected checkboxes.",
+   "types": [
+    "Feedback",
+    "Flag and Report"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppadpttzpx81n1b7d8-sm-521a1a4a.webp",
    "position": 63,
-   "caption": "Selected issue checklist with custom text entered in the feedback field."
+   "caption": "Selected issue checklist with custom text entered in the feedback field.",
+   "types": [
+    "Feedback",
+    "Flag and Report"
+   ],
+   "elements": [
+    "Checkbox",
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp1dsbzd3tjmhj68mf-sm-f8ad51cc.webp",
    "position": 64,
-   "caption": "Confirmation message acknowledging receipt of the reported issue."
+   "caption": "Confirmation message acknowledging receipt of the reported issue.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp7rg5jp4a5r5kzprh-sm-9fef60c1.webp",
    "position": 65,
-   "caption": "Locked screen indicator displayed on the video player overlay."
+   "caption": "Locked screen indicator displayed on the video player overlay.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppy6ew78bqcccqtgcx-sm-3f15fb24.webp",
    "position": 66,
-   "caption": "Unlock screen prompt button appearing on the locked video player."
+   "caption": "Unlock screen prompt button appearing on the locked video player.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pppxd5q1sdppcd2s3r-sm-3e3d8f09.webp",
    "position": 67,
-   "caption": "Show details page displaying video preview, title metadata, and an active downloading progress state."
+   "caption": "Show details page displaying video preview, title metadata, and an active downloading progress state.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp3fy3b0wmr7mps64y-sm-e0d4a232.webp",
    "position": 68,
-   "caption": "Show details screen with circular progress indicator indicating an ongoing episode download."
+   "caption": "Show details screen with circular progress indicator indicating an ongoing episode download.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pprmyys6kpksw1s78a-sm-2fd1acfd.webp",
    "position": 69,
-   "caption": "TV show details view showing episode download nearly complete with circular progress indicator."
+   "caption": "TV show details view showing episode download nearly complete with circular progress indicator.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppj015dcf6a5mhg6gk-sm-e7b7e5e7.webp",
    "position": 70,
-   "caption": "Show details screen indicating successful download status with a checkmark badge and play button."
+   "caption": "Show details screen indicating successful download status with a checkmark badge and play button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pppq3vqcrtx21rpy7y-sm-a079b615.webp",
    "position": 71,
-   "caption": "TV series detail screen showing an alert state on the download button after a failed download attempt."
+   "caption": "TV series detail screen showing an alert state on the download button after a failed download attempt.",
+   "types": [
+    "Error"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppwdqgjgmq9yampgm3-sm-010ca6b7.webp",
    "position": 72,
-   "caption": "Bottom sheet overlay presenting downloaded episode options, file size, and deletion action."
+   "caption": "Bottom sheet overlay presenting downloaded episode options, file size, and deletion action.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppag9r3qhqkjn73hs7-sm-f1ad942a.webp",
    "position": 73,
-   "caption": "Bottom sheet reporting network connection error for episode download with retry and cancel options."
+   "caption": "Bottom sheet reporting network connection error for episode download with retry and cancel options.",
+   "types": [
+    "Action Option",
+    "Error"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp15d97kc5j18e30m3-sm-0bca56d6.webp",
    "position": 74,
-   "caption": "Cast credits list overlay with actor names on a dark modal background."
+   "caption": "Cast credits list overlay with actor names on a dark modal background.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp8tcta007c1k0znpe-sm-6ddccd3a.webp",
    "position": 75,
-   "caption": "Show details overlay listing creator, maturity rating, and genres."
+   "caption": "Show details overlay listing creator, maturity rating, and genres.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppwcqcc65r16123wya-sm-ffee1709.webp",
    "position": 76,
-   "caption": "TV show details page showing title, description, play button, and My List checkmark."
+   "caption": "TV show details page showing title, description, play button, and My List checkmark.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppz2kzt5vjf4fnnfzj-sm-d3623940.webp",
    "position": 77,
-   "caption": "TV show details page with rating popup offering Not for me, I like this, and Love this options."
+   "caption": "TV show details page with rating popup offering Not for me, I like this, and Love this options.",
+   "types": [],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp42rjzsrptg0x10a9-sm-33c5b0d7.webp",
    "position": 78,
-   "caption": "TV show details screen highlighting the double thumbs up Love this rating option."
+   "caption": "TV show details screen highlighting the double thumbs up Love this rating option.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Tooltip",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppra5d2m1sz10413fa-sm-25dbcfc9.webp",
    "position": 79,
-   "caption": "Explanation modal about rating for better recommendations with thumbs up and down descriptions."
+   "caption": "Explanation modal about rating for better recommendations with thumbs up and down descriptions.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp9ychpmn50ye9drf3-sm-5a7b611d.webp",
    "position": 80,
-   "caption": "TV show details screen showing updated Rated icon state after submitting feedback."
+   "caption": "TV show details screen showing updated Rated icon state after submitting feedback.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp7g0tatg5nsgw11s3-sm-f5de30a1.webp",
    "position": 81,
-   "caption": "Show details page with play button, episode synopsis, cast, and action buttons."
+   "caption": "Show details page with play button, episode synopsis, cast, and action buttons.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp61r4v872j8549hh4-sm-98d839e0.webp",
    "position": 82,
-   "caption": "Share options bottom sheet displayed over a show detail screen."
+   "caption": "Share options bottom sheet displayed over a show detail screen.",
+   "types": [
+    "Action Option",
+    "Share"
+   ],
+   "elements": [
+    "Button",
+    "Divider"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp29m82haf8yjnpwqa-sm-92d13b2e.webp",
    "position": 83,
-   "caption": "Confirmation message in a bottom sheet indicating the link has been copied."
+   "caption": "Confirmation message in a bottom sheet indicating the link has been copied.",
+   "types": [
+    "Acknowledgement and Success",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppfrdxswgfwx2kqydv-sm-7b820be5.webp",
    "position": 84,
-   "caption": "Pop-up dialog promoting a companion mobile game related to the show."
+   "caption": "Pop-up dialog promoting a companion mobile game related to the show.",
+   "types": [
+    "Feature Info",
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Badge",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppykjky338ggrapbkb-sm-23d6a48c.webp",
    "position": 85,
-   "caption": "Season selection dropdown menu opened over the show's episode list."
+   "caption": "Season selection dropdown menu opened over the show's episode list.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppbgttb81vgsv0fx5y-sm-9c879321.webp",
    "position": 86,
-   "caption": "Episode list displaying episodes for Season 1 with descriptions and download icons."
+   "caption": "Episode list displaying episodes for Season 1 with descriptions and download icons.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppbxck113necszjc37-sm-23bc6a59.webp",
    "position": 87,
-   "caption": "Game detail page with artwork header, title, age rating, and a Get Game button."
+   "caption": "Game detail page with artwork header, title, age rating, and a Get Game button.",
+   "types": [],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppjdf0nyk5658z6e63-sm-307c144a.webp",
    "position": 88,
-   "caption": "Game detail screen showing a red Play Game action button after installation."
+   "caption": "Game detail screen showing a red Play Game action button after installation.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp4j7y88853nbq5hdp-sm-19a084b5.webp",
    "position": 89,
-   "caption": "Game information overview with gameplay description, similar games carousel, and specs."
+   "caption": "Game information overview with gameplay description, similar games carousel, and specs.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp2hg0btd2jncjmt1v-sm-a35d300a.webp",
    "position": 90,
-   "caption": "Game overview section featuring screenshots, description text, and featured updates banner."
+   "caption": "Game overview section featuring screenshots, description text, and featured updates banner.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppgytad96dq93v2q2r-sm-05c0b12f.webp",
    "position": 91,
-   "caption": "Detailed specifications table listing maturity rating, compatibility, language, and developer."
+   "caption": "Detailed specifications table listing maturity rating, compatibility, language, and developer.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pppctshpfa62xv39q0-sm-ed7d9170.webp",
    "position": 92,
-   "caption": "Expanded maturity rating section detailing content warnings within technical specifications."
+   "caption": "Expanded maturity rating section detailing content warnings within technical specifications.",
+   "types": [],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp8awx7q939vv25vq7-sm-29c6ec62.webp",
    "position": 93,
-   "caption": "Modal overlay showing instructions on how to download games with an illustrated video and continue button."
+   "caption": "Modal overlay showing instructions on how to download games with an illustrated video and continue button.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog",
+    "Coach Marks"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp4qxd0azb4am1yxdx-sm-02a78b64.webp",
    "position": 94,
-   "caption": "Game detail screen displaying title, rating, overview and an App Store download banner overlay."
+   "caption": "Game detail screen displaying title, rating, overview and an App Store download banner overlay.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppycf46a2g4panv84f-sm-921f5534.webp",
    "position": 95,
-   "caption": "Game detail view with an active App Store download progress indicator overlay."
+   "caption": "Game detail view with an active App Store download progress indicator overlay.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp0q3rydm9vkhvyc7k-sm-4ab28690.webp",
    "position": 96,
-   "caption": "Game detail screen showing an App Store overlay ready to open the downloaded game."
+   "caption": "Game detail screen showing an App Store overlay ready to open the downloaded game.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppxkhmpfygb5c3t49t-sm-0071b4e6.webp",
    "position": 97,
-   "caption": "Movie detail screen displaying video preview, title, metadata, play action, and similar titles."
+   "caption": "Movie detail screen displaying video preview, title, metadata, play action, and similar titles.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp5w66vg75qtmvmpag-sm-f3693378.webp",
    "position": 98,
-   "caption": "Landscape video player interface with playback controls, timeline slider, and brightness control."
+   "caption": "Landscape video player interface with playback controls, timeline slider, and brightness control.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp418scjsw2s9p9cet-sm-4ae354ee.webp",
    "position": 99,
-   "caption": "End-of-video overlay recommending similar titles with an auto-play countdown."
+   "caption": "End-of-video overlay recommending similar titles with an auto-play countdown.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Timer and Clock"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppnvb73wq5x0fc20xx-sm-6f7b4d55.webp",
    "position": 100,
-   "caption": "Featured live WWE event card with a Remind Me button and previously live video rows."
+   "caption": "Featured live WWE event card with a Remind Me button and previously live video rows.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppg9kb5ga5p5k6zm4f-sm-a3cb470c.webp",
    "position": 101,
-   "caption": "Catalog of WWE episodes organized into Previously Live, Live & Upcoming, and Weekly Recaps sections."
+   "caption": "Catalog of WWE episodes organized into Previously Live, Live & Upcoming, and Weekly Recaps sections.",
+   "types": [
+    "Browse and Discover",
+    "Date and Time"
+   ],
+   "elements": [
+    "Card",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp38knmxst84zzmmrt-sm-e7f95975.webp",
    "position": 102,
-   "caption": "Show details for Star Search with a Watch Live button, metadata, cast info, and episode tab."
+   "caption": "Show details for Star Search with a Watch Live button, metadata, cast info, and episode tab.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppxr2fhqxatstyvpp1-sm-e72940de.webp",
    "position": 103,
-   "caption": "Episode list for a talent competition show displaying thumbnails, descriptions, and air dates."
+   "caption": "Episode list for a talent competition show displaying thumbnails, descriptions, and air dates.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppxzbw4vkrqx8h9qn7-sm-7c72e8a8.webp",
    "position": 104,
-   "caption": "Notice dialog explaining real-time voting rules and terms before rating a live performance."
+   "caption": "Notice dialog explaining real-time voting rules and terms before rating a live performance.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppe352rdce7e7a4s5d-sm-0ce2e157.webp",
    "position": 105,
-   "caption": "Landscape live video player interface with playback controls, progress timeline, and audio options."
+   "caption": "Landscape live video player interface with playback controls, progress timeline, and audio options.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppzpha430gdy1w0v77-sm-93167c59.webp",
    "position": 106,
-   "caption": "Interactive five-star rating prompt overlaid on the screen during a live broadcast performance."
+   "caption": "Interactive five-star rating prompt overlaid on the screen during a live broadcast performance.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppe8q0z705wxe0tn64-sm-5bcba414.webp",
    "position": 107,
-   "caption": "Landscape live video overlay displaying a 5-star rating poll for the current show."
+   "caption": "Landscape live video overlay displaying a 5-star rating poll for the current show.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppt60q2320qk2zh0zq-sm-6f1fcb6a.webp",
    "position": 108,
-   "caption": "Landscape live video overlay confirming the user's vote submission with a thank you message."
+   "caption": "Landscape live video overlay confirming the user's vote submission with a thank you message.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppq2mnz904gwf0vv2v-sm-9e208ff5.webp",
    "position": 109,
-   "caption": "New and Hot tab showing upcoming titles with category filter chips and a Remind Me button."
+   "caption": "New and Hot tab showing upcoming titles with category filter chips and a Remind Me button.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Badge",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppwkcfh6mn2jn8fcmj-sm-4ba03e70.webp",
    "position": 110,
-   "caption": "New and Hot feed scrolled sideways on filter chips showing Top 10 Series and Top 10 Films options."
+   "caption": "New and Hot feed scrolled sideways on filter chips showing Top 10 Series and Top 10 Films options.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppcz6y3mgzw55tq0s7-sm-006f76ee.webp",
    "position": 111,
-   "caption": "Top 10 Films feed listing ranked titles with video previews and action buttons."
+   "caption": "Top 10 Films feed listing ranked titles with video previews and action buttons.",
+   "types": [
+    "Browse and Discover",
+    "Leaderboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppa73xyqfnzba8ssza-sm-22441b21.webp",
    "position": 112,
-   "caption": "Ranked films list showing number 10 title with description, play button, and add to list option."
+   "caption": "Ranked films list showing number 10 title with description, play button, and add to list option.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppabqfxxp00exfe537-sm-ab17cdbd.webp",
    "position": 113,
-   "caption": "Show details with a video preview, Remind Me button, synopsis, and similar titles."
+   "caption": "Show details with a video preview, Remind Me button, synopsis, and similar titles.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppkpwcmfcxj5nscjyr-sm-ebbcb421.webp",
    "position": 114,
-   "caption": "Show details with a confirmation banner at the top confirming the reminder is set."
+   "caption": "Show details with a confirmation banner at the top confirming the reminder is set.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppenv92enjm3rhdq84-sm-9b436c20.webp",
    "position": 115,
-   "caption": "Show details with a Reminder Set button confirmed."
+   "caption": "Show details with a Reminder Set button confirmed.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppqwc2skkda0r7qj6e-sm-5d86cbe9.webp",
    "position": 116,
-   "caption": "New and Hot feed with filter chips and a card showing a Reminder Set button."
+   "caption": "New and Hot feed with filter chips and a card showing a Reminder Set button.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppyty4eec181zyykyk-sm-1ae521cf.webp",
    "position": 117,
-   "caption": "User profile hub with empty state cards for downloads, watchlist, and watched trailers."
+   "caption": "User profile hub with empty state cards for downloads, watchlist, and watched trailers.",
+   "types": [
+    "My Account and Profile",
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppdfbcyh03qtjgcz4m-sm-85e36051.webp",
    "position": 118,
-   "caption": "Empty state section with 3D binoculars illustration and a button to find titles."
+   "caption": "Empty state section with 3D binoculars illustration and a button to find titles.",
+   "types": [
+    "My Account and Profile",
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppchghjh56dvygsm0z-sm-275c8f2d.webp",
    "position": 119,
-   "caption": "User profile dashboard showing recent notifications and offline downloads."
+   "caption": "User profile dashboard showing recent notifications and offline downloads.",
+   "types": [
+    "My Account and Profile",
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppf5xwraztgnayx6jq-sm-8f25fd65.webp",
    "position": 120,
-   "caption": "Profile tab displaying carousels for saved list items and saved video moments."
+   "caption": "Profile tab displaying carousels for saved list items and saved video moments.",
+   "types": [
+    "My Account and Profile",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp1hcsr0wbqs1v04c5-sm-193be7c7.webp",
    "position": 121,
-   "caption": "Rows of reminders, continue watching cards with progress bars, and watched shows."
+   "caption": "Rows of reminders, continue watching cards with progress bars, and watched shows.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppcc4zpwnkxfm1hyxn-sm-e7ae9c65.webp",
    "position": 122,
-   "caption": "Profile screen scrolled to continue watching items and recently watched titles."
+   "caption": "Profile screen scrolled to continue watching items and recently watched titles.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppwjrx5jmydwswnjgv-sm-f743e033.webp",
    "position": 123,
-   "caption": "Switch Profiles bottom sheet showing user avatars, Kids option, and an Add Profile button."
+   "caption": "Switch Profiles bottom sheet showing user avatars, Kids option, and an Add Profile button.",
+   "types": [
+    "My Account and Profile",
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppdgfq6847q6hdcg8g-sm-d0e6abbb.webp",
    "position": 124,
-   "caption": "Kids profile loading screen with profile logo and a colorful progress spinner."
+   "caption": "Kids profile loading screen with profile logo and a colorful progress spinner.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppysn1nj0aq7qajdgn-sm-4a519729.webp",
    "position": 125,
-   "caption": "Full-screen colorful vertical stripes transition animation into Kids mode."
+   "caption": "Full-screen colorful vertical stripes transition animation into Kids mode.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp906qfws1t9757pzf-sm-45f08d11.webp",
    "position": 126,
-   "caption": "Kids homepage with featured hero banner and category browsing pills."
+   "caption": "Kids homepage with featured hero banner and category browsing pills.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp7xwz50k0bxzky3cj-sm-664a7ac8.webp",
    "position": 127,
-   "caption": "Kids content feed featuring horizontal carousels of movies, shows, and character avatars."
+   "caption": "Kids content feed featuring horizontal carousels of movies, shows, and character avatars.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppwevkzsdxmvzrj8b1-sm-fe06d5bc.webp",
    "position": 128,
-   "caption": "Grid of profile avatars with edit badges and an add profile button."
+   "caption": "Grid of profile avatars with edit badges and an add profile button.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pptqnvvdzw1t0z85rp-sm-cb7ede04.webp",
    "position": 129,
-   "caption": "Profile settings with options for restrictions, language, audio, and autoplay toggles."
+   "caption": "Profile settings with options for restrictions, language, audio, and autoplay toggles.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppd167450mfqjfbqrs-sm-4682dae6.webp",
    "position": 130,
-   "caption": "Profile editing menu displaying an updated pixel character avatar."
+   "caption": "Profile editing menu displaying an updated pixel character avatar.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppx5b1c9trsbavvfvc-sm-9b577e18.webp",
    "position": 131,
-   "caption": "Profile edit form with configured game handle and viewing restrictions."
+   "caption": "Profile edit form with configured game handle and viewing restrictions.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp6vqj34rtg5ewba00-sm-1fc913d5.webp",
    "position": 132,
-   "caption": "Manage profiles screen showing updated profile avatars and an add profile tile."
+   "caption": "Manage profiles screen showing updated profile avatars and an add profile tile.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppvh2g7t9s5b5795mv-sm-36b99d59.webp",
    "position": 133,
-   "caption": "User profile home displaying notifications, downloads, and a saved watch list."
+   "caption": "User profile home displaying notifications, downloads, and a saved watch list.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppdw1xmyk8zegegbbw-sm-43da1c32.webp",
    "position": 134,
-   "caption": "Selection gallery of themed avatar icons categorized by shows."
+   "caption": "Selection gallery of themed avatar icons categorized by shows.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppxkxx0ynx7jd3hgeq-sm-71304ada.webp",
    "position": 135,
-   "caption": "Game handle creation screen with a 3D gaming illustration and a single text input field."
+   "caption": "Game handle creation screen with a 3D gaming illustration and a single text input field.",
+   "types": [
+    "Account Setup",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppybrzbzhpc4xpnftt-sm-aa1c2164.webp",
    "position": 136,
-   "caption": "Game handle form with an entered handle marked available and a Let's Play confirmation button."
+   "caption": "Game handle form with an entered handle marked available and a Let's Play confirmation button.",
+   "types": [
+    "Account Setup",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp2rygyyh5pcvg5hfm-sm-045fe601.webp",
    "position": 137,
-   "caption": "Informational modal dialog showing a leaderboard preview and explaining player names."
+   "caption": "Informational modal dialog showing a leaderboard preview and explaining player names.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp69dkw808ys278bbf-sm-e8c0f80f.webp",
    "position": 138,
-   "caption": "Second slide in a game handle modal explaining privacy and anonymity with a lock graphic."
+   "caption": "Second slide in a game handle modal explaining privacy and anonymity with a lock graphic.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp3qc8yyvmphfnp9a5-sm-255ebfda.webp",
    "position": 139,
-   "caption": "Third slide of a game handle modal explaining cross-game support with floating game icons."
+   "caption": "Third slide of a game handle modal explaining cross-game support with floating game icons.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppe1yxq3zhr3tjebev-sm-50442175.webp",
    "position": 140,
-   "caption": "Viewing restrictions settings list displaying maturity rating and blocked titles options."
+   "caption": "Viewing restrictions settings list displaying maturity rating and blocked titles options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppjr109rtnr0p85gzd-sm-35e1b25e.webp",
    "position": 141,
-   "caption": "Password confirmation prompt dialog displayed over viewing restrictions settings."
+   "caption": "Password confirmation prompt dialog displayed over viewing restrictions settings.",
+   "types": [
+    "Verification",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppewsk6ehy6ax8jm7f-sm-8cfec12d.webp",
    "position": 142,
-   "caption": "Password dialog with entered credentials and an enabled confirmation button."
+   "caption": "Password dialog with entered credentials and an enabled confirmation button.",
+   "types": [
+    "Verification",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppp9etf5tpawgk3taj-sm-67138b46.webp",
    "position": 143,
-   "caption": "List of selectable maturity ratings with all content levels currently permitted."
+   "caption": "List of selectable maturity ratings with all content levels currently permitted.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppk6e6jkmx7yxb9zz7-sm-1765eb21.webp",
    "position": 144,
-   "caption": "Maturity rating selection screen with content restricted to TV-14 and below."
+   "caption": "Maturity rating selection screen with content restricted to TV-14 and below.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pphraxmgq9jv1xe1st-sm-817dfb75.webp",
    "position": 145,
-   "caption": "Viewing restrictions menu showing updated TV-14 maturity rating and block titles option."
+   "caption": "Viewing restrictions menu showing updated TV-14 maturity rating and block titles option.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp1aqy8ept0fyemmjk-sm-1766583e.webp",
    "position": 146,
-   "caption": "Block titles screen with a search bar and explanatory text on dark background."
+   "caption": "Block titles screen with a search bar and explanatory text on dark background.",
+   "types": [
+    "Settings and Preferences",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppcbrjcdkre09x1ka0-sm-779b952c.webp",
    "position": 147,
-   "caption": "Search suggestions list showing show titles under search bar."
+   "caption": "Search suggestions list showing show titles under search bar.",
+   "types": [
+    "Settings and Preferences",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp6jv3yybw78prx12f-sm-4361284e.webp",
    "position": 148,
-   "caption": "Blocked titles section listing restricted content with an edit icon."
+   "caption": "Blocked titles section listing restricted content with an edit icon.",
+   "types": [
+    "Settings and Preferences",
+    "Ban and Block"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppaxde2sy1htfwpjry-sm-6641a56a.webp",
    "position": 149,
-   "caption": "Viewing restrictions menu with maturity rating and blocked titles options."
+   "caption": "Viewing restrictions menu with maturity rating and blocked titles options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppk0ngx1jxw67dbdnk-sm-8456270a.webp",
    "position": 150,
-   "caption": "Profile lock introduction screen with a lock icon and creation button."
+   "caption": "Profile lock introduction screen with a lock icon and creation button.",
+   "types": [
+    "Settings and Preferences",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppsshyzjxb06w4nq0k-sm-050b71da.webp",
    "position": 151,
-   "caption": "PIN entry dialog with four input boxes and numeric keypad overlay."
+   "caption": "PIN entry dialog with four input boxes and numeric keypad overlay.",
+   "types": [
+    "Verification",
+    "Set"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp9rt9eenmpn10c3nw-sm-98cd1175.webp",
    "position": 152,
-   "caption": "Profile lock settings menu with edit and delete options and success toast."
+   "caption": "Profile lock settings menu with edit and delete options and success toast.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pps0kxy2cyv71mc6z6-sm-949e8622.webp",
    "position": 153,
-   "caption": "List of languages with checkboxes to select preferred audio and subtitle options."
+   "caption": "List of languages with checkboxes to select preferred audio and subtitle options.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppkyrt30ezw8hqg7m7-sm-360bf86a.webp",
    "position": 154,
-   "caption": "Language selection list with additional options checked for audio and subtitles."
+   "caption": "Language selection list with additional options checked for audio and subtitles.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppf3a2523dvgk19n9x-sm-87e5fad2.webp",
    "position": 155,
-   "caption": "Profile creation screen featuring an avatar, name input field, and kids profile toggle."
+   "caption": "Profile creation screen featuring an avatar, name input field, and kids profile toggle.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp6pbbdkpfc6tvrjg5-sm-7ce2392c.webp",
    "position": 156,
-   "caption": "Profile creation form with the name Alex entered in the input field."
+   "caption": "Profile creation form with the name Alex entered in the input field.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppcjk536t97vxkbcdg-sm-38034709.webp",
    "position": 157,
-   "caption": "Grid of user profiles with edit badges and an add profile button."
+   "caption": "Grid of user profiles with edit badges and an add profile button.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp6arc4cw9xc2z9we9-sm-af61876c.webp",
    "position": 158,
-   "caption": "List of recent notifications showing upcoming shows, live episodes, and top lists."
+   "caption": "List of recent notifications showing upcoming shows, live episodes, and top lists.",
+   "types": [
+    "Notifications",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppdfgxcetvqccmr3fm-sm-cba80cf8.webp",
    "position": 159,
-   "caption": "Curated list of top ten TV programmes with cover art, description, and play controls."
+   "caption": "Curated list of top ten TV programmes with cover art, description, and play controls.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppgb6ab6c24gdy1gn2-sm-3d7abd5b.webp",
    "position": 160,
-   "caption": "Bottom section of top ten series list with episode play buttons and a view all button."
+   "caption": "Bottom section of top ten series list with episode play buttons and a view all button.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppfpnhhvmdmwccqjmv-sm-e5c58848.webp",
    "position": 161,
-   "caption": "Empty downloads screen with a download icon and a button to find content."
+   "caption": "Empty downloads screen with a download icon and a button to find content.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppzgxhzv0kpf88e2tw-sm-2f012f42.webp",
    "position": 162,
-   "caption": "List of downloaded shows and movies with edit option and find downloads button."
+   "caption": "List of downloaded shows and movies with edit option and find downloads button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppjzky8xatatzmgr14-sm-eacdc63f.webp",
    "position": 163,
-   "caption": "Downloaded episode list for a series with status indicators and a view more episodes button."
+   "caption": "Downloaded episode list for a series with status indicators and a view more episodes button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppb1kchyq62dx2nh8t-sm-6ad3791c.webp",
    "position": 164,
-   "caption": "Edit mode for downloaded episodes showing delete buttons next to each episode."
+   "caption": "Edit mode for downloaded episodes showing delete buttons next to each episode.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppvhc3fqgd6vxjnn85-sm-634d6ae1.webp",
    "position": 165,
-   "caption": "Downloaded episode edit mode after removing an item, showing remaining episodes."
+   "caption": "Downloaded episode edit mode after removing an item, showing remaining episodes.",
+   "types": [
+    "Delete",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppjdxw134139v0mtrx-sm-8b83b04e.webp",
    "position": 166,
-   "caption": "Updated downloads list for a series after deleting an episode."
+   "caption": "Updated downloads list for a series after deleting an episode.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp1v80a1an1m8wq9v4-sm-4d193212.webp",
    "position": 167,
-   "caption": "Empty watchlist screen with a tooltip informing users about adding games to their list."
+   "caption": "Empty watchlist screen with a tooltip informing users about adding games to their list.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Empty State"
+   ],
+   "elements": [
+    "Tooltip",
+    "Coach Marks"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp6ern3pxgwqqh6zch-sm-a27d755f.webp",
    "position": 168,
-   "caption": "Empty state of watchlist showing category filter chips and a call-to-action button."
+   "caption": "Empty state of watchlist showing category filter chips and a call-to-action button.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppqxs7q1t6b70cqv72-sm-94af1796.webp",
    "position": 169,
-   "caption": "List of saved TV shows and movies with filter chips and play buttons."
+   "caption": "List of saved TV shows and movies with filter chips and play buttons.",
+   "types": [],
+   "elements": [
+    "Tab",
+    "Card",
+    "Stacked List",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppxy2qen31d0a10y3b-sm-a28eeac4.webp",
    "position": 170,
-   "caption": "Saved mobile games tab under user collection with play and download icons."
+   "caption": "Saved mobile games tab under user collection with play and download icons.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp6bz22mzg0wj7c217-sm-5956464b.webp",
    "position": 171,
-   "caption": "Watchlist screen with a bottom sheet displaying sorting options."
+   "caption": "Watchlist screen with a bottom sheet displaying sorting options.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppx5j9f1f5qxkpqj0q-sm-9f267f9e.webp",
    "position": 172,
-   "caption": "Watchlist reordered by release date with filter chips at the top."
+   "caption": "Watchlist reordered by release date with filter chips at the top.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pps0t5j46dcwmsakm6-sm-519a2292.webp",
    "position": 173,
-   "caption": "Edit mode for watchlist displaying delete trash icons beside each title."
+   "caption": "Edit mode for watchlist displaying delete trash icons beside each title.",
+   "types": [
+    "Delete"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp72g9r79qcfnwpav9-sm-15767c16.webp",
    "position": 174,
-   "caption": "Watchlist displaying remaining saved shows after removing a title."
+   "caption": "Watchlist displaying remaining saved shows after removing a title.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppm9wybw2y1wp0ataa-sm-983b1557.webp",
    "position": 175,
-   "caption": "List of saved video moments with clip thumbnails and timestamps."
+   "caption": "List of saved video moments with clip thumbnails and timestamps.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppsch076vzfzerbygk-sm-f32c4c9d.webp",
    "position": 176,
-   "caption": "Bottom sheet options menu for a selected movie over the browse feed."
+   "caption": "Bottom sheet options menu for a selected movie over the browse feed.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp52xkkqc51jbbp8ef-sm-41187420.webp",
    "position": 177,
-   "caption": "Confirmation dialog prompting to hide a title from watch history."
+   "caption": "Confirmation dialog prompting to hide a title from watch history.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp7hjr7pv78ke2ew5e-sm-a207a05a.webp",
    "position": 178,
-   "caption": "Home screen showing continue watching carousel and recently watched titles."
+   "caption": "Home screen showing continue watching carousel and recently watched titles.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppaaapc9ht4rw95mkq-sm-93326a3c.webp",
    "position": 179,
-   "caption": "Bottom sheet navigation menu with account, profiles, settings, and help links."
+   "caption": "Bottom sheet navigation menu with account, profiles, settings, and help links.",
+   "types": [
+    "Settings and Preferences",
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp079rqjg65mqwsp8f-sm-2bc94535.webp",
    "position": 180,
-   "caption": "Help center screen offering online resources and call or chat customer support."
+   "caption": "Help center screen offering online resources and call or chat customer support.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp07nqtnhmza1enm7g-sm-44bab7ab.webp",
    "position": 181,
-   "caption": "In-app audio call screen with timer, mute, speaker, keypad, and end call controls."
+   "caption": "In-app audio call screen with timer, mute, speaker, keypad, and end call controls.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppc1adnkszyd7mmekj-sm-46c6d3a6.webp",
    "position": 182,
-   "caption": "Sign out confirmation dialog overlaying the profile menu."
+   "caption": "Sign out confirmation dialog overlaying the profile menu.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppba6n4kyce4qzg2wd-sm-dfae929f.webp",
    "position": 183,
-   "caption": "Welcome and sign-in promotional screen showcasing movies and TV shows."
+   "caption": "Welcome and sign-in promotional screen showcasing movies and TV shows.",
+   "types": [
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pprt5c132ymypr8882-sm-e498a433.webp",
    "position": 184,
-   "caption": "Search page featuring recommended mobile games and trending series and films."
+   "caption": "Search page featuring recommended mobile games and trending series and films.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pppsgq1m98x1ad3dz0-sm-6cc0aa57.webp",
    "position": 185,
-   "caption": "Search results page displaying game and movie title matches."
+   "caption": "Search results page displaying game and movie title matches.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Badge",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp7js6d6z4fwgtwjbe-sm-7a546296.webp",
    "position": 186,
-   "caption": "App settings menu with video playback, downloads, and storage details."
+   "caption": "App settings menu with video playback, downloads, and storage details.",
+   "types": [
+    "Settings and Preferences",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppyeqx2kprqf6adpre-sm-23b1d1d8.webp",
    "position": 187,
-   "caption": "Cellular data usage settings with automatic toggle enabled."
+   "caption": "Cellular data usage settings with automatic toggle enabled.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppnrvn3fmmvdsdsttf-sm-60def6e7.webp",
    "position": 188,
-   "caption": "Cellular data usage options with Save Data selected."
+   "caption": "Cellular data usage options with Save Data selected.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pprmzdqkvtc53cfnfg-sm-791d7cff.webp",
    "position": 189,
-   "caption": "App settings menu reflecting Save Data configured for cellular data."
+   "caption": "App settings menu reflecting Save Data configured for cellular data.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppjh6eqjd0pmrkpy54-sm-c1bace8a.webp",
    "position": 190,
-   "caption": "Account overview displaying membership details, payment method, and security navigation options."
+   "caption": "Account overview displaying membership details, payment method, and security navigation options.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppg5db7menwxy5ns81-sm-e0cd488f.webp",
    "position": 191,
-   "caption": "Account settings screen displaying security, devices, and profile management options."
+   "caption": "Account settings screen displaying security, devices, and profile management options.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppwzrjm5dd5pqev4ky-sm-34525ab2.webp",
    "position": 192,
-   "caption": "Account settings bottom view showing options to cancel membership or delete account."
+   "caption": "Account settings bottom view showing options to cancel membership or delete account.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp2b8fpnd0457ykgyj-sm-74f89627.webp",
    "position": 193,
-   "caption": "Payment history page with current monthly billing info and past billing invoices."
+   "caption": "Payment history page with current monthly billing info and past billing invoices.",
+   "types": [
+    "Billing"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppmckcvhthy1d7a99t-sm-13e3885d.webp",
    "position": 194,
-   "caption": "Change password form with inputs for current password, new password, and sign-out checkbox."
+   "caption": "Change password form with inputs for current password, new password, and sign-out checkbox.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppm9zhxqypv9g4s4z9-sm-053c9765.webp",
    "position": 195,
-   "caption": "Filled change password form with hidden characters and selected sign-out checkbox."
+   "caption": "Filled change password form with hidden characters and selected sign-out checkbox.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp0bf6s966dk9r290p-sm-58581e1e.webp",
    "position": 196,
-   "caption": "Filled change password form with unchecked sign out of all devices option."
+   "caption": "Filled change password form with unchecked sign out of all devices option.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppp3h56rz4gvqg8x4c-sm-70a64858.webp",
    "position": 197,
-   "caption": "Account details view with a toast notification confirming password update."
+   "caption": "Account details view with a toast notification confirming password update.",
+   "types": [
+    "My Account and Profile",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppabf95wtmza4jtawq-sm-c5096e6b.webp",
    "position": 198,
-   "caption": "List of active signed-in devices with options to view device details and activity dates."
+   "caption": "List of active signed-in devices with options to view device details and activity dates.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp28e9acrg0pcdmt01-sm-da4368aa.webp",
    "position": 199,
-   "caption": "Expanded device card showing last watched profile and a sign out button."
+   "caption": "Expanded device card showing last watched profile and a sign out button.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences",
+    "Date and Time"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppx29hgd2sv63gtgx6-sm-ce199eea.webp",
    "position": 200,
-   "caption": "Manage access and devices view scrolled down showing a sign out of all devices button."
+   "caption": "Manage access and devices view scrolled down showing a sign out of all devices button.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pph3wggn1ng201drv2-sm-b1919809.webp",
    "position": 201,
-   "caption": "Membership management options including change plan, pause, and cancel membership."
+   "caption": "Membership management options including change plan, pause, and cancel membership.",
+   "types": [
+    "Settings and Preferences",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppk82x5k03pfewdg7c-sm-5c8214f9.webp",
    "position": 202,
-   "caption": "Cancellation confirmation step with a finish cancellation button and recommended shows to watch."
+   "caption": "Cancellation confirmation step with a finish cancellation button and recommended shows to watch.",
+   "types": [
+    "Confirmation",
+    "Subscription and Paywall",
+    "Cancel"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppzb93ta3mmkecs3et-sm-732b2275.webp",
    "position": 203,
-   "caption": "Membership cancellation notice with an undo option and a survey for cancellation reasons."
+   "caption": "Membership cancellation notice with an undo option and a survey for cancellation reasons.",
+   "types": [
+    "Acknowledgement and Success",
+    "Feedback"
+   ],
+   "elements": [
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppchww6j23kp55x83y-sm-9fa16532.webp",
    "position": 204,
-   "caption": "Multiple-choice feedback questionnaire asking why the membership was cancelled."
+   "caption": "Multiple-choice feedback questionnaire asking why the membership was cancelled.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppancdrpwr0pv2gfc3-sm-9c9975b9.webp",
    "position": 205,
-   "caption": "End of cancellation feedback survey with a custom reason input and done button."
+   "caption": "End of cancellation feedback survey with a custom reason input and done button.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp8n8b19xb4v4rryc2-sm-de161e17.webp",
    "position": 206,
-   "caption": "Cancellation survey with a list of checkbox options explaining reasons for leaving."
+   "caption": "Cancellation survey with a list of checkbox options explaining reasons for leaving.",
+   "types": [
+    "Feedback",
+    "Cancel"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pphw04xwss42abjyp0-sm-2756c9f8.webp",
    "position": 207,
-   "caption": "Cancellation feedback survey with checked reasons and a Done button at the bottom."
+   "caption": "Cancellation feedback survey with checked reasons and a Done button at the bottom.",
+   "types": [
+    "Feedback",
+    "Cancel"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppss8fspw118t3gqmh-sm-2d8265e8.webp",
    "position": 208,
-   "caption": "Verification options list offering email, text code, or payment info confirmation."
+   "caption": "Verification options list offering email, text code, or payment info confirmation.",
+   "types": [
+    "Verification"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppmy1cx1zj6ngqxg18-sm-48b276bd.webp",
    "position": 209,
-   "caption": "Six-digit code verification entry screen with empty text input boxes."
+   "caption": "Six-digit code verification entry screen with empty text input boxes.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppgrvgs707g8r3a0mh-sm-9c15c466.webp",
    "position": 210,
-   "caption": "Six-digit verification code entered into separate input boxes."
+   "caption": "Six-digit verification code entered into separate input boxes.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp374dxhw3k8hmyje6-sm-10b3fdea.webp",
    "position": 211,
-   "caption": "Code verification screen showing an error banner for incorrect code entry."
+   "caption": "Code verification screen showing an error banner for incorrect code entry.",
+   "types": [
+    "Verification",
+    "Error"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pph5e4kg2nkn7zdjct-sm-9633dab9.webp",
    "position": 212,
-   "caption": "Delete account screen with membership expiration notice and expandable delete accordion."
+   "caption": "Delete account screen with membership expiration notice and expandable delete accordion.",
+   "types": [
+    "Delete and Deactivate Account"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppm69c2450sg8r59ds-sm-0875d0f8.webp",
    "position": 213,
-   "caption": "Delete account accordion expanded with confirmation checkbox and delete button."
+   "caption": "Delete account accordion expanded with confirmation checkbox and delete button.",
+   "types": [
+    "Delete and Deactivate Account"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppv4gqev9z5pv4czgm-sm-d3f858c8.webp",
    "position": 214,
-   "caption": "Delete account screen with confirmation checkbox checked."
+   "caption": "Delete account screen with confirmation checkbox checked.",
+   "types": [
+    "Delete and Deactivate Account"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppwjvx68vt07nb675v-sm-295059aa.webp",
    "position": 215,
-   "caption": "Confirmation dialog prompting final confirmation to permanently delete account."
+   "caption": "Confirmation dialog prompting final confirmation to permanently delete account.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppv4w2dfrkgk86bk67-sm-fe8ac513.webp",
    "position": 216,
-   "caption": "Confirmation screen notifying that the account deletion request has been received with a Finished button."
+   "caption": "Confirmation screen notifying that the account deletion request has been received with a Finished button.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppfqgaj1ceb9d214hw-sm-50f0d456.webp",
    "position": 217,
-   "caption": "Account management screen showing scheduled membership cancellation banners and membership details."
+   "caption": "Account management screen showing scheduled membership cancellation banners and membership details.",
+   "types": [
+    "Delete and Deactivate Account",
+    "My Account and Profile"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppsr4aaamjyvhnat8p-sm-8fa8b12d.webp",
    "position": 218,
-   "caption": "Sign-in screen prompting for email address or mobile phone number."
+   "caption": "Sign-in screen prompting for email address or mobile phone number.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppzgtjtmyrmhgcz63j-sm-0c5831de.webp",
    "position": 219,
-   "caption": "Sign-in form with an email address entered into the input field."
+   "caption": "Sign-in form with an email address entered into the input field.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppfrkgm5vrq6wwaffc-sm-616cd0a0.webp",
    "position": 220,
-   "caption": "Four-digit verification code screen with numeric keypad."
+   "caption": "Four-digit verification code screen with numeric keypad.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pptp9071ms8hrztqh5-sm-90601798.webp",
    "position": 221,
-   "caption": "Four-digit code input field partially filled with numeric keypad open."
+   "caption": "Four-digit code input field partially filled with numeric keypad open.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp9yt9vssv8wzqcdkj-sm-0c0d8387.webp",
    "position": 222,
-   "caption": "Verification screen showing entered code with a loading spinner."
+   "caption": "Verification screen showing entered code with a loading spinner.",
+   "types": [
+    "Verification",
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pp36qmc47zn8j4yv47-sm-f6d2ba5d.webp",
    "position": 223,
-   "caption": "Profile selection screen featuring user avatars and an anime hero image."
+   "caption": "Profile selection screen featuring user avatars and an anime hero image.",
+   "types": [
+    "My Account and Profile",
+    "Select"
+   ],
+   "elements": [
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/ppzfvzx08n1jrb8d7x-sm-2ebcbe0f.webp",
    "position": 224,
-   "caption": "Loading screen showing the selected profile avatar and a spinner."
+   "caption": "Loading screen showing the selected profile avatar and a spinner.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4Y9WYA3FZ58D3K7GQD3S19W/pph1sx49n9gezj15pk-sm-2badf64d.webp",
    "position": 225,
-   "caption": "Home screen showing featured drama movie banner and categories."
+   "caption": "Home screen showing featured drama movie banner and categories.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   }
  ]
 }

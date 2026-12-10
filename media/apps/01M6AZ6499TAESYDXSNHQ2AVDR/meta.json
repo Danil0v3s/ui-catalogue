@@ -14,2182 +14,4751 @@
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pppmney9gbxs457753-lg-4892f868.webp",
    "position": 1,
-   "caption": "Landing page hero with headline about learning UX, product and AI skills, sign-up buttons and a quiz preview."
+   "caption": "Landing page hero with headline about learning UX, product and AI skills, sign-up buttons and a quiz preview.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pptjasjevars5vq0pf-lg-1fb98c17.webp",
    "position": 2,
-   "caption": "Sign-up form with Google sign-in, other options and an empty email field above partner logos."
+   "caption": "Sign-up form with Google sign-in, other options and an empty email field above partner logos.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppvx6321qjjgrmgcwj-lg-899f488a.webp",
    "position": 3,
-   "caption": "Sign-up form with an email address entered in the field and a Continue button."
+   "caption": "Sign-up form with an email address entered in the field and a Continue button.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field",
+    "Divider"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppx71e2qngkq4tmgvk-lg-2170549e.webp",
    "position": 4,
-   "caption": "Sign-up form submitting the email, with a spinner in the disabled Continue button."
+   "caption": "Sign-up form submitting the email, with a spinner in the disabled Continue button.",
+   "types": [
+    "Signup",
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppvjbf4638ad5at0vf-lg-d7c067db.webp",
    "position": 5,
-   "caption": "Password creation step with a show-password toggle and a checklist of unmet password rules."
+   "caption": "Password creation step with a show-password toggle and a checklist of unmet password rules.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppmq2aqcpezexx1fex-lg-66a712b5.webp",
    "position": 6,
-   "caption": "Password field filled in with all four password requirement checks shown in green."
+   "caption": "Password field filled in with all four password requirement checks shown in green.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp75eejj46ywz2sk2n-lg-e271554f.webp",
    "position": 7,
-   "caption": "Onboarding question asking what to learn, with UX design and product management options and a progress bar."
+   "caption": "Onboarding question asking what to learn, with UX design and product management options and a progress bar.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp8h88y0m86p8j75en-lg-ca77e9c2.webp",
    "position": 8,
-   "caption": "Onboarding question with User Experience Design selected and a friendly welcome message below."
+   "caption": "Onboarding question with User Experience Design selected and a friendly welcome message below.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppwhx1yaqgy30zxxkn-lg-28285b30.webp",
    "position": 9,
-   "caption": "Onboarding step asking for your role, with an empty role dropdown and a progress bar at the top."
+   "caption": "Onboarding step asking for your role, with an empty role dropdown and a progress bar at the top.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppp8d2t0y8v1r3zqc5-lg-ab19904d.webp",
    "position": 10,
-   "caption": "Role dropdown opened with a search field and a scrollable list of job titles."
+   "caption": "Role dropdown opened with a search field and a scrollable list of job titles.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp2emdb1pvhgd44vy0-lg-639e0024.webp",
    "position": 11,
-   "caption": "Role dropdown filtered by the search term \"designer\", listing UI, UX, web and mobile designer roles."
+   "caption": "Role dropdown filtered by the search term \"designer\", listing UI, UX, web and mobile designer roles.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp2ngft15d1y1y3ckv-lg-c0a0d7a7.webp",
    "position": 12,
-   "caption": "Role question with UX Designer picked in the dropdown and the Continue button now active."
+   "caption": "Role question with UX Designer picked in the dropdown and the Continue button now active.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppha5bmwarqp7dvbgk-lg-1b80da7f.webp",
    "position": 13,
-   "caption": "Goal question offering four emoji option tiles, such as switching careers or training a team."
+   "caption": "Goal question offering four emoji option tiles, such as switching careers or training a team.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Tile",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppnw8tp7xq6etwzj0c-lg-74e4485b.webp",
    "position": 14,
-   "caption": "Goal question with \"Expand my skills\" tile selected and a short caption shown below the options."
+   "caption": "Goal question with \"Expand my skills\" tile selected and a short caption shown below the options.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Tile",
+    "Progress Indicator",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pps2wn1rgcrpsqm0q0-lg-c241a2e1.webp",
    "position": 15,
-   "caption": "Topic picker with chips for UX subjects, where at least three topics must be chosen."
+   "caption": "Topic picker with chips for UX subjects, where at least three topics must be chosen.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Chip",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppf8vmy48apfy1msek-lg-5256e3b7.webp",
    "position": 16,
-   "caption": "Topic chips with five selected, a playful \"Someone's excited\" message and an active Continue button."
+   "caption": "Topic chips with five selected, a playful \"Someone's excited\" message and an active Continue button.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Chip",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppdxdx3tsfk8keffbr-lg-310b75e4.webp",
    "position": 17,
-   "caption": "Daily learning goal step with four minutes-per-day options and a progress bar at the top."
+   "caption": "Daily learning goal step with four minutes-per-day options and a progress bar at the top.",
+   "types": [
+    "Account Setup",
+    "Goal and Task"
+   ],
+   "elements": [
+    "Radio Button",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppx0hs9p0by9fa680g-lg-44fbfacc.webp",
    "position": 18,
-   "caption": "Daily learning goal step with 15 min per day selected and an encouraging message below."
+   "caption": "Daily learning goal step with 15 min per day selected and an encouraging message below.",
+   "types": [
+    "Account Setup",
+    "Goal and Task"
+   ],
+   "elements": [
+    "Radio Button",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppkg0c1rx0qzp35bts-lg-47c96139.webp",
    "position": 19,
-   "caption": "Starting point choice with two cards: a recommended course or a quick skill assessment."
+   "caption": "Starting point choice with two cards: a recommended course or a quick skill assessment.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Tile",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppjnd3e9dv3ck5ntkv-lg-d8c574e0.webp",
    "position": 20,
-   "caption": "Starting point choice with the recommended course option selected and a guided path note."
+   "caption": "Starting point choice with the recommended course option selected and a guided path note.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Tile",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppcxqd1trb7c2fdhz0-sm-51ca93d2.webp",
    "position": 21,
-   "caption": "Three recommended course cards with illustrations, level, duration and star ratings."
+   "caption": "Three recommended course cards with illustrations, level, duration and star ratings.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp5430xyt0eyjjpv7j-sm-304d27b4.webp",
    "position": 22,
-   "caption": "Welcome tour dialog with a grid of member avatars over the dimmed home dashboard."
+   "caption": "Welcome tour dialog with a grid of member avatars over the dimmed home dashboard.",
+   "types": [
+    "Guided Tour and Tutorial"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp114r870dt84rgfcv-sm-b6faedd3.webp",
    "position": 23,
-   "caption": "Learning dashboard with an empty course slot, bulletin board cards, upgrade card and streak tracker."
+   "caption": "Learning dashboard with an empty course slot, bulletin board cards, upgrade card and streak tracker.",
+   "types": [
+    "Home",
+    "Dashboard"
+   ],
+   "elements": [
+    "Side Navigation"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp8q35snqfgbr1br04-sm-c505c42d.webp",
    "position": 24,
-   "caption": "Step 2 of 5 tour dialog about building skills in 5 minutes a day, over a dimmed learning dashboard."
+   "caption": "Step 2 of 5 tour dialog about building skills in 5 minutes a day, over a dimmed learning dashboard.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog",
+    "Coach Marks"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppgnk0fy39bbkpng36-sm-ade43cd3.webp",
    "position": 25,
-   "caption": "Final tour dialog introducing live events with industry experts, with Back and Done buttons."
+   "caption": "Final tour dialog introducing live events with industry experts, with Back and Done buttons.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp5ngz0wrxsf8a26qy-sm-2f944977.webp",
    "position": 26,
-   "caption": "Learning dashboard with a course to resume, bulletin board cards, getting started checklist and streak."
+   "caption": "Learning dashboard with a course to resume, bulletin board cards, getting started checklist and streak.",
+   "types": [
+    "Home",
+    "Dashboard",
+    "Progress"
+   ],
+   "elements": [
+    "Button",
+    "Card",
+    "Progress Indicator",
+    "Top Navigation Bar",
+    "Logo",
+    "Side Navigation"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1qqemf2jm1xn3jcg-sm-fd819a5e.webp",
    "position": 27,
-   "caption": "Learning dashboard with the Team tab selected in the membership box, offering team training access."
+   "caption": "Learning dashboard with the Team tab selected in the membership box, offering team training access.",
+   "types": [
+    "Home",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp4p8rpfs9na0ar6b6-sm-2a7e18b4.webp",
    "position": 28,
-   "caption": "Recommended course cards with ratings and levels, upcoming event cards, league and skill graph widgets."
+   "caption": "Recommended course cards with ratings and levels, upcoming event cards, league and skill graph widgets.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppfrrefnaz4jm1m5e5-sm-7decc31a.webp",
    "position": 29,
-   "caption": "Recommended courses beside a league ranking list and a skill graph with a score gauge and skill bars."
+   "caption": "Recommended courses beside a league ranking list and a skill graph with a score gauge and skill bars.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Home",
+    "Charts"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp8wwq3azancxag54q-sm-c063c9fd.webp",
    "position": 30,
-   "caption": "Upcoming workshop and portfolio review event cards with speaker photos, next to a skill graph score."
+   "caption": "Upcoming workshop and portfolio review event cards with speaker photos, next to a skill graph score.",
+   "types": [
+    "Home",
+    "Date and Time"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppk1nxxbaqf89ekg7c-sm-5958e91a.webp",
    "position": 31,
-   "caption": "Resources grid with cards for the mobile app QR code, Slack, Figma, Notion, Discord and Reddit."
+   "caption": "Resources grid with cards for the mobile app QR code, Slack, Figma, Notion, Discord and Reddit.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Card",
+    "Avatar",
+    "Grid List"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pptbzx4ap6jnxxxnqc-sm-68048775.webp",
    "position": 32,
-   "caption": "Learning dashboard with an expanded sidebar, a course to continue, a bulletin board, a streak and a league card."
+   "caption": "Learning dashboard with an expanded sidebar, a course to continue, a bulletin board, a streak and a league card.",
+   "types": [
+    "Home",
+    "Dashboard"
+   ],
+   "elements": [
+    "Side Navigation"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pph1g7sc5tzed339wq-sm-ae6a753a.webp",
    "position": 33,
-   "caption": "Learning dashboard with the sidebar collapsed to icons, showing course progress, streak and league cards."
+   "caption": "Learning dashboard with the sidebar collapsed to icons, showing course progress, streak and league cards.",
+   "types": [
+    "Home",
+    "Dashboard"
+   ],
+   "elements": [
+    "Banner",
+    "Side Navigation"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppvga5hwadd18hxsab-sm-5bbb66d7.webp",
    "position": 34,
-   "caption": "Empty bookmarks page with a bookmark card illustration and a prompt to explore courses."
+   "caption": "Empty bookmarks page with a bookmark card illustration and a prompt to explore courses.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp022qgvk3g9rejw97-sm-d6e08a4a.webp",
    "position": 35,
-   "caption": "Bookmarks page with category tabs, a sort menu and a grid of saved exercise cards."
+   "caption": "Bookmarks page with category tabs, a sort menu and a grid of saved exercise cards.",
+   "types": [],
+   "elements": [
+    "Search Bar",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp58tbee92aht99q3m-sm-925ed0cb.webp",
    "position": 36,
-   "caption": "Bookmarks Lessons tab with no saved lessons and a small empty folder graphic."
+   "caption": "Bookmarks Lessons tab with no saved lessons and a small empty folder graphic.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp7aztx3ex2p00nj1w-sm-1ad7931f.webp",
    "position": 37,
-   "caption": "Bookmark search returning no matches, with a sorry message under the filter tabs."
+   "caption": "Bookmark search returning no matches, with a sorry message under the filter tabs.",
+   "types": [
+    "Empty State",
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp0s6kd5986ss1hbet-sm-5e472f0f.webp",
    "position": 38,
-   "caption": "Bookmarks filtered by the search term card, showing one matching saved exercise."
+   "caption": "Bookmarks filtered by the search term card, showing one matching saved exercise.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp9xcg9drdp7zp4jjz-sm-bff9d85f.webp",
    "position": 39,
-   "caption": "Bookmarked exercise cards in a grid, with a sort dropdown open showing Newest and Alphabetical options."
+   "caption": "Bookmarked exercise cards in a grid, with a sort dropdown open showing Newest and Alphabetical options.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Card",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppbjvtj3agmqbk1xtr-sm-0232f54c.webp",
    "position": 40,
-   "caption": "Bookmarked exercise cards grid sorted alphabetically, with category tabs and a filter field."
+   "caption": "Bookmarked exercise cards grid sorted alphabetically, with category tabs and a filter field.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp3kee5ytk7p213ywh-sm-5d4c07a5.webp",
    "position": 41,
-   "caption": "Quartz League page prompting to complete a lesson to join, with locked league badges and placeholder ranks."
+   "caption": "Quartz League page prompting to complete a lesson to join, with locked league badges and placeholder ranks.",
+   "types": [
+    "Empty State",
+    "Leaderboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp12rfm0j12r1dk0ps-sm-268d7caa.webp",
    "position": 42,
-   "caption": "Quartz League ranking with top learners, XP points, days remaining and locked higher league badges."
+   "caption": "Quartz League ranking with top learners, XP points, days remaining and locked higher league badges.",
+   "types": [
+    "Leaderboard"
+   ],
+   "elements": [
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppf1d6mc5866g8rmx6-sm-4ab5c4bd.webp",
    "position": 43,
-   "caption": "League ranking scrolled down to the highlighted user at rank 20 above a Promotion Zone divider."
+   "caption": "League ranking scrolled down to the highlighted user at rank 20 above a Promotion Zone divider.",
+   "types": [
+    "Leaderboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppaxwfksbn5q8vxsvj-sm-8caf360c.webp",
    "position": 44,
-   "caption": "Course catalog grid with illustrated course cards, topic filter chips, sort dropdown and sidebar navigation."
+   "caption": "Course catalog grid with illustrated course cards, topic filter chips, sort dropdown and sidebar navigation.",
+   "types": [
+    "Browse and Discover",
+    "Date and Time"
+   ],
+   "elements": [
+    "Card",
+    "Chip",
+    "Illustration",
+    "Grid List"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppecyf5et9nzp71eps-sm-5af4f104.webp",
    "position": 45,
-   "caption": "Scrolled course grid showing course cards with instructors, ratings and Coming soon labels."
+   "caption": "Scrolled course grid showing course cards with instructors, ratings and Coming soon labels.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppnpcy3z67060tadp7-sm-a671b826.webp",
    "position": 46,
-   "caption": "FAQ section below the course grid with collapsed questions about courses and certificates."
+   "caption": "FAQ section below the course grid with collapsed questions about courses and certificates.",
+   "types": [
+    "Help and Support",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp3pxch7wyz799b0bm-sm-050a6427.webp",
    "position": 47,
-   "caption": "FAQ accordion with the first question expanded to show an answer about how the courses work."
+   "caption": "FAQ accordion with the first question expanded to show an answer about how the courses work.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppghxpf2fvae47r3w2-sm-e046db3e.webp",
    "position": 48,
-   "caption": "Course catalog with topic chips, filter buttons and a grid of illustrated course cards with ratings."
+   "caption": "Course catalog with topic chips, filter buttons and a grid of illustrated course cards with ratings.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp0yaj8w3j1vwkb67z-sm-736ef6dc.webp",
    "position": 49,
-   "caption": "Course catalog with a difficulty dropdown open listing beginner, intermediate and advanced checkboxes."
+   "caption": "Course catalog with a difficulty dropdown open listing beginner, intermediate and advanced checkboxes.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppybv7m4tec6zgwcsp-sm-a272cfc9.webp",
    "position": 50,
-   "caption": "Course grid filtered to beginner level with the difficulty checkbox ticked and a clear filters link."
+   "caption": "Course grid filtered to beginner level with the difficulty checkbox ticked and a clear filters link.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppabgg7vr5vw8htbmw-sm-c6339147.webp",
    "position": 51,
-   "caption": "Instructor filter dropdown with checkboxes and avatars over a beginner-filtered course grid."
+   "caption": "Instructor filter dropdown with checkboxes and avatars over a beginner-filtered course grid.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1zpepqn83hhzmjsp-sm-dc7cba9f.webp",
    "position": 52,
-   "caption": "Instructor dropdown with two teachers checked over an empty results area and FAQ list."
+   "caption": "Instructor dropdown with two teachers checked over an empty results area and FAQ list.",
+   "types": [
+    "Empty State",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Checkbox",
+    "Badge",
+    "Chip",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppp78pxp1q0bdm2cmr-sm-50bd7fda.webp",
    "position": 53,
-   "caption": "No matching courses message with a folder icon under applied filters, followed by an FAQ accordion."
+   "caption": "No matching courses message with a folder icon under applied filters, followed by an FAQ accordion.",
+   "types": [
+    "Empty State",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppt910ett5syg7v3d4-sm-57a4759a.webp",
    "position": 54,
-   "caption": "Course overview page with title, summary, metadata, and a sidebar card prompting enrollment."
+   "caption": "Course overview page with title, summary, metadata, and a sidebar card prompting enrollment.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppn7c1g39nfcexjscy-sm-7aa90d95.webp",
    "position": 55,
-   "caption": "Expanded description section detailing what students will learn in the design course."
+   "caption": "Expanded description section detailing what students will learn in the design course.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp6t6kx43w6z6077q3-sm-b213d129.webp",
    "position": 56,
-   "caption": "Course details section listing prerequisites and bullet points of skills gained."
+   "caption": "Course details section listing prerequisites and bullet points of skills gained.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppfn6a7gy06ctnxz5n-sm-fcd443ba.webp",
    "position": 57,
-   "caption": "Topic tags and the beginning of the syllabus section for a design course."
+   "caption": "Topic tags and the beginning of the syllabus section for a design course.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppeg03g79dhwfr6dvw-sm-1a9337db.webp",
    "position": 58,
-   "caption": "Expanded first level syllabus showing lesson modules with reward points and a start tooltip."
+   "caption": "Expanded first level syllabus showing lesson modules with reward points and a start tooltip.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": [
+    "Card",
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppp2za8r5qpkaft2tp-sm-f5370683.webp",
    "position": 59,
-   "caption": "Course syllabus listing locked pro levels with descriptions and progress indicators."
+   "caption": "Course syllabus listing locked pro levels with descriptions and progress indicators.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppz95az0004jbqtdxs-sm-71eff95e.webp",
    "position": 60,
-   "caption": "Certificate of completion preview with benefits and the start of the instructor section."
+   "caption": "Certificate of completion preview with benefits and the start of the instructor section.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppxmh49kvp2jv14zcp-sm-db306ab8.webp",
    "position": 61,
-   "caption": "Course instructor biography card alongside learner ratings and testimonial review cards."
+   "caption": "Course instructor biography card alongside learner ratings and testimonial review cards.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppmn54t62g44fdsy33-sm-7f6d82d1.webp",
    "position": 62,
-   "caption": "Course page section with a 4.8 star rating, learner testimonial cards and company logos."
+   "caption": "Course page section with a 4.8 star rating, learner testimonial cards and company logos.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp2d788sxbnzbjpz4k-sm-bb9cf1d7.webp",
    "position": 63,
-   "caption": "Dark call-to-action block inviting learners to start the course for free, with partner logos."
+   "caption": "Dark call-to-action block inviting learners to start the course for free, with partner logos.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppb824mcs59ag8d08s-sm-d45e5341.webp",
    "position": 64,
-   "caption": "Related courses as cards with illustrations, level, duration and ratings beneath institution logos."
+   "caption": "Related courses as cards with illustrations, level, duration and ratings beneath institution logos.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Class and Lesson Detail"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppfh2gb74gn225a1hs-sm-79d2cd4f.webp",
    "position": 65,
-   "caption": "Course detail page with a lesson dialog showing duration, exercise count and a Start lesson button."
+   "caption": "Course detail page with a lesson dialog showing duration, exercise count and a Start lesson button.",
+   "types": [
+    "Action Option",
+    "Class and Lesson Detail"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp8q494zm7bw4t1r43-sm-44e6de7d.webp",
    "position": 66,
-   "caption": "Centered logo with a Loading message and a tip about earning a streak bonus."
+   "caption": "Centered logo with a Loading message and a tip about earning a streak bonus.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppts08bmayztyje0w0-sm-ac55ee69.webp",
    "position": 67,
-   "caption": "Multiple-choice question about form design with a sample signup form and four numbered answers."
+   "caption": "Multiple-choice question about form design with a sample signup form and four numbered answers.",
+   "types": [
+    "Quiz"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1tw96y900ktbgdhw-sm-86547e76.webp",
    "position": 68,
-   "caption": "Quiz question with the chosen answer marked in red and an Incorrect banner with a Why? button."
+   "caption": "Quiz question with the chosen answer marked in red and an Incorrect banner with a Why? button.",
+   "types": [
+    "Error",
+    "Quiz"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp61km38w8x2hy91nb-sm-8d34cacb.webp",
    "position": 69,
-   "caption": "Image-choice quiz asking to pick the illustration showing a modal pop-up, with a progress bar on top."
+   "caption": "Image-choice quiz asking to pick the illustration showing a modal pop-up, with a progress bar on top.",
+   "types": [
+    "Quiz"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1z5p78pqx7x0n38y-sm-1e7a46b6.webp",
    "position": 70,
-   "caption": "Image quiz with the correct option highlighted in green, a Correct banner and an 11-in-a-row streak badge."
+   "caption": "Image quiz with the correct option highlighted in green, a Correct banner and an 11-in-a-row streak badge.",
+   "types": [
+    "Acknowledgement and Success",
+    "Quiz",
+    "Progress"
+   ],
+   "elements": [
+    "Button",
+    "Banner",
+    "Progress Indicator",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppgw4wymwy5bb940dc-sm-b3a5fe83.webp",
    "position": 71,
-   "caption": "Time to review message with an orange repeat icon, inviting the learner to retry missed exercises."
+   "caption": "Time to review message with an orange repeat icon, inviting the learner to retry missed exercises.",
+   "types": [
+    "Quiz"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppzkdzaag3370kkd2v-sm-9b64d65c.webp",
    "position": 72,
-   "caption": "Lesson complete message with a green checkmark and stats for points earned, accuracy and time."
+   "caption": "Lesson complete message with a green checkmark and stats for points earned, accuracy and time.",
+   "types": [
+    "Acknowledgement and Success",
+    "Progress"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp24mvdsk16r4tvf49-sm-420bbbb0.webp",
    "position": 73,
-   "caption": "Streak announcement celebration displaying days of the week tracker and a continue button."
+   "caption": "Streak announcement celebration displaying days of the week tracker and a continue button.",
+   "types": [
+    "Progress",
+    "Achievements and Awards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppsdncgbj1sn30faz3-sm-bed9f5ab.webp",
    "position": 74,
-   "caption": "League advancement screen with a gem badge, countdown timer, and continue button."
+   "caption": "League advancement screen with a gem badge, countdown timer, and continue button.",
+   "types": [
+    "Achievements and Awards",
+    "Leaderboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp031tp3gxdv68acx8-sm-7ec8c28f.webp",
    "position": 75,
-   "caption": "Pro subscription modal highlighting career statistics, member benefits, and upgrade call to action."
+   "caption": "Pro subscription modal highlighting career statistics, member benefits, and upgrade call to action.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppkt3bkqt80vv4xy54-sm-83a04f5e.webp",
    "position": 76,
-   "caption": "Course detail curriculum page listing lessons, completion status, and certificate progress."
+   "caption": "Course detail curriculum page listing lessons, completion status, and certificate progress.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp07y8pmnf5xspfcan-sm-4eb294cd.webp",
    "position": 77,
-   "caption": "Theory explanation screen showing an illustrated example of a modal with explanatory text."
+   "caption": "Theory explanation screen showing an illustrated example of a modal with explanatory text.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pps5f37qfemxw04wq9-sm-19053abf.webp",
    "position": 78,
-   "caption": "Theory screen with an active popover previewing modal window definitions and details."
+   "caption": "Theory screen with an active popover previewing modal window definitions and details.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppt681wexvq7g6za11-sm-b2b7cdc7.webp",
    "position": 79,
-   "caption": "Scrolled theory lesson showing action buttons, contributor list, and keyboard shortcuts."
+   "caption": "Scrolled theory lesson showing action buttons, contributor list, and keyboard shortcuts.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pperwrck1940npdd13-sm-bc04088c.webp",
    "position": 80,
-   "caption": "Theory view displaying a contributor profile popover with user details and follow button."
+   "caption": "Theory view displaying a contributor profile popover with user details and follow button.",
+   "types": [
+    "User / Group Profile",
+    "Class and Lesson Detail"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppd43xpq8rkxg3nqg4-sm-06c951fe.webp",
    "position": 81,
-   "caption": "Lesson theory text with save, share, AI tutor and translate actions and a language selector panel loading."
+   "caption": "Lesson theory text with save, share, AI tutor and translate actions and a language selector panel loading.",
+   "types": [
+    "Class and Lesson Detail",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pprya4qkmmm5mftza8-sm-adc1163e.webp",
    "position": 82,
-   "caption": "Lesson theory with an open language dropdown listing languages and a search field at the top."
+   "caption": "Lesson theory with an open language dropdown listing languages and a search field at the top.",
+   "types": [
+    "Class and Lesson Detail",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pphfd9j3v91rx52ehv-sm-a70ddcb4.webp",
    "position": 83,
-   "caption": "Lesson theory with an Arabic translation card below, helpful feedback buttons and a language selector."
+   "caption": "Lesson theory with an Arabic translation card below, helpful feedback buttons and a language selector.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp3pjedxcra2d0cv5f-sm-73a4c900.webp",
    "position": 84,
-   "caption": "Provide feedback modal with Improvement and Problem options, an empty text area and a Submit button."
+   "caption": "Provide feedback modal with Improvement and Problem options, an empty text area and a Submit button.",
+   "types": [
+    "Feedback",
+    "Flag and Report"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp47emv3nk4pffs8t1-sm-8de2a4dd.webp",
    "position": 85,
-   "caption": "Feedback modal on the Problem tab with checkbox issue types and an empty description field."
+   "caption": "Feedback modal on the Problem tab with checkbox issue types and an empty description field.",
+   "types": [
+    "Feedback",
+    "Flag and Report"
+   ],
+   "elements": [
+    "Checkbox",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp72b8gkhthxs0cpzk-sm-cc4ad7a4.webp",
    "position": 86,
-   "caption": "Problem report modal with the image issue box checked, a typed comment and an active Submit button."
+   "caption": "Problem report modal with the image issue box checked, a typed comment and an active Submit button.",
+   "types": [
+    "Feedback",
+    "Flag and Report"
+   ],
+   "elements": [
+    "Checkbox",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppe3h2tj2xecbsfgdy-sm-5483f2e7.webp",
    "position": 87,
-   "caption": "Lesson theory page with a toast confirming the report was sent and thanking the user for feedback."
+   "caption": "Lesson theory page with a toast confirming the report was sent and thanking the user for feedback.",
+   "types": [
+    "Acknowledgement and Success",
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppf4deqdjb9npw08xj-sm-803db9db.webp",
    "position": 88,
-   "caption": "Quiz question with an open preferences dropdown menu showing topic snippets and sound toggles."
+   "caption": "Quiz question with an open preferences dropdown menu showing topic snippets and sound toggles.",
+   "types": [
+    "Settings and Preferences",
+    "Quiz"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pph5kmspv6jwyvf22z-sm-b693f53d.webp",
    "position": 89,
-   "caption": "Quiz screen with the preferences menu displaying disabled topic snippets and sound effects."
+   "caption": "Quiz screen with the preferences menu displaying disabled topic snippets and sound effects.",
+   "types": [
+    "Settings and Preferences",
+    "Quiz"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppggfatm3bjh276h3m-sm-78b2f135.webp",
    "position": 90,
-   "caption": "Share lesson dialog modal with a copy link button and social media sharing icons."
+   "caption": "Share lesson dialog modal with a copy link button and social media sharing icons.",
+   "types": [
+    "Acknowledgement and Success",
+    "Share"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppd7gvrpbjehbtrtk3-sm-16ed5825.webp",
    "position": 91,
-   "caption": "Share lesson modal with a link copied toast notification displayed at the bottom right."
+   "caption": "Share lesson modal with a link copied toast notification displayed at the bottom right.",
+   "types": [
+    "Acknowledgement and Success",
+    "Share"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp190nkfcjh84em2d7-sm-5516961a.webp",
    "position": 92,
-   "caption": "Course theory introduction page with an overview, sidebar navigation, and lesson outline."
+   "caption": "Course theory introduction page with an overview, sidebar navigation, and lesson outline.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppab5kxdpq48q4dmxw-sm-4a4bb603.webp",
    "position": 93,
-   "caption": "Course theory article explaining UI button components with illustrative diagram and lesson outline."
+   "caption": "Course theory article explaining UI button components with illustrative diagram and lesson outline.",
+   "types": [
+    "Class and Lesson Detail",
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp4f1jk4exjp7xeqg4-sm-60eb11aa.webp",
    "position": 94,
-   "caption": "End of a lesson theory page showing references, contributors, topic tags, and review button."
+   "caption": "End of a lesson theory page showing references, contributors, topic tags, and review button.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": [
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppc5805sxjwbd2wj1v-sm-71b3070d.webp",
    "position": 95,
-   "caption": "Course detail page with a share menu open listing social networks, email and copy link options."
+   "caption": "Course detail page with a share menu open listing social networks, email and copy link options.",
+   "types": [
+    "Class and Lesson Detail",
+    "Share"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1bn5z7mzwmz47k41-sm-67f37ba0.webp",
    "position": 96,
-   "caption": "Course detail page with share menu open and a toast confirming the link was copied to clipboard."
+   "caption": "Course detail page with share menu open and a toast confirming the link was copied to clipboard.",
+   "types": [
+    "Acknowledgement and Success",
+    "Share"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppzq9h8k4f7mbhday9-sm-7961608f.webp",
    "position": 97,
-   "caption": "Instructor profile with cover banner, avatar, follow button, profile tabs, summary and achievement badges."
+   "caption": "Instructor profile with cover banner, avatar, follow button, profile tabs, summary and achievement badges.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppcmw902kwetkcn14z-sm-e1eee013.webp",
    "position": 98,
-   "caption": "Instructor profile scrolled to summary, social links, achievements, statistics and course certificate list."
+   "caption": "Instructor profile scrolled to summary, social links, achievements, statistics and course certificate list.",
+   "types": [
+    "User / Group Profile",
+    "Achievements and Awards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppb4f8hmj2a96gkvj7-sm-81acd6a1.webp",
    "position": 99,
-   "caption": "Instructor profile listing course certificates, social links, toolstack chips, achievements and stats."
+   "caption": "Instructor profile listing course certificates, social links, toolstack chips, achievements and stats.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp2m3131s6fzwgfvwg-sm-2876611e.webp",
    "position": 100,
-   "caption": "Instructor profile after following, with the button switched to Following and follower count updated."
+   "caption": "Instructor profile after following, with the button switched to Following and follower count updated.",
+   "types": [
+    "User / Group Profile",
+    "Follow and Subscribe"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pps910vwknw1t8p1yf-sm-1faa5c58.webp",
    "position": 101,
-   "caption": "Course catalog grid with illustrated course cards, filter tabs and a toast confirming the course was saved."
+   "caption": "Course catalog grid with illustrated course cards, filter tabs and a toast confirming the course was saved.",
+   "types": [
+    "Acknowledgement and Success",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppva58wwatbe0cmapc-sm-c044e695.webp",
    "position": 102,
-   "caption": "Career paths catalog with a grid of illustrated certification cards showing role titles and unit counts."
+   "caption": "Career paths catalog with a grid of illustrated certification cards showing role titles and unit counts.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Badge",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp8y5d0x7btz31jkks-sm-4950e000.webp",
    "position": 103,
-   "caption": "Product Designer career path overview with enroll button, course stats, details list and certification card."
+   "caption": "Product Designer career path overview with enroll button, course stats, details list and certification card.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp01gqwaysm9b5f1z7-sm-014010f7.webp",
    "position": 104,
-   "caption": "Enrollment confirmation dialog for the Product Designer career path with confirm and cancel buttons."
+   "caption": "Enrollment confirmation dialog for the Product Designer career path with confirm and cancel buttons.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pps97xshsh7aed17kg-sm-b3801dd7.webp",
    "position": 105,
-   "caption": "Enrolled career path page with progress bar, bonus trophies and a syllabus with a Start here tooltip."
+   "caption": "Enrolled career path page with progress bar, bonus trophies and a syllabus with a Start here tooltip.",
+   "types": [
+    "Class and Lesson Detail",
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator",
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppnkr8g6fkv15cggpy-sm-abe325ef.webp",
    "position": 106,
-   "caption": "Career path syllabus list of courses and assessments with durations, levels and completion status."
+   "caption": "Career path syllabus list of courses and assessments with durations, levels and completion status.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": [
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppysns706rc8c2r1xz-sm-1946913e.webp",
    "position": 107,
-   "caption": "Career path syllabus with Hide completed checked, leaving only unfinished courses and assessments."
+   "caption": "Career path syllabus with Hide completed checked, leaving only unfinished courses and assessments.",
+   "types": [
+    "Class and Lesson Detail",
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppjepq573gmg87b5pe-sm-bc234ff6.webp",
    "position": 108,
-   "caption": "Briefs catalog of real-world design exercises shown as illustrated cards with category chips and filters."
+   "caption": "Briefs catalog of real-world design exercises shown as illustrated cards with category chips and filters.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pphh7128gnap16jq58-sm-1da404dc.webp",
    "position": 109,
-   "caption": "Design brief detail for a customer journey map project with scenario, details and a Post project sidebar card."
+   "caption": "Design brief detail for a customer journey map project with scenario, details and a Post project sidebar card.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppqd53j9khn0bg5zvs-sm-e5f7dc15.webp",
    "position": 110,
-   "caption": "Brief detail showing the user's own project submission card under My submissions with a team promo box."
+   "caption": "Brief detail showing the user's own project submission card under My submissions with a team promo box.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppe8dwk70554nfnrva-sm-0fa164bd.webp",
    "position": 111,
-   "caption": "Brief task list, submission instructions and evaluation criteria with check icons beside a Post project card."
+   "caption": "Brief task list, submission instructions and evaluation criteria with check icons beside a Post project card.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp6kf2qj1x5txg3nkk-sm-f78fda54.webp",
    "position": 112,
-   "caption": "Brief resources section with template link, recommended courses, external links, topic tags and share icons."
+   "caption": "Brief resources section with template link, recommended courses, external links, topic tags and share icons.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp7qffrd07zf7w25ar-sm-f70f0a88.webp",
    "position": 113,
-   "caption": "Post project call to action above a row of top community project submission cards with likes and comments."
+   "caption": "Post project call to action above a row of top community project submission cards with likes and comments.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppzm2va5e8ww81g1y6-sm-0117f64b.webp",
    "position": 114,
-   "caption": "Assessments catalog with All, Skills and Tools filters and a grid of skill test cards showing time and questions."
+   "caption": "Assessments catalog with All, Skills and Tools filters and a grid of skill test cards showing time and questions.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppc4pkt2q16pshrd88-sm-65dd3798.webp",
    "position": 115,
-   "caption": "Skill assessment detail with duration, question count, description and Start assessment buttons."
+   "caption": "Skill assessment detail with duration, question count, description and Start assessment buttons.",
+   "types": [
+    "Feature Info",
+    "Quiz"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1xnvzta2yr24kpt2-sm-63eca6d9.webp",
    "position": 116,
-   "caption": "Learning experience dialog with UX and Product Management options, UX selected, and a save button."
+   "caption": "Learning experience dialog with UX and Product Management options, UX selected, and a save button.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp6wrqxchv467fn2jh-sm-48f4997e.webp",
    "position": 117,
-   "caption": "Learning experience dialog with Product Management now selected over User Experience."
+   "caption": "Learning experience dialog with Product Management now selected over User Experience.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button",
+    "Tile",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppda0p2xs3s9500q7d-sm-32337d36.webp",
    "position": 118,
-   "caption": "Confirmation dialog explaining what changes when switching learning experience, with cancel and confirm."
+   "caption": "Confirmation dialog explaining what changes when switching learning experience, with cancel and confirm.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppjc84azd94xh1wxkq-sm-29bd1e1b.webp",
    "position": 119,
-   "caption": "Skill assessment detail page with duration, question count, start button and a Pro upgrade card."
+   "caption": "Skill assessment detail page with duration, question count, start button and a Pro upgrade card.",
+   "types": [
+    "Feature Info",
+    "Quiz"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp72j98b53k2gyzks6-sm-2cccccf4.webp",
    "position": 120,
-   "caption": "Skill assessment intro with test duration, question count, learning track and a Get started button."
+   "caption": "Skill assessment intro with test duration, question count, learning track and a Get started button.",
+   "types": [
+    "Feature Info",
+    "Quiz"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppafm2cgcr0dvgd28k-sm-03ca0603.webp",
    "position": 121,
-   "caption": "Countdown timer ring with the number 2 and a Starting in label before the test begins."
+   "caption": "Countdown timer ring with the number 2 and a Starting in label before the test begins.",
+   "types": [
+    "Loading",
+    "Timer and Clock"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppkxtanw0b5t9d3chs-sm-c3317c25.webp",
    "position": 122,
-   "caption": "Multiple-choice question about an easing function with an animated preview, timer and progress bar."
+   "caption": "Multiple-choice question about an easing function with an animated preview, timer and progress bar.",
+   "types": [
+    "Quiz"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppd8n9dp9dhgj0mzfn-sm-c23ffc76.webp",
    "position": 123,
-   "caption": "Quiz question with the Ease-in answer selected and a Submit answer button."
+   "caption": "Quiz question with the Ease-in answer selected and a Submit answer button.",
+   "types": [
+    "Quiz",
+    "Select",
+    "Timer and Clock"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1k0br660qxng751j-sm-008a4ea6.webp",
    "position": 124,
-   "caption": "Quiz question with the chosen answer locked, an Answer submitted badge and a Next question button."
+   "caption": "Quiz question with the chosen answer locked, an Answer submitted badge and a Next question button.",
+   "types": [
+    "Quiz"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppkn430rf6x0aat5tw-sm-682e0e6d.webp",
    "position": 125,
-   "caption": "Quiz question asking to pick the better of two purple bar chart designs side by side."
+   "caption": "Quiz question asking to pick the better of two purple bar chart designs side by side.",
+   "types": [
+    "Quiz"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppkk7h51cc99cxkxn5-sm-283c561b.webp",
    "position": 126,
-   "caption": "Assessment warning dialog about the cursor leaving the test window, over a quiz question."
+   "caption": "Assessment warning dialog about the cursor leaving the test window, over a quiz question.",
+   "types": [
+    "Error",
+    "Quiz"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp9sr2jswr45q2bj8n-sm-1b7d35c8.webp",
    "position": 127,
-   "caption": "Text-only multiple-choice question about service blueprints with a nearly full progress bar."
+   "caption": "Text-only multiple-choice question about service blueprints with a nearly full progress bar.",
+   "types": [
+    "Quiz"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppsvcbzq1mcy4gz51d-sm-c9a62e06.webp",
    "position": 128,
-   "caption": "Timed multiple-choice question about service blueprints with four numbered answers and a submit button."
+   "caption": "Timed multiple-choice question about service blueprints with four numbered answers and a submit button.",
+   "types": [
+    "Quiz"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp740nmsswwtd5v3k8-sm-0326ffb5.webp",
    "position": 129,
-   "caption": "Assessment report with a score, percentile bar chart, attempt picker and a profile card."
+   "caption": "Assessment report with a score, percentile bar chart, attempt picker and a profile card.",
+   "types": [
+    "Charts",
+    "Progress"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp21gczdmjmpxpkh8d-sm-138d8253.webp",
    "position": 130,
-   "caption": "Knowledge summary with strength and skill gap progress bars above recommended course cards."
+   "caption": "Knowledge summary with strength and skill gap progress bars above recommended course cards.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppdf4grqhhhmgcxs01-sm-0639c583.webp",
    "position": 131,
-   "caption": "Grid of recommended course cards with illustrations, instructors, levels, durations and ratings."
+   "caption": "Grid of recommended course cards with illustrations, instructors, levels, durations and ratings.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppzgssd12n2rwfcc0x-sm-397b4d1c.webp",
    "position": 132,
-   "caption": "Rules dialog listing assessment guidelines with icons over a dimmed test intro page."
+   "caption": "Rules dialog listing assessment guidelines with icons over a dimmed test intro page.",
+   "types": [
+    "Feature Info",
+    "Help and Support"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp093v3kmm3s0fye03-sm-c3747f1c.webp",
    "position": 133,
-   "caption": "Skill graph impact dialog loading with a placeholder hexagon radar chart and score card."
+   "caption": "Skill graph impact dialog loading with a placeholder hexagon radar chart and score card.",
+   "types": [
+    "Empty State",
+    "Loading",
+    "Charts"
+   ],
+   "elements": [
+    "Skeleton",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppa9f92835117kctk1-sm-a10b76d1.webp",
    "position": 134,
-   "caption": "Skill graph dialog with a hexagon radar chart of six skills, a 58/100 score and share icons."
+   "caption": "Skill graph dialog with a hexagon radar chart of six skills, a 58/100 score and share icons.",
+   "types": [
+    "Charts",
+    "Dashboard",
+    "Progress"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppmbverrgnpx6b5fkp-sm-f0d5e567.webp",
    "position": 135,
-   "caption": "Skill graph dialog with a tooltip explaining the 100-point score beside the radar chart."
+   "caption": "Skill graph dialog with a tooltip explaining the 100-point score beside the radar chart.",
+   "types": [
+    "Feature Info",
+    "Charts"
+   ],
+   "elements": [
+    "Dialog",
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppghqjyj93f5v29rss-sm-b4e17d24.webp",
    "position": 136,
-   "caption": "Answer review dialog showing a wrong easing-function answer, with a question progress dot row and question details."
+   "caption": "Answer review dialog showing a wrong easing-function answer, with a question progress dot row and question details.",
+   "types": [
+    "Quiz",
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp2tfp1barsnt1hrg6-sm-cfebd71e.webp",
    "position": 137,
-   "caption": "Blurred answer review dialog with an upgrade prompt to view all questions, plus a 25% off badge."
+   "caption": "Blurred answer review dialog with an upgrade prompt to view all questions, plus a 25% off badge.",
+   "types": [
+    "Subscription and Paywall",
+    "Quiz"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppmmz9r96jx4a93rt2-sm-5ca3c6a1.webp",
    "position": 138,
-   "caption": "Answer review dialog showing a correct pick between two bar chart designs, with a link to get an explanation."
+   "caption": "Answer review dialog showing a correct pick between two bar chart designs, with a link to get an explanation.",
+   "types": [
+    "Quiz",
+    "Progress"
+   ],
+   "elements": [
+    "Dialog",
+    "Pagination"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppmryc1jdqq3hbnmad-sm-9bbc1e51.webp",
    "position": 139,
-   "caption": "Tutorials library with filter chips, a sort dropdown and a grid of illustrated tutorial cards next to a sidebar."
+   "caption": "Tutorials library with filter chips, a sort dropdown and a grid of illustrated tutorial cards next to a sidebar.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pppx83cpasvqkb5vqn-sm-4a448807.webp",
    "position": 140,
-   "caption": "Tutorial editor with title field and cover upload area, plus a tips panel from a guide with a carousel."
+   "caption": "Tutorial editor with title field and cover upload area, plus a tips panel from a guide with a carousel.",
+   "types": [
+    "Guided Tour and Tutorial"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppwtkem3106vp93gym-sm-434f3292.webp",
    "position": 141,
-   "caption": "Empty tutorial editor with title placeholder, drag-and-drop cover image area and body text field."
+   "caption": "Empty tutorial editor with title placeholder, drag-and-drop cover image area and body text field.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppkzj3fr1gtjmwznzk-sm-fe42abac.webp",
    "position": 142,
-   "caption": "Tutorial editor showing a dark tooltip under the title advising a descriptive tutorial name."
+   "caption": "Tutorial editor showing a dark tooltip under the title advising a descriptive tutorial name.",
+   "types": [
+    "Guided Tour and Tutorial"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp3vptgkgjg8rq67me-sm-bf9e7020.webp",
    "position": 143,
-   "caption": "Tutorials library grid of cards with topic filters, sort menu and a tutorial deleted toast."
+   "caption": "Tutorials library grid of cards with topic filters, sort menu and a tutorial deleted toast.",
+   "types": [
+    "Acknowledgement and Success",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pps57ztzgs145brmtc-sm-8ae9344a.webp",
    "position": 144,
-   "caption": "Tutorial article header with title, author, read time, Helpful button and instructor card beside it."
+   "caption": "Tutorial article header with title, author, read time, Helpful button and instructor card beside it.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pptrm9w36mh073nvkr-sm-427aa6ad.webp",
    "position": 145,
-   "caption": "Tutorial article body with a dark cover image, intro paragraphs and instructor card in the sidebar."
+   "caption": "Tutorial article body with a dark cover image, intro paragraphs and instructor card in the sidebar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppvbyrh2jas3yfm7q7-sm-7698998c.webp",
    "position": 146,
-   "caption": "End of a tutorial article with closing paragraphs, topic tags and social share icons."
+   "caption": "End of a tutorial article with closing paragraphs, topic tags and social share icons.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppfa4gtkbm7m9emmk4-sm-d8ccccdf.webp",
    "position": 147,
-   "caption": "Recommended tutorial cards with illustrations and like counts, followed by popular courses."
+   "caption": "Recommended tutorial cards with illustrations and like counts, followed by popular courses.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppbcavsds50symxd0z-sm-12c5bc26.webp",
    "position": 148,
-   "caption": "Tutorial article header with the like button filled in and the count raised to 14."
+   "caption": "Tutorial article header with the like button filled in and the count raised to 14.",
+   "types": [
+    "Like and Upvote"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppqsna9drjdxnvgqph-sm-b11ddc6c.webp",
    "position": 149,
-   "caption": "Arcade page with a grid of design game cards, each with a colorful illustration and description."
+   "caption": "Arcade page with a grid of design game cards, each with a colorful illustration and description.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp9jg59x23bfa4ry64-sm-0fe486c1.webp",
    "position": 150,
-   "caption": "High scores ranking of top pixel earners with avatars, roles, scores and game and region dropdowns."
+   "caption": "High scores ranking of top pixel earners with avatars, roles, scores and game and region dropdowns.",
+   "types": [
+    "Leaderboard"
+   ],
+   "elements": [
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppmzf2csqt97gj46hc-sm-3a58f328.webp",
    "position": 151,
-   "caption": "Empty high scores leaderboard filtered to connections with a lonely message."
+   "caption": "Empty high scores leaderboard filtered to connections with a lonely message.",
+   "types": [
+    "Empty State",
+    "Leaderboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp069wr7f2ma0pmd7p-sm-fa0d410b.webp",
    "position": 152,
-   "caption": "Design quiz asking which of two shape pairs has vertical centers aligned, with hearts and score at top."
+   "caption": "Design quiz asking which of two shape pairs has vertical centers aligned, with hearts and score at top.",
+   "types": [
+    "Quiz"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1gfwh2pwhhdpgqp3-sm-a3948076.webp",
    "position": 153,
-   "caption": "Correct answer feedback showing aligned shapes with a center guide line and a green continue bar."
+   "caption": "Correct answer feedback showing aligned shapes with a center guide line and a green continue bar.",
+   "types": [
+    "Feedback",
+    "Quiz"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp3h5489cwe7dj8kt3-sm-ae4d6630.webp",
    "position": 154,
-   "caption": "Quiz asking which of two delete confirmation dialogs is more correct, with one heart left."
+   "caption": "Quiz asking which of two delete confirmation dialogs is more correct, with one heart left.",
+   "types": [
+    "Quiz"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppvs7jt5z9bwdayp8c-sm-4c230d70.webp",
    "position": 155,
-   "caption": "Incorrect answer state with a broken heart animation over the chosen option and a red footer."
+   "caption": "Incorrect answer state with a broken heart animation over the chosen option and a red footer.",
+   "types": [
+    "Error",
+    "Quiz"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp8kh4we4mkzn36xkx-sm-0d961441.webp",
    "position": 156,
-   "caption": "Answer explanation titled Button Label Typo showing the correct dialog with a click to compare tag."
+   "caption": "Answer explanation titled Button Label Typo showing the correct dialog with a click to compare tag.",
+   "types": [
+    "Feedback",
+    "Quiz"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pprveyj8378a4fme0a-sm-24bb6008.webp",
    "position": 157,
-   "caption": "Comparison view showing the dialog with the misspelled Delet button after an incorrect answer."
+   "caption": "Comparison view showing the dialog with the misspelled Delet button after an incorrect answer.",
+   "types": [
+    "Quiz"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp38z6jq73v73mqmfc-sm-1ca509e6.webp",
    "position": 158,
-   "caption": "Game over summary with a personal best badge, answers, score and time stats, plus share and replay buttons."
+   "caption": "Game over summary with a personal best badge, answers, score and time stats, plus share and replay buttons.",
+   "types": [
+    "Progress",
+    "Achievements and Awards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp42ms5ge3agwz2azp-sm-35e81719.webp",
    "position": 159,
-   "caption": "Showcase gallery of community design projects in cards with sort chips and a post project button."
+   "caption": "Showcase gallery of community design projects in cards with sort chips and a post project button.",
+   "types": [
+    "Browse and Discover",
+    "Social Feed"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp8rpg8hwvrw4t99v1-sm-fc924d36.webp",
    "position": 160,
-   "caption": "Upgrade dialog listing Pro membership benefits over a showcase grid of design project cards."
+   "caption": "Upgrade dialog listing Pro membership benefits over a showcase grid of design project cards.",
+   "types": [
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppwx9k5zf0jrdzw36a-sm-d25bed13.webp",
    "position": 161,
-   "caption": "Empty project editor with a title placeholder, drag-and-drop cover image area and description prompt."
+   "caption": "Empty project editor with a title placeholder, drag-and-drop cover image area and description prompt.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppvg5hb130xs88xtnp-sm-35276f94.webp",
    "position": 162,
-   "caption": "Project editor filled with a title, a large black logo cover image and an opening description."
+   "caption": "Project editor filled with a title, a large black logo cover image and an opening description.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppk5hyhfqbpggv9rd9-sm-eb19876a.webp",
    "position": 163,
-   "caption": "Final touches dialog with thumbnail preview and fields for project link, tools, topics and collaborators."
+   "caption": "Final touches dialog with thumbnail preview and fields for project link, tools, topics and collaborators.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppbw2mh753k2bsq0z9-sm-8053856f.webp",
    "position": 164,
-   "caption": "Final touches dialog with a project URL entered and Figma, Google Analytics and Trello tool tags added."
+   "caption": "Final touches dialog with a project URL entered and Figma, Google Analytics and Trello tool tags added.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp8wzbcdrxxs8zm9bf-sm-b4c2bf8f.webp",
    "position": 165,
-   "caption": "Scrolled final touches dialog showing visibility toggles for feedback and hiding from profile."
+   "caption": "Scrolled final touches dialog showing visibility toggles for feedback and hiding from profile.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1wj20xrksty17ahk-sm-e5d33b76.webp",
    "position": 166,
-   "caption": "Final touches dialog with both visibility toggles turned on before publishing the project."
+   "caption": "Final touches dialog with both visibility toggles turned on before publishing the project.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pphw4h1068rc2y4bc7-sm-88015215.webp",
    "position": 167,
-   "caption": "Submission progress message reading 90% complete beneath a hexagon logo on a blank white page."
+   "caption": "Submission progress message reading 90% complete beneath a hexagon logo on a blank white page.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppbryvg4hhjwxwqcsx-sm-0f813a16.webp",
    "position": 168,
-   "caption": "Success dialog announcing a project is live, with next steps to review others and share via social icons."
+   "caption": "Success dialog announcing a project is live, with next steps to review others and share via social icons.",
+   "types": [
+    "Acknowledgement and Success",
+    "Share"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppg0hgbrb2kjyd6gj8-sm-b5a2865e.webp",
    "position": 169,
-   "caption": "Portfolio project page with a cover image, edit and comment buttons, and a creator profile card."
+   "caption": "Portfolio project page with a cover image, edit and comment buttons, and a creator profile card.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp3gtsyy931s71yqav-sm-ce12ff8a.webp",
    "position": 170,
-   "caption": "Project description with before and after notes, tools used, source brief, topic tags and share icons."
+   "caption": "Project description with before and after notes, tools used, source brief, topic tags and share icons.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp6qm0r205ga36m7xq-sm-7abc1896.webp",
    "position": 171,
-   "caption": "Reviews section with no reviews yet, a claps rating breakdown and recommended project cards below."
+   "caption": "Reviews section with no reviews yet, a claps rating breakdown and recommended project cards below.",
+   "types": [
+    "Empty State",
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppq1heth052r01z1sb-sm-a18e2dfb.webp",
    "position": 172,
-   "caption": "Community design project page with review, claps and comment buttons, cover image and creator card."
+   "caption": "Community design project page with review, claps and comment buttons, cover image and creator card.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp9cgghrpsea7fnap6-sm-7de11ff3.webp",
    "position": 173,
-   "caption": "Project page with an overflow menu open showing options for project details and reporting the project."
+   "caption": "Project page with an overflow menu open showing options for project details and reporting the project.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp3eeekpccwnq1raxd-sm-2b74e9c0.webp",
    "position": 174,
-   "caption": "Project details dialog with a thumbnail, view, rating and review counts, and the publish date."
+   "caption": "Project details dialog with a thumbnail, view, rating and review counts, and the publish date.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp499fvfzmvsswbmj7-sm-a0e7b35f.webp",
    "position": 175,
-   "caption": "Empty project review form with a clap rating row, feedback text area and project card on the left."
+   "caption": "Empty project review form with a clap rating row, feedback text area and project card on the left.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppy5aqd85kgwt6wx4h-sm-6d75a18b.webp",
    "position": 176,
-   "caption": "Project review form with four of five claps selected, typed feedback and an active submit button."
+   "caption": "Project review form with four of five claps selected, typed feedback and an active submit button.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pphqcnjzjnj43tqvqj-sm-0570b0ae.webp",
    "position": 177,
-   "caption": "Project reviews list with the new review on top, clap ratings and a clap distribution summary card."
+   "caption": "Project reviews list with the new review on top, clap ratings and a clap distribution summary card.",
+   "types": [],
+   "elements": [
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppyvjy3tqy25evtgdj-sm-912c1b8b.webp",
    "position": 178,
-   "caption": "Dialog listing do's and don'ts for writing a good review over the dimmed review form."
+   "caption": "Dialog listing do's and don'ts for writing a good review over the dimmed review form.",
+   "types": [
+    "Feature Info",
+    "Help and Support"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppth9a4g4nrmafng1w-sm-7779b582.webp",
    "position": 179,
-   "caption": "Reviews list with an empty inline reply box opened under the user's review, with Cancel and Reply buttons."
+   "caption": "Reviews list with an empty inline reply box opened under the user's review, with Cancel and Reply buttons.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppvkqn87x8r46zxpzb-sm-9e6353fc.webp",
    "position": 180,
-   "caption": "Inline reply box with typed text under a review and an enabled Reply button."
+   "caption": "Inline reply box with typed text under a review and an enabled Reply button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp544wjtbza9daz2hz-sm-c49b14bc.webp",
    "position": 181,
-   "caption": "Reviews list showing the posted reply nested under the original review in a thread."
+   "caption": "Reviews list showing the posted reply nested under the original review in a thread.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppxvf0vp5dyfxb0vsm-sm-b2a432e7.webp",
    "position": 182,
-   "caption": "Reviews list with an open contextual dropdown menu on a user review."
+   "caption": "Reviews list with an open contextual dropdown menu on a user review.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp0b6jv1nhafdtw4a6-sm-8cbdf7a0.webp",
    "position": 183,
-   "caption": "Delete review confirmation modal dialog overlaying the reviews page."
+   "caption": "Delete review confirmation modal dialog overlaying the reviews page.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppn13nmjsgw730h2pv-sm-4d84441d.webp",
    "position": 184,
-   "caption": "Reviews list showing ratings distribution and comments after deleting a review."
+   "caption": "Reviews list showing ratings distribution and comments after deleting a review.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppd7mzs11sjh40kcj7-sm-e8ef5f20.webp",
    "position": 185,
-   "caption": "Project detail page showing design preview and creator information."
+   "caption": "Project detail page showing design preview and creator information.",
+   "types": [
+    "Like and Upvote"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppg53ghpejw6vzt06z-sm-b512caf8.webp",
    "position": 186,
-   "caption": "Feedback confirmation dialog inviting the user to write an in-depth review."
+   "caption": "Feedback confirmation dialog inviting the user to write an in-depth review.",
+   "types": [
+    "Acknowledgement and Success",
+    "Feedback"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppmpekbejr9bnfhjj0-sm-fd2ad9d9.webp",
    "position": 187,
-   "caption": "Certifications directory displaying cards for professional design exams."
+   "caption": "Certifications directory displaying cards for professional design exams.",
+   "types": [
+    "Browse and Discover",
+    "Achievements and Awards"
+   ],
+   "elements": [
+    "Card",
+    "Link"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppjek5fqvhjys0he1k-sm-aeedd9fe.webp",
    "position": 188,
-   "caption": "Certification info section with details on credentials and a sample certificate."
+   "caption": "Certification info section with details on credentials and a sample certificate.",
+   "types": [
+    "Feature Info",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp7hdq5f0t5nq4bchz-sm-0cab3bcd.webp",
    "position": 189,
-   "caption": "Product Designer certification overview with requirements, process steps and an upgrade card in the sidebar."
+   "caption": "Product Designer certification overview with requirements, process steps and an upgrade card in the sidebar.",
+   "types": [
+    "Subscription and Paywall",
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppf4s8ard985xe6vkz-sm-f5e72010.webp",
    "position": 190,
-   "caption": "Certification study guide listing recommended skill assessments and courses beside an upgrade prompt."
+   "caption": "Certification study guide listing recommended skill assessments and courses beside an upgrade prompt.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Class and Lesson Detail"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp0paanb0vnqndmtzj-sm-e762254d.webp",
    "position": 191,
-   "caption": "Exam details rubric comparing proficient and lacking skills in visual and interaction design cards."
+   "caption": "Exam details rubric comparing proficient and lacking skills in visual and interaction design cards.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppz2ag5g4eyv4twhmh-sm-669714f7.webp",
    "position": 192,
-   "caption": "Exam details rubric with a Start exam button showing two attempts left and a team promo card."
+   "caption": "Exam details rubric with a Start exam button showing two attempts left and a team promo card.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppy7ffd917h65ej74r-sm-50c8c0dd.webp",
    "position": 193,
-   "caption": "Exam start page with title, time limit, question count and a Get started button."
+   "caption": "Exam start page with title, time limit, question count and a Get started button.",
+   "types": [
+    "Feature Info",
+    "Quiz"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp3kffrbs3ta2s4yse-sm-c34415ae.webp",
    "position": 194,
-   "caption": "Exam results showing a passed message, overall score and per-skill percentage bars under a badge seal."
+   "caption": "Exam results showing a passed message, overall score and per-skill percentage bars under a badge seal.",
+   "types": [
+    "Progress",
+    "Achievements and Awards"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppevqvx7eg515j8x57-sm-ab4e228f.webp",
    "position": 195,
-   "caption": "Earned UX/UI Designer certificate with credential ID, Share on LinkedIn button and holder profile card."
+   "caption": "Earned UX/UI Designer certificate with credential ID, Share on LinkedIn button and holder profile card.",
+   "types": [
+    "Achievements and Awards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp6erx1hvdg9sfg3sf-sm-a3908300.webp",
    "position": 196,
-   "caption": "Earned UX/UI Designer certificate preview with verified credentials, LinkedIn share and download options."
+   "caption": "Earned UX/UI Designer certificate preview with verified credentials, LinkedIn share and download options.",
+   "types": [
+    "Achievements and Awards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp4cmd8we1n4sfzsjg-sm-448f979d.webp",
    "position": 197,
-   "caption": "Update certificate dialog asking for a full name before regenerating the shareable certificate."
+   "caption": "Update certificate dialog asking for a full name before regenerating the shareable certificate.",
+   "types": [
+    "Edit",
+    "Achievements and Awards"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pphqvkve8wfb2me2tq-sm-e1f6a4ad.webp",
    "position": 198,
-   "caption": "Update certificate dialog with a full name entered in the text field and an Update button."
+   "caption": "Update certificate dialog with a full name entered in the text field and an Update button.",
+   "types": [
+    "Edit",
+    "Achievements and Awards"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppdmffey9w4tq66w0z-sm-c0f51403.webp",
    "position": 199,
-   "caption": "Certificate update dialog in a generating state with a toast asking the user to be patient."
+   "caption": "Certificate update dialog in a generating state with a toast asking the user to be patient.",
+   "types": [
+    "Loading",
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppc26m7gmkyq591yss-sm-53db9f9d.webp",
    "position": 200,
-   "caption": "Updated UX/UI Designer certificate page showing the regenerated certificate with share and download."
+   "caption": "Updated UX/UI Designer certificate page showing the regenerated certificate with share and download.",
+   "types": [
+    "Achievements and Awards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppwv7880d1bcnk9pck-sm-7819b67a.webp",
    "position": 201,
-   "caption": "Salary table listing min, max and average pay by country with role filter chips and currency picker."
+   "caption": "Salary table listing min, max and average pay by country with role filter chips and currency picker.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppf1xwzx4ffghdx2wr-sm-99d7c538.webp",
    "position": 202,
-   "caption": "Empty salary submission form with role search and optional company field under a bold heading."
+   "caption": "Empty salary submission form with role search and optional company field under a bold heading.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppg98vdrk0qxqt9sxa-sm-4c80f3ed.webp",
    "position": 203,
-   "caption": "Salary form with UX Designer role chosen and seniority level radio options below it."
+   "caption": "Salary form with UX Designer role chosen and seniority level radio options below it.",
+   "types": [],
+   "elements": [
+    "Radio Button",
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppfbp1y6zsz95t9wj6-sm-f494835b.webp",
    "position": 204,
-   "caption": "Long salary form with a completed company section and an empty work experience and location section."
+   "caption": "Long salary form with a completed company section and an empty work experience and location section.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppbpp7xshwcrbydzza-sm-ef45de28.webp",
    "position": 205,
-   "caption": "Salary form with offer month and year chosen and experience, location and arrangement fields still empty."
+   "caption": "Salary form with offer month and year chosen and experience, location and arrangement fields still empty.",
+   "types": [],
+   "elements": [
+    "Text Field",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppp5d59rcdrbttttye-sm-958673bb.webp",
    "position": 206,
-   "caption": "Filled work experience and location section above compensation fields for salary, currency and pay type."
+   "caption": "Filled work experience and location section above compensation fields for salary, currency and pay type.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp2mzsxt2npchbzrzf-sm-8f480553.webp",
    "position": 207,
-   "caption": "Salary of 88000 USD entered with a Contractor chip picked and optional demographic dropdowns below."
+   "caption": "Salary of 88000 USD entered with a Contractor chip picked and optional demographic dropdowns below.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppa8fwxdfxs34k2348-sm-3ca3fd4f.webp",
    "position": 208,
-   "caption": "Completed salary form with gender, age, ethnicity and education filled in, ready to submit."
+   "caption": "Completed salary form with gender, age, ethnicity and education filled in, ready to submit.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppzz3pvg1pnc75x8dm-sm-27c4dd59.webp",
    "position": 209,
-   "caption": "Confirmation dialog asking to submit the salary, showing $88,000 total yearly compensation."
+   "caption": "Confirmation dialog asking to submit the salary, showing $88,000 total yearly compensation.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp0znzpa60xpf7h3c4-sm-721d5a0f.webp",
    "position": 210,
-   "caption": "Thank-you dialog after an anonymous salary submission, shown over a table of salaries by country."
+   "caption": "Thank-you dialog after an anonymous salary submission, shown over a table of salaries by country.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp7hs92xte7mydnc0f-sm-0bf53bb4.webp",
    "position": 211,
-   "caption": "Salary report for one country with a green bar chart showing low, median and high pay."
+   "caption": "Salary report for one country with a green bar chart showing low, median and high pay.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp19wc9kzkmjbdcmde-sm-c89b5a63.webp",
    "position": 212,
-   "caption": "Currency dropdown open above a country salary chart, with USD checked."
+   "caption": "Currency dropdown open above a country salary chart, with USD checked.",
+   "types": [
+    "Select",
+    "Charts"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppbeyf381nkq84smdv-sm-8b32446a.webp",
    "position": 213,
-   "caption": "Country salary chart showing low, median and high pay converted to GBP."
+   "caption": "Country salary chart showing low, median and high pay converted to GBP.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppk553kb3s6dy2taya-sm-a3f677e2.webp",
    "position": 214,
-   "caption": "Job board with a grid of job cards showing company logos, plus a personalized feed banner."
+   "caption": "Job board with a grid of job cards showing company logos, plus a personalized feed banner.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1wm0a9exv24cxb4q-sm-7fb5bc23.webp",
    "position": 215,
-   "caption": "Empty job postings tab with a folder icon, a no-jobs message and a post free job button."
+   "caption": "Empty job postings tab with a folder icon, a no-jobs message and a post free job button.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppbqg3wmpccy9936kz-sm-32632e03.webp",
    "position": 216,
-   "caption": "My job postings tab with one job card showing views, clicks, location and salary range."
+   "caption": "My job postings tab with one job card showing views, clicks, location and salary range.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppt3c2jq70swtde75p-sm-66b81cbb.webp",
    "position": 217,
-   "caption": "Empty job posting form with title field, rich text description editor and a sidebar on why to post jobs."
+   "caption": "Empty job posting form with title field, rich text description editor and a sidebar on why to post jobs.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pppm93x2qwy2j4t177-sm-2f788d05.webp",
    "position": 218,
-   "caption": "Job posting form with a filled title and formatted description beside benefits and a manager testimonial."
+   "caption": "Job posting form with a filled title and formatted description beside benefits and a manager testimonial.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppgsa1xxsy4gantpxc-sm-4828c16a.webp",
    "position": 219,
-   "caption": "Scrolled job form showing the filled description, workplace type dropdown and worldwide yes/no options."
+   "caption": "Scrolled job form showing the filled description, workplace type dropdown and worldwide yes/no options.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pph2t29ty075pk7rne-sm-b4325199.webp",
    "position": 220,
-   "caption": "Job form with location restrictions, job type, seniority and role dropdowns, salary range and apply URL."
+   "caption": "Job form with location restrictions, job type, seniority and role dropdowns, salary range and apply URL.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppzgb8tpy9c1hajrdj-sm-f3cb4bb1.webp",
    "position": 221,
-   "caption": "Filled job details with selected country tags, contract type, junior level, salary range and apply link."
+   "caption": "Filled job details with selected country tags, contract type, junior level, salary range and apply link.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppys49j90p3z2j2jqp-sm-f732b98e.webp",
    "position": 222,
-   "caption": "Empty company information form with logo upload, name, website, tagline, size and industry fields."
+   "caption": "Empty company information form with logo upload, name, website, tagline, size and industry fields.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppn9qnt96tspay8xmx-sm-759eb531.webp",
    "position": 223,
-   "caption": "Company information form with an uploaded circular logo and empty name, website and tagline fields."
+   "caption": "Company information form with an uploaded circular logo and empty name, website and tagline fields.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppkd5msyatkrdzdnsp-sm-87b591ff.webp",
    "position": 224,
-   "caption": "Completed company information form with logo, name, website, tagline, company size and industry."
+   "caption": "Completed company information form with logo, name, website, tagline, company size and industry.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp9cj0n8hcdzx7tctk-sm-87e26268.webp",
    "position": 225,
-   "caption": "Job post preview with role details, company sidebar, and Edit job and Post now buttons at step 2 of 2."
+   "caption": "Job post preview with role details, company sidebar, and Edit job and Post now buttons at step 2 of 2.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp5dkeszkzqtqmcdr1-sm-4afacc87.webp",
    "position": 226,
-   "caption": "Posted job detail page with a yellow banner saying the listing is under validation by the review team."
+   "caption": "Posted job detail page with a yellow banner saying the listing is under validation by the review team.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppqxr7em3f5bhazm5n-sm-bf1ecdba.webp",
    "position": 227,
-   "caption": "Job listing scrolled to required skills and a Similar jobs section with a job card."
+   "caption": "Job listing scrolled to required skills and a Similar jobs section with a job card.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppdnzjkgsrvdqc1a73-sm-17194b42.webp",
    "position": 228,
-   "caption": "Search modal with trending subject tiles, popular search chips and top course cards over a dimmed dashboard."
+   "caption": "Search modal with trending subject tiles, popular search chips and top course cards over a dimmed dashboard.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppe0hj0mjnjkc1xmtb-sm-5128a882.webp",
    "position": 229,
-   "caption": "Search modal with a typed query and a single suggestion to search all results for it."
+   "caption": "Search modal with a typed query and a single suggestion to search all results for it.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppwqkhr9qb5vtceve9-sm-0ff939f2.webp",
    "position": 230,
-   "caption": "Search results page showing no matches found with popular search chips to try instead."
+   "caption": "Search results page showing no matches found with popular search chips to try instead.",
+   "types": [
+    "Empty State",
+    "Suggestions and Similar Items",
+    "Search"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppsv5myqxskvk9hm44-sm-1b3c1aa7.webp",
    "position": 231,
-   "caption": "Search results for a topic with a summary, filter tabs and exercise cards with bookmark icons."
+   "caption": "Search results for a topic with a summary, filter tabs and exercise cards with bookmark icons.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppthfvns619n5pf2gn-sm-1a831aab.webp",
    "position": 232,
-   "caption": "Search results filtered to exercises, showing two exercise cards with thumbnails and bookmark icons."
+   "caption": "Search results filtered to exercises, showing two exercise cards with thumbnails and bookmark icons.",
+   "types": [
+    "Filter and Sort",
+    "Search"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppt4b55wbrgmbftp7e-sm-f916c924.webp",
    "position": 233,
-   "caption": "Search results filtered to projects, showing a grid of design project cards with authors and reactions."
+   "caption": "Search results filtered to projects, showing a grid of design project cards with authors and reactions.",
+   "types": [
+    "Filter and Sort",
+    "Search"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppq0xp40w2d3jv64ce-sm-1ec8ac16.webp",
    "position": 234,
-   "caption": "Search results filtered to community members, shown as profile cards with follower counts and follow links."
+   "caption": "Search results filtered to community members, shown as profile cards with follower counts and follow links.",
+   "types": [
+    "Search",
+    "Followers and Following"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppsf7czskj09p0x7ms-sm-f879249b.webp",
    "position": 235,
-   "caption": "Glossary of product topics with an A–Z letter index, topic search, and topic cards with Follow buttons."
+   "caption": "Glossary of product topics with an A–Z letter index, topic search, and topic cards with Follow buttons.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pph56p7m2ead5khxzs-sm-3e2b69de.webp",
    "position": 236,
-   "caption": "Glossary topic page for 3D Design with definition, follow button, related topics and a 3D shapes image."
+   "caption": "Glossary topic page for 3D Design with definition, follow button, related topics and a 3D shapes image.",
+   "types": [],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppy9bjapxextkxh02b-sm-c5d919ee.webp",
    "position": 237,
-   "caption": "Glossary article text on 3D design with bullet lists and an FAQ section of expandable questions."
+   "caption": "Glossary article text on 3D design with bullet lists and an FAQ section of expandable questions.",
+   "types": [],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp0dgsjg1j27dvds4s-sm-e933e9d0.webp",
    "position": 238,
-   "caption": "Pricing plans comparing Free and Pro with a yearly billing toggle and a countdown discount banner."
+   "caption": "Pricing plans comparing Free and Pro with a yearly billing toggle and a countdown discount banner.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Switch",
+    "Banner",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppe4jgyk22js8ytzaw-sm-e9073916.webp",
    "position": 239,
-   "caption": "Pricing plans with monthly billing selected, showing Free starter and $19 per month Pro plan cards."
+   "caption": "Pricing plans with monthly billing selected, showing Free starter and $19 per month Pro plan cards.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppgxk8zz2j9xs46bt7-sm-35222b46.webp",
    "position": 240,
-   "caption": "Feature comparison table of Free and Pro plans with checkmarks and upgrade button."
+   "caption": "Feature comparison table of Free and Pro plans with checkmarks and upgrade button.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp56w26mv1r86mjb73-sm-65d40db2.webp",
    "position": 241,
-   "caption": "End of plan comparison table with upgrade buttons and career impact stats on salary and promotions."
+   "caption": "End of plan comparison table with upgrade buttons and career impact stats on salary and promotions.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppjxvwam2bbk6zk2k5-sm-8923b4d6.webp",
    "position": 242,
-   "caption": "Pro subscription checkout form with monthly or yearly billing toggle and payment options."
+   "caption": "Pro subscription checkout form with monthly or yearly billing toggle and payment options.",
+   "types": [
+    "Checkout",
+    "Payment Method",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp27h83p3q28xz0w2h-sm-98308d95.webp",
    "position": 243,
-   "caption": "Checkout form displaying an inline error message for an invalid credit card number."
+   "caption": "Checkout form displaying an inline error message for an invalid credit card number.",
+   "types": [
+    "Error",
+    "Checkout"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppwmwv3e4m2karsp9d-sm-a2c28385.webp",
    "position": 244,
-   "caption": "Checkout form with valid masked credit card details entered and ready for confirmation."
+   "caption": "Checkout form with valid masked credit card details entered and ready for confirmation.",
+   "types": [
+    "Checkout",
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp9m43t219907h6k7p-sm-4aa08135.webp",
    "position": 245,
-   "caption": "Dialog modal welcoming user to Pro membership over the home dashboard."
+   "caption": "Dialog modal welcoming user to Pro membership over the home dashboard.",
+   "types": [
+    "Acknowledgement and Success",
+    "Home"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp4d5m5g5fyre3z6pp-sm-ef044c35.webp",
    "position": 246,
-   "caption": "Home learning dashboard with course resume card, recommendations, streak widget, and league stats."
+   "caption": "Home learning dashboard with course resume card, recommendations, streak widget, and league stats.",
+   "types": [
+    "Home",
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp6et5p11qktb91cmq-sm-5e41eeb5.webp",
    "position": 247,
-   "caption": "Home screen showing an open popover with current and best learning streak statistics."
+   "caption": "Home screen showing an open popover with current and best learning streak statistics.",
+   "types": [
+    "Home",
+    "Progress",
+    "Achievements and Awards"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppf8krqzsf54pfxzfm-sm-4d5c40ff.webp",
    "position": 248,
-   "caption": "Home screen displaying a weekly activity popover with a bar chart of daily earned XP."
+   "caption": "Home screen displaying a weekly activity popover with a bar chart of daily earned XP.",
+   "types": [
+    "Charts",
+    "Progress"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pprx7xs15vga9ybk4w-sm-2ebcd1ac.webp",
    "position": 249,
-   "caption": "Referral dialog over a dashboard with an invite link, copy button and social share icons."
+   "caption": "Referral dialog over a dashboard with an invite link, copy button and social share icons.",
+   "types": [
+    "Promotions and Rewards",
+    "Invite and Refer Friends"
+   ],
+   "elements": [
+    "Button",
+    "Tab",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp3z9c36btp32w3mnm-sm-49f4d4e8.webp",
    "position": 250,
-   "caption": "Rewards tab of a referral dialog showing $0 ready to claim, a no-rewards empty state and payment button."
+   "caption": "Rewards tab of a referral dialog showing $0 ready to claim, a no-rewards empty state and payment button.",
+   "types": [
+    "Empty State",
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppxfs0h2bhv1z77w2h-sm-9dffcb2d.webp",
    "position": 251,
-   "caption": "Referral FAQ dialog explaining how referrals work and how to claim rewards."
+   "caption": "Referral FAQ dialog explaining how referrals work and how to claim rewards.",
+   "types": [
+    "Feature Info",
+    "Help and Support"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp6dpm5rzntxy4rph1-sm-697665d1.webp",
    "position": 252,
-   "caption": "Invite friends dialog with the copy button changed to a Link copied confirmation."
+   "caption": "Invite friends dialog with the copy button changed to a Link copied confirmation.",
+   "types": [
+    "Invite and Refer Friends",
+    "Share"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppz3sy2a511my3gsha-sm-8e98791f.webp",
    "position": 253,
-   "caption": "Notifications dropdown listing new course announcements with unread dots and a Mark all as read link."
+   "caption": "Notifications dropdown listing new course announcements with unread dots and a Mark all as read link.",
+   "types": [
+    "Notifications"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pph6s4cjrka40fa6h7-sm-70b1422a.webp",
    "position": 254,
-   "caption": "Notifications dropdown after marking all as read, with unread dots and the count cleared."
+   "caption": "Notifications dropdown after marking all as read, with unread dots and the count cleared.",
+   "types": [
+    "Notifications"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pprg3v1j1ts6cc8taz-sm-5ddfbbb5.webp",
    "position": 255,
-   "caption": "Home dashboard with a user profile and settings dropdown menu opened from the top navigation bar."
+   "caption": "Home dashboard with a user profile and settings dropdown menu opened from the top navigation bar.",
+   "types": [
+    "My Account and Profile",
+    "Home"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppmybtp08r7a5hj1rm-sm-6b2d9a85.webp",
    "position": 256,
-   "caption": "Empty user profile page displaying the About tab, placeholder banner, and summary prompt."
+   "caption": "Empty user profile page displaying the About tab, placeholder banner, and summary prompt.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppba1s0sh2a0t6kq8d-sm-56534693.webp",
    "position": 257,
-   "caption": "User profile page on the Projects tab displaying a published UX case study card."
+   "caption": "User profile page on the Projects tab displaying a published UX case study card.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppxf8ex6zjs4pjj08r-sm-32aad059.webp",
    "position": 258,
-   "caption": "User profile page on the Tutorials tab displaying an empty state illustration and action button."
+   "caption": "User profile page on the Tutorials tab displaying an empty state illustration and action button.",
+   "types": [
+    "My Account and Profile",
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp29hv80egcw5ecyfp-sm-f9362f18.webp",
    "position": 259,
-   "caption": "User profile page on the Career tab displaying career preferences and visibility settings."
+   "caption": "User profile page on the Career tab displaying career preferences and visibility settings.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1ybp3xdv312931qa-sm-99165d27.webp",
    "position": 260,
-   "caption": "Career profile section with options to add preferences, work experience, education, and resume."
+   "caption": "Career profile section with options to add preferences, work experience, education, and resume.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppberth1s9hgkb2hrp-sm-0d6ff402.webp",
    "position": 261,
-   "caption": "Filled-in career profile details showing job preferences, experience history, and visibility status."
+   "caption": "Filled-in career profile details showing job preferences, experience history, and visibility status.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp8qsray24a4cvw5wv-sm-de503c7d.webp",
    "position": 262,
-   "caption": "Career profile view displaying workplace preferences, work experience, and educational background."
+   "caption": "Career profile view displaying workplace preferences, work experience, and educational background.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppbfah5pd9kqddgwz5-sm-c6dd0045.webp",
    "position": 263,
-   "caption": "Profile page with an empty cover image upload area and an \"Uploading cover image\" toast at the bottom."
+   "caption": "Profile page with an empty cover image upload area and an \"Uploading cover image\" toast at the bottom.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppcbfww4wsv48rdvbe-sm-233f26b8.webp",
    "position": 264,
-   "caption": "Profile page showing a newly added gradient cover image above the avatar, name and profile tabs."
+   "caption": "Profile page showing a newly added gradient cover image above the avatar, name and profile tabs.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pphs2ad8tpdjgdqkns-sm-6ba04d34.webp",
    "position": 265,
-   "caption": "Profile edit dialog with avatar upload, name and role fields, seniority radio buttons and company search."
+   "caption": "Profile edit dialog with avatar upload, name and role fields, seniority radio buttons and company search.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppbxjb7gzknrh9e5mt-sm-f48921b4.webp",
    "position": 266,
-   "caption": "Profile edit dialog showing a newly uploaded profile photo with a delete option beside the upload button."
+   "caption": "Profile edit dialog showing a newly uploaded profile photo with a delete option beside the upload button.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppg9ekt3rxj6jy45zy-sm-77bbdee2.webp",
    "position": 267,
-   "caption": "Profile edit dialog with updated display name, Middle seniority selected and a company chosen."
+   "caption": "Profile edit dialog with updated display name, Middle seniority selected and a company chosen.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pps2xz9amd1vb4vm1b-sm-93a9fb24.webp",
    "position": 268,
-   "caption": "Scrolled profile edit dialog with country field and a make profile private toggle switched off."
+   "caption": "Scrolled profile edit dialog with country field and a make profile private toggle switched off.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppwp6nhqwk954hevps-sm-2bc23ef3.webp",
    "position": 269,
-   "caption": "Profile edit dialog with country changed to United States and the private profile toggle turned on."
+   "caption": "Profile edit dialog with country changed to United States and the private profile toggle turned on.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1z7q1gdfwdh4xbt0-sm-70f2b290.webp",
    "position": 270,
-   "caption": "Profile edit dialog saving changes with a disabled Saving button and an uploading picture toast."
+   "caption": "Profile edit dialog saving changes with a disabled Saving button and an uploading picture toast.",
+   "types": [
+    "Loading",
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppy5a891v1v47rzvt7-sm-62866b3f.webp",
    "position": 271,
-   "caption": "Updated user profile page with gradient cover, role, country, tabs and a profile updated toast."
+   "caption": "Updated user profile page with gradient cover, role, country, tabs and a profile updated toast.",
+   "types": [
+    "My Account and Profile",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppxqz80wkdra27qaba-sm-8cffdf09.webp",
    "position": 272,
-   "caption": "User profile page with gradient cover and a dropdown offering account settings or adding an intro video."
+   "caption": "User profile page with gradient cover and a dropdown offering account settings or adding an intro video.",
+   "types": [
+    "My Account and Profile",
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1vjatbwtzyp92bpz-sm-b84b06d8.webp",
    "position": 273,
-   "caption": "Video intro dialog with an empty upload placeholder, recording instructions and a disabled save button."
+   "caption": "Video intro dialog with an empty upload placeholder, recording instructions and a disabled save button.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppwk7gjwj95ra42nda-sm-5bfa4f91.webp",
    "position": 274,
-   "caption": "Video intro dialog showing a selected video thumbnail with an enabled save button."
+   "caption": "Video intro dialog showing a selected video thumbnail with an enabled save button.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pppd99hytr85eg0e10-sm-9dcf3b55.webp",
    "position": 275,
-   "caption": "Video intro dialog with a toast at the bottom saying the profile intro video is uploading."
+   "caption": "Video intro dialog with a toast at the bottom saying the profile intro video is uploading.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppvvs84qpwq2ndzty1-sm-da3aa92c.webp",
    "position": 276,
-   "caption": "Profile page with a small floating intro video player in the bottom right corner."
+   "caption": "Profile page with a small floating intro video player in the bottom right corner.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": [
+    "Animation and Video"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp7greeq8nf3qrkxs3-sm-3c195b07.webp",
    "position": 277,
-   "caption": "Profile page with an expanded intro video player showing sound, pause, edit and upgrade controls."
+   "caption": "Profile page with an expanded intro video player showing sound, pause, edit and upgrade controls.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": [
+    "Drawer",
+    "Animation and Video"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp7f055p4dwz4566wm-sm-11d49939.webp",
    "position": 278,
-   "caption": "Profile page with an expanded intro video player that has its sound muted."
+   "caption": "Profile page with an expanded intro video player that has its sound muted.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": [
+    "Animation and Video"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pps3jtp48qv53qe9nk-sm-f6650d18.webp",
    "position": 279,
-   "caption": "Profile About tab with empty summary, links and certificates sections beside achievements and activity stats."
+   "caption": "Profile About tab with empty summary, links and certificates sections beside achievements and activity stats.",
+   "types": [
+    "My Account and Profile",
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppmca57trjcbjyqndc-sm-2df903c1.webp",
    "position": 280,
-   "caption": "Profile summary section in edit mode with an empty text area, character counter and Save link."
+   "caption": "Profile summary section in edit mode with an empty text area, character counter and Save link.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp3q8z9g8r81ctb0xn-sm-dc731b86.webp",
    "position": 281,
-   "caption": "Profile summary text area filled with a short designer bio, showing a character count and Save option."
+   "caption": "Profile summary text area filled with a short designer bio, showing a character count and Save option.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp6kbxs0zgynxqcvn7-sm-4987b215.webp",
    "position": 282,
-   "caption": "Profile with the saved summary bio and a toast confirming the profile has been updated."
+   "caption": "Profile with the saved summary bio and a toast confirming the profile has been updated.",
+   "types": [
+    "My Account and Profile",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppjsrgtcjqymy156w5-sm-1e883fda.webp",
    "position": 283,
-   "caption": "Links dialog over a profile with empty fields for LinkedIn, Dribbble, Behance, Figma and other portfolio sites."
+   "caption": "Links dialog over a profile with empty fields for LinkedIn, Dribbble, Behance, Figma and other portfolio sites.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp5mne8tmghz63exvq-sm-f4996dac.webp",
    "position": 284,
-   "caption": "Scrolled links dialog with a Figma URL entered and custom link and calendar fields below."
+   "caption": "Scrolled links dialog with a Figma URL entered and custom link and calendar fields below.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppbz1qf3xz4e1yzyp1-sm-60606b25.webp",
    "position": 285,
-   "caption": "Links dialog with a custom portfolio URL and link text filled in, with a character counter."
+   "caption": "Links dialog with a custom portfolio URL and link text filled in, with a character counter.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1pmh1tzwh5n0nv5h-sm-21a592fa.webp",
    "position": 286,
-   "caption": "Profile page showing saved portfolio and Figma link chips with a profile updated toast."
+   "caption": "Profile page showing saved portfolio and Figma link chips with a profile updated toast.",
+   "types": [
+    "My Account and Profile",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp5bkjztrmykcj5azr-sm-f09900b5.webp",
    "position": 287,
-   "caption": "User profile with summary, link chips, empty certificates and toolstack sections, and stats cards."
+   "caption": "User profile with summary, link chips, empty certificates and toolstack sections, and stats cards.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp3pykvhmyq35py508-sm-35a3adef.webp",
    "position": 288,
-   "caption": "Profile with the toolstack section in edit mode, showing a search tool field and save button."
+   "caption": "Profile with the toolstack section in edit mode, showing a search tool field and save button.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppq5m63tdv0v16e9v8-sm-2f451039.webp",
    "position": 289,
-   "caption": "Searchable dropdown listing design tools like Adobe Photoshop and Affinity Designer for the toolstack."
+   "caption": "Searchable dropdown listing design tools like Adobe Photoshop and Affinity Designer for the toolstack.",
+   "types": [
+    "My Account and Profile",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1b1d4ncj2vfz7shp-sm-ee642020.webp",
    "position": 290,
-   "caption": "Toolstack editor with Adobe Photoshop, Figma, Balsamiq and Canva added as tool chips."
+   "caption": "Toolstack editor with Adobe Photoshop, Figma, Balsamiq and Canva added as tool chips.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppnq83fh0jmwfwfc7p-sm-614987d1.webp",
    "position": 291,
-   "caption": "Achievements dialog listing badges such as Top 5% Tester and Super Streaker over a profile page."
+   "caption": "Achievements dialog listing badges such as Top 5% Tester and Super Streaker over a profile page.",
+   "types": [
+    "My Account and Profile",
+    "Achievements and Awards"
+   ],
+   "elements": [
+    "Stacked List",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppdsaydtmmds4bxd5x-sm-1d0fb4ee.webp",
    "position": 292,
-   "caption": "Profile Skill Graph tab with a radar chart illustration and a Get started button to discover strengths."
+   "caption": "Profile Skill Graph tab with a radar chart illustration and a Get started button to discover strengths.",
+   "types": [
+    "My Account and Profile",
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp90dbmf1wya4pres0-sm-5cd2e446.webp",
    "position": 293,
-   "caption": "Hexagonal radar chart of design skills with competency score bars and global and country peer rankings."
+   "caption": "Hexagonal radar chart of design skills with competency score bars and global and country peer rankings.",
+   "types": [
+    "Charts",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp3b2grt724nzfhj74-sm-b1e7f2b8.webp",
    "position": 294,
-   "caption": "Skill radar chart with point markers and a play button centered, plus competency score and rankings."
+   "caption": "Skill radar chart with point markers and a play button centered, plus competency score and rankings.",
+   "types": [
+    "Charts",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppj4c02q2cddd525a8-sm-c617677a.webp",
    "position": 295,
-   "caption": "Skill radar chart comparing a smaller personal skill shape against a peer benchmark outline."
+   "caption": "Skill radar chart comparing a smaller personal skill shape against a peer benchmark outline.",
+   "types": [
+    "Charts",
+    "Dashboard",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppfj2ftr4z4qe9b7xa-sm-126c190c.webp",
    "position": 296,
-   "caption": "Content Strategy side panel with a skill description and course list beside the skill radar chart."
+   "caption": "Content Strategy side panel with a skill description and course list beside the skill radar chart.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Charts"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp5tyzmtm3fe17zz87-sm-5b2c9a37.webp",
    "position": 297,
-   "caption": "Skill graph options menu with a Benchmarking toggle, About Skill Graph and Change learning experience."
+   "caption": "Skill graph options menu with a Benchmarking toggle, About Skill Graph and Change learning experience.",
+   "types": [
+    "Action Option",
+    "Charts"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppqvk6nw7b1p93r7w0-sm-83b4dad6.webp",
    "position": 298,
-   "caption": "Skill radar chart showing only the personal skill shape after benchmarking is turned off."
+   "caption": "Skill radar chart showing only the personal skill shape after benchmarking is turned off.",
+   "types": [
+    "Charts",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppx3083m98fyk25nw9-sm-cd1cb576.webp",
    "position": 299,
-   "caption": "Empty career preferences form with role and location dropdowns, job type chips and a salary field."
+   "caption": "Empty career preferences form with role and location dropdowns, job type chips and a salary field.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp92pwzkyts881fr9y-sm-a55bd7b5.webp",
    "position": 300,
-   "caption": "Career preferences form filled in with chosen roles, countries, a $100,000 salary and seniority level."
+   "caption": "Career preferences form filled in with chosen roles, countries, a $100,000 salary and seniority level.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppv14n234jg2gy6v0q-sm-d07dcf50.webp",
    "position": 301,
-   "caption": "Lower part of career form with industry dropdown, company size chips, and empty work experience and education."
+   "caption": "Lower part of career form with industry dropdown, company size chips, and empty work experience and education.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppdm3898x96mjpwt5q-sm-341916a8.webp",
    "position": 302,
-   "caption": "Career form with Media and IT industries chosen and several company size chips selected."
+   "caption": "Career form with Media and IT industries chosen and several company size chips selected.",
+   "types": [
+    "My Account and Profile",
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppy470e1w6bkwr75xr-sm-78517dd1.webp",
    "position": 303,
-   "caption": "Career preferences with work experience entries and an education entry listed below the chips."
+   "caption": "Career preferences with work experience entries and an education entry listed below the chips.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp6qzgyjyefv9dk8jq-sm-29674c0d.webp",
    "position": 304,
-   "caption": "Top of the filled career preferences form with Cancel and Save links ready to submit."
+   "caption": "Top of the filled career preferences form with Cancel and Save links ready to submit.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp8bxwsfjtmqmvnhtr-sm-0624f0c8.webp",
    "position": 305,
-   "caption": "Saved career preferences summary shown as tags, with a profile updated toast at the bottom."
+   "caption": "Saved career preferences summary shown as tags, with a profile updated toast at the bottom.",
+   "types": [
+    "My Account and Profile",
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppgqgdj36p105d17c2-sm-5a2d6c64.webp",
    "position": 306,
-   "caption": "Modal dialog with empty form fields to add job title, company name, location, and dates."
+   "caption": "Modal dialog with empty form fields to add job title, company name, location, and dates.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppdnfeptwh0g9dp27q-sm-02e57619.webp",
    "position": 307,
-   "caption": "Modal dialog filled in with job title, company, location, and employment dates."
+   "caption": "Modal dialog filled in with job title, company, location, and employment dates.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppgym3jej37ht3r363-sm-ca52056d.webp",
    "position": 308,
-   "caption": "Career preferences page displaying work experience and a confirmation toast banner."
+   "caption": "Career preferences page displaying work experience and a confirmation toast banner.",
+   "types": [
+    "My Account and Profile",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pptv97295zbyzgpg7n-sm-d2d40e0e.webp",
    "position": 309,
-   "caption": "Profile settings with an open dropdown menu to change work availability status."
+   "caption": "Profile settings with an open dropdown menu to change work availability status.",
+   "types": [
+    "My Account and Profile",
+    "Edit",
+    "Set"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp73cdgfb5tq9xba4f-sm-68fb532e.webp",
    "position": 310,
-   "caption": "Career settings dashboard displaying career preferences, visibility cards, and a CV upload section."
+   "caption": "Career settings dashboard displaying career preferences, visibility cards, and a CV upload section.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppd0gaa6n8054tr6pe-sm-5aae9e8c.webp",
    "position": 311,
-   "caption": "Profile page showing an uploaded CV PDF with a success toast notification."
+   "caption": "Profile page showing an uploaded CV PDF with a success toast notification.",
+   "types": [
+    "My Account and Profile",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppyw29qdm18jrpae0y-sm-6c3c8dba.webp",
    "position": 312,
-   "caption": "Dark dashboard with an account dropdown menu showing profile, settings, theme toggle and sign out."
+   "caption": "Dark dashboard with an account dropdown menu showing profile, settings, theme toggle and sign out.",
+   "types": [
+    "Settings and Preferences",
+    "Home"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppaf2qv7vsmc05fp73-sm-36277d67.webp",
    "position": 313,
-   "caption": "Dark learning dashboard with a course to resume, recommended courses, streak tracker and league ranking."
+   "caption": "Dark learning dashboard with a course to resume, recommended courses, streak tracker and league ranking.",
+   "types": [
+    "Home",
+    "Dashboard",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp9adxpf21hpfmp3cq-sm-1610a229.webp",
    "position": 314,
-   "caption": "Dark league leaderboard with locked tier badges, a countdown and ranked learners with points."
+   "caption": "Dark league leaderboard with locked tier badges, a countdown and ranked learners with points.",
+   "types": [
+    "Leaderboard",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppmd1y5qjhm99g4qj2-sm-bafb79d2.webp",
    "position": 315,
-   "caption": "Dark course catalog grid with topic filter chips, sort dropdown and illustrated course cards."
+   "caption": "Dark course catalog grid with topic filter chips, sort dropdown and illustrated course cards.",
+   "types": [
+    "Browse and Discover",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppxdvvbtkbr737aevq-sm-544e4c59.webp",
    "position": 316,
-   "caption": "Dark salary explorer page with a bar chart of salary distribution for a country and median pay."
+   "caption": "Dark salary explorer page with a bar chart of salary distribution for a country and median pay.",
+   "types": [
+    "Charts",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp0w83bdvb3vrnbmyh-sm-6ca3c537.webp",
    "position": 317,
-   "caption": "Dark user profile with gradient cover, avatar, tabs, summary, links, achievements and a video popup."
+   "caption": "Dark user profile with gradient cover, avatar, tabs, summary, links, achievements and a video popup.",
+   "types": [
+    "My Account and Profile",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pptx1580t6hncw4nkk-sm-bd537f12.webp",
    "position": 318,
-   "caption": "Centered login form with Google sign-in, other options, email and password fields and continue button."
+   "caption": "Centered login form with Google sign-in, other options, email and password fields and continue button.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp136xjmts10md82x8-sm-27c7338a.webp",
    "position": 319,
-   "caption": "Account settings tab with username and email fields and toggles for topic snippets and sound effects."
+   "caption": "Account settings tab with username and email fields and toggles for topic snippets and sound effects.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppweykpbhdh2znrpk3-sm-7f1598f5.webp",
    "position": 320,
-   "caption": "Password tab with old and new password fields and a checklist of password requirements."
+   "caption": "Password tab with old and new password fields and a checklist of password requirements.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp9f1xx9btv52p4tev-sm-9f1a5ed8.webp",
    "position": 321,
-   "caption": "Subscription tab showing the current monthly plan, upgrade offer, saved Visa card and billing info."
+   "caption": "Subscription tab showing the current monthly plan, upgrade offer, saved Visa card and billing info.",
+   "types": [
+    "Billing",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppjpshszdfdr7zfrmp-sm-2c262a01.webp",
    "position": 322,
-   "caption": "Notifications tab with mobile and Slack app channel cards and reminder settings with a time dropdown."
+   "caption": "Notifications tab with mobile and Slack app channel cards and reminder settings with a time dropdown.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppc7eehv10je1kt4tp-sm-7202b941.webp",
    "position": 323,
-   "caption": "Account settings tab with username and email fields and the learning toggles switched off."
+   "caption": "Account settings tab with username and email fields and the learning toggles switched off.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppzk3tvk52ag4vhgx6-sm-80071e06.webp",
    "position": 324,
-   "caption": "Account settings with a newly typed username and the Save link now active."
+   "caption": "Account settings with a newly typed username and the Save link now active.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp3hpk56rpzqymy3kb-sm-66657cfe.webp",
    "position": 325,
-   "caption": "Account settings with the edited username and topic snippets and sound effects toggles turned on."
+   "caption": "Account settings with the edited username and topic snippets and sound effects toggles turned on.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp131582zpgpa9bbk1-sm-06866ef9.webp",
    "position": 326,
-   "caption": "Account settings with a toast confirming the profile was updated and the new profile URL shown."
+   "caption": "Account settings with a toast confirming the profile was updated and the new profile URL shown.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp7cnh9ssykjhcktvz-sm-d27e0615.webp",
    "position": 327,
-   "caption": "Password settings tab with old and new password fields and a checklist of password rules."
+   "caption": "Password settings tab with old and new password fields and a checklist of password rules.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp6cy2wmt7c6m9acjx-sm-73c28834.webp",
    "position": 328,
-   "caption": "Password settings with cleared fields and a toast confirming the password was updated."
+   "caption": "Password settings with cleared fields and a toast confirming the password was updated.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppm08gqgavrjw814fc-sm-53956e53.webp",
    "position": 329,
-   "caption": "Billing and subscription settings displaying payment method, billing details, and a cancel option."
+   "caption": "Billing and subscription settings displaying payment method, billing details, and a cancel option.",
+   "types": [
+    "Billing",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppwq2fme9ww3tabbs7-sm-811cba3c.webp",
    "position": 330,
-   "caption": "Subscription cancellation survey dialog prompting the user to select reasons before leaving."
+   "caption": "Subscription cancellation survey dialog prompting the user to select reasons before leaving.",
+   "types": [
+    "Feedback",
+    "Cancel"
+   ],
+   "elements": [
+    "Radio Button",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp7k5gyty28bd0debe-sm-6da713f8.webp",
    "position": 331,
-   "caption": "Cancellation survey modal with an option selected, follow-up radio buttons, and a text field."
+   "caption": "Cancellation survey modal with an option selected, follow-up radio buttons, and a text field.",
+   "types": [
+    "Feedback",
+    "Cancel"
+   ],
+   "elements": [
+    "Radio Button",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp2yywetmvh0xb4zr3-sm-02852193.webp",
    "position": 332,
-   "caption": "Completed exit survey dialog with text feedback entered and an active continue button."
+   "caption": "Completed exit survey dialog with text feedback entered and an active continue button.",
+   "types": [
+    "Feedback",
+    "Cancel"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppr1dx0hppe05tr059-sm-04c1466c.webp",
    "position": 333,
-   "caption": "Confirmation dialog warning the user about losing access before finalizing cancellation."
+   "caption": "Confirmation dialog warning the user about losing access before finalizing cancellation.",
+   "types": [
+    "Confirmation",
+    "Cancel"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppt5836daf89w9q874-sm-ff51b4e9.webp",
    "position": 334,
-   "caption": "Subscription settings showing a canceled plan status with a reactivate button."
+   "caption": "Subscription settings showing a canceled plan status with a reactivate button.",
+   "types": [
+    "Billing",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppv16sct8494ajb72r-sm-f953d1ef.webp",
    "position": 335,
-   "caption": "Lower section of billing settings showing payment details, invoice history, and reactivate option."
+   "caption": "Lower section of billing settings showing payment details, invoice history, and reactivate option.",
+   "types": [
+    "Billing"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppac3t31nyr9tnzzqv-sm-0cc13c81.webp",
    "position": 336,
-   "caption": "Slack authorization page asking to allow access, with a workspace dropdown and a permissions summary."
+   "caption": "Slack authorization page asking to allow access, with a workspace dropdown and a permissions summary.",
+   "types": [
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp58raex0g2rjth332-sm-4dd082f8.webp",
    "position": 337,
-   "caption": "Slack authorization page with the permission row expanded to show sending messages as the app."
+   "caption": "Slack authorization page with the permission row expanded to show sending messages as the app.",
+   "types": [
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppk6yrxma44q4bnkh7-sm-c12ec4d2.webp",
    "position": 338,
-   "caption": "Centered message confirming Slack was connected, with a button to return to Slack."
+   "caption": "Centered message confirming Slack was connected, with a button to return to Slack.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pprwmkfc3awmtssvcf-sm-7fd01519.webp",
    "position": 339,
-   "caption": "Notification settings tab with mobile app QR code, reminder channel toggles and a reminder time picker."
+   "caption": "Notification settings tab with mobile app QR code, reminder channel toggles and a reminder time picker.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1mgv0tp98r1sc3na-sm-8911e2b4.webp",
    "position": 340,
-   "caption": "Notification settings with an overflow menu open offering to disable email, Slack or all notifications."
+   "caption": "Notification settings with an overflow menu open offering to disable email, Slack or all notifications.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppaf1mv7ezgzvhj4kp-sm-f7c1693d.webp",
    "position": 341,
-   "caption": "Notification settings with email channel buttons showing loading dots while being disabled."
+   "caption": "Notification settings with email channel buttons showing loading dots while being disabled.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppa0np8v5e2g0hd4fr-sm-013ca1ec.webp",
    "position": 342,
-   "caption": "Notification settings listing reminders with email, mobile and Slack channel buttons and a reminder time."
+   "caption": "Notification settings listing reminders with email, mobile and Slack channel buttons and a reminder time.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppdsb2am8r18n7fezd-sm-701107df.webp",
    "position": 343,
-   "caption": "Login form with Google sign-in, other options, and email and password fields filled in."
+   "caption": "Login form with Google sign-in, other options, and email and password fields filled in.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp9xrke0cv9cvyh39h-sm-0ecce175.webp",
    "position": 344,
-   "caption": "Login form with red-outlined fields and an invalid email or password error message."
+   "caption": "Login form with red-outlined fields and an invalid email or password error message.",
+   "types": [
+    "Login",
+    "Error"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppsf2b4jmrc1xb79an-sm-6365b41b.webp",
    "position": 345,
-   "caption": "Login form with the password re-entered after an error, ready to continue."
+   "caption": "Login form with the password re-entered after an error, ready to continue.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppswyv9a4n9kenmktz-sm-3e13baf9.webp",
    "position": 346,
-   "caption": "Yellow discount popup offering 25% off Pro membership with a countdown timer over the dashboard."
+   "caption": "Yellow discount popup offering 25% off Pro membership with a countdown timer over the dashboard.",
+   "types": [
+    "Promotions and Rewards",
+    "Subscription and Paywall",
+    "Timer and Clock"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppza7fzzm6z3zk4wj5-sm-0a8a3904.webp",
    "position": 347,
-   "caption": "Learning dashboard with course progress, recommended courses, streak tracker and league ranking."
+   "caption": "Learning dashboard with course progress, recommended courses, streak tracker and league ranking.",
+   "types": [
+    "Home",
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp8e8vc6ed2vhmawpg-sm-aa8f51f2.webp",
    "position": 348,
-   "caption": "Forgot password form with an email field and a purple button to send a reset link."
+   "caption": "Forgot password form with an email field and a purple button to send a reset link.",
+   "types": [
+    "Forgot Password"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp3bv51eaccwm41ser-sm-f189ade5.webp",
    "position": 349,
-   "caption": "Reset email sent message with a resend link and a success toast in the bottom corner."
+   "caption": "Reset email sent message with a resend link and a success toast in the bottom corner.",
+   "types": [
+    "Acknowledgement and Success",
+    "Forgot Password"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp23y4026nwq2frnq9-sm-f80034d1.webp",
    "position": 350,
-   "caption": "Empty new password form with password and confirm fields, show icons and a save button."
+   "caption": "Empty new password form with password and confirm fields, show icons and a save button.",
+   "types": [
+    "Forgot Password"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp7kevwczn7t460tke-sm-6d81f4a7.webp",
    "position": 351,
-   "caption": "New password form with masked password and confirmation filled in, ready to save."
+   "caption": "New password form with masked password and confirmation filled in, ready to save.",
+   "types": [
+    "Forgot Password"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp5j5aycbskdf9drem-sm-5681c5d8.webp",
    "position": 352,
-   "caption": "Password updated confirmation message with a back to login button."
+   "caption": "Password updated confirmation message with a back to login button.",
+   "types": [
+    "Acknowledgement and Success",
+    "Forgot Password"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp64139g4jps8eqrw8-sm-16424f02.webp",
    "position": 353,
-   "caption": "Marketing landing page for team education with a bold headline, demo and trial buttons, and client logos."
+   "caption": "Marketing landing page for team education with a bold headline, demo and trial buttons, and client logos.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp36gzr683y86z9nj1-sm-c8ef466d.webp",
    "position": 354,
-   "caption": "Free 14-day trial signup with a Google option, business email field and trusted company logos."
+   "caption": "Free 14-day trial signup with a Google option, business email field and trusted company logos.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp0phve6tfcsy31mc7-sm-621845c8.webp",
    "position": 355,
-   "caption": "Account creation form with Google sign-in, other options button and an email address field."
+   "caption": "Account creation form with Google sign-in, other options button and an email address field.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppscpk3s49zjwtmyrb-sm-9dd75446.webp",
    "position": 356,
-   "caption": "Password creation field with a show toggle and a checklist of unmet password requirements."
+   "caption": "Password creation field with a show toggle and a checklist of unmet password requirements.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppnkfc0eqhxgtzhyks-sm-dc8fc171.webp",
    "position": 357,
-   "caption": "Filled password field with all strength requirements checked in green before creating a trial account."
+   "caption": "Filled password field with all strength requirements checked in green before creating a trial account.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp445hjyrq5chh70j0-sm-28427515.webp",
    "position": 358,
-   "caption": "Team setup form with logo upload, company name, website and brand color fields under a progress bar."
+   "caption": "Team setup form with logo upload, company name, website and brand color fields under a progress bar.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp34qtjv81kjq1grg4-sm-0fcb99ba.webp",
    "position": 359,
-   "caption": "Team setup form showing an uploaded profile image beside empty company, website and brand color fields."
+   "caption": "Team setup form showing an uploaded profile image beside empty company, website and brand color fields.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1ps6tfvb2vpm9tmc-sm-47b67b3d.webp",
    "position": 360,
-   "caption": "Completed team setup form with company name, website and purple brand color, and an active Continue button."
+   "caption": "Completed team setup form with company name, website and purple brand color, and an active Continue button.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pppj9qv6j3efhc0821-sm-8e32ea2b.webp",
    "position": 361,
-   "caption": "Onboarding step asking for your role with an empty dropdown, a progress bar and a disabled Continue button."
+   "caption": "Onboarding step asking for your role with an empty dropdown, a progress bar and a disabled Continue button.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pppwsyg9vyp5ny3486-sm-14accd31.webp",
    "position": 362,
-   "caption": "Role question with UX Manager selected in a dropdown and an active Continue button with an Enter hint."
+   "caption": "Role question with UX Manager selected in a dropdown and an active Continue button with an Enter hint.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppt4mfg9e7qyyatg3v-sm-7b5b723d.webp",
    "position": 363,
-   "caption": "Teams welcome page with an onboarding checklist that is 75% complete, with ticked-off steps and a sidebar."
+   "caption": "Teams welcome page with an onboarding checklist that is 75% complete, with ticked-off steps and a sidebar.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Goal and Task",
+    "Home",
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppy490q0wxnzmvt1mt-sm-16ef4cca.webp",
    "position": 364,
-   "caption": "Expanded checklist item prompting you to send your first assignment, plus Help Center and demo cards."
+   "caption": "Expanded checklist item prompting you to send your first assignment, plus Help Center and demo cards.",
+   "types": [
+    "Help and Support",
+    "Goal and Task"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp0txj63pbxqae63a7-sm-31e1ccf9.webp",
    "position": 365,
-   "caption": "Team dashboard with learning hours for this and the previous period, a line chart and a date range filter."
+   "caption": "Team dashboard with learning hours for this and the previous period, a line chart and a date range filter.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp4k4w8e7zwk0zdfmm-sm-71ed9f4e.webp",
    "position": 366,
-   "caption": "Organization performance dashboard with learning hours chart and time range filter."
+   "caption": "Organization performance dashboard with learning hours chart and time range filter.",
+   "types": [
+    "Home",
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pps25sqen8qnxx4vfb-sm-3467efd3.webp",
    "position": 367,
-   "caption": "Performance chart on an organization dashboard displaying hover tooltip values."
+   "caption": "Performance chart on an organization dashboard displaying hover tooltip values.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppnb5tvrww3h19vr2e-sm-c7be1a58.webp",
    "position": 368,
-   "caption": "Team overview section displaying skill radar graph, assignment progress, and adoption rate cards."
+   "caption": "Team overview section displaying skill radar graph, assignment progress, and adoption rate cards.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppca2kde10fmt02tw4-sm-0b781fdd.webp",
    "position": 369,
-   "caption": "Dashboard analytics cards showing team skill polygon, assignment completion, and fifty percent adoption."
+   "caption": "Dashboard analytics cards showing team skill polygon, assignment completion, and fifty percent adoption.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppzdbndxjyr7btafgn-sm-e28daba1.webp",
    "position": 370,
-   "caption": "Dashboard performance chart switched to the Pixels metric tab."
+   "caption": "Dashboard performance chart switched to the Pixels metric tab.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppaf550kqygnphc4ty-sm-1c3e589e.webp",
    "position": 371,
-   "caption": "Dashboard with an open timeframe dropdown menu showing date range options."
+   "caption": "Dashboard with an open timeframe dropdown menu showing date range options.",
+   "types": [
+    "Filter and Sort",
+    "Dashboard"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp47zqxzcpn781kgek-sm-662a67cb.webp",
    "position": 372,
-   "caption": "Performance dashboard filtered to show activity metrics for the last seven days."
+   "caption": "Performance dashboard filtered to show activity metrics for the last seven days.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppgyet3ze67tqnhw09-sm-68844b62.webp",
    "position": 373,
-   "caption": "Empty team assignments page with a folder placeholder, an All filter and a Create assignment button."
+   "caption": "Empty team assignments page with a folder placeholder, an All filter and a Create assignment button.",
+   "types": [
+    "Empty State",
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppec164h3k82x7jtav-sm-d868505b.webp",
    "position": 374,
-   "caption": "Team assignments table listing a course, assessment and PX goal with assignees, status, due dates and progress."
+   "caption": "Team assignments table listing a course, assessment and PX goal with assignees, status, due dates and progress.",
+   "types": [
+    "Goal and Task",
+    "Dashboard"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppwbpaz2p014mn65bd-sm-52aef031.webp",
    "position": 375,
-   "caption": "Create assignment dialog with content search, type chips and a list of design courses."
+   "caption": "Create assignment dialog with content search, type chips and a list of design courses.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppayqfsrnnj5sa2j4j-sm-70c6717c.webp",
    "position": 376,
-   "caption": "Create assignment dialog filtered to assessments, listing skill tests with popular tags."
+   "caption": "Create assignment dialog filtered to assessments, listing skill tests with popular tags.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppb0cdzc6cfn8x9nnq-sm-ea50a768.webp",
    "position": 377,
-   "caption": "Assignment setup dialog with selected module, organization or individual radios, due date and option."
+   "caption": "Assignment setup dialog with selected module, organization or individual radios, due date and option.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp8nx53zdc622z0re8-sm-f70a6140.webp",
    "position": 378,
-   "caption": "Calendar popover for picking a due date over the create assignment dialog."
+   "caption": "Calendar popover for picking a due date over the create assignment dialog.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppmqeez6k5crj1qtt2-sm-caa5b023.webp",
    "position": 379,
-   "caption": "Calendar popover with a new due date of June 16 selected over the assignment dialog."
+   "caption": "Calendar popover with a new due date of June 16 selected over the assignment dialog.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppy86eff810d4ek2h8-sm-a9b9c33b.webp",
    "position": 380,
-   "caption": "Assignment setup dialog showing the updated due date of June 16, due in 38 days."
+   "caption": "Assignment setup dialog showing the updated due date of June 16, due in 38 days.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp731gf961pcvz7ckd-sm-5897656f.webp",
    "position": 381,
-   "caption": "Assignment setup dialog with auto-assign to new team members checkbox ticked."
+   "caption": "Assignment setup dialog with auto-assign to new team members checkbox ticked.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppnv6a4jwgem5abjqs-sm-fc7ed15e.webp",
    "position": 382,
-   "caption": "Publish assignment dialog asking to confirm sharing the assignment with team members."
+   "caption": "Publish assignment dialog asking to confirm sharing the assignment with team members.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1a97jsfqyg5g5r06-sm-069bb223.webp",
    "position": 383,
-   "caption": "Assignments table listing a new assessment with a success toast confirming the assignment was created."
+   "caption": "Assignments table listing a new assessment with a success toast confirming the assignment was created.",
+   "types": [
+    "Acknowledgement and Success",
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp7bn6zvpj5v9q644d-sm-6404f199.webp",
    "position": 384,
-   "caption": "Assignment detail with due date, status filters and a table of members showing completion status."
+   "caption": "Assignment detail with due date, status filters and a table of members showing completion status.",
+   "types": [
+    "Goal and Task",
+    "Progress"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppe4415zaaczsk23hc-sm-67d643a9.webp",
    "position": 385,
-   "caption": "Assignments table with an open row menu offering to edit the due date or delete the assignment."
+   "caption": "Assignments table with an open row menu offering to edit the due date or delete the assignment.",
+   "types": [
+    "Action Option",
+    "Goal and Task"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppwdcvc6xk9p3dwkv6-sm-2969b04c.webp",
    "position": 386,
-   "caption": "Edit due date dialog with a monthly calendar over the assignments list, plus Cancel and Save buttons."
+   "caption": "Edit due date dialog with a monthly calendar over the assignments list, plus Cancel and Save buttons.",
+   "types": [
+    "Edit",
+    "Date and Time"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppx3e6xrk4ckt445vj-sm-4415f23f.webp",
    "position": 387,
-   "caption": "Edit due date dialog with May 18 highlighted in the calendar before saving the change."
+   "caption": "Edit due date dialog with May 18 highlighted in the calendar before saving the change.",
+   "types": [
+    "Edit",
+    "Calendar",
+    "Date and Time"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pptrmk1x88djnn6tab-sm-d5326819.webp",
    "position": 388,
-   "caption": "Assignments table showing the updated May 18 due date and a toast confirming the edit."
+   "caption": "Assignments table showing the updated May 18 due date and a toast confirming the edit.",
+   "types": [
+    "Acknowledgement and Success",
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pph8c2nep1b7aadz5w-sm-b5f08f40.webp",
    "position": 389,
-   "caption": "Delete assignment dialog asking the user to type a confirmation phrase before deleting, over an assignments table."
+   "caption": "Delete assignment dialog asking the user to type a confirmation phrase before deleting, over an assignments table.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppcj1ramnd0487gkg4-sm-de96f3be.webp",
    "position": 390,
-   "caption": "Delete assignment dialog with the confirmation phrase typed in and a red delete button ready to press."
+   "caption": "Delete assignment dialog with the confirmation phrase typed in and a red delete button ready to press.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppz21nkcvfpncgkj4y-sm-0e4c85c0.webp",
    "position": 391,
-   "caption": "Assignments table with two remaining courses and a toast confirming the assignment was deleted."
+   "caption": "Assignments table with two remaining courses and a toast confirming the assignment was deleted.",
+   "types": [
+    "Acknowledgement and Success",
+    "Goal and Task"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp4f2e6dycyn6cr65t-sm-ca66f4c8.webp",
    "position": 392,
-   "caption": "Team reporting page with an empty skill graph placeholder, warning banner and Send reminder button."
+   "caption": "Team reporting page with an empty skill graph placeholder, warning banner and Send reminder button.",
+   "types": [
+    "Empty State",
+    "Dashboard"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppvggxsnv2c5wha1dd-sm-3886ba04.webp",
    "position": 393,
-   "caption": "Organization skill graph as a hexagonal radar chart comparing UX skill areas."
+   "caption": "Organization skill graph as a hexagonal radar chart comparing UX skill areas.",
+   "types": [
+    "Charts",
+    "Dashboard",
+    "Multi-Column Layout"
+   ],
+   "elements": [
+    "Tab",
+    "Divider"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppbpq5hn5mwxzanh34-sm-815453b1.webp",
    "position": 394,
-   "caption": "Radar skill chart above competency analysis bars for score, reliability and benchmark, plus role split."
+   "caption": "Radar skill chart above competency analysis bars for score, reliability and benchmark, plus role split.",
+   "types": [
+    "Charts",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppevvj9513rr1kyrv9-sm-fe87b56e.webp",
    "position": 395,
-   "caption": "Team learning overview with hours line chart, period comparison, date range menu and assignment bars."
+   "caption": "Team learning overview with hours line chart, period comparison, date range menu and assignment bars.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppchx0an7a3de6v4yp-sm-996337a1.webp",
    "position": 396,
-   "caption": "Assignment and unit completion stats at zero, with an empty activity feed and warning banner."
+   "caption": "Assignment and unit completion stats at zero, with an empty activity feed and warning banner.",
+   "types": [
+    "Empty State",
+    "Dashboard"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pph6fxexpkypby9zp0-sm-f6daa9d3.webp",
    "position": 397,
-   "caption": "Assignment and unit completion breakdowns above an activity feed showing a completed assessment."
+   "caption": "Assignment and unit completion breakdowns above an activity feed showing a completed assessment.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp96dxwvv62xfg2qxp-sm-9d9cbbbe.webp",
    "position": 398,
-   "caption": "Team reporting page with a toast confirming reminders sent over the empty skill graph placeholder."
+   "caption": "Team reporting page with a toast confirming reminders sent over the empty skill graph placeholder.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp9npq63me97sngk1v-sm-661597e0.webp",
    "position": 399,
-   "caption": "Team leaderboard with time range filter chips, a member filter field and an empty folder placeholder."
+   "caption": "Team leaderboard with time range filter chips, a member filter field and an empty folder placeholder.",
+   "types": [
+    "Empty State",
+    "Leaderboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppj92a4mq0zykark9x-sm-8c1a0a4e.webp",
    "position": 400,
-   "caption": "Team leaderboard table ranking one member by hours, with time range chips and a metric dropdown."
+   "caption": "Team leaderboard table ranking one member by hours, with time range chips and a metric dropdown.",
+   "types": [
+    "Leaderboard"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppbdwk7qtn5jaqrnte-sm-16cc6e84.webp",
    "position": 401,
-   "caption": "Candidate screening table listing assessment takers with completion dates, roles and color-coded scores."
+   "caption": "Candidate screening table listing assessment takers with completion dates, roles and color-coded scores.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp7yd082nyp7abj6wj-sm-2d1e7fe3.webp",
    "position": 402,
-   "caption": "Send assessment dialog with an assessment type role dropdown and a disabled send invite button."
+   "caption": "Send assessment dialog with an assessment type role dropdown and a disabled send invite button.",
+   "types": [
+    "Invite Teammates",
+    "Select"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppg1b4tgmhv9pcaz0b-sm-82148f41.webp",
    "position": 403,
-   "caption": "Send assessment dialog with Product Designer chosen, an invite link option and an email field."
+   "caption": "Send assessment dialog with Product Designer chosen, an invite link option and an email field.",
+   "types": [
+    "Invite Teammates",
+    "Share"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppqbvra57hert5p3n8-sm-eac04774.webp",
    "position": 404,
-   "caption": "Send assessment dialog with an entered candidate email and an enabled Send Invite button."
+   "caption": "Send assessment dialog with an entered candidate email and an enabled Send Invite button.",
+   "types": [
+    "Invite Teammates",
+    "Share"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppqcq6ntdg4zcy66cy-sm-49a6116c.webp",
    "position": 405,
-   "caption": "Candidate table with a newly added anonymous invitee and an invitation sent toast at the bottom."
+   "caption": "Candidate table with a newly added anonymous invitee and an invitation sent toast at the bottom.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppvqj2v1930b0zj732-sm-08e020e3.webp",
    "position": 406,
-   "caption": "Candidate screening table showing a pending anonymous Product Designer invitee without a score."
+   "caption": "Candidate screening table showing a pending anonymous Product Designer invitee without a score.",
+   "types": [
+    "Dashboard",
+    "Date and Time"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pppk2jad0bhxwyk7az-sm-aa2e3a16.webp",
    "position": 407,
-   "caption": "Send Assessment dialog with assessment type dropdown, invite link with copy button and email invite field."
+   "caption": "Send Assessment dialog with assessment type dropdown, invite link with copy button and email invite field.",
+   "types": [
+    "Invite and Refer Friends",
+    "Share"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppxb5pmbss3psq7s5v-sm-0d13bac0.webp",
    "position": 408,
-   "caption": "Send Assessment dialog with a toast confirming the invite link was copied to clipboard."
+   "caption": "Send Assessment dialog with a toast confirming the invite link was copied to clipboard.",
+   "types": [
+    "Acknowledgement and Success",
+    "Share"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppm5sat0qn9erty36y-sm-cfbf63df.webp",
    "position": 409,
-   "caption": "Candidate screening report with score, percentile bar chart and skill gap progress bars."
+   "caption": "Candidate screening report with score, percentile bar chart and skill gap progress bars.",
+   "types": [
+    "Charts",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp6h8frzq7ssfdbvfw-sm-42b4cd47.webp",
    "position": 410,
-   "caption": "Report details with skill gap bars, test invite and completion dates, and proctoring info."
+   "caption": "Report details with skill gap bars, test invite and completion dates, and proctoring info.",
+   "types": [
+    "Quiz",
+    "Charts",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp82xfb1f5jyz2rca9-sm-17cedd69.webp",
    "position": 411,
-   "caption": "Team members table with filter chips, role and level dropdowns, and an Invite Member button."
+   "caption": "Team members table with filter chips, role and level dropdowns, and an Invite Member button.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp7zt51m9xa29dzka3-sm-bc90bcb4.webp",
    "position": 412,
-   "caption": "Invite members dialog with a comma-separated email field, role dropdown and send invites button."
+   "caption": "Invite members dialog with a comma-separated email field, role dropdown and send invites button.",
+   "types": [
+    "Invite Teammates"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pprgr69j9jkne1nc3d-sm-b2262b92.webp",
    "position": 413,
-   "caption": "Invite members modal with an email address entered and member role selected before sending."
+   "caption": "Invite members modal with an email address entered and member role selected before sending.",
+   "types": [
+    "Invite Teammates"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppmbaqmevtxyz4rf09-sm-47bc5737.webp",
    "position": 414,
-   "caption": "Team members table showing a new invited row and an \"Invites have been sent\" toast."
+   "caption": "Team members table showing a new invited row and an \"Invites have been sent\" toast.",
+   "types": [
+    "Acknowledgement and Success",
+    "Invite Teammates"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppnhmyexd1se2csppx-sm-bb534512.webp",
    "position": 415,
-   "caption": "Team members table listing two members with role, level, permission dropdowns and pro access status."
+   "caption": "Team members table listing two members with role, level, permission dropdowns and pro access status.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp86jrv41d079p1j38-sm-74822696.webp",
    "position": 416,
-   "caption": "Team members table with role, level, permission dropdowns, pro access status and filter chips."
+   "caption": "Team members table with role, level, permission dropdowns, pro access status and filter chips.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp32sac357t39m5avk-sm-0fecbb18.webp",
    "position": 417,
-   "caption": "Members table with a seniority level set to Middle for one team member."
+   "caption": "Members table with a seniority level set to Middle for one team member.",
+   "types": [
+    "User / Group Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp32wpwkd3qf3kzpfk-sm-58fb3466.webp",
    "position": 418,
-   "caption": "Members table with a permissions dropdown offering Member or Admin access with descriptions."
+   "caption": "Members table with a permissions dropdown offering Member or Admin access with descriptions.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppbx7barpqwne3hh40-sm-391bcb07.webp",
    "position": 419,
-   "caption": "Confirmation dialog asking whether to make a team member an admin with billing control."
+   "caption": "Confirmation dialog asking whether to make a team member an admin with billing control.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppb13bzqy8m3w40at5-sm-1e5837c1.webp",
    "position": 420,
-   "caption": "Members table showing the updated Admin permission for a team member."
+   "caption": "Members table showing the updated Admin permission for a team member.",
+   "types": [
+    "User / Group Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppzag5kbdns8v35wpx-sm-1461505f.webp",
    "position": 421,
-   "caption": "Members table with a row actions menu to disable pro access, remove member or view profile."
+   "caption": "Members table with a row actions menu to disable pro access, remove member or view profile.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppcvsvdq3mv03ms79x-sm-c1aa0372.webp",
    "position": 422,
-   "caption": "Confirmation dialog asking to remove pro access from a team member."
+   "caption": "Confirmation dialog asking to remove pro access from a team member.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp2eq4a2z5v7h1strv-sm-1aa1810b.webp",
    "position": 423,
-   "caption": "Members table showing a team member's pro access now marked as Disabled."
+   "caption": "Members table showing a team member's pro access now marked as Disabled.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppsns1a2hpxwrarkfe-sm-ea77201c.webp",
    "position": 424,
-   "caption": "Team account settings with company logo upload, name, website and brand color fields, plus a delete team link."
+   "caption": "Team account settings with company logo upload, name, website and brand color fields, plus a delete team link.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppz4caf0trnd3vy85w-sm-8dfe69e9.webp",
    "position": 425,
-   "caption": "Squads tab empty state with emoji avatars inviting teams to request a demo for team segmentation."
+   "caption": "Squads tab empty state with emoji avatars inviting teams to request a demo for team segmentation.",
+   "types": [
+    "Empty State",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1cs8r9y78adr0x3c-sm-75f53744.webp",
    "position": 426,
-   "caption": "Team privacy settings with toggles for onboarding assessment, public profiles, email updates and job board access."
+   "caption": "Team privacy settings with toggles for onboarding assessment, public profiles, email updates and job board access.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppcc0vhncvrd1tat3t-sm-7ddebc5d.webp",
    "position": 427,
-   "caption": "Delete team dialog asking to type a confirmation phrase and tick an acknowledgement checkbox."
+   "caption": "Delete team dialog asking to type a confirmation phrase and tick an acknowledgement checkbox.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppc979qe8gh7xdtsy3-sm-94798391.webp",
    "position": 428,
-   "caption": "Delete team dialog with the confirmation phrase entered and acknowledgement box checked, ready to delete."
+   "caption": "Delete team dialog with the confirmation phrase entered and acknowledgement box checked, ready to delete.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp30hgtef9777gaq27-sm-dd69b072.webp",
    "position": 429,
-   "caption": "Learner home with an empty continue-learning card, bulletin board course, getting-started checklist and streak."
+   "caption": "Learner home with an empty continue-learning card, bulletin board course, getting-started checklist and streak.",
+   "types": [
+    "Home",
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppm49dxzmbagqe69dt-sm-4a2ec3b2.webp",
    "position": 430,
-   "caption": "Upgrade to Teams dialog listing checked plan benefits over an analytics dashboard, with continue to checkout."
+   "caption": "Upgrade to Teams dialog listing checked plan benefits over an analytics dashboard, with continue to checkout.",
+   "types": [
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppkmcxvwjxtkjfz0c4-sm-bdeb6f07.webp",
    "position": 431,
-   "caption": "Team dashboard with an account dropdown open listing Learning and Teams workspaces, profile and sign out."
+   "caption": "Team dashboard with an account dropdown open listing Learning and Teams workspaces, profile and sign out.",
+   "types": [
+    "Action Option",
+    "Dashboard"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppa7txh7vr1ery5d6y-sm-2494edd5.webp",
    "position": 432,
-   "caption": "Learner home with an empty continue learning card, bulletin board course, getting started checklist and streak."
+   "caption": "Learner home with an empty continue learning card, bulletin board course, getting started checklist and streak.",
+   "types": [
+    "Empty State",
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp6rr106rzv3jy641p-sm-1f651b8b.webp",
    "position": 433,
-   "caption": "Login form with Google sign-in, other options, empty email and password fields and a Continue button."
+   "caption": "Login form with Google sign-in, other options, empty email and password fields and a Continue button.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppds115mf3mt6zymgw-sm-dd7291a5.webp",
    "position": 434,
-   "caption": "Login form with filled email and masked password, Google sign-in option and a Continue button."
+   "caption": "Login form with filled email and masked password, Google sign-in option and a Continue button.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp7xxbabapmbexbe53-sm-a3522139.webp",
    "position": 435,
-   "caption": "Team dashboard loading with grey skeleton blocks and a placeholder chart beside the sidebar."
+   "caption": "Team dashboard loading with grey skeleton blocks and a placeholder chart beside the sidebar.",
+   "types": [
+    "Loading",
+    "Dashboard"
+   ],
+   "elements": [
+    "Skeleton"
+   ]
   },
   {
    "file": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppsts1nz2bar56m4kh-sm-462cdc40.webp",
    "position": 436,
-   "caption": "Organization dashboard with learning hours stats, a line chart, date range filter and sidebar navigation."
+   "caption": "Organization dashboard with learning hours stats, a line chart, date range filter and sidebar navigation.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   }
  ]
 }

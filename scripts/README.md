@@ -10,6 +10,7 @@ Everything used to collect and rebuild this repo. Python 3 standard library only
 | 3a | `crawl_app_screens.py --small` | `/api/apps/<slug>/screens` while signed in (cookie in `.pixlpin-cookie`, gitignored) | `output/app_screens/<slug>.json` (resumable) |
 | 3b | `import_app_screens.py` | `output/app_screens/` | `output/app_screens.csv` |
 | 3c | `download_media.py output/app_screens.csv media` | `output/app_screens.csv` | `media/apps/` |
+| 3d | `build_screen_taxonomy.py` | `raw/app.html` (a saved pixlpin app page) | `data/screen_taxonomy.json`, `mcp/eval_flows.json` |
 | 4 | `build_index.py .` | `output/*.csv` | `gallery/data.json` for the local gallery |
 | 5 | `build_ai_index.py` | `output/*.csv` | `data/`, `media/**/meta.json`, `tags/`, `creators/` |
 | 6 | `build_catalogue.py` | `gallery/data.json` | `catalogue/`, `wiki/` |

@@ -14,2292 +14,4775 @@
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppwddkan4phjq1hahj-lg-c246c29f.webp",
    "position": 1,
-   "caption": "App logo centered on a dark green background."
+   "caption": "App logo centered on a dark green background.",
+   "types": [],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppn5edsvfkq8j7f4nk-lg-cebf45b6.webp",
    "position": 2,
-   "caption": "Welcome screen showcasing credit and debit cards with buttons to sign up or log in."
+   "caption": "Welcome screen showcasing credit and debit cards with buttons to sign up or log in.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppkh89v1pxyvmh95x3-lg-9434873f.webp",
    "position": 3,
-   "caption": "Feature intro screen highlighting peer-to-peer payments with sign up and log in options."
+   "caption": "Feature intro screen highlighting peer-to-peer payments with sign up and log in options.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp5tj8a74z205p69yv-lg-c4068896.webp",
    "position": 4,
-   "caption": "Account setup step to enter legal first name, last name, and email address."
+   "caption": "Account setup step to enter legal first name, last name, and email address.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppk99mjg7frek50qy8-lg-1fdad7a7.webp",
    "position": 5,
-   "caption": "Completed name and email input form with an active Next button during account creation."
+   "caption": "Completed name and email input form with an active Next button during account creation.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppeh31ze0nesf06602-lg-5204b866.webp",
    "position": 6,
-   "caption": "Phone number input screen with legal consent text and an inactive Next button."
+   "caption": "Phone number input screen with legal consent text and an inactive Next button.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppccmzf3zx1g5h5mtt-lg-6e04de9e.webp",
    "position": 7,
-   "caption": "Mobile phone entry screen with a filled number and an active confirmation button."
+   "caption": "Mobile phone entry screen with a filled number and an active confirmation button.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppd2qwtwmjk5v5t9fh-lg-8032536f.webp",
    "position": 8,
-   "caption": "SMS verification code entry screen with a resend countdown timer."
+   "caption": "SMS verification code entry screen with a resend countdown timer.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppkmjty9b167dbmvny-lg-a9832f9c.webp",
    "position": 9,
-   "caption": "SMS verification code input field with a countdown timer to resend."
+   "caption": "SMS verification code input field with a countdown timer to resend.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp72rn0vazne5pf87n-lg-72005205.webp",
    "position": 10,
-   "caption": "Card offer screen highlighting benefits like fee-free banking alongside a card preview."
+   "caption": "Card offer screen highlighting benefits like fee-free banking alongside a card preview.",
+   "types": [
+    "Feature Info",
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppdg7h2n7j4rtst0k0-lg-e5831652.webp",
    "position": 11,
-   "caption": "Bottom sheet overlay displaying a card preview with color options to customize the card."
+   "caption": "Bottom sheet overlay displaying a card preview with color options to customize the card.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Color Picker",
+    "Tile",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp1evwthmfv2v7zbjk-lg-784d2292.webp",
    "position": 12,
-   "caption": "Password creation screen with a text field and character requirement guidelines."
+   "caption": "Password creation screen with a text field and character requirement guidelines.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pprb1vnqjt54nr700b-lg-cac8f7e6.webp",
    "position": 13,
-   "caption": "Password creation screen showing typed characters, a weak strength bar, and guidance."
+   "caption": "Password creation screen showing typed characters, a weak strength bar, and guidance.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppm8ypb18by5rpaa8k-lg-62ed4ee6.webp",
    "position": 14,
-   "caption": "Password creation screen showing a strong password strength indicator and active next button."
+   "caption": "Password creation screen showing a strong password strength indicator and active next button.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppq0ceg1p95e6fhfx8-lg-52fd6a4d.webp",
    "position": 15,
-   "caption": "Employment and income details form featuring expandable question fields."
+   "caption": "Employment and income details form featuring expandable question fields.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppagxjme9xre3pj62n-lg-501fd356.webp",
    "position": 16,
-   "caption": "Expanded dropdown menu showing income source options on an account setup form."
+   "caption": "Expanded dropdown menu showing income source options on an account setup form.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pppgn34vqnafc5qaz5-lg-7a04b0ff.webp",
    "position": 17,
-   "caption": "Dropdown selections for income source, occupation, annual income range, and referral source."
+   "caption": "Dropdown selections for income source, occupation, annual income range, and referral source.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp9wa1jawt6fn0vswy-lg-49c65365.webp",
    "position": 18,
-   "caption": "Loading screen with a padlock illustration displaying an account security message."
+   "caption": "Loading screen with a padlock illustration displaying an account security message.",
+   "types": [
+    "Feature Info",
+    "Loading"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppywqvnw0e4r66jn7h-lg-b8cda9a6.webp",
    "position": 19,
-   "caption": "Form with empty fields to enter and confirm Social Security Number for identity check."
+   "caption": "Form with empty fields to enter and confirm Social Security Number for identity check.",
+   "types": [
+    "Account Setup",
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppvtja9thrj16wj763-lg-d2572bac.webp",
    "position": 20,
-   "caption": "Masked entry fields for Social Security Number confirmation with an enabled agree button."
+   "caption": "Masked entry fields for Social Security Number confirmation with an enabled agree button.",
+   "types": [
+    "Account Setup",
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppsyg88qdxydv93e87-sm-7809eeaa.webp",
    "position": 21,
-   "caption": "Social Security Number entry screen showing an error banner for too many attempts."
+   "caption": "Social Security Number entry screen showing an error banner for too many attempts.",
+   "types": [
+    "Verification",
+    "Error"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppvzvr0v1cmpzfn0rd-sm-cfa3835f.webp",
    "position": 22,
-   "caption": "Terms of service screen with multiple unchecked legal agreement checkboxes."
+   "caption": "Terms of service screen with multiple unchecked legal agreement checkboxes.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppscb9nm0gf96fpgf3-sm-88c082d7.webp",
    "position": 23,
-   "caption": "Terms of service screen with all legal agreement checkboxes checked and active submit."
+   "caption": "Terms of service screen with all legal agreement checkboxes checked and active submit.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppe570zqv7tt5mew35-sm-de65b67d.webp",
    "position": 24,
-   "caption": "Identity verification overview outlining steps to photograph an ID and take a selfie."
+   "caption": "Identity verification overview outlining steps to photograph an ID and take a selfie.",
+   "types": [
+    "Verification",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pprdb65jzarc1rannp-sm-37c4759f.webp",
    "position": 25,
-   "caption": "Onboarding screen stating account is waiting, featuring an illustration of a commuter on a train."
+   "caption": "Onboarding screen stating account is waiting, featuring an illustration of a commuter on a train.",
+   "types": [
+    "Account Setup",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppc08w2p09xdg4gqn5-sm-fdb45c0e.webp",
    "position": 26,
-   "caption": "Goal selection screen asking what is important, with options for credit, savings, and paycheck."
+   "caption": "Goal selection screen asking what is important, with options for credit, savings, and paycheck.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppqtgjtwmktk730esk-sm-77c09946.webp",
    "position": 27,
-   "caption": "Virtual card preview screen prompting the user to add their card to Apple Wallet."
+   "caption": "Virtual card preview screen prompting the user to add their card to Apple Wallet.",
+   "types": [
+    "Feature Info",
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppam0mh74vwnmpbh47-sm-ece0cd1b.webp",
    "position": 28,
-   "caption": "Selection list of options to add money, including direct deposit, Apple Pay, and debit card."
+   "caption": "Selection list of options to add money, including direct deposit, Apple Pay, and debit card.",
+   "types": [
+    "Payment Method",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppeynrk156qdf6fa4v-sm-8de018d4.webp",
    "position": 29,
-   "caption": "Promotional screen highlighting perks for setting up direct deposit with Chime+."
+   "caption": "Promotional screen highlighting perks for setting up direct deposit with Chime+.",
+   "types": [
+    "Feature Info",
+    "Promotions and Rewards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppytjpnsb9rk2sdppn-sm-81b4f8b1.webp",
    "position": 30,
-   "caption": "Direct deposit setup screen showing routing and account numbers with copy actions."
+   "caption": "Direct deposit setup screen showing routing and account numbers with copy actions.",
+   "types": [
+    "Account Setup",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppw6h1m9gkq4mqfd25-sm-66ad836e.webp",
    "position": 31,
-   "caption": "Referral program screen promoting cash bonuses for inviting coworkers or friends."
+   "caption": "Referral program screen promoting cash bonuses for inviting coworkers or friends.",
+   "types": [
+    "Promotions and Rewards",
+    "Invite and Refer Friends"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pprpc301vp26fakf1m-sm-e9824005.webp",
    "position": 32,
-   "caption": "Transition screen displaying a green circle with the text 'Make yourself at home'."
+   "caption": "Transition screen displaying a green circle with the text 'Make yourself at home'.",
+   "types": [
+    "Acknowledgement and Success",
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppsaxrfme60hcdda30-sm-449e3b25.webp",
    "position": 33,
-   "caption": "Passkey setup modal overlaying the home dashboard."
+   "caption": "Passkey setup modal overlaying the home dashboard.",
+   "types": [
+    "Account Setup",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp2zrhmag29c6y07cm-sm-d10aab87.webp",
    "position": 34,
-   "caption": "Banking home dashboard showing balance, savings APY, promotional cards, and navigation bar."
+   "caption": "Banking home dashboard showing balance, savings APY, promotional cards, and navigation bar.",
+   "types": [
+    "Wallet and Balance",
+    "Home"
+   ],
+   "elements": [
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppeyhnk454qaerp77f-sm-2ac29de7.webp",
    "position": 35,
-   "caption": "Legal disclosures modal overlay during signup."
+   "caption": "Legal disclosures modal overlay during signup.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pppa2qtj9wche6pbsy-sm-8a7774d3.webp",
    "position": 36,
-   "caption": "Instructions on placing ID inside the frame with an illustration and navigation buttons."
+   "caption": "Instructions on placing ID inside the frame with an illustration and navigation buttons.",
+   "types": [
+    "Verification",
+    "Feature Info"
+   ],
+   "elements": [
+    "Button",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppzhgaygrdekk741fr-sm-a6e71afc.webp",
    "position": 37,
-   "caption": "Tips for legible ID photo capture with comparison examples and start button."
+   "caption": "Tips for legible ID photo capture with comparison examples and start button.",
+   "types": [
+    "Verification",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp2my087x4rgf7j72r-sm-af44709f.webp",
    "position": 38,
-   "caption": "Camera viewfinder prompt to scan the front of the ID document."
+   "caption": "Camera viewfinder prompt to scan the front of the ID document.",
+   "types": [
+    "Verification"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppd4ta0npvhfm2tegm-sm-2fc9995d.webp",
    "position": 39,
-   "caption": "Camera scanner showing a lighting warning overlay for dark conditions."
+   "caption": "Camera scanner showing a lighting warning overlay for dark conditions.",
+   "types": [
+    "Error"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppebwx67mv46zm533w-sm-82281fd6.webp",
    "position": 40,
-   "caption": "Camera viewfinder with a highlighted green border indicating successful capture."
+   "caption": "Camera viewfinder with a highlighted green border indicating successful capture.",
+   "types": [
+    "Verification"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppj3kjm5t4ynfp45mb-sm-7a4c4eaf.webp",
    "position": 41,
-   "caption": "Progress bar showing upload status after capturing an ID photo."
+   "caption": "Progress bar showing upload status after capturing an ID photo.",
+   "types": [
+    "Verification",
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pprx98thny0yr8x9bg-sm-3f2962bb.webp",
    "position": 42,
-   "caption": "Photo review screen with readability guidelines and action buttons to retake or continue."
+   "caption": "Photo review screen with readability guidelines and action buttons to retake or continue.",
+   "types": [
+    "Verification",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppb022avy371zh7n6a-sm-d8370a1d.webp",
    "position": 43,
-   "caption": "Instruction screen to scan the back side of the ID card with an illustration."
+   "caption": "Instruction screen to scan the back side of the ID card with an illustration.",
+   "types": [
+    "Verification",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pps33zk523qs8cadgf-sm-5224ad94.webp",
    "position": 44,
-   "caption": "Instructions for taking a selfie with an illustration showing proper lighting and appearance."
+   "caption": "Instructions for taking a selfie with an illustration showing proper lighting and appearance.",
+   "types": [
+    "Account Setup",
+    "Verification"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp93m8pc982wbswsgv-sm-a1ea39c3.webp",
    "position": 45,
-   "caption": "Loading screen with a circular progress indicator displaying an uploading status."
+   "caption": "Loading screen with a circular progress indicator displaying an uploading status.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pphzpg1h0shkwhtvpg-sm-9b16efd3.webp",
    "position": 46,
-   "caption": "Identity verification overview explaining steps to verify with a photo ID and selfie."
+   "caption": "Identity verification overview explaining steps to verify with a photo ID and selfie.",
+   "types": [
+    "Verification",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pps1b5dn0pd3zpd1c9-sm-03e64fc0.webp",
    "position": 47,
-   "caption": "Troubleshooting tips showing common issues and solutions when scanning an ID card."
+   "caption": "Troubleshooting tips showing common issues and solutions when scanning an ID card.",
+   "types": [
+    "Verification",
+    "Help and Support"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppv1kmtgtvsjxan1f1-sm-e09701a4.webp",
    "position": 48,
-   "caption": "Bottom sheet prompting email address verification over the home balance screen."
+   "caption": "Bottom sheet prompting email address verification over the home balance screen.",
+   "types": [
+    "Verification",
+    "Home"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp50f7nbqfyty1kxgj-sm-3799702e.webp",
    "position": 49,
-   "caption": "Welcome screen introducing Chime+ membership with an explore benefits button."
+   "caption": "Welcome screen introducing Chime+ membership with an explore benefits button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppxpq0rjtbksrwetfj-sm-ee5a33e1.webp",
    "position": 50,
-   "caption": "Home dashboard displaying available balance, savings APY, and a promotion card."
+   "caption": "Home dashboard displaying available balance, savings APY, and a promotion card.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Wallet and Balance",
+    "Home",
+    "Progress"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppr5xxcashhzff7bvp-sm-6e3a02ec.webp",
    "position": 51,
-   "caption": "Home dashboard displaying account balance and an Apple Pay integration banner."
+   "caption": "Home dashboard displaying account balance and an Apple Pay integration banner.",
+   "types": [
+    "Wallet and Balance",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppx7v5qn12w0ws90s9-sm-9ebd5934.webp",
    "position": 52,
-   "caption": "Home dashboard displaying account balances and a bill payment promotion card."
+   "caption": "Home dashboard displaying account balances and a bill payment promotion card.",
+   "types": [
+    "Wallet and Balance",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp97hnhtwkttepk0q4-sm-5d7010ab.webp",
    "position": 53,
-   "caption": "Banking dashboard displaying balances and financial tool summary tiles."
+   "caption": "Banking dashboard displaying balances and financial tool summary tiles.",
+   "types": [
+    "Home",
+    "Dashboard"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppprs5bfzeq1qzf89m-sm-768cdd4b.webp",
    "position": 54,
-   "caption": "Home dashboard with overdraft coverage status and a Chime+ promotional banner."
+   "caption": "Home dashboard with overdraft coverage status and a Chime+ promotional banner.",
+   "types": [
+    "Wallet and Balance",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppbrfcgqa9ty3xn7ff-sm-dd07f2cd.webp",
    "position": 55,
-   "caption": "Financial tools overview with spending metrics and a list of discoverable services."
+   "caption": "Financial tools overview with spending metrics and a list of discoverable services.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppbvdwn28yge6meh7n-sm-f5463884.webp",
    "position": 56,
-   "caption": "Financial perks and services menu with an invite friends banner at the bottom."
+   "caption": "Financial perks and services menu with an invite friends banner at the bottom.",
+   "types": [
+    "Promotions and Rewards",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppspzj19dy3cyszpvx-sm-f4958703.webp",
    "position": 57,
-   "caption": "Account setup checklist showing onboarding progress and pending activation steps."
+   "caption": "Account setup checklist showing onboarding progress and pending activation steps.",
+   "types": [
+    "Account Setup",
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppe56yk9eqwa58bzs1-sm-8a48199f.webp",
    "position": 58,
-   "caption": "Account checklist reflecting updated progress with completed tasks checked off."
+   "caption": "Account checklist reflecting updated progress with completed tasks checked off.",
+   "types": [
+    "Account Setup",
+    "Guided Tour and Tutorial",
+    "Progress"
+   ],
+   "elements": [
+    "Badge",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp9e0jegwafg1rh5fh-sm-cbd770e0.webp",
    "position": 59,
-   "caption": "Card selection list displaying available credit and debit cards to activate."
+   "caption": "Card selection list displaying available credit and debit cards to activate.",
+   "types": [
+    "Payment Method",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppas709802h9skf34y-sm-b08b032b.webp",
    "position": 60,
-   "caption": "PIN creation form with empty digit entry boxes and a numeric keypad."
+   "caption": "PIN creation form with empty digit entry boxes and a numeric keypad.",
+   "types": [
+    "Account Setup",
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppww5aa4zr3dfbyt9e-sm-be4220e5.webp",
    "position": 61,
-   "caption": "Completed four-digit PIN entry with an active confirmation button and number pad."
+   "caption": "Completed four-digit PIN entry with an active confirmation button and number pad.",
+   "types": [
+    "Account Setup",
+    "Set"
+   ],
+   "elements": [
+    "Button",
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppvb6efh11f6m2z028-sm-2e4525f4.webp",
    "position": 62,
-   "caption": "Success message confirming that the newly created PIN is ready to use."
+   "caption": "Success message confirming that the newly created PIN is ready to use.",
+   "types": [
+    "Acknowledgement and Success",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppr305msqh68c2hndb-sm-0a7bb5c4.webp",
    "position": 63,
-   "caption": "Prompt to turn on Safer Credit Building with a calendar illustration and action buttons."
+   "caption": "Prompt to turn on Safer Credit Building with a calendar illustration and action buttons.",
+   "types": [
+    "Action Option",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp2x2vfwgdmwy13wzv-sm-597d2ac1.webp",
    "position": 64,
-   "caption": "Confirmation bottom sheet asking whether to skip enabling Safer Credit Building."
+   "caption": "Confirmation bottom sheet asking whether to skip enabling Safer Credit Building.",
+   "types": [
+    "Action Option",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp8mn79394gdvz5zwg-sm-5bd9934e.webp",
    "position": 65,
-   "caption": "Credit score dashboard showing FICO score, score factors, and credit improvement tips."
+   "caption": "Credit score dashboard showing FICO score, score factors, and credit improvement tips.",
+   "types": [
+    "Dashboard",
+    "Progress"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppv1zhc5xhvjbfjmgs-sm-ef2d3c85.webp",
    "position": 66,
-   "caption": "Informational article outlining the terms and operation of Safer Credit Building."
+   "caption": "Informational article outlining the terms and operation of Safer Credit Building.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppckb6b920ygrx5w2k-sm-3b4476bd.webp",
    "position": 67,
-   "caption": "Scrolled informational text regarding Safer Credit Building automatic payment policies."
+   "caption": "Scrolled informational text regarding Safer Credit Building automatic payment policies.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp5wgy7hbk6wpjm8xc-sm-c8373fa3.webp",
    "position": 68,
-   "caption": "Numeric keypad for entering an amount to deposit using Apple Pay."
+   "caption": "Numeric keypad for entering an amount to deposit using Apple Pay.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp1b65e5zghh2tsns6-sm-657addf1.webp",
    "position": 69,
-   "caption": "Amount entry showing two dollars entered along with a five-dollar minimum notice."
+   "caption": "Amount entry showing two dollars entered along with a five-dollar minimum notice.",
+   "types": [
+    "Error"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pph0mxn04md2ffnkps-sm-29d12071.webp",
    "position": 70,
-   "caption": "Deposit amount screen showing five dollars entered and ready for Apple Pay checkout."
+   "caption": "Deposit amount screen showing five dollars entered and ready for Apple Pay checkout.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pptptztq22ypz75r9d-sm-0c618f1a.webp",
    "position": 71,
-   "caption": "Main account dashboard displaying available balance, savings card, and financial tools."
+   "caption": "Main account dashboard displaying available balance, savings card, and financial tools.",
+   "types": [
+    "Wallet and Balance",
+    "Home",
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp2tyktpzavqkrgty5-sm-563c6158.webp",
    "position": 72,
-   "caption": "Introductory screen explaining credit-boosting benefits of paying bills through the app."
+   "caption": "Introductory screen explaining credit-boosting benefits of paying bills through the app.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pprd1a7k0tmkdjgr62-sm-f4daa50e.webp",
    "position": 73,
-   "caption": "Bottom sheet listing available payment methods to set as default for recurring bills."
+   "caption": "Bottom sheet listing available payment methods to set as default for recurring bills.",
+   "types": [
+    "Payment Method",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp6b00zhtpsezj712p-sm-18698d70.webp",
    "position": 74,
-   "caption": "Searchable list of popular merchants and services for linking bill payments."
+   "caption": "Searchable list of popular merchants and services for linking bill payments.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppvwnbx6qkyn9ecs1n-sm-199b33f3.webp",
    "position": 75,
-   "caption": "Overdraft balance overview with safe limit toggle and friend boost options."
+   "caption": "Overdraft balance overview with safe limit toggle and friend boost options.",
+   "types": [
+    "Feature Info",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp1dym4vm1efdqk7tv-sm-3ee87247.webp",
    "position": 76,
-   "caption": "SpotMe overdraft overview with safe limit toggle and bonus invitation offer."
+   "caption": "SpotMe overdraft overview with safe limit toggle and bonus invitation offer.",
+   "types": [
+    "Promotions and Rewards",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp7r7kjrw799px5rsn-sm-14d2626a.webp",
    "position": 77,
-   "caption": "Total overdraft limit breakdown with safe limit notice, base limit, and boosts cards."
+   "caption": "Total overdraft limit breakdown with safe limit notice, base limit, and boosts cards.",
+   "types": [
+    "Feature Info",
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp073xqzcyts89vp85-sm-380e3f8d.webp",
    "position": 78,
-   "caption": "SpotMe total limit breakdown cards showing base amount, received boosts, and earned bonuses."
+   "caption": "SpotMe total limit breakdown cards showing base amount, received boosts, and earned bonuses.",
+   "types": [
+    "Feature Info",
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppj5jh2ga7v5acpntc-sm-1967d8ba.webp",
    "position": 79,
-   "caption": "List of transactions covered and not covered by SpotMe overdraft protection."
+   "caption": "List of transactions covered and not covered by SpotMe overdraft protection.",
+   "types": [
+    "Feature Info",
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppt4qpsdba202zdvv3-sm-00413a58.webp",
    "position": 80,
-   "caption": "Numbered list explaining ways to increase SpotMe overdraft limit."
+   "caption": "Numbered list explaining ways to increase SpotMe overdraft limit.",
+   "types": [
+    "Feature Info",
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp4s1fvxac1djp3cfr-sm-2785738c.webp",
    "position": 81,
-   "caption": "Safe limit setup bottom sheet with an amount slider set to maximum twenty dollars."
+   "caption": "Safe limit setup bottom sheet with an amount slider set to maximum twenty dollars.",
+   "types": [
+    "Wallet and Balance",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp2emnk5bftpsjz36z-sm-b7c377b7.webp",
    "position": 82,
-   "caption": "Safe limit slider adjusted down to ten dollars with an active Save button."
+   "caption": "Safe limit slider adjusted down to ten dollars with an active Save button.",
+   "types": [
+    "Wallet and Balance",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppsxv9f4456pkg9r21-sm-7dc34ea6.webp",
    "position": 83,
-   "caption": "Overdraft balance dashboard showing updated safe limit and options to boost with friends."
+   "caption": "Overdraft balance dashboard showing updated safe limit and options to boost with friends.",
+   "types": [
+    "Promotions and Rewards",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppdgq4jw19x24yf757-sm-244e097c.webp",
    "position": 84,
-   "caption": "SpotMe boosts list with contact recommendations and options to send five dollar boosts."
+   "caption": "SpotMe boosts list with contact recommendations and options to send five dollar boosts.",
+   "types": [
+    "Invite and Refer Friends"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppkhh5tbm6s66hrx68-sm-368571cc.webp",
    "position": 85,
-   "caption": "Information modal explaining how SpotMe boosts work with bullet points and a rocket icon."
+   "caption": "Information modal explaining how SpotMe boosts work with bullet points and a rocket icon.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppq79ea6twmbzh9z52-sm-604b8b0d.webp",
    "position": 86,
-   "caption": "Search results displaying a filtered contact card ready to receive a five dollar boost."
+   "caption": "Search results displaying a filtered contact card ready to receive a five dollar boost.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pppj9e79harzsx96r9-sm-fe57e4f4.webp",
    "position": 87,
-   "caption": "SpotMe Boost selection screen showing contact list, search bar, and toast notification for sent boost."
+   "caption": "SpotMe Boost selection screen showing contact list, search bar, and toast notification for sent boost.",
+   "types": [
+    "Invite and Refer Friends"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppxrrkwrexygcqg09n-sm-61182ff6.webp",
    "position": 88,
-   "caption": "Boosts list with search input, promotional referral banner, and contacts list."
+   "caption": "Boosts list with search input, promotional referral banner, and contacts list.",
+   "types": [
+    "Invite and Refer Friends"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppnw0cwb5yg3d9v2w6-sm-17a514c4.webp",
    "position": 89,
-   "caption": "Referral bonus prompt displayed inside a bottom sheet overlay with an illustration."
+   "caption": "Referral bonus prompt displayed inside a bottom sheet overlay with an illustration.",
+   "types": [
+    "Promotions and Rewards",
+    "Invite and Refer Friends"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp38h7aj1arv54g7vm-sm-f1eaa5f1.webp",
    "position": 90,
-   "caption": "SpotMe dashboard displaying available balance, safe limit switch toggle, and friend boost slots."
+   "caption": "SpotMe dashboard displaying available balance, safe limit switch toggle, and friend boost slots.",
+   "types": [
+    "Wallet and Balance",
+    "Dashboard"
+   ],
+   "elements": [
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp2axj3x528hydqbk5-sm-96c7189a.webp",
    "position": 91,
-   "caption": "SpotMe settings showing available limit balance, toggle setting, and boost friend slots."
+   "caption": "SpotMe settings showing available limit balance, toggle setting, and boost friend slots.",
+   "types": [
+    "Wallet and Balance",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp2m6grd64m32ebfja-sm-5a19074e.webp",
    "position": 92,
-   "caption": "Monthly spending view with empty state cake illustration and button to view cards."
+   "caption": "Monthly spending view with empty state cake illustration and button to view cards.",
+   "types": [
+    "Empty State",
+    "Charts"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppak99yc7vnpv7enwv-sm-7022025a.webp",
    "position": 93,
-   "caption": "Monthly spending bar chart and category breakdown chips."
+   "caption": "Monthly spending bar chart and category breakdown chips.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppaak8bsr7c6ffjas8-sm-e91841d4.webp",
    "position": 94,
-   "caption": "Spending breakdown by merchants with monthly bar chart and transaction list."
+   "caption": "Spending breakdown by merchants with monthly bar chart and transaction list.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp3sx1dysmaqhdthhr-sm-2e2b48f9.webp",
    "position": 95,
-   "caption": "Spending breakdown modal by subcategories with progress bars and an action button."
+   "caption": "Spending breakdown modal by subcategories with progress bars and an action button.",
+   "types": [
+    "Action Option",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp76cdrd15eyf2bd6j-sm-422a243a.webp",
    "position": 96,
-   "caption": "Detailed view of category spending with monthly chart, stats, and transaction history."
+   "caption": "Detailed view of category spending with monthly chart, stats, and transaction history.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppsbvqmf3y3s5yz62a-sm-118cb949.webp",
    "position": 97,
-   "caption": "Bottom sheet filter for spending transactions with 'All purchases' selected."
+   "caption": "Bottom sheet filter for spending transactions with 'All purchases' selected.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pphjrskxh8cxsnxvn0-sm-d44132b3.webp",
    "position": 98,
-   "caption": "Bottom sheet filter menu with 'Debit only' selected and a filter submit button."
+   "caption": "Bottom sheet filter menu with 'Debit only' selected and a filter submit button.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pppmavskfvtrakhey0-sm-018fb81e.webp",
    "position": 99,
-   "caption": "Direct deposit setup screen showing employer options and manual account information."
+   "caption": "Direct deposit setup screen showing employer options and manual account information.",
+   "types": [
+    "Account Setup",
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppnq9mabjccnwq5xvf-sm-7c96ce9e.webp",
    "position": 100,
-   "caption": "Direct deposit setup options highlighting employer connection and routing details."
+   "caption": "Direct deposit setup options highlighting employer connection and routing details.",
+   "types": [
+    "Account Setup",
+    "Payment Method"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp7x43bq8w2b2h7k2b-sm-b6ad04fe.webp",
    "position": 101,
-   "caption": "Direct deposit dashboard listing connected payroll provider and manual details."
+   "caption": "Direct deposit dashboard listing connected payroll provider and manual details.",
+   "types": [
+    "Account Setup",
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppa5mmhtgc6xan2gzb-sm-fd137b1d.webp",
    "position": 102,
-   "caption": "Employer search screen for direct deposit setup with popular payroll options listed."
+   "caption": "Employer search screen for direct deposit setup with popular payroll options listed.",
+   "types": [
+    "Account Setup",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppkpxs5b00zvrd8p7f-sm-7ac93750.webp",
    "position": 103,
-   "caption": "Employer search results screen showing matching payroll providers for Deel."
+   "caption": "Employer search results screen showing matching payroll providers for Deel.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp8m1pdvtskadk292h-sm-5623265a.webp",
    "position": 104,
-   "caption": "Employer login screen with email address and password input fields."
+   "caption": "Employer login screen with email address and password input fields.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppf7qca1k8eftphvws-sm-150e91be.webp",
    "position": 105,
-   "caption": "Employer login screen with filled credentials and an active continue button."
+   "caption": "Employer login screen with filled credentials and an active continue button.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppeqk6da97jentyqw5-sm-ea21246c.webp",
    "position": 106,
-   "caption": "Loading screen showing a spinner while validating employer credentials."
+   "caption": "Loading screen showing a spinner while validating employer credentials.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pps0j4h7zrdtmrv6bs-sm-44b078c4.webp",
    "position": 107,
-   "caption": "Error screen displaying an unexpected failure message with a close button."
+   "caption": "Error screen displaying an unexpected failure message with a close button.",
+   "types": [
+    "Error"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp2nnbb2hawt7t06v4-sm-c845a4dd.webp",
    "position": 108,
-   "caption": "Direct deposit options screen displaying routing and account numbers with copy buttons."
+   "caption": "Direct deposit options screen displaying routing and account numbers with copy buttons.",
+   "types": [
+    "Account Setup",
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppc97ztbexv4pwz88w-sm-548652af.webp",
    "position": 109,
-   "caption": "Bottom sheet confirming an emailed direct deposit form with a document preview."
+   "caption": "Bottom sheet confirming an emailed direct deposit form with a document preview.",
+   "types": [
+    "Acknowledgement and Success",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppspka2t9fx9xrfb7w-sm-eb9d1c3c.webp",
    "position": 110,
-   "caption": "Explanation of qualifying direct deposit criteria with checkmarks and a feedback prompt."
+   "caption": "Explanation of qualifying direct deposit criteria with checkmarks and a feedback prompt.",
+   "types": [
+    "Feature Info",
+    "Help and Support"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppshg8cgbnf5jkjdwc-sm-055d4de2.webp",
    "position": 111,
-   "caption": "Cash back rewards promotion with direct deposit call to action and category preview."
+   "caption": "Cash back rewards promotion with direct deposit call to action and category preview.",
+   "types": [
+    "Feature Info",
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp3j5ym31qervsn7rs-sm-92f8e6ef.webp",
    "position": 112,
-   "caption": "Promotion explaining cash back categories with terms and a direct deposit button."
+   "caption": "Promotion explaining cash back categories with terms and a direct deposit button.",
+   "types": [
+    "Feature Info",
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppx6rrmt2wcz9813se-sm-a11c6183.webp",
    "position": 113,
-   "caption": "Cash back rewards calendar with active categories and a notification banner."
+   "caption": "Cash back rewards calendar with active categories and a notification banner.",
+   "types": [
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppffk2msqx7564jyrn-sm-d86f89fc.webp",
    "position": 114,
-   "caption": "Current cash back categories list with active percentages and category illustrations."
+   "caption": "Current cash back categories list with active percentages and category illustrations.",
+   "types": [
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Card",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp5qka0qhac317tsmb-sm-3d239dd7.webp",
    "position": 115,
-   "caption": "Category details for general shopping showing zero balance earned and included store types."
+   "caption": "Category details for general shopping showing zero balance earned and included store types.",
+   "types": [
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppfn4dfkrc8ae5bzwy-sm-e0f8e604.webp",
    "position": 116,
-   "caption": "Instructions explaining how to earn cash back using the credit card with step numbers."
+   "caption": "Instructions explaining how to earn cash back using the credit card with step numbers.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppnk18p601nbx8xcvt-sm-ca6993b0.webp",
    "position": 117,
-   "caption": "Information screen explaining SpotMe fee-free overdraft with a button to set up direct deposit."
+   "caption": "Information screen explaining SpotMe fee-free overdraft with a button to set up direct deposit.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppa9ddvpmc1r39tfvc-sm-cbb0a12a.webp",
    "position": 118,
-   "caption": "FAQ page about SpotMe with an expanded accordion section explaining eligibility requirements."
+   "caption": "FAQ page about SpotMe with an expanded accordion section explaining eligibility requirements.",
+   "types": [
+    "Feature Info",
+    "Help and Support"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppx53y9bheyp44jtvj-sm-f800b1d8.webp",
    "position": 119,
-   "caption": "Frequently asked questions screen displaying expanded accordion items covering limits and terms."
+   "caption": "Frequently asked questions screen displaying expanded accordion items covering limits and terms.",
+   "types": [
+    "Feature Info",
+    "Help and Support"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp2dyq2g45n57f9x45-sm-5c6df66b.webp",
    "position": 120,
-   "caption": "Credit score introduction card with a gauge illustration, action button, and credit products list."
+   "caption": "Credit score introduction card with a gauge illustration, action button, and credit products list.",
+   "types": [
+    "Feature Info",
+    "Dashboard"
+   ],
+   "elements": [
+    "Banner",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp3f3nt5rdvksrq5qk-sm-697a9eb3.webp",
    "position": 121,
-   "caption": "Credit score dashboard displaying numeric rating, score tier bar, tips carousel, and factor cards."
+   "caption": "Credit score dashboard displaying numeric rating, score tier bar, tips carousel, and factor cards.",
+   "types": [
+    "Charts",
+    "Dashboard",
+    "Progress"
+   ],
+   "elements": [
+    "Card",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp0h421pcak6d4ew0q-sm-afb92882.webp",
    "position": 122,
-   "caption": "Credit score dashboard showing swiped tips carousel focusing on maintaining credit account age."
+   "caption": "Credit score dashboard showing swiped tips carousel focusing on maintaining credit account age.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppjrxvnwant31megke-sm-70183213.webp",
    "position": 123,
-   "caption": "Credit building tools list showing card details, partner enrollment options, and legal disclosures."
+   "caption": "Credit building tools list showing card details, partner enrollment options, and legal disclosures.",
+   "types": [
+    "Feature Info",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp74dp0dbej0ywderb-sm-68863511.webp",
    "position": 124,
-   "caption": "Credit score factor cards showing payment history and debt percentage impacts on total score."
+   "caption": "Credit score factor cards showing payment history and debt percentage impacts on total score.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppeq441b8ak1s9jmxb-sm-34175649.webp",
    "position": 125,
-   "caption": "Credit score factor breakdown displaying cards for credit mix and new credit rating percentages."
+   "caption": "Credit score factor breakdown displaying cards for credit mix and new credit rating percentages.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppv1t9sdx8j5qzd743-sm-4cf4bead.webp",
    "position": 126,
-   "caption": "Information screen explaining Experian integration to track credit scores with terms and opt-in buttons."
+   "caption": "Information screen explaining Experian integration to track credit scores with terms and opt-in buttons.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp4c2rtqm2c4yc1036-sm-b3cc742f.webp",
    "position": 127,
-   "caption": "Exit confirmation bottom sheet asking the user if they are sure about leaving credit score setup."
+   "caption": "Exit confirmation bottom sheet asking the user if they are sure about leaving credit score setup.",
+   "types": [
+    "Action Option",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppcq10mc9vv0v3hg57-sm-01b7752f.webp",
    "position": 128,
-   "caption": "Form screen with an empty Social Security Number field and an open numeric keypad."
+   "caption": "Form screen with an empty Social Security Number field and an open numeric keypad.",
+   "types": [
+    "Account Setup",
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppv9w7wvyktn3st4vd-sm-a22d829b.webp",
    "position": 129,
-   "caption": "Filled Social Security Number input field with an active Next button and numeric keyboard."
+   "caption": "Filled Social Security Number input field with an active Next button and numeric keyboard.",
+   "types": [
+    "Account Setup",
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppyss1n3b4aywg7v9g-sm-1d0f092e.webp",
    "position": 130,
-   "caption": "Experian Boost hub showing FICO score, promo card for bill reporting, and EVA assistant bubble."
+   "caption": "Experian Boost hub showing FICO score, promo card for bill reporting, and EVA assistant bubble.",
+   "types": [
+    "Feature Info",
+    "Dashboard"
+   ],
+   "elements": [
+    "Banner",
+    "Card",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppzt3ca2yry4nvdyd9-sm-f1db740b.webp",
    "position": 131,
-   "caption": "Car insurance promo screen with benefits list, car illustration, and continue action button."
+   "caption": "Car insurance promo screen with benefits list, car illustration, and continue action button.",
+   "types": [
+    "Feature Info",
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pphvbvq563ey8be809-sm-4e2e39ee.webp",
    "position": 132,
-   "caption": "Scrolled car insurance details showing disclaimers, partner notices, and a sticky Continue button."
+   "caption": "Scrolled car insurance details showing disclaimers, partner notices, and a sticky Continue button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppwjwrgd6zdd65fp2v-sm-5b99ef5c.webp",
    "position": 133,
-   "caption": "Referral reward banner with group illustration, milestone tracking, and a share link button."
+   "caption": "Referral reward banner with group illustration, milestone tracking, and a share link button.",
+   "types": [
+    "Promotions and Rewards",
+    "Invite and Refer Friends"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppjyxmwmp0s7bbg1rx-sm-90dd61ee.webp",
    "position": 134,
-   "caption": "Referral dashboard with friend invite options, reward milestones, and link sharing."
+   "caption": "Referral dashboard with friend invite options, reward milestones, and link sharing.",
+   "types": [
+    "Promotions and Rewards",
+    "Invite and Refer Friends"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp5y3sd7y0d413wcg4-sm-b3e217ff.webp",
    "position": 135,
-   "caption": "Empty invites status screen with an illustration encouraging users to share their referral link."
+   "caption": "Empty invites status screen with an illustration encouraging users to share their referral link.",
+   "types": [
+    "Empty State",
+    "Invite and Refer Friends"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppf43129rm9exjx3mv-sm-97557f29.webp",
    "position": 136,
-   "caption": "Bottom sheet displaying a referral QR code with a download option."
+   "caption": "Bottom sheet displaying a referral QR code with a download option.",
+   "types": [
+    "Invite and Refer Friends",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppkbqfzv966hwd305q-sm-a97e112e.webp",
    "position": 137,
-   "caption": "Contacts list for referrals with a search input and suggested contacts."
+   "caption": "Contacts list for referrals with a search input and suggested contacts.",
+   "types": [
+    "Invite and Refer Friends",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppyq0vqbc9m9zhy9sj-sm-f477e68d.webp",
    "position": 138,
-   "caption": "Contact search input screen with a share referral link button."
+   "caption": "Contact search input screen with a share referral link button.",
+   "types": [
+    "Invite and Refer Friends",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp6265xwd3x2dcvq27-sm-8e816f26.webp",
    "position": 139,
-   "caption": "Referral program guide screen with an illustration and numbered steps explaining how bonuses are earned."
+   "caption": "Referral program guide screen with an illustration and numbered steps explaining how bonuses are earned.",
+   "types": [
+    "Feature Info",
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppfjwajztxy4knh0f4-sm-a7c09062.webp",
    "position": 140,
-   "caption": "Frequently asked questions screen for referrals showing a list of collapsible questions under the FAQs tab."
+   "caption": "Frequently asked questions screen for referrals showing a list of collapsible questions under the FAQs tab.",
+   "types": [
+    "Help and Support",
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppt8hs1ge3yc359vth-sm-ea0376fe.webp",
    "position": 141,
-   "caption": "Expanded FAQ answer detailing qualifying direct deposit criteria for referral bonuses."
+   "caption": "Expanded FAQ answer detailing qualifying direct deposit criteria for referral bonuses.",
+   "types": [
+    "Help and Support",
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppa0r33hjtqbqe7k4n-sm-fe633d45.webp",
    "position": 142,
-   "caption": "Email verification confirmation screen with a green checkmark icon and a Done button."
+   "caption": "Email verification confirmation screen with a green checkmark icon and a Done button.",
+   "types": [
+    "Verification",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppcs74qt33gpk1bwnq-sm-0b32e328.webp",
    "position": 143,
-   "caption": "SpotMe overdraft promotion card with an illustration of a parachute carrying a coin."
+   "caption": "SpotMe overdraft promotion card with an illustration of a parachute carrying a coin.",
+   "types": [
+    "Feature Info",
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppfgqsbpk7pw9xnnfx-sm-499dec1f.webp",
    "position": 144,
-   "caption": "Fee-free overdraft terms agreement page with unchecked checkboxes and a disabled button."
+   "caption": "Fee-free overdraft terms agreement page with unchecked checkboxes and a disabled button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppm63hg2khw5dq46k4-sm-623dbd38.webp",
    "position": 145,
-   "caption": "Terms agreement page with two checked checkboxes and an active submission button."
+   "caption": "Terms agreement page with two checked checkboxes and an active submission button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp993qtmpv2vnffk7a-sm-13be9a14.webp",
    "position": 146,
-   "caption": "Confirmation screen displaying granted overdraft limit with a checkmark badge."
+   "caption": "Confirmation screen displaying granted overdraft limit with a checkmark badge.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pps5k1chyjahntnyxt-sm-ca805c71.webp",
    "position": 147,
-   "caption": "All set confirmation modal showing activated subscription benefits."
+   "caption": "All set confirmation modal showing activated subscription benefits.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppjnwhjp0864z834v6-sm-6e77d393.webp",
    "position": 148,
-   "caption": "Comparison table outlining benefits between standard account and plus tier."
+   "caption": "Comparison table outlining benefits between standard account and plus tier.",
+   "types": [
+    "Feature Info",
+    "Pricing"
+   ],
+   "elements": [
+    "Full-Screen Overlay",
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppnac064xqh63be4cw-sm-46062618.webp",
    "position": 149,
-   "caption": "Lower section of benefits comparison table with legal terms and disclaimers."
+   "caption": "Lower section of benefits comparison table with legal terms and disclaimers.",
+   "types": [
+    "Pricing"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppzddwqgvzkevsnvrs-sm-37b62e75.webp",
    "position": 150,
-   "caption": "Move money hub with grid tiles for transfers and deposits above a list of banking options."
+   "caption": "Move money hub with grid tiles for transfers and deposits above a list of banking options.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Button",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp33vq3bjmkmxy55ne-sm-17fad5ae.webp",
    "position": 151,
-   "caption": "Scrolled list of money transfer and account options including mailing checks and linked accounts."
+   "caption": "Scrolled list of money transfer and account options including mailing checks and linked accounts.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppgtzbyvkndw551xpx-sm-f803b6c6.webp",
    "position": 152,
-   "caption": "Transfer amount input showing zero dollars with source and destination account balances."
+   "caption": "Transfer amount input showing zero dollars with source and destination account balances.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp327n69vn6rjxkne0-sm-2fb14652.webp",
    "position": 153,
-   "caption": "Transfer amount entry with dollar value filled and an active green review button."
+   "caption": "Transfer amount entry with dollar value filled and an active green review button.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppxd407cfxzdhhsvb5-sm-c2878f79.webp",
    "position": 154,
-   "caption": "Transfer review card detailing the amount, accounts, frequency, and instant availability."
+   "caption": "Transfer review card detailing the amount, accounts, frequency, and instant availability.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp9ws2d2wt816nsyfv-sm-2ca12838.webp",
    "position": 155,
-   "caption": "Transfer completion screen with a green checkmark icon, summary card, and confirmation button."
+   "caption": "Transfer completion screen with a green checkmark icon, summary card, and confirmation button.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Card",
+    "Divider"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppbt2befd5c7816t1w-sm-dd768ab4.webp",
    "position": 156,
-   "caption": "Source account selection sheet for a money transfer with options to add accounts."
+   "caption": "Source account selection sheet for a money transfer with options to add accounts.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp68xqd9n1wnphb1s4-sm-12a8b3eb.webp",
    "position": 157,
-   "caption": "Selection sheet listing linked accounts to transfer money from."
+   "caption": "Selection sheet listing linked accounts to transfer money from.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pprtk44r55a7cptrex-sm-369311a0.webp",
    "position": 158,
-   "caption": "Money transfer overview displaying the entered amount and source and destination accounts."
+   "caption": "Money transfer overview displaying the entered amount and source and destination accounts.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppzbt7ygx1d1eabcmx-sm-a95ca5c4.webp",
    "position": 159,
-   "caption": "Debit card details entry form for linking a new card."
+   "caption": "Debit card details entry form for linking a new card.",
+   "types": [
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppkfqzv446jxf9knms-sm-615dcadf.webp",
    "position": 160,
-   "caption": "Debit card form populated with card details ready to submit."
+   "caption": "Debit card form populated with card details ready to submit.",
+   "types": [
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pprzgwkhv07n7nqa3s-sm-65ba6331.webp",
    "position": 161,
-   "caption": "Bottom sheet displaying an error message that the card address could not be verified."
+   "caption": "Bottom sheet displaying an error message that the card address could not be verified.",
+   "types": [
+    "Action Option",
+    "Error"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp9ptq19nbs0j9n820-sm-4e8dfb39.webp",
    "position": 162,
-   "caption": "Confirmation showing that the debit card has been successfully linked."
+   "caption": "Confirmation showing that the debit card has been successfully linked.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp9wj40n90fx5wsw8z-sm-ada0767d.webp",
    "position": 163,
-   "caption": "Transfer review details showing amount, sending and receiving accounts, and a schedule button."
+   "caption": "Transfer review details showing amount, sending and receiving accounts, and a schedule button.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pphq3k734mymrc4ttj-sm-20832000.webp",
    "position": 164,
-   "caption": "Error bottom sheet overlay stating an issue occurred during the transfer review."
+   "caption": "Error bottom sheet overlay stating an issue occurred during the transfer review.",
+   "types": [
+    "Action Option",
+    "Error"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppjzm85mdgabrdcgmv-sm-bb6a5212.webp",
    "position": 165,
-   "caption": "Confirmation screen displaying a green checkmark and scheduled transfer details."
+   "caption": "Confirmation screen displaying a green checkmark and scheduled transfer details.",
+   "types": [
+    "Acknowledgement and Success",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppj713zyr8e66aa4jw-sm-5d175829.webp",
    "position": 166,
-   "caption": "Informational page explaining available balance and how funds move between accounts."
+   "caption": "Informational page explaining available balance and how funds move between accounts.",
+   "types": [
+    "Feature Info",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp6362w4hwkm4waxrv-sm-2a6cccb6.webp",
    "position": 167,
-   "caption": "Informational page explaining debit card access, agreement terms, and a confirmation button."
+   "caption": "Informational page explaining debit card access, agreement terms, and a confirmation button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp2r8x32d7hej76tsx-sm-ca770a03.webp",
    "position": 168,
-   "caption": "List options to choose the type of check for a mobile deposit."
+   "caption": "List options to choose the type of check for a mobile deposit.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppjvjv6xachgec1hfz-sm-e0481db5.webp",
    "position": 169,
-   "caption": "Verification options list to unlock mobile check deposit."
+   "caption": "Verification options list to unlock mobile check deposit.",
+   "types": [
+    "Action Option",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppe6gg85kmtfdssfqj-sm-2e4e04c7.webp",
    "position": 170,
-   "caption": "Guided instruction card demonstrating how to frame an ID card."
+   "caption": "Guided instruction card demonstrating how to frame an ID card.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Verification"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppynyah5gf3havchyr-sm-7c88009a.webp",
    "position": 171,
-   "caption": "Check deposit preparation instructions with an unlocked confirmation toast."
+   "caption": "Check deposit preparation instructions with an unlocked confirmation toast.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp44zb5eqj0rh3893c-sm-ec8feede.webp",
    "position": 172,
-   "caption": "Preparation instructions list before taking check photos with a Got it button."
+   "caption": "Preparation instructions list before taking check photos with a Got it button.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pphkey2p8kpxgrqzkg-sm-24443022.webp",
    "position": 173,
-   "caption": "Check amount entry form with a numeric keypad and deposit limit indicator."
+   "caption": "Check amount entry form with a numeric keypad and deposit limit indicator.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppxjq5vtscrbg9bbt6-sm-7742965b.webp",
    "position": 174,
-   "caption": "Check amount entered with an enabled Next button and numeric keypad."
+   "caption": "Check amount entered with an enabled Next button and numeric keypad.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp4gqjm0c62ptsmrzz-sm-d259c44b.webp",
    "position": 175,
-   "caption": "Camera viewfinder overlay for capturing a photo of the check front."
+   "caption": "Camera viewfinder overlay for capturing a photo of the check front.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppbnqcdj736384ncyj-sm-bd5ceeea.webp",
    "position": 176,
-   "caption": "Bottom sheet detailing mobile check deposit frequency and amount limits."
+   "caption": "Bottom sheet detailing mobile check deposit frequency and amount limits.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppbpmnz4nbtr2sdpyd-sm-9f619df0.webp",
    "position": 177,
-   "caption": "Confirmation prompt asking to cancel a check deposit over a darkened camera scanner view."
+   "caption": "Confirmation prompt asking to cancel a check deposit over a darkened camera scanner view.",
+   "types": [
+    "Confirmation",
+    "Cancel"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppr0z0r75z3sf8g38w-sm-5cdbc1df.webp",
    "position": 178,
-   "caption": "Instruction screen listing steps required to deposit a Treasury check, with an activate card button."
+   "caption": "Instruction screen listing steps required to deposit a Treasury check, with an activate card button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppfq27vx4pbt0bpwc3-sm-8f9e5f2b.webp",
    "position": 179,
-   "caption": "Promotional screen highlighting fee-free ATM withdrawals and deposits at nearby partner locations."
+   "caption": "Promotional screen highlighting fee-free ATM withdrawals and deposits at nearby partner locations.",
+   "types": [
+    "Feature Info",
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppxzz15ta8rxejrqk5-sm-6d7f10f1.webp",
    "position": 180,
-   "caption": "Map view displaying ATM locations with a partner filter chip and bottom card details."
+   "caption": "Map view displaying ATM locations with a partner filter chip and bottom card details.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppyw32y4pg5xtgr002-sm-0f876e43.webp",
    "position": 181,
-   "caption": "Map filtered to partner retail locations showing fee-free deposit and withdrawal spots."
+   "caption": "Map filtered to partner retail locations showing fee-free deposit and withdrawal spots.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppvpkbm0stv1qf9zby-sm-3995bc93.webp",
    "position": 182,
-   "caption": "Map interface showing nearby ATMs with segmented tabs for withdraw and deposit options."
+   "caption": "Map interface showing nearby ATMs with segmented tabs for withdraw and deposit options.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppwteqt7d751rfzvd8-sm-a67d368d.webp",
    "position": 183,
-   "caption": "Interactive map showing nearby ATM locations with a preview card for a selected pharmacy ATM."
+   "caption": "Interactive map showing nearby ATM locations with a preview card for a selected pharmacy ATM.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pptzpmc6k5y86dqhe3-sm-99e9dc7d.webp",
    "position": 184,
-   "caption": "Store location detail view displaying address, opening hours, and a get directions button."
+   "caption": "Store location detail view displaying address, opening hours, and a get directions button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppaxqfat812n231v65-sm-5d68c41e.webp",
    "position": 185,
-   "caption": "Store details view displaying an expanded weekly schedule of opening hours."
+   "caption": "Store details view displaying an expanded weekly schedule of opening hours.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppsyqsdjhnd1d34thk-sm-2917572b.webp",
    "position": 186,
-   "caption": "Map view with a bottom sheet listing nearby filtered retail stores with distance and operating hours."
+   "caption": "Map view with a bottom sheet listing nearby filtered retail stores with distance and operating hours.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppety3jps1qjjb3gea-sm-e7620b3c.webp",
    "position": 187,
-   "caption": "Modal bottom sheet presenting partner retailer logos offering fee-free ATM withdrawals."
+   "caption": "Modal bottom sheet presenting partner retailer logos offering fee-free ATM withdrawals.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppm6vdws8nksv0dacg-sm-a7690cf6.webp",
    "position": 188,
-   "caption": "Cash deposit map view with a bottom sheet showing nearby participating stores."
+   "caption": "Cash deposit map view with a bottom sheet showing nearby participating stores.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppq6cbj7th597s3h4j-sm-c6a6fdf3.webp",
    "position": 189,
-   "caption": "Educational guide with a cartoon illustration explaining how to deposit cash at retail cashiers."
+   "caption": "Educational guide with a cartoon illustration explaining how to deposit cash at retail cashiers.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppwqjc90sj563h5hda-sm-6a06cd1e.webp",
    "position": 190,
-   "caption": "Notice screen explaining an issue generating cash deposit barcodes with a close button."
+   "caption": "Notice screen explaining an issue generating cash deposit barcodes with a close button.",
+   "types": [
+    "Error",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp86p3z66jk36r3jy9-sm-ad3f8cf5.webp",
    "position": 191,
-   "caption": "Frequency options for a recurring transfer with interval chips and a disabled save button."
+   "caption": "Frequency options for a recurring transfer with interval chips and a disabled save button.",
+   "types": [],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp23pe0cneennrfzag-sm-68ed1a04.webp",
    "position": 192,
-   "caption": "Frequency selection screen with Weekly selected and a list of weekdays to choose from."
+   "caption": "Frequency selection screen with Weekly selected and a list of weekdays to choose from.",
+   "types": [],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppz3aw9zm7kn7k2kk7-sm-341c24fa.webp",
    "position": 193,
-   "caption": "Frequency screen with biweekly option selected and day of week choices listed."
+   "caption": "Frequency screen with biweekly option selected and day of week choices listed.",
+   "types": [],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppf4wp0rvnzyf3rshp-sm-57726f0e.webp",
    "position": 194,
-   "caption": "Frequency selection with Every 2 weeks and Tuesday highlighted, and an active save button."
+   "caption": "Frequency selection with Every 2 weeks and Tuesday highlighted, and an active save button.",
+   "types": [],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp9j0ay0b2tvpb71eh-sm-7e6c5bb5.webp",
    "position": 195,
-   "caption": "Transfer amount entry showing zero dollars with source and destination accounts."
+   "caption": "Transfer amount entry showing zero dollars with source and destination accounts.",
+   "types": [
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppeyv4afgt5w46m7v4-sm-5f857b00.webp",
    "position": 196,
-   "caption": "Transfer amount set to one dollar between Chime checking and savings accounts."
+   "caption": "Transfer amount set to one dollar between Chime checking and savings accounts.",
+   "types": [
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppcx4zg7cgwqcty4v9-sm-2ef13c84.webp",
    "position": 197,
-   "caption": "Transfer review screen displaying amount, accounts, schedule frequency, and transfer button."
+   "caption": "Transfer review screen displaying amount, accounts, schedule frequency, and transfer button.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppteqz122sg5pdc493-sm-6c7deccf.webp",
    "position": 198,
-   "caption": "Success confirmation screen showing scheduled recurring transfer details with a checkmark."
+   "caption": "Success confirmation screen showing scheduled recurring transfer details with a checkmark.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppep06012nkya4e9es-sm-78d1cf0a.webp",
    "position": 199,
-   "caption": "Bottom sheet over transfer review screen for selecting recurring frequency and day of the week."
+   "caption": "Bottom sheet over transfer review screen for selecting recurring frequency and day of the week.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppd4wnc7xvr1ehm5f3-sm-7b29c177.webp",
    "position": 200,
-   "caption": "Frequency picker bottom sheet with monthly selected and day of the month options."
+   "caption": "Frequency picker bottom sheet with monthly selected and day of the month options.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pppv2bhykng3g1xd6k-sm-f576fe6b.webp",
    "position": 201,
-   "caption": "Frequency picker bottom sheet scrolled down to later days of the month."
+   "caption": "Frequency picker bottom sheet scrolled down to later days of the month.",
+   "types": [
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp1hzk9fwnfkkfx61z-sm-9dbdd76a.webp",
    "position": 202,
-   "caption": "Frequency picker bottom sheet with the 28th of the month highlighted."
+   "caption": "Frequency picker bottom sheet with the 28th of the month highlighted.",
+   "types": [
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp8s6ajpjvqy1gevzw-sm-ab67b6b8.webp",
    "position": 203,
-   "caption": "Transfer review screen displaying amount, bank accounts, recurrence frequency, and schedule button."
+   "caption": "Transfer review screen displaying amount, bank accounts, recurrence frequency, and schedule button.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp032jep87ceja3xqb-sm-a8629d7f.webp",
    "position": 204,
-   "caption": "Information screen explaining paper check mailing with an illustration and call-to-action button."
+   "caption": "Information screen explaining paper check mailing with an illustration and call-to-action button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppakg10hegey12pd3f-sm-3a0c5c6c.webp",
    "position": 205,
-   "caption": "Form to enter business recipient details with a segmented toggle between Business and Individual."
+   "caption": "Form to enter business recipient details with a segmented toggle between Business and Individual.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppdk7gty3tzzc7g5se-sm-c610bc24.webp",
    "position": 206,
-   "caption": "Form to enter an individual recipient's name and mailing address for a paper check."
+   "caption": "Form to enter an individual recipient's name and mailing address for a paper check.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp5jny3bka81tvn17a-sm-92586b9d.webp",
    "position": 207,
-   "caption": "Completed recipient form showing entered payee name and postal address with an active button."
+   "caption": "Completed recipient form showing entered payee name and postal address with an active button.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppfptqr2gc2kqah98f-sm-4ea288b6.webp",
    "position": 208,
-   "caption": "Check amount entry showing an insufficient funds warning message above the number pad."
+   "caption": "Check amount entry showing an insufficient funds warning message above the number pad.",
+   "types": [
+    "Error"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppbnyrztj834ghaypb-sm-d6ae4f89.webp",
    "position": 209,
-   "caption": "Check amount entry screen with a number pad and an active Next button."
+   "caption": "Check amount entry screen with a number pad and an active Next button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppcppjyvcvaejc142w-sm-ac7e5c13.webp",
    "position": 210,
-   "caption": "Review summary of recipient details, estimated arrival date, and check amount."
+   "caption": "Review summary of recipient details, estimated arrival date, and check amount.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppjhgtz6y4gjdsea5g-sm-562e1026.webp",
    "position": 211,
-   "caption": "Confirmation screen with a green checkmark stating that the check is on its way."
+   "caption": "Confirmation screen with a green checkmark stating that the check is on its way.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppjddxvvs806yzjqw2-sm-bdde7095.webp",
    "position": 212,
-   "caption": "Recipient form with state picker bottom sheet showing US states."
+   "caption": "Recipient form with state picker bottom sheet showing US states.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppb45pfkx91hjzmav7-sm-15a3785b.webp",
    "position": 213,
-   "caption": "State wheel picker bottom sheet scrolled to California over payee form."
+   "caption": "State wheel picker bottom sheet scrolled to California over payee form.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppzryys9fnddtdvvq3-sm-cb7b766c.webp",
    "position": 214,
-   "caption": "Completed payee address form with recipient info and submit button."
+   "caption": "Completed payee address form with recipient info and submit button.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pppakz0qtvd22r94pv-sm-4241991f.webp",
    "position": 215,
-   "caption": "List of linked external bank accounts and debit cards with add button."
+   "caption": "List of linked external bank accounts and debit cards with add button.",
+   "types": [
+    "Settings and Preferences",
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppydp0ctwk7eg23m71-sm-a16060df.webp",
    "position": 216,
-   "caption": "Bottom sheet offering choice between debit card or bank account linking."
+   "caption": "Bottom sheet offering choice between debit card or bank account linking.",
+   "types": [
+    "Action Option",
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppgejm7w65xt3b93a9-sm-6fa6dc31.webp",
    "position": 217,
-   "caption": "Manage account action sheet with an unlink option for a linked bank."
+   "caption": "Manage account action sheet with an unlink option for a linked bank.",
+   "types": [
+    "Action Option",
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppn7pdqn0h4e7jad78-sm-d2edc676.webp",
    "position": 218,
-   "caption": "Confirmation dialog asking to confirm unlinking an external bank account."
+   "caption": "Confirmation dialog asking to confirm unlinking an external bank account.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppwk3pkaa3x5mxnabw-sm-0c2d8dbb.webp",
    "position": 219,
-   "caption": "Empty state for linked accounts showing an illustration and link button."
+   "caption": "Empty state for linked accounts showing an illustration and link button.",
+   "types": [
+    "Empty State",
+    "Payment Method"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppdhcanbgj2em7zbna-sm-bd5c930d.webp",
    "position": 220,
-   "caption": "Payment dashboard with request and pay options, a group creation button, and empty recent activity."
+   "caption": "Payment dashboard with request and pay options, a group creation button, and empty recent activity.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pprrzjpwe4yja79ajh-sm-7b075ac8.webp",
    "position": 221,
-   "caption": "Payment dashboard with request and pay buttons, group creation shortcut, and a recent payment item."
+   "caption": "Payment dashboard with request and pay buttons, group creation shortcut, and a recent payment item.",
+   "types": [],
+   "elements": [
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp7jdybmxjffxcmdg2-sm-91839e2f.webp",
    "position": 222,
-   "caption": "Search contacts bottom sheet for selecting a payment recipient."
+   "caption": "Search contacts bottom sheet for selecting a payment recipient.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppy014yak9jcy7w3x7-sm-fe151317.webp",
    "position": 223,
-   "caption": "Amount entry sheet with a numeric keypad and account balance picker."
+   "caption": "Amount entry sheet with a numeric keypad and account balance picker.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp5cbf4x4n2s74d15e-sm-0eebdc2b.webp",
    "position": 224,
-   "caption": "Entered payment amount with an active button to proceed."
+   "caption": "Entered payment amount with an active button to proceed.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppc4wcxvdjk172j9mv-sm-ef56d114.webp",
    "position": 225,
-   "caption": "Note entry prompt asking what the payment is for with an emoji bar."
+   "caption": "Note entry prompt asking what the payment is for with an emoji bar.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppnc7yk45gj1hv726m-sm-2a1c4617.webp",
    "position": 226,
-   "caption": "Completed payment note with text and emoji ready to proceed."
+   "caption": "Completed payment note with text and emoji ready to proceed.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppcrhdypfa8ph8dymq-sm-e8f59f38.webp",
    "position": 227,
-   "caption": "Payment review sheet showing recipient, amount, note, and funding account."
+   "caption": "Payment review sheet showing recipient, amount, note, and funding account.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pppx9y8mc4q9asmt3f-sm-f35f5aac.webp",
    "position": 228,
-   "caption": "Review sheet showing active processing state on the pay button."
+   "caption": "Review sheet showing active processing state on the pay button.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp3rvcgz7w8rz36s6d-sm-17fecaff.webp",
    "position": 229,
-   "caption": "Security warning modal advising caution before confirming the payment."
+   "caption": "Security warning modal advising caution before confirming the payment.",
+   "types": [
+    "Action Option",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppsh5x2hcysj3hehqt-sm-a31b59b1.webp",
    "position": 230,
-   "caption": "Contact profile with an unclaimed payment history item and a payment sent notification toast."
+   "caption": "Contact profile with an unclaimed payment history item and a payment sent notification toast.",
+   "types": [
+    "Acknowledgement and Success",
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppvw60pepygmx89hdw-sm-3ad7f14c.webp",
    "position": 231,
-   "caption": "Contact details showing unclaimed payment history with request and pay buttons."
+   "caption": "Contact details showing unclaimed payment history with request and pay buttons.",
+   "types": [
+    "Action Option",
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppd9pe9zebdejjzf23-sm-89fae9f0.webp",
    "position": 232,
-   "caption": "Bottom sheet modal showing contact search and suggested contacts list placeholders."
+   "caption": "Bottom sheet modal showing contact search and suggested contacts list placeholders.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppcy56pdjsqvzarc4p-sm-1f26be32.webp",
    "position": 233,
-   "caption": "Full contact list in an overlay sheet with search bar and loading skeleton placeholders."
+   "caption": "Full contact list in an overlay sheet with search bar and loading skeleton placeholders.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppm1he73jzwpp9hq2y-sm-261266f1.webp",
    "position": 234,
-   "caption": "Payment review sheet showing recipient, amount, note, and debit card payment method."
+   "caption": "Payment review sheet showing recipient, amount, note, and debit card payment method.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppxgnmjss5qpw5zqbp-sm-d6473fa8.webp",
    "position": 235,
-   "caption": "Payment method selection sheet showing Chime balance and linked debit card options."
+   "caption": "Payment method selection sheet showing Chime balance and linked debit card options.",
+   "types": [
+    "Payment Method",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppf9wbr33trwg5enx4-sm-a4ebe6c9.webp",
    "position": 236,
-   "caption": "Payment review bottom sheet updated with Chime account selected as payment source."
+   "caption": "Payment review bottom sheet updated with Chime account selected as payment source.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppj0gc546kh54g0kmw-sm-be2a14de.webp",
    "position": 237,
-   "caption": "Bottom sheet introducing shared group expenses with bullet points and an action button."
+   "caption": "Bottom sheet introducing shared group expenses with bullet points and an action button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppmcx9rqj2amqmjyea-sm-7be7e711.webp",
    "position": 238,
-   "caption": "Contact selection list with search bar for adding people to a group."
+   "caption": "Contact selection list with search bar for adding people to a group.",
+   "types": [
+    "Invite Teammates",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppbsy76pbakyew4n79-sm-de7066fa.webp",
    "position": 239,
-   "caption": "Selected contact view with a checked list item and avatar bubble."
+   "caption": "Selected contact view with a checked list item and avatar bubble.",
+   "types": [
+    "Invite Teammates",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox",
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp9zy1et0hxmne0k1k-sm-b959e1e0.webp",
    "position": 240,
-   "caption": "Group naming screen featuring preset suggestion chips and a text input field."
+   "caption": "Group naming screen featuring preset suggestion chips and a text input field.",
+   "types": [],
+   "elements": [
+    "Text Field",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppv2mpfj2reqs4n6eg-sm-911bb717.webp",
    "position": 241,
-   "caption": "Group name form with an entered title and related suggestion tags."
+   "caption": "Group name form with an entered title and related suggestion tags.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Text Field",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp6nxvktw08s74t45r-sm-d334bcdd.webp",
    "position": 242,
-   "caption": "Empty group details view under the pending tab with coffee cup illustration."
+   "caption": "Empty group details view under the pending tab with coffee cup illustration.",
+   "types": [
+    "Empty State",
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppet9yghpe1xwgt5b1-sm-96fa17bf.webp",
    "position": 243,
-   "caption": "Group dashboard showing pending shared expense card with a remind button."
+   "caption": "Group dashboard showing pending shared expense card with a remind button.",
+   "types": [
+    "Wallet and Balance",
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppq1r082a8czb63kqm-sm-546bcb16.webp",
    "position": 244,
-   "caption": "Group history tab displaying chronological transactions, updates, and settlements."
+   "caption": "Group history tab displaying chronological transactions, updates, and settlements.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Tab"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp7tnmda3xfsrnqqm8-sm-5e9d9d99.webp",
    "position": 245,
-   "caption": "Form for adding a shared expense and splitting amounts between members."
+   "caption": "Form for adding a shared expense and splitting amounts between members.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppw95mbk1j76gcy1z7-sm-7ef7bfe6.webp",
    "position": 246,
-   "caption": "Completed expense form with total amount, description, and split breakdown per person."
+   "caption": "Completed expense form with total amount, description, and split breakdown per person.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppkew59zmz9r77pj4s-sm-e41d54b1.webp",
    "position": 247,
-   "caption": "Expense detail showing payment statuses with a confirmation toast notification at the bottom."
+   "caption": "Expense detail showing payment statuses with a confirmation toast notification at the bottom.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp3j2svkv2y6ntzrjj-sm-acdddcbe.webp",
    "position": 248,
-   "caption": "Shared expense summary showing members who have paid and unpaid balances with a remind button."
+   "caption": "Shared expense summary showing members who have paid and unpaid balances with a remind button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppdt59eexc4n5v7arc-sm-7348f342.webp",
    "position": 249,
-   "caption": "Bottom sheet with a date picker wheel overlaying the expense form."
+   "caption": "Bottom sheet with a date picker wheel overlaying the expense form.",
+   "types": [
+    "Select",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp59pts71ge0wht5a7-sm-50f50112.webp",
    "position": 250,
-   "caption": "Bottom sheet date picker scrolled to February 28, 2026."
+   "caption": "Bottom sheet date picker scrolled to February 28, 2026.",
+   "types": [
+    "Select",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppd53mgnwkdrc4s2j2-sm-84449094.webp",
    "position": 251,
-   "caption": "Expense form with updated due date chip and send request button."
+   "caption": "Expense form with updated due date chip and send request button.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp6qj90b10v91xyee8-sm-e0e23571.webp",
    "position": 252,
-   "caption": "Split bill details showing members, amounts, and a toast confirming reminder sent."
+   "caption": "Split bill details showing members, amounts, and a toast confirming reminder sent.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppdcecwxvqhhw71gkp-sm-e582c8b3.webp",
    "position": 253,
-   "caption": "Bill breakdown with participants, amounts owed, and a banner showing a reminder was sent."
+   "caption": "Bill breakdown with participants, amounts owed, and a banner showing a reminder was sent.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppxrpr8ts450z2p8gn-sm-38b741e0.webp",
    "position": 254,
-   "caption": "Payment method selection sheet with radio options for marking an expense as paid."
+   "caption": "Payment method selection sheet with radio options for marking an expense as paid.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp9ccphm1t8nn8qgzx-sm-14b814c0.webp",
    "position": 255,
-   "caption": "Bottom sheet modal selecting Zelle as the payment method to mark the expense as paid."
+   "caption": "Bottom sheet modal selecting Zelle as the payment method to mark the expense as paid.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppwsqgp2h2ekq8wk7g-sm-41cc9cd3.webp",
    "position": 256,
-   "caption": "Settled expense detail page indicating everyone has paid up."
+   "caption": "Settled expense detail page indicating everyone has paid up.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp7c62bp77ej7sa0kc-sm-6b9317c4.webp",
    "position": 257,
-   "caption": "Confirmation bottom sheet prompting to delete an expense with destructive action button."
+   "caption": "Confirmation bottom sheet prompting to delete an expense with destructive action button.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppre8ydqnz1kdkg5gx-sm-f0099d27.webp",
    "position": 258,
-   "caption": "Empty state illustration showing all settled up with a toast confirming deleted expense."
+   "caption": "Empty state illustration showing all settled up with a toast confirming deleted expense.",
+   "types": [
+    "Acknowledgement and Success",
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp8cd0hys77a9p48cm-sm-b6b10921.webp",
    "position": 259,
-   "caption": "Group settings listing members with options to edit details or leave the group."
+   "caption": "Group settings listing members with options to edit details or leave the group.",
+   "types": [
+    "Settings and Preferences",
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pppath3ytc00pahzsg-sm-302b31d5.webp",
    "position": 260,
-   "caption": "Confirmation bottom sheet prompting to leave a group over a dimmed group settings page."
+   "caption": "Confirmation bottom sheet prompting to leave a group over a dimmed group settings page.",
+   "types": [
+    "Settings and Preferences",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppzz6m0473d6jbgyj5-sm-3c52b091.webp",
    "position": 261,
-   "caption": "Pay screen showing an amount field, payment action buttons, and a banner confirming leaving a group."
+   "caption": "Pay screen showing an amount field, payment action buttons, and a banner confirming leaving a group.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppfwxs46428mh1j76f-sm-9c07bcee.webp",
    "position": 262,
-   "caption": "Member profile screen displaying contact info, pending transaction requests, and history."
+   "caption": "Member profile screen displaying contact info, pending transaction requests, and history.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp8nfpd4kb3reh7633-sm-2f5a77af.webp",
    "position": 263,
-   "caption": "Edit details screen with text fields for group name, description, and theme icon options."
+   "caption": "Edit details screen with text fields for group name, description, and theme icon options.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp75n7256ack4ek0pv-sm-8f323438.webp",
    "position": 264,
-   "caption": "Edit details form showing filled group name and description fields with theme icons below."
+   "caption": "Edit details form showing filled group name and description fields with theme icons below.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp7cj6tzpgpmm7f01w-sm-41c5001d.webp",
    "position": 265,
-   "caption": "Edit details form with a selected theme icon and an active save button."
+   "caption": "Edit details form with a selected theme icon and an active save button.",
+   "types": [
+    "Settings and Preferences",
+    "Edit",
+    "Select"
+   ],
+   "elements": [
+    "Text Field",
+    "Tile",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppw83fcxyptjz4mnj8-sm-b45d3d21.webp",
    "position": 266,
-   "caption": "Group settings screen listing group members with a floating banner confirming details saved."
+   "caption": "Group settings screen listing group members with a floating banner confirming details saved.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp0t329r0ja0jxg8ym-sm-16b162e8.webp",
    "position": 267,
-   "caption": "Details of a pending money request showing amount, recipient, date, note, and status."
+   "caption": "Details of a pending money request showing amount, recipient, date, note, and status.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppm606sv4ygwt0x2bz-sm-6d03756e.webp",
    "position": 268,
-   "caption": "Payment details showing recipient, sent amount, note, timestamp, and completed status."
+   "caption": "Payment details showing recipient, sent amount, note, timestamp, and completed status.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp49syd35zrz95s2f0-sm-1850c2cf.webp",
    "position": 269,
-   "caption": "Confirmation sheet to cancel a pending money request with action buttons."
+   "caption": "Confirmation sheet to cancel a pending money request with action buttons.",
+   "types": [
+    "Confirmation",
+    "Cancel"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp12twt68j9z7nzd15-sm-7be13390.webp",
    "position": 270,
-   "caption": "Transaction details showing a money request marked as canceled."
+   "caption": "Transaction details showing a money request marked as canceled.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppy83b3a74t4ttr8ch-sm-d552d661.webp",
    "position": 271,
-   "caption": "Shareable QR code and ChimeSign modal with options to share or copy."
+   "caption": "Shareable QR code and ChimeSign modal with options to share or copy.",
+   "types": [
+    "Action Option",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp5xzcapd7jkq6s9be-sm-d7f571b2.webp",
    "position": 272,
-   "caption": "ChimeSign QR code sheet with a toast notification confirming the tag was copied."
+   "caption": "ChimeSign QR code sheet with a toast notification confirming the tag was copied.",
+   "types": [
+    "Acknowledgement and Success",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp8pq2xatmet82gfka-sm-933d5427.webp",
    "position": 273,
-   "caption": "Deals overview with category filter chips, an interactive map, and deal cards for nearby food places."
+   "caption": "Deals overview with category filter chips, an interactive map, and deal cards for nearby food places.",
+   "types": [
+    "Promotions and Rewards",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp620nvx6nep4pnv6f-sm-f2d57521.webp",
    "position": 274,
-   "caption": "List of food and drink cash back offers with merchant logos, percentages, and activate buttons."
+   "caption": "List of food and drink cash back offers with merchant logos, percentages, and activate buttons.",
+   "types": [
+    "Promotions and Rewards",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Button",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppq6rer6yb6wgcn2rb-sm-9406f0ed.webp",
    "position": 275,
-   "caption": "Full-screen map view with deal pins and a selected gas discount card at the bottom."
+   "caption": "Full-screen map view with deal pins and a selected gas discount card at the bottom.",
+   "types": [
+    "Promotions and Rewards",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppysav1gb3d3m3tt0h-sm-b1e37517.webp",
    "position": 276,
-   "caption": "Deals discovery feed showing food cash back offers and cards for savings options."
+   "caption": "Deals discovery feed showing food cash back offers and cards for savings options.",
+   "types": [
+    "Promotions and Rewards",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppdap73za9yv736yrt-sm-6a776dc5.webp",
    "position": 277,
-   "caption": "Deals section showing promotional offer cards for side hustles and car insurance."
+   "caption": "Deals section showing promotional offer cards for side hustles and car insurance.",
+   "types": [
+    "Promotions and Rewards",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pptm7v8gyfrf9gzm7b-sm-e1eedd5d.webp",
    "position": 278,
-   "caption": "Savings and partner offers carousel with illustrated feature cards."
+   "caption": "Savings and partner offers carousel with illustrated feature cards.",
+   "types": [
+    "Promotions and Rewards",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp0k05t84gw6zj72kf-sm-367a0b6c.webp",
    "position": 279,
-   "caption": "Promo overlay banner prompting users to upgrade to premium deals."
+   "caption": "Promo overlay banner prompting users to upgrade to premium deals.",
+   "types": [
+    "Feature Info",
+    "Promotions and Rewards",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pptjsqe4bhmxnpbp4b-sm-e220e37d.webp",
    "position": 280,
-   "caption": "Shopping and entertainment cash back deals categorized with activation buttons."
+   "caption": "Shopping and entertainment cash back deals categorized with activation buttons.",
+   "types": [
+    "Promotions and Rewards",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppzsn98pf7n415rv0b-sm-03312839.webp",
    "position": 281,
-   "caption": "Card cash back reward categories with quarterly date selector."
+   "caption": "Card cash back reward categories with quarterly date selector.",
+   "types": [
+    "Promotions and Rewards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppsrnfzy8qbzmsn0m6-sm-fed3e188.webp",
    "position": 282,
-   "caption": "Detailed view of an activated food cash back deal with expiration timer and location."
+   "caption": "Detailed view of an activated food cash back deal with expiration timer and location.",
+   "types": [
+    "Promotions and Rewards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppr1vq8z5m28b1pbe8-sm-ae73200b.webp",
    "position": 283,
-   "caption": "Terms, conditions, and fine print for a claimed restaurant cash back deal."
+   "caption": "Terms, conditions, and fine print for a claimed restaurant cash back deal.",
+   "types": [
+    "Promotions and Rewards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppts6etcshzsb4smcp-sm-2c3a40f7.webp",
    "position": 284,
-   "caption": "Map and list of local cashback deals with a deal removed confirmation toast."
+   "caption": "Map and list of local cashback deals with a deal removed confirmation toast.",
+   "types": [
+    "Promotions and Rewards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pph9tmszk98649j92v-sm-5cb7c292.webp",
    "position": 285,
-   "caption": "Map and list of nearby cashback deals across restaurants and gas stations."
+   "caption": "Map and list of nearby cashback deals across restaurants and gas stations.",
+   "types": [
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp3a1dprvaxd3v0fee-sm-f6d3fc46.webp",
    "position": 286,
-   "caption": "Deals map and offer cards with an active deal status toast notification."
+   "caption": "Deals map and offer cards with an active deal status toast notification.",
+   "types": [
+    "Promotions and Rewards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppxce2tjdgq3f8bn1x-sm-6e2b4e9a.webp",
    "position": 287,
-   "caption": "Map and horizontal list of nearby food and drink cashback offers."
+   "caption": "Map and horizontal list of nearby food and drink cashback offers.",
+   "types": [
+    "Promotions and Rewards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppsj2tnnjyh04zdddj-sm-80a726ac.webp",
    "position": 288,
-   "caption": "Store cashback deal details with terms, conditions, and a shop now button."
+   "caption": "Store cashback deal details with terms, conditions, and a shop now button.",
+   "types": [
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Badge",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp02avh5e6p4bj9fa4-sm-f32c8666.webp",
    "position": 289,
-   "caption": "Partner offers list featuring an earn-money deal card and category chips."
+   "caption": "Partner offers list featuring an earn-money deal card and category chips.",
+   "types": [
+    "Promotions and Rewards",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pphyv271a79kpfwq4g-sm-8999acde.webp",
    "position": 290,
-   "caption": "Partner offer card with expanded terms and conditions link."
+   "caption": "Partner offer card with expanded terms and conditions link.",
+   "types": [
+    "Promotions and Rewards",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Accordion",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp4jtvmn8g4drmh8b8-sm-9eed2701.webp",
    "position": 291,
-   "caption": "Partner program offer card with benefits bullet points and advertiser disclosure."
+   "caption": "Partner program offer card with benefits bullet points and advertiser disclosure.",
+   "types": [
+    "Promotions and Rewards",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppg0nrt4x8e0qzb0yb-sm-4eb72172.webp",
    "position": 292,
-   "caption": "Empty state for deals history with an illustration and button to view deals."
+   "caption": "Empty state for deals history with an illustration and button to view deals.",
+   "types": [
+    "Empty State",
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppsnpjea83j9stqgr3-sm-745c5719.webp",
    "position": 293,
-   "caption": "How cash back works explainer with numbered steps and an illustration."
+   "caption": "How cash back works explainer with numbered steps and an illustration.",
+   "types": [
+    "Feature Info",
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppckd1ts2qytgx9tcj-sm-d7dbcd60.webp",
    "position": 294,
-   "caption": "Terms and conditions legal text for cash back deals."
+   "caption": "Terms and conditions legal text for cash back deals.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppxcj5mxyd9n6jt026-sm-e61770b4.webp",
    "position": 295,
-   "caption": "Map view of local cash back deals with merchant pins and a selected deal card."
+   "caption": "Map view of local cash back deals with merchant pins and a selected deal card.",
+   "types": [
+    "Promotions and Rewards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppsdkb5n9nds2sqy7q-sm-a7a1a4e6.webp",
    "position": 296,
-   "caption": "Gas deal details page with price per gallon by fuel grade and an activation button."
+   "caption": "Gas deal details page with price per gallon by fuel grade and an activation button.",
+   "types": [
+    "Promotions and Rewards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp2w54tg1ak9kjg0me-sm-588ab98b.webp",
    "position": 297,
-   "caption": "Active gas deal page with an expiration countdown badge and directions button."
+   "caption": "Active gas deal page with an expiration countdown badge and directions button.",
+   "types": [
+    "Promotions and Rewards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppd9vvevprt58knzga-sm-ce87fbb0.webp",
    "position": 298,
-   "caption": "Active gas deal showing premium and diesel pricing cards with cash back amounts."
+   "caption": "Active gas deal showing premium and diesel pricing cards with cash back amounts.",
+   "types": [
+    "Promotions and Rewards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppx7wws5yq4twwm3kr-sm-418c856a.webp",
    "position": 299,
-   "caption": "Gas deal fine print and merchant terms with buttons for directions and removing the deal."
+   "caption": "Gas deal fine print and merchant terms with buttons for directions and removing the deal.",
+   "types": [
+    "Promotions and Rewards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppggawha27wzxqf26r-sm-e43010b5.webp",
    "position": 300,
-   "caption": "Interactive map with merchant discount pins and an active deal banner toast."
+   "caption": "Interactive map with merchant discount pins and an active deal banner toast.",
+   "types": [
+    "Promotions and Rewards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppe0wzqmgv2mq93jkr-sm-0d22feed.webp",
    "position": 301,
-   "caption": "Interactive map showing nearby deals with a selected discount card at the bottom."
+   "caption": "Interactive map showing nearby deals with a selected discount card at the bottom.",
+   "types": [
+    "Promotions and Rewards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp2xx0pxzhyap80ey9-sm-178daf58.webp",
    "position": 302,
-   "caption": "User profile dashboard showing referral offer, help tiles, and account menu items."
+   "caption": "User profile dashboard showing referral offer, help tiles, and account menu items.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppfrw520y614gx01ap-sm-a1206a58.webp",
    "position": 303,
-   "caption": "Account profile list with personal info, cards, SpotMe overdraft, and credit tracking."
+   "caption": "Account profile list with personal info, cards, SpotMe overdraft, and credit tracking.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppzbc123anh1bmx4rq-sm-92a29a50.webp",
    "position": 304,
-   "caption": "Settings preferences list with privacy, notifications, appearance, and sign out button."
+   "caption": "Settings preferences list with privacy, notifications, appearance, and sign out button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp2n957hq0bp9vztvy-sm-03342df7.webp",
    "position": 305,
-   "caption": "Help center screen showing suggested topics, card delivery status, and FAQ cards."
+   "caption": "Help center screen showing suggested topics, card delivery status, and FAQ cards.",
+   "types": [
+    "Help and Support",
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp0r3qwsv5bsy4mr5r-sm-edc0157b.webp",
    "position": 306,
-   "caption": "Help Center page with scrolled FAQ carousel and support contact options."
+   "caption": "Help Center page with scrolled FAQ carousel and support contact options.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppyydpkfscyb603kvq-sm-d59785ce.webp",
    "position": 307,
-   "caption": "Help center bottom section with direct links to chat and transaction dispute support."
+   "caption": "Help center bottom section with direct links to chat and transaction dispute support.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppbz0f5vwmxxbadmq9-sm-b04c1176.webp",
    "position": 308,
-   "caption": "FAQ help article about qualifying direct deposits with an illustration and feedback prompt."
+   "caption": "FAQ help article about qualifying direct deposits with an illustration and feedback prompt.",
+   "types": [
+    "Feedback",
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppswvthww2v46pv0r2-sm-fbe6a8e8.webp",
    "position": 309,
-   "caption": "Feedback bottom sheet over an article asking for comments with an empty text box."
+   "caption": "Feedback bottom sheet over an article asking for comments with an empty text box.",
+   "types": [
+    "Feedback",
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppqpe3tv1960fx0y01-sm-e967656b.webp",
    "position": 310,
-   "caption": "Feedback bottom sheet with entered text comment and an active submit button."
+   "caption": "Feedback bottom sheet with entered text comment and an active submit button.",
+   "types": [
+    "Feedback",
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppn3ej0dar4y8p75zy-sm-4817897f.webp",
    "position": 311,
-   "caption": "Chat support screen showing introductory message from an AI assistant."
+   "caption": "Chat support screen showing introductory message from an AI assistant.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppd99xbszjbswzfncx-sm-25f6f5bf.webp",
    "position": 312,
-   "caption": "Support chat screen with an active keyboard while typing a question."
+   "caption": "Support chat screen with an active keyboard while typing a question.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppd8sn9x6yvk2244z7-sm-b80b528d.webp",
    "position": 313,
-   "caption": "Support chat thread showing the user's sent message bubble."
+   "caption": "Support chat thread showing the user's sent message bubble.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp4y99qq7sfmhs6n9h-sm-0b3fc8dc.webp",
    "position": 314,
-   "caption": "Support chat screen showing detailed AI assistant responses to the inquiry."
+   "caption": "Support chat screen showing detailed AI assistant responses to the inquiry.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp1brsqfwvh9x5ch8h-sm-c66197de.webp",
    "position": 315,
-   "caption": "Payment method selection list for disputing a transaction."
+   "caption": "Payment method selection list for disputing a transaction.",
+   "types": [
+    "Help and Support",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp1sks8jh7avbd0tcx-sm-f1aac50f.webp",
    "position": 316,
-   "caption": "Transaction selection screen displaying a pending deposit with a radio button."
+   "caption": "Transaction selection screen displaying a pending deposit with a radio button.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppcf4jrbfgrjxzdkbk-sm-310110ac.webp",
    "position": 317,
-   "caption": "Help inquiry options list asking what issue to assist with."
+   "caption": "Help inquiry options list asking what issue to assist with.",
+   "types": [
+    "Help and Support",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppgykb6th1mcarysv7-sm-4902abc6.webp",
    "position": 318,
-   "caption": "List of help topics related to transfers into the account."
+   "caption": "List of help topics related to transfers into the account.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppjppq1ass9jkxsfa6-sm-780dd6b7.webp",
    "position": 319,
-   "caption": "Credit tracking menu featuring score view, bill payment credit, and Experian Boost settings."
+   "caption": "Credit tracking menu featuring score view, bill payment credit, and Experian Boost settings.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppx3sfpywywqg4ykkd-sm-5c90a471.webp",
    "position": 320,
-   "caption": "Confirmation bottom sheet explaining disconnection from Experian Boost with action buttons."
+   "caption": "Confirmation bottom sheet explaining disconnection from Experian Boost with action buttons.",
+   "types": [
+    "Action Option",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp1y2c1wtan0ts5aag-sm-60315fa1.webp",
    "position": 321,
-   "caption": "Security dashboard displaying an overall security score, completed checklist items, and security tools."
+   "caption": "Security dashboard displaying an overall security score, completed checklist items, and security tools.",
+   "types": [
+    "Settings and Preferences",
+    "Dashboard",
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp9axwqs6h0ebdtjzv-sm-d5a6339e.webp",
    "position": 322,
-   "caption": "Security settings page with tools menu and a security advice tip card."
+   "caption": "Security settings page with tools menu and a security advice tip card.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp20njeqd3a0b1k4va-sm-f7a7f994.webp",
    "position": 323,
-   "caption": "Security tools screen displaying a carousel card warning against scammers."
+   "caption": "Security tools screen displaying a carousel card warning against scammers.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppbrf6afx2sqq1t7x4-sm-d15d1246.webp",
    "position": 324,
-   "caption": "List of logged-in devices with active statuses, locations, and an option to remove all devices."
+   "caption": "List of logged-in devices with active statuses, locations, and an option to remove all devices.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp1mpwn5p49ddybwb8-sm-0e118569.webp",
    "position": 325,
-   "caption": "Confirmation bottom sheet prompting the user before logging out of all active devices."
+   "caption": "Confirmation bottom sheet prompting the user before logging out of all active devices.",
+   "types": [
+    "Action Option",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppsqtmcpw8xhmb7gff-sm-9304781d.webp",
    "position": 326,
-   "caption": "Device management screen showing a floating success toast after removing devices."
+   "caption": "Device management screen showing a floating success toast after removing devices.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp7wdrz3kzxkjceqrs-sm-5d2eb89c.webp",
    "position": 327,
-   "caption": "Device management screen listing only the current device with a disabled remove action."
+   "caption": "Device management screen listing only the current device with a disabled remove action.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppp7mfcrzzf8d40ekd-sm-e1b7f45b.webp",
    "position": 328,
-   "caption": "Device management screen with an expanded list showing recently removed devices."
+   "caption": "Device management screen with an expanded list showing recently removed devices.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pppd82ryh2x6hpe331-sm-46291f68.webp",
    "position": 329,
-   "caption": "Passkey introduction screen explaining Face ID security benefits with setup options."
+   "caption": "Passkey introduction screen explaining Face ID security benefits with setup options.",
+   "types": [
+    "Settings and Preferences",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp4f8pw5jd51qfmy8j-sm-76637473.webp",
    "position": 330,
-   "caption": "Passkey manager screen listing registered passkeys with creation date and delete action."
+   "caption": "Passkey manager screen listing registered passkeys with creation date and delete action.",
+   "types": [
+    "Settings and Preferences",
+    "Date and Time"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppq3s4fwd7czf1yjzt-sm-6d8cd612.webp",
    "position": 331,
-   "caption": "Confirmation bottom sheet asking to verify passkey deletion."
+   "caption": "Confirmation bottom sheet asking to verify passkey deletion.",
+   "types": [
+    "Action Option",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppcab4kr2g1nr3222x-sm-ece213f2.webp",
    "position": 332,
-   "caption": "Security tools screen with a toast confirming passkey removal."
+   "caption": "Security tools screen with a toast confirming passkey removal.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp3c4fwfp5p1wdvyyk-sm-7e33cad9.webp",
    "position": 333,
-   "caption": "Two-factor authentication settings screen with a toggle switch disabled."
+   "caption": "Two-factor authentication settings screen with a toggle switch disabled.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppdn9vps2x13pa43ez-sm-4efdf300.webp",
    "position": 334,
-   "caption": "Bottom sheet asking to confirm the user's phone number for two-factor authentication."
+   "caption": "Bottom sheet asking to confirm the user's phone number for two-factor authentication.",
+   "types": [
+    "Action Option",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp6szap4ebw31v66d9-sm-ccd85fa4.webp",
    "position": 335,
-   "caption": "Two-factor authentication screen with toggle on and a confirmation toast message."
+   "caption": "Two-factor authentication screen with toggle on and a confirmation toast message.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pprb13kz1fkc7w5g1t-sm-58062833.webp",
    "position": 336,
-   "caption": "Password security check introduction with an illustration and action buttons."
+   "caption": "Password security check introduction with an illustration and action buttons.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppn78e3cef5kngtahh-sm-1c54cd63.webp",
    "position": 337,
-   "caption": "Current password verification form with a single masked input field and a disabled next button."
+   "caption": "Current password verification form with a single masked input field and a disabled next button.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pppzd64wy75tmf5hxz-sm-e60544db.webp",
    "position": 338,
-   "caption": "Password verification form with an entered password and an enabled next button."
+   "caption": "Password verification form with an entered password and an enabled next button.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppp0zepep5ymc1b9kt-sm-a40479b3.webp",
    "position": 339,
-   "caption": "Password strength confirmation screen displaying a graphic and a positive status message."
+   "caption": "Password strength confirmation screen displaying a graphic and a positive status message.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppqesgmrds0gpgrpfp-sm-c6c2d72d.webp",
    "position": 340,
-   "caption": "Security advice article warning users against unsolicited calls and phone spoofing scams."
+   "caption": "Security advice article warning users against unsolicited calls and phone spoofing scams.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppvfaqgfq20s9gr3rt-sm-759ef775.webp",
    "position": 341,
-   "caption": "Personal info settings screen with profile photo placeholder and editable account rows."
+   "caption": "Personal info settings screen with profile photo placeholder and editable account rows.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp4v36393gnes62gt6-sm-21f0e9df.webp",
    "position": 342,
-   "caption": "Personal information menu showing an uploaded user avatar, contact details, and account settings."
+   "caption": "Personal information menu showing an uploaded user avatar, contact details, and account settings.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp0s1ef43943s9wygn-sm-ca792282.webp",
    "position": 343,
-   "caption": "Name changes screen listing legal and preferred name options with edit buttons."
+   "caption": "Name changes screen listing legal and preferred name options with edit buttons.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppbfy46njbsa1vxbnf-sm-9eb2aa14.webp",
    "position": 344,
-   "caption": "Radio button selection asking if the new legal name matches a government-issued ID."
+   "caption": "Radio button selection asking if the new legal name matches a government-issued ID.",
+   "types": [
+    "Verification",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pphvj24cdrkj8ddtqc-sm-578a04c3.webp",
    "position": 345,
-   "caption": "Selection with warning message indicating request may not be approved if name does not match ID."
+   "caption": "Selection with warning message indicating request may not be approved if name does not match ID.",
+   "types": [
+    "Verification",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppqc0yj99h719z2t7p-sm-9924e11e.webp",
    "position": 346,
-   "caption": "Text input form for entering first and last legal name with a submit button."
+   "caption": "Text input form for entering first and last legal name with a submit button.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppdm5dpwjj8d3pxbrq-sm-f0772f94.webp",
    "position": 347,
-   "caption": "Form screen with an empty text field to enter a preferred name."
+   "caption": "Form screen with an empty text field to enter a preferred name.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pphq92thcbzxtpqcxc-sm-f74e81bc.webp",
    "position": 348,
-   "caption": "Form screen showing filled preferred name field and an active save button."
+   "caption": "Form screen showing filled preferred name field and an active save button.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppzg87sf05e4hcaf69-sm-f01fa727.webp",
    "position": 349,
-   "caption": "Confirmation bottom sheet explaining how the preferred name will be used."
+   "caption": "Confirmation bottom sheet explaining how the preferred name will be used.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pprgnyg12dkphywpka-sm-f700476a.webp",
    "position": 350,
-   "caption": "Settings list showing legal name and updated preferred name with edit buttons."
+   "caption": "Settings list showing legal name and updated preferred name with edit buttons.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppd65srkxvmb0fr2ak-sm-b3b20114.webp",
    "position": 351,
-   "caption": "Current password entry field with a visibility toggle and a Next button."
+   "caption": "Current password entry field with a visibility toggle and a Next button.",
+   "types": [
+    "Verification",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp6m753my4z2sghqze-sm-138554e5.webp",
    "position": 352,
-   "caption": "New password input field with security requirement checklist and a Next button."
+   "caption": "New password input field with security requirement checklist and a Next button.",
+   "types": [
+    "Account Setup",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppw1jmssrg6bh3p8a8-sm-3f7af8c3.webp",
    "position": 353,
-   "caption": "Confirm password input field with validation checkmark and a Next button."
+   "caption": "Confirm password input field with validation checkmark and a Next button.",
+   "types": [
+    "Account Setup",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppsc7b1g1h9sfpvay9-sm-c71c1ad6.webp",
    "position": 354,
-   "caption": "Success confirmation screen showing an updated password notification with a Got it button."
+   "caption": "Success confirmation screen showing an updated password notification with a Got it button.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppa3z5bdra0rvq9td5-sm-888542c7.webp",
    "position": 355,
-   "caption": "Bottom sheet asking which account to close over personal profile settings."
+   "caption": "Bottom sheet asking which account to close over personal profile settings.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppnrnajqa775s1w0ns-sm-ee0452e0.webp",
    "position": 356,
-   "caption": "Information screen explaining documents to save and credit impact before closing an account."
+   "caption": "Information screen explaining documents to save and credit impact before closing an account.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppknze7e29j24p1gdw-sm-5bc1aa51.webp",
    "position": 357,
-   "caption": "Account closure survey asking why the user is closing their account with radio choices."
+   "caption": "Account closure survey asking why the user is closing their account with radio choices.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Feedback"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppw54zfa418rj98dfn-sm-88a48d82.webp",
    "position": 358,
-   "caption": "Cancellation survey with an option selected and an enabled submit button."
+   "caption": "Cancellation survey with an option selected and an enabled submit button.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Feedback"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppq8esgfrp9ycmy0mr-sm-b71bdf35.webp",
    "position": 359,
-   "caption": "Final confirmation warning that cards will stop working after account closure."
+   "caption": "Final confirmation warning that cards will stop working after account closure.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pps0z8fvhsqgrnjh43-sm-2219339e.webp",
    "position": 360,
-   "caption": "Account closed confirmation screen with a hand heart illustration and a sign out button."
+   "caption": "Account closed confirmation screen with a hand heart illustration and a sign out button.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp2tbandabhzpb4gmg-sm-53c8a528.webp",
    "position": 361,
-   "caption": "Logged out farewell screen with a waving hand emoji and departure message."
+   "caption": "Logged out farewell screen with a waving hand emoji and departure message.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppsxq53sf9ra260r42-sm-141d8fa0.webp",
    "position": 362,
-   "caption": "Checking account details showing routing number, account number, bank name, and options."
+   "caption": "Checking account details showing routing number, account number, bank name, and options.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppkxcpw94hw9sg3w6c-sm-749f7024.webp",
    "position": 363,
-   "caption": "Empty SSN verification input form with a numeric keypad and lock graphic."
+   "caption": "Empty SSN verification input form with a numeric keypad and lock graphic.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppvq74zjjyg2v4h9p1-sm-bca0d322.webp",
    "position": 364,
-   "caption": "Masked SSN field filled with digits and an active Next button."
+   "caption": "Masked SSN field filled with digits and an active Next button.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppky78mxkgspr45krj-sm-a2fe1b0b.webp",
    "position": 365,
-   "caption": "Savings account legal disclosure and tax certification with an unchecked agreement box."
+   "caption": "Savings account legal disclosure and tax certification with an unchecked agreement box.",
+   "types": [],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppe93bwnv0rwg27mp7-sm-019f2e6a.webp",
    "position": 366,
-   "caption": "Checked savings account agreement checkbox with an enabled Open account button."
+   "caption": "Checked savings account agreement checkbox with an enabled Open account button.",
+   "types": [],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pppm3dpnmcab21npr8-sm-42d3e70f.webp",
    "position": 367,
-   "caption": "Automatic savings setup screen with toggle switches for paycheck savings and round-ups."
+   "caption": "Automatic savings setup screen with toggle switches for paycheck savings and round-ups.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp3er3dpa3yedx37tf-sm-c6ce83c7.webp",
    "position": 368,
-   "caption": "Bottom sheet prompt asking confirmation to skip automatic savings."
+   "caption": "Bottom sheet prompt asking confirmation to skip automatic savings.",
+   "types": [
+    "Action Option",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppatzzaa3qwtmb5dnd-sm-23307e42.webp",
    "position": 369,
-   "caption": "Automatic savings settings page with both toggles turned off."
+   "caption": "Automatic savings settings page with both toggles turned off.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp28szeve81qpv81wd-sm-5a63271d.webp",
    "position": 370,
-   "caption": "Success confirmation screen showing a checkmark badge and Done button."
+   "caption": "Success confirmation screen showing a checkmark badge and Done button.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppmg5r6gkq6fbs2yn4-sm-7f7b2caf.webp",
    "position": 371,
-   "caption": "List of account limits for debit transactions, ATM withdrawals, credit card, and ACH transfers."
+   "caption": "List of account limits for debit transactions, ATM withdrawals, credit card, and ACH transfers.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppbd4pvy89rxh6114s-sm-87e67006.webp",
    "position": 372,
-   "caption": "Continuation of account limits list showing external debit transfers, instant transfers, and cash deposits."
+   "caption": "Continuation of account limits list showing external debit transfers, instant transfers, and cash deposits.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pptsb8axyh35gftr0s-sm-08574242.webp",
    "position": 373,
-   "caption": "Direct deposit split overview with flow diagram and buttons to set up splits or delete them."
+   "caption": "Direct deposit split overview with flow diagram and buttons to set up splits or delete them.",
+   "types": [
+    "Feature Info",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp8rx9ez5mrrcpejvs-sm-80ec6245.webp",
    "position": 374,
-   "caption": "Configuring direct deposit split method with toggle for percentage or dollar amount and account list."
+   "caption": "Configuring direct deposit split method with toggle for percentage or dollar amount and account list.",
+   "types": [
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp4908mmee5h3v0818-sm-3f6b39b3.webp",
    "position": 375,
-   "caption": "Configured pay split allocation displaying 100% assigned to checking account with save button active."
+   "caption": "Configured pay split allocation displaying 100% assigned to checking account with save button active.",
+   "types": [
+    "Other Action",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppke88yf7y568cvhv7-sm-e9cd6ff2.webp",
    "position": 376,
-   "caption": "Split pay summary showing 100% direct deposit directed to main Chime account."
+   "caption": "Split pay summary showing 100% direct deposit directed to main Chime account.",
+   "types": [
+    "Acknowledgement and Success",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp30y3htwh2tm9gbrg-sm-ab70a27b.webp",
    "position": 377,
-   "caption": "Bottom sheet asking for confirmation before deleting pay splits."
+   "caption": "Bottom sheet asking for confirmation before deleting pay splits.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppfvfvqfx0pf7dv6mt-sm-ef493b9b.webp",
    "position": 378,
-   "caption": "Card payment overview showing zero balance due and payment settings with auto-pay disabled."
+   "caption": "Card payment overview showing zero balance due and payment settings with auto-pay disabled.",
+   "types": [
+    "Settings and Preferences",
+    "Billing"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppdqp3nd49ty5vqnsd-sm-76cafdaf.webp",
    "position": 379,
-   "caption": "Card payment overview showing zero balance due and payment settings with auto-pay enabled."
+   "caption": "Card payment overview showing zero balance due and payment settings with auto-pay enabled.",
+   "types": [
+    "Settings and Preferences",
+    "Billing"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppyx9ekrygjsjc11c5-sm-6d50ae70.webp",
    "position": 380,
-   "caption": "Credit building status screen with an illustrated shield and an option to change settings."
+   "caption": "Credit building status screen with an illustrated shield and an option to change settings.",
+   "types": [
+    "Settings and Preferences",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppyvnn4bxxw077ay8h-sm-a3b7d1af.webp",
    "position": 381,
-   "caption": "Bottom sheet overlay presenting an option to turn off safer credit building."
+   "caption": "Bottom sheet overlay presenting an option to turn off safer credit building.",
+   "types": [
+    "Settings and Preferences",
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppsq84djrze74s0t30-sm-b3aba552.webp",
    "position": 382,
-   "caption": "Confirmation screen asking whether to leave safer credit building on or turn it off."
+   "caption": "Confirmation screen asking whether to leave safer credit building on or turn it off.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp78gsqrzyn1nq3f0h-sm-fc59c1ac.webp",
    "position": 383,
-   "caption": "Screen showing safer credit building disabled with a calendar graphic and a turn on button."
+   "caption": "Screen showing safer credit building disabled with a calendar graphic and a turn on button.",
+   "types": [
+    "Settings and Preferences",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppvr1ehr1b6s2jb44k-sm-dd57a3df.webp",
    "position": 384,
-   "caption": "Payment period settings with radio button options for automatic balance payment schedules."
+   "caption": "Payment period settings with radio button options for automatic balance payment schedules.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppycpxq1sc80mremtn-sm-7fd83af2.webp",
    "position": 385,
-   "caption": "Payment period selection screen with the one day after statement option selected and an active save button."
+   "caption": "Payment period selection screen with the one day after statement option selected and an active save button.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppayz22es1tt8g0dd7-sm-02dd5775.webp",
    "position": 386,
-   "caption": "Credit card payment overview with zero balance due and a list of automated payment settings."
+   "caption": "Credit card payment overview with zero balance due and a list of automated payment settings.",
+   "types": [
+    "Settings and Preferences",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp2pxp2sgdwe8gnqc0-sm-1382bf97.webp",
    "position": 387,
-   "caption": "Make a payment page indicating no balance is due, with an option to pay from another bank."
+   "caption": "Make a payment page indicating no balance is due, with an option to pay from another bank.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp6rcngfvp4663rxyf-sm-af92297d.webp",
    "position": 388,
-   "caption": "Bottom sheet modal showing ACH payment details to pay credit balance from another bank account."
+   "caption": "Bottom sheet modal showing ACH payment details to pay credit balance from another bank account.",
+   "types": [
+    "Action Option",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppa2dw6r5s9888w713-sm-138b5008.webp",
    "position": 389,
-   "caption": "International transactions settings with disabled toggles for card types."
+   "caption": "International transactions settings with disabled toggles for card types.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp9aqhg26sdpz8trms-sm-ddda0507.webp",
    "position": 390,
-   "caption": "International transactions page showing enabled switches for Chime Card and Debit card."
+   "caption": "International transactions page showing enabled switches for Chime Card and Debit card.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp0x9xwcjdn9w97t3s-sm-cab43401.webp",
    "position": 391,
-   "caption": "Cards screen showing a physical card shipping tracker with an activate button."
+   "caption": "Cards screen showing a physical card shipping tracker with an activate button.",
+   "types": [
+    "Payment Method"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppvd8ebmea56fnhbzd-sm-9dd2f3f6.webp",
    "position": 392,
-   "caption": "Debit card management screen with settings toggles and navigation options."
+   "caption": "Debit card management screen with settings toggles and navigation options.",
+   "types": [
+    "Settings and Preferences",
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp7wab60mbx0e41z1w-sm-b4b83d84.webp",
    "position": 393,
-   "caption": "Virtual debit card screen with a PIN setup banner, toggles, and an Apple Wallet button."
+   "caption": "Virtual debit card screen with a PIN setup banner, toggles, and an Apple Wallet button.",
+   "types": [
+    "Settings and Preferences",
+    "Payment Method"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppbebvj75dejkf3jtn-sm-715df8cc.webp",
    "position": 394,
-   "caption": "Virtual card settings list with card options and an Apple Wallet button."
+   "caption": "Virtual card settings list with card options and an Apple Wallet button.",
+   "types": [
+    "Settings and Preferences",
+    "Payment Method"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp0rzhqfsz7gqvt99d-sm-8b923df4.webp",
    "position": 395,
-   "caption": "Virtual debit card options list including freeze card, reset PIN, and Apple Wallet button."
+   "caption": "Virtual debit card options list including freeze card, reset PIN, and Apple Wallet button.",
+   "types": [
+    "Settings and Preferences",
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp292hh31phy4t915n-sm-f9ba7cf1.webp",
    "position": 396,
-   "caption": "Bottom sheet displaying card number, expiration date, and CVV with copy buttons."
+   "caption": "Bottom sheet displaying card number, expiration date, and CVV with copy buttons.",
+   "types": [
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppddeve37959r2vvff-sm-3312c8a7.webp",
    "position": 397,
-   "caption": "Card details bottom sheet showing a card number copied confirmation toast."
+   "caption": "Card details bottom sheet showing a card number copied confirmation toast.",
+   "types": [
+    "Acknowledgement and Success",
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp62f7exa9c6etzkh3-sm-e2e6e098.webp",
    "position": 398,
-   "caption": "Card management screen showing a frozen debit card with a lock icon and active toggle."
+   "caption": "Card management screen showing a frozen debit card with a lock icon and active toggle.",
+   "types": [
+    "Settings and Preferences",
+    "Payment Method"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppndhat9xmvh4hm5yy-sm-6725699b.webp",
    "position": 399,
-   "caption": "PIN creation screen with four input boxes and a numeric keypad."
+   "caption": "PIN creation screen with four input boxes and a numeric keypad.",
+   "types": [
+    "Payment Method",
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppkwy5sxt7j181h10t-sm-b3ef4851.webp",
    "position": 400,
-   "caption": "PIN confirmation screen showing entered digits and a numeric keypad."
+   "caption": "PIN confirmation screen showing entered digits and a numeric keypad.",
+   "types": [
+    "Confirmation",
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppjckb0x2fjrbh32vh-sm-351c4cec.webp",
    "position": 401,
-   "caption": "Success screen with a green checkmark confirming PIN setup."
+   "caption": "Success screen with a green checkmark confirming PIN setup.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp7837a2vtmr1ee67e-sm-019d8955.webp",
    "position": 402,
-   "caption": "List of options asking what happened to the card."
+   "caption": "List of options asking what happened to the card.",
+   "types": [
+    "Action Option",
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppztby6hwnavr6grj5-sm-0f64f224.webp",
    "position": 403,
-   "caption": "Card color selection showing an Evergreen card in a carousel with color swatches."
+   "caption": "Card color selection showing an Evergreen card in a carousel with color swatches.",
+   "types": [
+    "Payment Method",
+    "Select"
+   ],
+   "elements": [
+    "Color Picker"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppke8arg2cfpba206t-sm-dc6ab59c.webp",
    "position": 404,
-   "caption": "Card color selection showing a Titanium metal card option with pricing."
+   "caption": "Card color selection showing a Titanium metal card option with pricing.",
+   "types": [
+    "Pricing",
+    "Select"
+   ],
+   "elements": [
+    "Color Picker"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppw0rqa3gnwj8yrnw4-sm-d4c4ec8b.webp",
    "position": 405,
-   "caption": "Address confirmation screen with an edit button and next CTA."
+   "caption": "Address confirmation screen with an edit button and next CTA.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppat8bs1hc1jzgscdb-sm-f09f429c.webp",
    "position": 406,
-   "caption": "Confirmation screen with a green checkmark indicating a new card has been ordered."
+   "caption": "Confirmation screen with a green checkmark indicating a new card has been ordered.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp1mvfkyhrv2t55dhg-sm-f9ef26a8.webp",
    "position": 407,
-   "caption": "Street address input field with a disabled next button to update mailing address."
+   "caption": "Street address input field with a disabled next button to update mailing address.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppgv1y0d3w7xg52fap-sm-b313da84.webp",
    "position": 408,
-   "caption": "Street address input field showing an autocomplete suggestion and active mobile keyboard."
+   "caption": "Street address input field showing an autocomplete suggestion and active mobile keyboard.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppz7vejpry7d8g6qt8-sm-82a64861.webp",
    "position": 409,
-   "caption": "Address form with a filled street address and empty fields for apartment, zip code, city, and state."
+   "caption": "Address form with a filled street address and empty fields for apartment, zip code, city, and state.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppk86at8cgxf96b9gb-sm-e22db65d.webp",
    "position": 410,
-   "caption": "Address form filled out with street, zip code, city, and state details and an active next button."
+   "caption": "Address form filled out with street, zip code, city, and state details and an active next button.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp22775tmb0v8fz8j4-sm-d3c999d9.webp",
    "position": 411,
-   "caption": "Upgrade offer screen showcasing a titanium metal card with pricing and a select button."
+   "caption": "Upgrade offer screen showcasing a titanium metal card with pricing and a select button.",
+   "types": [
+    "Payment Method"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppk8w84p2qz5wvk0ec-sm-f36f09a3.webp",
    "position": 412,
-   "caption": "Order debit card prompt displaying masked mailing address with an option to edit."
+   "caption": "Order debit card prompt displaying masked mailing address with an option to edit.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppg8x4a5cmp7tp0cs3-sm-37c70cd6.webp",
    "position": 413,
-   "caption": "Order success message with a checkmark confirming that a new card is on the way."
+   "caption": "Order success message with a checkmark confirming that a new card is on the way.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppydxcths0dvx7smwf-sm-0c6df574.webp",
    "position": 414,
-   "caption": "List of document categories including account statements, tax documents, and policies."
+   "caption": "List of document categories including account statements, tax documents, and policies.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp2z0rf03m3en2p8qp-sm-8615d979.webp",
    "position": 415,
-   "caption": "Tax documents list organized by year showing no tax documents available."
+   "caption": "Tax documents list organized by year showing no tax documents available.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppc29sprpe9k09mevy-sm-b91ba54e.webp",
    "position": 416,
-   "caption": "Account statements list with account type tabs and statement dates."
+   "caption": "Account statements list with account type tabs and statement dates.",
+   "types": [],
+   "elements": [
+    "Tab"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppk66rma6jg1005md7-sm-6bf526d5.webp",
    "position": 417,
-   "caption": "Document viewer displaying a combined monthly account activity statement."
+   "caption": "Document viewer displaying a combined monthly account activity statement.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppf4fdc48j06nbvk3m-sm-dc2890c0.webp",
    "position": 418,
-   "caption": "List of account policies, agreements, terms, and privacy notices."
+   "caption": "List of account policies, agreements, terms, and privacy notices.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppw8pfxphwqfcjecb5-sm-b6f880e4.webp",
    "position": 419,
-   "caption": "Document view displaying deposit account agreement details and disclosures."
+   "caption": "Document view displaying deposit account agreement details and disclosures.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppv4knbqtj3f378zd0-sm-2c18e8c1.webp",
    "position": 420,
-   "caption": "Privacy settings list with toggle switches for personal info sharing and visibility."
+   "caption": "Privacy settings list with toggle switches for personal info sharing and visibility.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pppfn2qh7g6tfvb1ns-sm-3eed3fde.webp",
    "position": 421,
-   "caption": "Privacy settings page with personal data sharing and discoverability switches toggled on."
+   "caption": "Privacy settings page with personal data sharing and discoverability switches toggled on.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppgb75b56yyek5g36x-sm-367228c0.webp",
    "position": 422,
-   "caption": "Empty state for blocked users with an illustration and instructions on how to block someone."
+   "caption": "Empty state for blocked users with an illustration and instructions on how to block someone.",
+   "types": [
+    "Empty State",
+    "Ban and Block"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppe1hts6610p45gs3b-sm-7ec6fda4.webp",
    "position": 423,
-   "caption": "Blocked users list displaying a blocked profile with an unblock action button."
+   "caption": "Blocked users list displaying a blocked profile with an unblock action button.",
+   "types": [
+    "Settings and Preferences",
+    "Ban and Block"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppvqq5p7zx3sp8hvwe-sm-a9102962.webp",
    "position": 424,
-   "caption": "Confirmation bottom sheet prompting to unblock a user."
+   "caption": "Confirmation bottom sheet prompting to unblock a user.",
+   "types": [
+    "Confirmation",
+    "Ban and Block"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp9ynh8zhxbbjepq8y-sm-f3bdb937.webp",
    "position": 425,
-   "caption": "Empty blocked users list with a green success toast confirming the user was unblocked."
+   "caption": "Empty blocked users list with a green success toast confirming the user was unblocked.",
+   "types": [
+    "Acknowledgement and Success",
+    "Empty State",
+    "Ban and Block"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pptmyps8kvr6tsg66n-sm-d9fadd3b.webp",
    "position": 426,
-   "caption": "Notification settings page with toggle switches turned off."
+   "caption": "Notification settings page with toggle switches turned off.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppzfgbaztq7bw0864w-sm-62711b55.webp",
    "position": 427,
-   "caption": "Notification settings page with balance, transaction, and update toggles turned on."
+   "caption": "Notification settings page with balance, transaction, and update toggles turned on.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppd9nrw2gnsdbp656a-sm-275c2674.webp",
    "position": 428,
-   "caption": "Theme selection settings with options for light, dark, and system appearance."
+   "caption": "Theme selection settings with options for light, dark, and system appearance.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppd9njzv48c2q0wzx5-sm-4bd07fc2.webp",
    "position": 429,
-   "caption": "Theme settings list with dark mode selected."
+   "caption": "Theme settings list with dark mode selected.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppr0dwaqhh4w2q9gms-sm-78f95a4c.webp",
    "position": 430,
-   "caption": "Dark mode banking home dashboard displaying balances, savings, and financial tools."
+   "caption": "Dark mode banking home dashboard displaying balances, savings, and financial tools.",
+   "types": [
+    "Home",
+    "Dashboard",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppbkes4pack01drcxq-sm-ed07b58b.webp",
    "position": 431,
-   "caption": "Move Money hub showing tiles for transfers, deposits, and ATM locator."
+   "caption": "Move Money hub showing tiles for transfers, deposits, and ATM locator.",
+   "types": [
+    "Action Option",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppwzvk1cnqvw9rf9wv-sm-ce17e09c.webp",
    "position": 432,
-   "caption": "Peer-to-peer payment hub with request and pay actions alongside recent transfer activity."
+   "caption": "Peer-to-peer payment hub with request and pay actions alongside recent transfer activity.",
+   "types": [
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppxmrj4x4tsh613c4e-sm-b7ff3b15.webp",
    "position": 433,
-   "caption": "Deals screen displaying an interactive map and cash back offers for nearby dining."
+   "caption": "Deals screen displaying an interactive map and cash back offers for nearby dining.",
+   "types": [
+    "Promotions and Rewards",
+    "Browse and Discover",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppbjbea2etx74c2p9z-sm-b02341ae.webp",
    "position": 434,
-   "caption": "Account profile view with support links, referral bonuses, and personal settings."
+   "caption": "Account profile view with support links, referral bonuses, and personal settings.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppd5wmm35w0gn2q793-sm-548e0461.webp",
    "position": 435,
-   "caption": "Logout farewell screen with a waving hand icon and a friendly sign-off message."
+   "caption": "Logout farewell screen with a waving hand icon and a friendly sign-off message.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppgfrwj9m5wf79qp18-sm-8c6610f9.webp",
    "position": 436,
-   "caption": "Notification inbox with a list of recent messages and a mark all read option."
+   "caption": "Notification inbox with a list of recent messages and a mark all read option.",
+   "types": [
+    "Notifications",
+    "Date and Time"
+   ],
+   "elements": [
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp594wd1m70rew2az9-sm-e1758027.webp",
    "position": 437,
-   "caption": "Scrolled view of notification history showing past activity and updates."
+   "caption": "Scrolled view of notification history showing past activity and updates.",
+   "types": [
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppv173ze2qxxex3svn-sm-c068480c.webp",
    "position": 438,
-   "caption": "Carousel slide detailing secured credit card features with a card mockup."
+   "caption": "Carousel slide detailing secured credit card features with a card mockup.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp7qzgt0wedt60b0ha-sm-db1c4610.webp",
    "position": 439,
-   "caption": "Final slide explaining virtual debit card features with action buttons."
+   "caption": "Final slide explaining virtual debit card features with action buttons.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppvnkkjn8r0t8vt5ye-sm-a4df3d2b.webp",
    "position": 440,
-   "caption": "Inbox with a toast banner confirming all notifications have been read."
+   "caption": "Inbox with a toast banner confirming all notifications have been read.",
+   "types": [
+    "Acknowledgement and Success",
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppnwf1cz7afnr0795c-sm-6fe95635.webp",
    "position": 441,
-   "caption": "Login form with an email input text field and a disabled next button."
+   "caption": "Login form with an email input text field and a disabled next button.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppprekrq8kfs47c3kd-sm-b5474cd9.webp",
    "position": 442,
-   "caption": "Email login screen with an email address entered and an active next button."
+   "caption": "Email login screen with an email address entered and an active next button.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp2n550trf8dhr155t-sm-cbd96803.webp",
    "position": 443,
-   "caption": "Authentication method options for logging in via one-time code, secure link, or password."
+   "caption": "Authentication method options for logging in via one-time code, secure link, or password.",
+   "types": [
+    "Login",
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppdv7wrfbyz1wfeahb-sm-c0e60f41.webp",
    "position": 444,
-   "caption": "Login screen displaying email address and an empty password input field."
+   "caption": "Login screen displaying email address and an empty password input field.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppepbr5ypfq3wt1zrq-sm-a29d614a.webp",
    "position": 445,
-   "caption": "Login screen displaying email address, masked password entered, and an active next button."
+   "caption": "Login screen displaying email address, masked password entered, and an active next button.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp2sdjafhxxtxdqmxm-sm-64f0d866.webp",
    "position": 446,
-   "caption": "Forgot email recovery screen with an illustration and a phone number input field."
+   "caption": "Forgot email recovery screen with an illustration and a phone number input field.",
+   "types": [
+    "Forgot Password"
+   ],
+   "elements": [
+    "Text Field",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp4q0wtm7r8rxdmpf3-sm-6e3f1516.webp",
    "position": 447,
-   "caption": "Forgot email recovery screen with a phone number entered and an active next button."
+   "caption": "Forgot email recovery screen with a phone number entered and an active next button.",
+   "types": [
+    "Forgot Password"
+   ],
+   "elements": [
+    "Text Field",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp1k3xcnvxwpavvhfa-sm-cf512826.webp",
    "position": 448,
-   "caption": "Confirmation screen stating account email was sent via SMS, with a phone illustration."
+   "caption": "Confirmation screen stating account email was sent via SMS, with a phone illustration.",
+   "types": [
+    "Acknowledgement and Success",
+    "Confirmation"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppxeb72r8kgrg0cg51-sm-ffcb70d2.webp",
    "position": 449,
-   "caption": "Two-factor verification choice screen offering SMS text or phone call delivery options."
+   "caption": "Two-factor verification choice screen offering SMS text or phone call delivery options.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppemvkdx23482f3fys-sm-ac8caca0.webp",
    "position": 450,
-   "caption": "Verification code input screen with dashed slots and help links."
+   "caption": "Verification code input screen with dashed slots and help links.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppe59049dz4221gb4v-sm-5256ebeb.webp",
    "position": 451,
-   "caption": "Numeric keypad active on verification code input screen."
+   "caption": "Numeric keypad active on verification code input screen.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/ppc3nfmypeh57zf7s5-sm-759330d4.webp",
    "position": 452,
-   "caption": "Identity verification form requesting SSN and card digits to reset a phone number."
+   "caption": "Identity verification form requesting SSN and card digits to reset a phone number.",
+   "types": [
+    "Account Setup",
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pprfym45fw49dc1av2-sm-6fc56109.webp",
    "position": 453,
-   "caption": "Magic link confirmation screen prompting to open the mail application."
+   "caption": "Magic link confirmation screen prompting to open the mail application.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp6xv515f28xb7bg8e-sm-89e5f5c7.webp",
    "position": 454,
-   "caption": "Password reset screen with an email address input field and a submit button."
+   "caption": "Password reset screen with an email address input field and a submit button.",
+   "types": [
+    "Forgot Password"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp49f4kf1yga3d4y6d-sm-d35df244.webp",
    "position": 455,
-   "caption": "Verification delivery method screen with choices to receive a code by text or call."
+   "caption": "Verification delivery method screen with choices to receive a code by text or call.",
+   "types": [
+    "Verification",
+    "Action Option"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp5qd5emzhjx82ynx0-sm-4c615418.webp",
    "position": 456,
-   "caption": "Code entry screen with an input field and help options to confirm identity."
+   "caption": "Code entry screen with an input field and help options to confirm identity.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pptqa0z1qq5nhxz8rq-sm-ba224630.webp",
    "position": 457,
-   "caption": "Code entry screen showing a four-digit security code typed into the input field."
+   "caption": "Code entry screen showing a four-digit security code typed into the input field.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6JA6SVQA4MR8FDN4WYQSB/pp6nz0ka68qk1tnfdb-sm-f307a327.webp",
    "position": 458,
-   "caption": "Confirmation screen stating that a password recovery email has been sent."
+   "caption": "Confirmation screen stating that a password recovery email has been sent.",
+   "types": [
+    "Acknowledgement and Success",
+    "Forgot Password"
+   ],
+   "elements": []
   }
  ]
 }

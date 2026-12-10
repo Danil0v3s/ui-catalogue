@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UI Catalogue</title>
+<style>
+  :root {
+    --bg: var(--color-background-primary, #ffffff);
+    --bg-2: var(--color-background-secondary, #f5f5f4);
+    --fg: var(--color-text-primary, #1c1917);
+    --fg-2: var(--color-text-secondary, #6b6966);
+    --line: var(--color-border-primary, #e7e5e4);
+    --accent: var(--color-text-info, #2563eb);
+    --pick: #f59e0b;
+    --font: var(--font-sans, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif);
+    --radius: var(--border-radius-md, 10px);
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: var(--color-background-primary, #1c1b1a); --bg-2: var(--color-background-secondary, #262523);
+      --fg: var(--color-text-primary, #f5f5f4); --fg-2: var(--color-text-secondary, #a8a29e);
+      --line: var(--color-border-primary, #3a3835); --accent: var(--color-text-info, #60a5fa);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: var(--color-background-primary, #1c1b1a); --bg-2: var(--color-background-secondary, #262523);
+    --fg: var(--color-text-primary, #f5f5f4); --fg-2: var(--color-text-secondary, #a8a29e);
+    --line: var(--color-border-primary, #3a3835); --accent: var(--color-text-info, #60a5fa);
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  html, body { margin: 0; background: var(--bg); color: var(--fg); font: 13px/1.45 var(--font); }
+  body { padding: 12px; }
+  button { font: inherit; color: inherit; background: var(--bg-2); border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; cursor: pointer; }
+  button:hover { border-color: var(--fg-2); }
+  button:focus-visible, .card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 10px; }
+  header h1 { font-size: 15px; font-weight: 600; margin: 0; }
+  header .meta { color: var(--fg-2); }
+  .chips { display: flex; flex-wrap: wrap; gap: 4px; }
+  .chip { font-size: 11px; padding: 1px 8px; border-radius: 999px; background: var(--bg-2); border: 1px solid var(--line); color: var(--fg-2); white-space: nowrap; }
+  .chip.syn { border-style: dashed; }
+  .notes { color: var(--fg-2); font-size: 12px; margin: -4px 0 10px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+  .grid.wide { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+  .card { position: relative; display: flex; flex-direction: column; gap: 6px; cursor: pointer; border-radius: var(--radius); outline: none; }
+  .thumb { position: relative; border-radius: var(--radius); overflow: hidden; background: var(--bg-2); border: 1px solid var(--line); aspect-ratio: 9 / 16; }
+  .wide .thumb, .thumb.web { aspect-ratio: 16 / 10; }
+  .thumb img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; transition: transform .2s ease; }
+  .card:hover .thumb img { transform: scale(1.02); }
+  .thumb .tag { position: absolute; left: 6px; top: 6px; font-size: 10px; padding: 1px 6px; border-radius: 999px; background: rgba(0,0,0,.6); color: #fff; }
+  .thumb .pick { position: absolute; right: 6px; top: 6px; width: 24px; height: 24px; padding: 0; display: grid; place-items: center; background: rgba(0,0,0,.55); color: #fff; border: 0; opacity: 0; transition: opacity .15s; }
+  .card:hover .pick, .card.picked .pick { opacity: 1; }
+  .card.picked .thumb { border-color: var(--pick); box-shadow: 0 0 0 2px var(--pick); }
+  .card.picked .pick { background: var(--pick); color: #000; }
+  .card.dim .thumb { opacity: .55; }
+  .title { font-weight: 600; font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .text { color: var(--fg-2); font-size: 12px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .flow { margin-bottom: 18px; }
+  .flow-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin-bottom: 8px; }
+  .flow-head h2 { font-size: 13px; margin: 0; }
+  .strip { display: grid; grid-auto-flow: column; grid-auto-columns: 132px; gap: 10px; overflow-x: auto; padding-bottom: 6px; scroll-snap-type: x proximity; }
+  .strip.web { grid-auto-columns: 220px; }
+  .strip .card { scroll-snap-align: start; }
+  .step { position: absolute; left: 6px; bottom: 6px; font-size: 10px; font-weight: 600; padding: 1px 6px; border-radius: 999px; background: rgba(0,0,0,.6); color: #fff; }
+  .more { display: flex; justify-content: center; margin: 14px 0 4px; }
+  .empty, .loading { color: var(--fg-2); padding: 24px 4px; }
+  .bar { position: sticky; bottom: 0; margin: 12px -12px -12px; padding: 8px 12px; display: flex; gap: 8px; align-items: center; background: var(--bg); border-top: 1px solid var(--line); }
+  .bar[hidden] { display: none; }
+  .bar .count { margin-right: auto; color: var(--fg-2); }
+  dialog { border: 1px solid var(--line); border-radius: 14px; padding: 0; background: var(--bg); color: var(--fg); max-width: min(920px, 96vw); width: 100%; }
+  dialog::backdrop { background: rgba(0,0,0,.55); }
+  .lb { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); }
+  .lb .big { background: var(--bg-2); display: grid; place-items: center; max-height: 640px; overflow: auto; }
+  .lb .big img { max-width: 100%; max-height: 640px; display: block; }
+  .lb .side { padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+  .lb .side h3 { margin: 0; font-size: 15px; }
+  .lb .side p { margin: 0; color: var(--fg-2); }
+  .lb .actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; }
+  @media (max-width: 640px) { .lb { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header id="head"><h1>UI Catalogue</h1><span class="meta" id="meta"></span></header>
+<div id="notes" class="notes" hidden></div>
+<main id="main"><div class="loading">Waiting for results…</div></main>
+<div class="more" id="more" hidden><button id="moreBtn">Load more</button></div>
+<div class="bar" id="bar" hidden><span class="count" id="pickCount"></span><button id="askBtn">Ask about picks</button><button id="clearBtn">Clear</button></div>
+<dialog id="lb"></dialog>
+<script>
+(() => {
+  "use strict";
+  // ---- JSON-RPC over postMessage with the host (MCP Apps)
+  let nextId = 1;
+  const pending = new Map();
+  let hostCaps = {};
+  const send = (msg) => window.parent.postMessage(Object.assign({ jsonrpc: "2.0" }, msg), "*");
+  const request = (method, params) => new Promise((resolve, reject) => {
+    const id = nextId++;
+    pending.set(id, { resolve, reject });
+    send({ id, method, params });
+    setTimeout(() => { if (pending.has(id)) { pending.delete(id); reject(new Error(method + " timed out")); } }, 30000);
+  });
+  const notify = (method, params) => send({ method, params });
+
+  window.addEventListener("message", (e) => {
+    if (e.source !== window.parent) return;
+    const m = e.data;
+    if (!m || m.jsonrpc !== "2.0") return;
+    if (m.id != null && !m.method) {
+      const p = pending.get(m.id);
+      if (!p) return;
+      pending.delete(m.id);
+      m.error ? p.reject(new Error(m.error.message || "error")) : p.resolve(m.result);
+      return;
+    }
+    switch (m.method) {
+      case "ui/notifications/tool-input": showLoading(m.params && m.params.arguments); break;
+      case "ui/notifications/tool-result": onResult(m.params); break;
+      case "ui/notifications/tool-cancelled": setMain(el("div", "empty", "Cancelled.")); break;
+      case "ui/notifications/host-context-changed": applyContext(m.params); break;
+      case "ui/resource-teardown": send({ id: m.id, result: {} }); break;
+      case "ping": if (m.id != null) send({ id: m.id, result: {} }); break;
+    }
+  });
+
+  function applyContext(ctx) {
+    if (!ctx) return;
+    if (ctx.theme) document.documentElement.dataset.theme = ctx.theme;
+    const vars = ctx.styles && ctx.styles.variables;
+    if (vars) for (const [k, v] of Object.entries(vars)) if (v) document.documentElement.style.setProperty(k, v);
+    const fonts = ctx.styles && ctx.styles.css && ctx.styles.css.fonts;
+    if (fonts && !document.getElementById("host-fonts")) { const s = document.createElement("style"); s.id = "host-fonts"; s.textContent = fonts; document.head.appendChild(s); }
+  }
+
+  // ---- helpers
+  function el(tag, cls, text) { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
+  const $ = (id) => document.getElementById(id);
+  function setMain(node) { const m = $("main"); m.replaceChildren(node); }
+
+  // ---- state
+  let state = null;          // last payload
+  const picks = new Map();   // ref -> item
+
+  function showLoading(args) {
+    const q = args && (args.query || args.app || args.id);
+    $("meta").textContent = q ? "Searching “" + q + "”…" : "Searching…";
+    $("more").hidden = true;
+    setMain(el("div", "loading", "Loading…"));
+  }
+
+  const payloadOf = (result) => (result && result.structuredContent) || null;
+
+  function onResult(result) {
+    if (result && result.isError) { setMain(el("div", "empty", (result.content && result.content[0] && result.content[0].text) || "Something went wrong.")); return; }
+    const p = payloadOf(result);
+    if (!p) { setMain(el("div", "empty", "No gallery for this result.")); return; }
+    state = p;
+    render();
+  }
+
+  const TOOL_LABEL = { search_screens: "Screens", search_flows: "Flows", search_designs: "Designs", similar_designs: "Similar designs", get_app: "App" };
+
+  function render() {
+    const p = state;
+    const head = $("head");
+    head.replaceChildren();
+    head.appendChild(el("h1", null, p.view === "app" ? p.title : (TOOL_LABEL[p.tool] || "Results") + (p.query ? " · “" + p.query + "”" : p.like ? " · like “" + p.like.title + "”" : "")));
+    const count = p.view === "flows" ? (p.flows || []).length + " flows" : p.total != null ? p.total.toLocaleString() + " results" : "";
+    head.appendChild(el("span", "meta", count));
+    const it = p.interpreted || {};
+    const chips = el("div", "chips");
+    (it.apps || []).forEach((a) => chips.appendChild(el("span", "chip", "app: " + a)));
+    if (it.platform) chips.appendChild(el("span", "chip", "platform: " + it.platform));
+    Object.entries(it.also_matching || {}).forEach(([k, v]) => chips.appendChild(el("span", "chip syn", k + " ≈ " + v.slice(0, 3).join(", "))));
+    if (chips.childElementCount) head.appendChild(chips);
+    const notes = $("notes");
+    notes.hidden = !(p.notes && p.notes.length);
+    notes.textContent = (p.notes || []).join(" ");
+
+    if (p.view === "flows") renderFlows(p.flows || []);
+    else if (!p.items || !p.items.length) setMain(el("div", "empty", p.text || "Nothing found. Try other words."));
+    else { const g = el("div", "grid" + (p.view === "designs" || (p.items[0] && p.items[0].platform === "web") ? " wide" : "")); p.items.forEach((x) => g.appendChild(card(x))); setMain(g); }
+    $("more").hidden = p.next_offset == null;
+  }
+
+  function renderFlows(flows) {
+    if (!flows.length) { setMain(el("div", "empty", "No flows found. Try other words.")); return; }
+    const wrap = el("div");
+    flows.forEach((f) => wrap.appendChild(flowBlock(f)));
+    setMain(wrap);
+  }
+
+  function flowBlock(f) {
+    const box = el("section", "flow");
+    const h = el("div", "flow-head");
+    h.appendChild(el("h2", null, f.title));
+    h.appendChild(el("span", "meta", f.subtitle));
+    const chips = el("div", "chips");
+    (f.chips || []).forEach((c) => chips.appendChild(el("span", "chip", c)));
+    h.appendChild(chips);
+    box.appendChild(h);
+    const strip = el("div", "strip" + (f.items[0] && f.items[0].platform === "web" ? " web" : ""));
+    f.items.forEach((x, i) => strip.appendChild(card(x, i + 1)));
+    box.appendChild(strip);
+    return box;
+  }
+
+  function card(x, step) {
+    const c = el("div", "card" + (picks.has(x.ref) ? " picked" : "") + (x.match === false ? " dim" : ""));
+    c.tabIndex = 0;
+    const t = el("div", "thumb" + (x.platform === "web" ? " web" : ""));
+    const img = el("img");
+    img.loading = "lazy"; img.decoding = "async"; img.referrerPolicy = "no-referrer";
+    img.alt = x.text || x.title || "";
+    if (x.img) img.src = x.img;
+    t.appendChild(img);
+    if (x.video) t.appendChild(el("span", "tag", "video"));
+    if (step) t.appendChild(el("span", "step", String(step)));
+    const pb = el("button", "pick", picks.has(x.ref) ? "★" : "☆");
+    pb.title = "Pick as a reference";
+    pb.addEventListener("click", (e) => { e.stopPropagation(); togglePick(x); });
+    t.appendChild(pb);
+    c.appendChild(t);
+    if (!step) {
+      c.appendChild(el("div", "title", x.title || ""));
+      if (x.text) c.appendChild(el("div", "text", x.text));
+    } else if (x.text) {
+      c.appendChild(el("div", "text", x.text));
+    }
+    c.addEventListener("click", () => openLightbox(x));
+    c.addEventListener("keydown", (e) => { if (e.key === "Enter") openLightbox(x); if (e.key === " ") { e.preventDefault(); togglePick(x); } });
+    c.dataset.ref = x.ref;
+    return c;
+  }
+
+  // ---- lightbox
+  function openLightbox(x) {
+    const d = $("lb");
+    d.replaceChildren();
+    const lb = el("div", "lb");
+    const big = el("div", "big");
+    const img = el("img"); img.src = x.img; img.alt = x.text || ""; img.referrerPolicy = "no-referrer";
+    big.appendChild(img);
+    const side = el("div", "side");
+    side.appendChild(el("h3", null, x.title || ""));
+    if (x.position) side.appendChild(el("div", "meta", (x.platform ? x.platform + " · " : "") + "screen " + x.position));
+    if (x.text) side.appendChild(el("p", null, x.text));
+    const chips = el("div", "chips");
+    (x.chips || []).forEach((ch) => chips.appendChild(el("span", "chip", ch)));
+    side.appendChild(chips);
+    if (x.credit) side.appendChild(el("div", "meta", "By " + x.credit));
+    const acts = el("div", "actions");
+    const pick = el("button", null, picks.has(x.ref) ? "★ Picked" : "☆ Pick");
+    pick.addEventListener("click", () => { togglePick(x); pick.textContent = picks.has(x.ref) ? "★ Picked" : "☆ Pick"; });
+    acts.appendChild(pick);
+    if (x.link) { const b = el("button", null, "Open source ↗"); b.addEventListener("click", () => request("ui/open-link", { url: x.link }).catch(() => {})); acts.appendChild(b); }
+    if (state && state.view === "designs") { const b = el("button", null, "More like this"); b.addEventListener("click", () => { d.close(); callTool("similar_designs", { id: x.ref, limit: 12 }); }); acts.appendChild(b); }
+    if (x.position && state && state.view !== "app") { const b = el("button", null, "Whole app"); b.addEventListener("click", () => { d.close(); callTool("get_app", { app: x.title, platform: x.platform, offset: Math.max(0, x.position - 4), limit: 24 }); }); acts.appendChild(b); }
+    const close = el("button", null, "Close"); close.addEventListener("click", () => d.close()); acts.appendChild(close);
+    side.appendChild(acts);
+    lb.append(big, side);
+    d.appendChild(lb);
+    d.showModal();
+  }
+  $("lb").addEventListener("click", (e) => { if (e.target === $("lb")) $("lb").close(); });
+
+  // ---- picks -> model context
+  function togglePick(x) {
+    picks.has(x.ref) ? picks.delete(x.ref) : picks.set(x.ref, x);
+    document.querySelectorAll(".card").forEach((c) => {
+      if (c.dataset.ref === x.ref) {
+        c.classList.toggle("picked", picks.has(x.ref));
+        const b = c.querySelector(".pick"); if (b) b.textContent = picks.has(x.ref) ? "★" : "☆";
+      }
+    });
+    updatePicks();
+  }
+  function describe(x) {
+    if (x.position) return "- " + x.title + " (" + x.platform + ") screen " + x.position + ": " + (x.text || "") + " [" + x.ref + "]";
+    return "- " + x.title + (x.credit ? " by " + x.credit : "") + (x.link ? " (" + x.link + ")" : "") + " [" + x.ref + "]";
+  }
+  function updatePicks() {
+    const n = picks.size;
+    $("bar").hidden = !n;
+    $("pickCount").textContent = n + " picked";
+    const text = n ? "The user picked these references in the UI Catalogue gallery:\n" + [...picks.values()].map(describe).join("\n") : "The user has not picked any references in the gallery.";
+    request("ui/update-model-context", { content: [{ type: "text", text }] }).catch(() => {});
+  }
+  $("clearBtn").addEventListener("click", () => { [...picks.values()].forEach((x) => togglePick(x)); });
+  $("askBtn").addEventListener("click", () => {
+    request("ui/message", { role: "user", content: { type: "text", text: "Look at the references I picked in the gallery and tell me what they have in common and how I could use them." } }).catch(() => {});
+  });
+
+  // ---- calling the server's tools from the view
+  async function callTool(name, args, append) {
+    if (!append) showLoading(args);
+    try {
+      const r = await request("tools/call", { name, arguments: args });
+      if (r && r.isError) { setMain(el("div", "empty", (r.content && r.content[0] && r.content[0].text) || "Something went wrong.")); return; }
+      const p = payloadOf(r);
+      if (!p) return;
+      if (append && state && p.items) { p.items = state.items.concat(p.items); if (p.flows && state.flows) p.flows = state.flows.concat(p.flows); }
+      else if (append && state && p.flows) { p.flows = state.flows.concat(p.flows); }
+      state = p;
+      render();
+    } catch (e) {
+      setMain(el("div", "empty", "Couldn't reach the catalogue: " + e.message));
+    }
+  }
+  $("moreBtn").addEventListener("click", () => {
+    if (!state || state.next_offset == null) return;
+    callTool(state.tool, Object.assign({}, state.args, { offset: state.next_offset }), true);
+  });
+
+  // ---- size and handshake
+  new ResizeObserver(() => {
+    notify("ui/notifications/size-changed", { width: Math.ceil(document.documentElement.scrollWidth), height: Math.ceil(document.documentElement.scrollHeight) });
+  }).observe(document.body);
+
+  request("ui/initialize", {
+    protocolVersion: "2026-01-26",
+    appInfo: { name: "ui-catalogue-gallery", version: "1.0.0" },
+    appCapabilities: { availableDisplayModes: ["inline", "fullscreen"] },
+  }).then((r) => {
+    hostCaps = (r && r.hostCapabilities) || {};
+    applyContext(r && r.hostContext);
+    notify("ui/notifications/initialized", {});
+  }).catch(() => notify("ui/notifications/initialized", {}));
+})();
+</script>
+</body>
+</html>

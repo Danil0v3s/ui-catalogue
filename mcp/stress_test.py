@@ -313,6 +313,7 @@ def load(requests, env=None, label="local"):
             ("search_designs", {"query": q, "limit": rng.randint(1, 50)}),
             ("search_designs", {"query": q, "tags": [rng.choice(["Dark mode", "Light mode", "Web", "iOS"])]}),
             ("search_screens", {"query": q, "one_per_app": rng.random() < 0.5}),
+            ("search_flows", {"query": q, "limit": 3}),
             ("similar_designs", {"id": "01M8HBZ6EGHWA36XE804049320"}),
             ("list_apps", {"query": rng.choice(["", "bank", "food", "uber"])}),
             ("get_app", {"app": rng.choice(["Duolingo", "Airbnb", "Netflix", "Spotify"]), "platform": rng.choice(["web", "mobile"])}),

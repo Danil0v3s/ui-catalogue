@@ -14,1727 +14,3495 @@
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppb6609s4e0pxd7p37-lg-98894c93.webp",
    "position": 1,
-   "caption": "Purple splash screen featuring a white ghost mascot logo in the center."
+   "caption": "Purple splash screen featuring a white ghost mascot logo in the center.",
+   "types": [],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp0c35s1cagttwy9fh-lg-6a71e4c7.webp",
    "position": 2,
-   "caption": "Welcome screen with trading illustrations and options to sign in with Apple, Google, or import a wallet."
+   "caption": "Welcome screen with trading illustrations and options to sign in with Apple, Google, or import a wallet.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Button",
+    "Illustration",
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pph6b4gegryrye8y6y-lg-475d5c4e.webp",
    "position": 3,
-   "caption": "In-app browser displaying Google account sign-in with an empty password input field."
+   "caption": "In-app browser displaying Google account sign-in with an empty password input field.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp3gzyv4ac80enqay8-lg-5e42eaed.webp",
    "position": 4,
-   "caption": "In-app browser showing Google sign-in with entered password dots and a Next button."
+   "caption": "In-app browser showing Google sign-in with entered password dots and a Next button.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp2y5bwmaqnjkf0sra-lg-4d5fe3d4.webp",
    "position": 5,
-   "caption": "OAuth permission screen requesting access to email address to sign into the app."
+   "caption": "OAuth permission screen requesting access to email address to sign into the app.",
+   "types": [
+    "Login",
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp2rahjwngnxrvkqxf-lg-df1893e4.webp",
    "position": 6,
-   "caption": "Google authorization page with Cancel and Continue buttons to complete third-party login."
+   "caption": "Google authorization page with Cancel and Continue buttons to complete third-party login.",
+   "types": [
+    "Login",
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pptk23rwvczb47vxcz-lg-abbe0270.webp",
    "position": 7,
-   "caption": "Loading screen with a small mascot face in an in-app browser redirecting to the app domain."
+   "caption": "Loading screen with a small mascot face in an in-app browser redirecting to the app domain.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppxzn9cgytw88g5b8z-lg-5cb53fc5.webp",
    "position": 8,
-   "caption": "Username setup screen with a text field, suggested username, and an open software keyboard."
+   "caption": "Username setup screen with a text field, suggested username, and an open software keyboard.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pphch4kk73qr7sfed8-lg-d72d54cd.webp",
    "position": 9,
-   "caption": "Username selection screen with a text input field, availability indicator, and keyboard."
+   "caption": "Username selection screen with a text input field, availability indicator, and keyboard.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppnmem8k75ar5gvthf-lg-4402fa4c.webp",
    "position": 10,
-   "caption": "Notification permission prompt with a golden bell illustration and an Enable Notifications button."
+   "caption": "Notification permission prompt with a golden bell illustration and an Enable Notifications button.",
+   "types": [
+    "Permission"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppa5n59mqgm1h4f88d-lg-bfc9e698.webp",
    "position": 11,
-   "caption": "Interest selection screen displaying a list of options for using the app."
+   "caption": "Interest selection screen displaying a list of options for using the app.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppejzvra3a8rbk1e1b-lg-24b02557.webp",
    "position": 12,
-   "caption": "Interest selection screen with multiple items highlighted and a Continue button."
+   "caption": "Interest selection screen with multiple items highlighted and a Continue button.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp94zqbrd7nf5sr0ae-lg-cba4abd4.webp",
    "position": 13,
-   "caption": "Success message stating 'You're good to go!' with a Continue button."
+   "caption": "Success message stating 'You're good to go!' with a Continue button.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppwyn617s6nmwznfsh-lg-ac6d15b5.webp",
    "position": 14,
-   "caption": "Home screen with wallet illustration, Add Funds button, and trending token list."
+   "caption": "Home screen with wallet illustration, Add Funds button, and trending token list.",
+   "types": [
+    "Wallet and Balance",
+    "Home"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp7gx6netbjz7w0wye-lg-906cbd78.webp",
    "position": 15,
-   "caption": "Wallet import options to connect via recovery phrase, private key, or ledger hardware wallet."
+   "caption": "Wallet import options to connect via recovery phrase, private key, or ledger hardware wallet.",
+   "types": [
+    "Account Setup",
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp22dajz035e3zag3g-lg-fbec2e5c.webp",
    "position": 16,
-   "caption": "Empty text field for entering or pasting a multi-word recovery phrase to restore a wallet."
+   "caption": "Empty text field for entering or pasting a multi-word recovery phrase to restore a wallet.",
+   "types": [
+    "Account Setup",
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp6c1b8ft6my728h4w-lg-bb1da8a0.webp",
    "position": 17,
-   "caption": "Text area populated with recovery phrase words and an active import button at the bottom."
+   "caption": "Text area populated with recovery phrase words and an active import button at the bottom.",
+   "types": [
+    "Account Setup",
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp3kg896h8s4aypmhj-lg-3ebe95c5.webp",
    "position": 18,
-   "caption": "Loading state displaying a status message while scanning for accounts with on-chain activity."
+   "caption": "Loading state displaying a status message while scanning for accounts with on-chain activity.",
+   "types": [
+    "Account Setup",
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppcnzm2etz681c1m4a-lg-8cebb57d.webp",
    "position": 19,
-   "caption": "Success notification confirming that an active crypto account was found during import."
+   "caption": "Success notification confirming that an active crypto account was found during import.",
+   "types": [
+    "Account Setup",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp2m25nq9k0dv74ge4-lg-baa26495.webp",
    "position": 20,
-   "caption": "Welcome confirmation screen with ghost mascot art and a get started button."
+   "caption": "Welcome confirmation screen with ghost mascot art and a get started button.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp3pdytwvand9b38mk-sm-9caac372.webp",
    "position": 21,
-   "caption": "Crypto portfolio overview with total balance, cash reserves, token holdings, and market cards."
+   "caption": "Crypto portfolio overview with total balance, cash reserves, token holdings, and market cards.",
+   "types": [
+    "Wallet and Balance",
+    "Home"
+   ],
+   "elements": [
+    "Search Bar",
+    "Badge",
+    "Card",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppe9wr0pf4gx8tadyf-sm-19f5923b.webp",
    "position": 22,
-   "caption": "Account selection list showing discovered addresses with checkboxes to choose which to import."
+   "caption": "Account selection list showing discovered addresses with checkboxes to choose which to import.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppvpb17asfsycgwer3-sm-b6282792.webp",
    "position": 23,
-   "caption": "Modal sheet for adding funds with options to add cash or transfer crypto."
+   "caption": "Modal sheet for adding funds with options to add cash or transfer crypto.",
+   "types": [
+    "Action Option",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppb3v0xbv5b4n5vmc5-sm-4fa27e76.webp",
    "position": 24,
-   "caption": "Number keypad interface to enter a cash amount with preset value buttons and payment selector."
+   "caption": "Number keypad interface to enter a cash amount with preset value buttons and payment selector.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppg841spjhajte7bzm-sm-00fff152.webp",
    "position": 25,
-   "caption": "Cash deposit entry showing ten dollars entered with a review button enabled."
+   "caption": "Cash deposit entry showing ten dollars entered with a review button enabled.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppr8chkkwa0k25nd88-sm-e33ca9f5.webp",
    "position": 26,
-   "caption": "Bottom sheet menu to select a payment method such as Apple Pay or card."
+   "caption": "Bottom sheet menu to select a payment method such as Apple Pay or card.",
+   "types": [
+    "Action Option",
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp5m34y966vp42n29c-sm-dabe4db3.webp",
    "position": 27,
-   "caption": "Cash deposit screen with card selected as payment method and a review button."
+   "caption": "Cash deposit screen with card selected as payment method and a review button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppb7q31scstase572g-sm-e9287a3f.webp",
    "position": 28,
-   "caption": "Order summary reviewing the cash deposit amount, delivery provider, fee, and confirm button."
+   "caption": "Order summary reviewing the cash deposit amount, delivery provider, fee, and confirm button.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppnqpzbyx0gzg3n8d4-sm-3cc1160f.webp",
    "position": 29,
-   "caption": "Cash deposit confirmation screen showing a loading state on the confirmation button."
+   "caption": "Cash deposit confirmation screen showing a loading state on the confirmation button.",
+   "types": [
+    "Confirmation",
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppwxz689kfjb3203tc-sm-f2b29dcd.webp",
    "position": 30,
-   "caption": "Home screen displaying a funding submitted toast notification at the top."
+   "caption": "Home screen displaying a funding submitted toast notification at the top.",
+   "types": [
+    "Acknowledgement and Success",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppwffp8hv62pn60gq8-sm-ccc90408.webp",
    "position": 31,
-   "caption": "Wallet home screen displaying total balance, cash, a list of tokens with price changes, and perps."
+   "caption": "Wallet home screen displaying total balance, cash, a list of tokens with price changes, and perps.",
+   "types": [
+    "Wallet and Balance",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pppem9t2tvza66f03f-sm-5e90a4bc.webp",
    "position": 32,
-   "caption": "Crypto deposit screen showing a QR code, Solana wallet address, and buttons to copy or share."
+   "caption": "Crypto deposit screen showing a QR code, Solana wallet address, and buttons to copy or share.",
+   "types": [
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppsdfp14pawycwtt5q-sm-d1e4ac87.webp",
    "position": 33,
-   "caption": "Wallet home dashboard displaying updated total balance, cash amount, Solana holdings, and perps."
+   "caption": "Wallet home dashboard displaying updated total balance, cash amount, Solana holdings, and perps.",
+   "types": [
+    "Wallet and Balance",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppg9a6grrf6aj3vykd-sm-a69328bd.webp",
    "position": 34,
-   "caption": "Network selection bottom sheet listing blockchain networks like Solana, Ethereum, and Bitcoin."
+   "caption": "Network selection bottom sheet listing blockchain networks like Solana, Ethereum, and Bitcoin.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppan5k16xa37yzj6v5-sm-058c3ed3.webp",
    "position": 35,
-   "caption": "Receive modal showing an Ethereum QR code, wallet address, and buttons to copy or share."
+   "caption": "Receive modal showing an Ethereum QR code, wallet address, and buttons to copy or share.",
+   "types": [
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp8swardk5zcwz9ywj-sm-0b7003d9.webp",
    "position": 36,
-   "caption": "Receive modal showing a QR code and a button confirming the Solana address has been copied."
+   "caption": "Receive modal showing a QR code and a button confirming the Solana address has been copied.",
+   "types": [
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp8g993zsv98kar94g-sm-86300335.webp",
    "position": 37,
-   "caption": "Search sheet showing trending tokens with search bar and on-screen keyboard."
+   "caption": "Search sheet showing trending tokens with search bar and on-screen keyboard.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppk2marr612t2jw6q7-sm-9c1c9727.webp",
    "position": 38,
-   "caption": "Search sheet displaying recent searches, bookmarks, and trending crypto tokens."
+   "caption": "Search sheet displaying recent searches, bookmarks, and trending crypto tokens.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp0bzvqk3rd8gcn9dh-sm-ba3e2550.webp",
    "position": 39,
-   "caption": "Search results for BTC displaying token variations, perpetuals, and predictions."
+   "caption": "Search results for BTC displaying token variations, perpetuals, and predictions.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppxp3rs4xq10ykv4q6-sm-ee286f0b.webp",
    "position": 40,
-   "caption": "Search results displaying prediction markets, curated lists, and related dApps."
+   "caption": "Search results displaying prediction markets, curated lists, and related dApps.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppqn31tzhj9b1mkqkr-sm-246f9758.webp",
    "position": 41,
-   "caption": "Search results scrolled to matching decentralized apps, user handles, and web search."
+   "caption": "Search results scrolled to matching decentralized apps, user handles, and web search.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppfnntdm5tf0h04gfh-sm-ee1907aa.webp",
    "position": 42,
-   "caption": "In-app browser tab overview showing an open tab preview card."
+   "caption": "In-app browser tab overview showing an open tab preview card.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppev2qkfwv9yjjxd0e-sm-d8d37a9f.webp",
    "position": 43,
-   "caption": "In-app browser tab overview with an options menu to close all tabs."
+   "caption": "In-app browser tab overview with an options menu to close all tabs.",
+   "types": [
+    "Action Option",
+    "Delete"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp415g14ttyrem2mb8-sm-8197cbb9.webp",
    "position": 44,
-   "caption": "Explore feed showing navigation pills, trending tokens, and crypto news headlines."
+   "caption": "Explore feed showing navigation pills, trending tokens, and crypto news headlines.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppv8s5pg5ab2jt0g72-sm-de8f7670.webp",
    "position": 45,
-   "caption": "Action menu overlay with options to send, receive, add cash, and trade over a dimmed background."
+   "caption": "Action menu overlay with options to send, receive, add cash, and trade over a dimmed background.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp9nfrzcwz50br35ky-sm-3371cf78.webp",
    "position": 46,
-   "caption": "Empty state for recent sends with a paper plane illustration and a bottom search field."
+   "caption": "Empty state for recent sends with a paper plane illustration and a bottom search field.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Search Bar",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppe66pdh7t3q90pszq-sm-19e98c2e.webp",
    "position": 47,
-   "caption": "Recipient selection list showing recent contacts and owned accounts with a bottom search bar."
+   "caption": "Recipient selection list showing recent contacts and owned accounts with a bottom search bar.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp0ms7ee46dxj4t67t-sm-0b8084c5.webp",
    "position": 48,
-   "caption": "Filtered search results displaying a matched recipient username with search input below."
+   "caption": "Filtered search results displaying a matched recipient username with search input below.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppv9g6tzckrb99c1ks-sm-ef423831.webp",
    "position": 49,
-   "caption": "Keypad entry screen for setting the transfer amount with percentage preset shortcut chips."
+   "caption": "Keypad entry screen for setting the transfer amount with percentage preset shortcut chips.",
+   "types": [],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppsagdxxpp2w386mkk-sm-bce88e02.webp",
    "position": 50,
-   "caption": "Transfer amount input showing one dollar entered with an enabled review button above the keypad."
+   "caption": "Transfer amount input showing one dollar entered with an enabled review button above the keypad.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp51kcb2ddeycc7zcw-sm-a553c2c4.webp",
    "position": 51,
-   "caption": "Transaction review summary detailing the recipient, fee breakdown, total delivered, and confirm button."
+   "caption": "Transaction review summary detailing the recipient, fee breakdown, total delivered, and confirm button.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppskx5s7skpfq6wch5-sm-c11c363f.webp",
    "position": 52,
-   "caption": "Wallet home dashboard showing token balances with an active sending status pill banner at the top."
+   "caption": "Wallet home dashboard showing token balances with an active sending status pill banner at the top.",
+   "types": [
+    "Loading",
+    "Home",
+    "Dashboard"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppjjepywby52xrj2mx-sm-4519839d.webp",
    "position": 53,
-   "caption": "Home wallet dashboard displaying balance and token list, with a confirmation toast saying \"Sent $1.00\"."
+   "caption": "Home wallet dashboard displaying balance and token list, with a confirmation toast saying \"Sent $1.00\".",
+   "types": [
+    "Acknowledgement and Success",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp7zm2hapywxsna19v-sm-dde47887.webp",
    "position": 54,
-   "caption": "Camera permission request screen with an explanation and a Continue button to scan QR codes."
+   "caption": "Camera permission request screen with an explanation and a Continue button to scan QR codes.",
+   "types": [
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pph1cqwktb36vm3znj-sm-fbb4abd5.webp",
    "position": 55,
-   "caption": "Camera viewfinder screen with target corner guides for scanning a QR code."
+   "caption": "Camera viewfinder screen with target corner guides for scanning a QR code.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp9vaqsavh2ftg9f0x-sm-40f2e316.webp",
    "position": 56,
-   "caption": "Recipient selection screen for crypto transfer with a popup tooltip to add a contact."
+   "caption": "Recipient selection screen for crypto transfer with a popup tooltip to add a contact.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp4vaj256p9zfvnb97-sm-4024e9bd.webp",
    "position": 57,
-   "caption": "Add contact form with fields for blockchain network, label, and recipient address."
+   "caption": "Add contact form with fields for blockchain network, label, and recipient address.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppf68nsatzgzse1gx3-sm-4b88cd80.webp",
    "position": 58,
-   "caption": "Network selection list displaying multiple supported blockchains with radio buttons."
+   "caption": "Network selection list displaying multiple supported blockchains with radio buttons.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppr8k6qv42nka7jbg8-sm-900f62d0.webp",
    "position": 59,
-   "caption": "Add contact form configured for the Ethereum network with empty label and address fields."
+   "caption": "Add contact form configured for the Ethereum network with empty label and address fields.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppvtgap3t53996gtr9-sm-2ffa7654.webp",
    "position": 60,
-   "caption": "Add contact form showing an error message stating that the address is required."
+   "caption": "Add contact form showing an error message stating that the address is required.",
+   "types": [
+    "Error"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppe9tjextd19bp0nw4-sm-be0a7f69.webp",
    "position": 61,
-   "caption": "Add contact form with Ethereum network, label, and a pasted address ready to be saved."
+   "caption": "Add contact form with Ethereum network, label, and a pasted address ready to be saved.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppnb0hrp9ryxbmw5wb-sm-bd808529.webp",
    "position": 62,
-   "caption": "Cryptocurrency send screen with a numeric keypad and percentage shortcut buttons."
+   "caption": "Cryptocurrency send screen with a numeric keypad and percentage shortcut buttons.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppe5xgk4zvaj3asrrh-sm-ea887b0b.webp",
    "position": 63,
-   "caption": "Send crypto recipient list displaying recent transactions and newly added saved contacts."
+   "caption": "Send crypto recipient list displaying recent transactions and newly added saved contacts.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp0cbmkg6q58qx3m5c-sm-ce33b9a7.webp",
    "position": 64,
-   "caption": "Review send screen with an open payment method bottom sheet showing available tokens."
+   "caption": "Review send screen with an open payment method bottom sheet showing available tokens.",
+   "types": [
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppxc8yv5m533q5n698-sm-420554d1.webp",
    "position": 65,
-   "caption": "Amount entry screen for sending crypto with a numeric keypad and quick percentage options."
+   "caption": "Amount entry screen for sending crypto with a numeric keypad and quick percentage options.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp49vb4ggw3ram5ygs-sm-2838e4b2.webp",
    "position": 66,
-   "caption": "Crypto swap interface with pay and receive input fields, token selector, and numeric keypad."
+   "caption": "Crypto swap interface with pay and receive input fields, token selector, and numeric keypad.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp6qmazsd4ccnyvekq-sm-65274bf3.webp",
    "position": 67,
-   "caption": "Crypto trade screen with entered amounts, fee breakdown, and a swap action button."
+   "caption": "Crypto trade screen with entered amounts, fee breakdown, and a swap action button.",
+   "types": [
+    "Confirmation",
+    "Other Action"
+   ],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppmxyjr25kxech3f5s-sm-dc0fe734.webp",
    "position": 68,
-   "caption": "Home dashboard with a pending transaction toast notification buying USDT."
+   "caption": "Home dashboard with a pending transaction toast notification buying USDT.",
+   "types": [
+    "Loading",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp56k53jx31tftt5zj-sm-6d8d9614.webp",
    "position": 69,
-   "caption": "Home dashboard showing a completed trade banner toast and updated token balances."
+   "caption": "Home dashboard showing a completed trade banner toast and updated token balances.",
+   "types": [
+    "Acknowledgement and Success",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp2hcn1d44cvrws11w-sm-0b50c200.webp",
    "position": 70,
-   "caption": "Crypto trade screen displaying converted USDT rate, fees, and a swap confirmation button."
+   "caption": "Crypto trade screen displaying converted USDT rate, fees, and a swap confirmation button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppvzxacaxammn4hk3p-sm-c30d7d4f.webp",
    "position": 71,
-   "caption": "Token selection list with a search bar, network chips, and wallet balance details."
+   "caption": "Token selection list with a search bar, network chips, and wallet balance details.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar",
+    "Chip",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppq7ysgd7n75701bc7-sm-0e7e9342.webp",
    "position": 72,
-   "caption": "Crypto trade screen with pay and receive currency fields, quick percentage buttons, and a numeric keypad."
+   "caption": "Crypto trade screen with pay and receive currency fields, quick percentage buttons, and a numeric keypad.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppytz5nh6far8kx7dq-sm-2453f6c2.webp",
    "position": 73,
-   "caption": "Estimated fees bottom sheet displaying network fee and quote percentage over a swap screen."
+   "caption": "Estimated fees bottom sheet displaying network fee and quote percentage over a swap screen.",
+   "types": [
+    "Billing",
+    "Pricing"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppmrhmwsb99f9abbye-sm-e56fd8f1.webp",
    "position": 74,
-   "caption": "Trade details bottom sheet displaying pricing rate, slippage tolerance, and network fee."
+   "caption": "Trade details bottom sheet displaying pricing rate, slippage tolerance, and network fee.",
+   "types": [
+    "Pricing"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppzcrd3ppapgxqz9dt-sm-0d8f7fda.webp",
    "position": 75,
-   "caption": "Pricing details bottom sheet showing the routing provider, market liquidity pools, and rate."
+   "caption": "Pricing details bottom sheet showing the routing provider, market liquidity pools, and rate.",
+   "types": [
+    "Pricing"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppg3fpsbekjyrewv21-sm-6fe36dd7.webp",
    "position": 76,
-   "caption": "Trade swap interface with an open settings bottom sheet showing provider and slippage options."
+   "caption": "Trade swap interface with an open settings bottom sheet showing provider and slippage options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp8zsv27d7bjpevek4-sm-611e51a0.webp",
    "position": 77,
-   "caption": "Provider selection bottom sheet displaying liquidity routing options for a crypto swap."
+   "caption": "Provider selection bottom sheet displaying liquidity routing options for a crypto swap.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppd5j78cbja00xfys1-sm-39d40d7d.webp",
    "position": 78,
-   "caption": "Provider selection bottom sheet with Jupiter selected for trade execution."
+   "caption": "Provider selection bottom sheet with Jupiter selected for trade execution.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppck7eymht7dty7d0f-sm-73c112f6.webp",
    "position": 79,
-   "caption": "Trade swap screen with settings sheet showing Jupiter as the selected provider."
+   "caption": "Trade swap screen with settings sheet showing Jupiter as the selected provider.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppsmdvsm057t1pwnsv-sm-038e6042.webp",
    "position": 80,
-   "caption": "Slippage settings bottom sheet with Auto tolerance selected and a Done button."
+   "caption": "Slippage settings bottom sheet with Auto tolerance selected and a Done button.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp8nargf938adqcfd3-sm-c7b0319c.webp",
    "position": 81,
-   "caption": "Slippage configuration sheet with custom tolerance set to 1 percent and an Apply button."
+   "caption": "Slippage configuration sheet with custom tolerance set to 1 percent and an Apply button.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppxt3hscsz5fnm7tm6-sm-ce68ba37.webp",
    "position": 82,
-   "caption": "Trade screen with settings bottom sheet displaying custom 1 percent slippage configured."
+   "caption": "Trade screen with settings bottom sheet displaying custom 1 percent slippage configured.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppegaksysc30ncx55s-sm-1e561489.webp",
    "position": 83,
-   "caption": "Trending and major cryptocurrency token price lists on the home feed."
+   "caption": "Trending and major cryptocurrency token price lists on the home feed.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp1ffegk37gkq767sd-sm-709ac122.webp",
    "position": 84,
-   "caption": "Crypto perpetuals, live prediction markets, and watchlist tokens on the home feed."
+   "caption": "Crypto perpetuals, live prediction markets, and watchlist tokens on the home feed.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppa618n5w2njtmg7wg-sm-7a5d3e5e.webp",
    "position": 85,
-   "caption": "Get started promotional cards for perps and prediction markets with a token watchlist below."
+   "caption": "Get started promotional cards for perps and prediction markets with a token watchlist below.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppn1myd6edbptprhm1-sm-8efe79e4.webp",
    "position": 86,
-   "caption": "Explore menu with feature links and support resources."
+   "caption": "Explore menu with feature links and support resources.",
+   "types": [
+    "Help and Support",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp8hsdm1rys4xw4wed-sm-1a2aa562.webp",
    "position": 87,
-   "caption": "Token watchlist with links to explore perps, predictions, stocks, and support."
+   "caption": "Token watchlist with links to explore perps, predictions, stocks, and support.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppp1b9y7n34rprtdf8-sm-40a39e88.webp",
    "position": 88,
-   "caption": "Cash balance overview with card preview, funding options, and transaction history."
+   "caption": "Cash balance overview with card preview, funding options, and transaction history.",
+   "types": [
+    "Payment Method",
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp3dfnthj3k1qgxcqf-sm-16715af9.webp",
    "position": 89,
-   "caption": "Coming soon modal sheet explaining that the debit card is not yet available."
+   "caption": "Coming soon modal sheet explaining that the debit card is not yet available.",
+   "types": [
+    "Action Option",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppb0hwsxnrpgj1bz64-sm-eb2c28ca.webp",
    "position": 90,
-   "caption": "Transaction detail bottom sheet showing transfer status, date, network, and amount."
+   "caption": "Transaction detail bottom sheet showing transfer status, date, network, and amount.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppw3zbp060wv9tm55n-sm-07afd4eb.webp",
    "position": 91,
-   "caption": "Token balance overview bottom sheet showing total balance alongside USDT and Solana assets."
+   "caption": "Token balance overview bottom sheet showing total balance alongside USDT and Solana assets.",
+   "types": [
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pptdtwr5mc1p132jp0-sm-0a7c5fef.webp",
    "position": 92,
-   "caption": "Micron Technology asset detail screen featuring a green price line chart, live chat preview, and trade button."
+   "caption": "Micron Technology asset detail screen featuring a green price line chart, live chat preview, and trade button.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pprqqarfabvhfy0s8t-sm-46821639.webp",
    "position": 93,
-   "caption": "Solana asset detail screen displaying a red downward price chart, personal positions, and market cap."
+   "caption": "Solana asset detail screen displaying a red downward price chart, personal positions, and market cap.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppm5as5qjqjmdbwsa1-sm-e7878964.webp",
    "position": 94,
-   "caption": "Interactive price chart for Solana with an active timestamp cursor at 5:21 PM and current position value."
+   "caption": "Interactive price chart for Solana with an active timestamp cursor at 5:21 PM and current position value.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppyav351bh6dy13wgh-sm-89687c86.webp",
    "position": 95,
-   "caption": "Token overview showing live chat, AI market insights, and contract specifications for Micron Technology."
+   "caption": "Token overview showing live chat, AI market insights, and contract specifications for Micron Technology.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp6xj4235rrymcbcqn-sm-0980b767.webp",
    "position": 96,
-   "caption": "Token detail screen showing expanded market insights paragraph and token security specifications."
+   "caption": "Token detail screen showing expanded market insights paragraph and token security specifications.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp5383km2yzy7hqk5e-sm-709f1553.webp",
    "position": 97,
-   "caption": "Asset statistics, related news section, and earnings header on a token detail screen."
+   "caption": "Asset statistics, related news section, and earnings header on a token detail screen.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pprnrfpmvf08w4f6kc-sm-17b59aef.webp",
    "position": 98,
-   "caption": "Earnings estimates versus actual EPS dot chart and related category filter chips on asset detail."
+   "caption": "Earnings estimates versus actual EPS dot chart and related category filter chips on asset detail.",
+   "types": [
+    "Charts"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppedy4nnhy521tdnt4-sm-02dff244.webp",
    "position": 99,
-   "caption": "Cryptocurrency price chart and details with an action menu showing Long, Short, Sell, and Buy options."
+   "caption": "Cryptocurrency price chart and details with an action menu showing Long, Short, Sell, and Buy options.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppkqey2ng5fctzya7t-sm-c497abfd.webp",
    "position": 100,
-   "caption": "Purchase amount entry screen with percentage quick-select chips and a numeric keypad."
+   "caption": "Purchase amount entry screen with percentage quick-select chips and a numeric keypad.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppk288jn9n865znvzd-sm-6088acf0.webp",
    "position": 101,
-   "caption": "Crypto purchase screen with entered amount and a review button above a number pad."
+   "caption": "Crypto purchase screen with entered amount and a review button above a number pad.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppads2eqp3hp6snpvk-sm-beef722e.webp",
    "position": 102,
-   "caption": "Order review screen displaying purchase amount, token price, payment source, and frequency."
+   "caption": "Order review screen displaying purchase amount, token price, payment source, and frequency.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pprndgrkk2k3kcvs31-sm-2b8aaf9d.webp",
    "position": 103,
-   "caption": "Trade settings bottom sheet presenting currency, provider, slippage, priority fee, and tip options."
+   "caption": "Trade settings bottom sheet presenting currency, provider, slippage, priority fee, and tip options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pptjrhzvwzcx6hez4q-sm-601d35d3.webp",
    "position": 104,
-   "caption": "Priority fee selection bottom sheet offering auto and custom network fee options."
+   "caption": "Priority fee selection bottom sheet offering auto and custom network fee options.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppv93xa156r6pxxevs-sm-dc105143.webp",
    "position": 105,
-   "caption": "Custom priority fee entry with fee shortcut chips, a text input field, and a numeric keypad."
+   "caption": "Custom priority fee entry with fee shortcut chips, a text input field, and a numeric keypad.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp1vhfn77kdfxttpbb-sm-4c859820.webp",
    "position": 106,
-   "caption": "Purchase input screen showing an entered dollar amount and a review button above a keypad."
+   "caption": "Purchase input screen showing an entered dollar amount and a review button above a keypad.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppk4y7rwwdn8k0psgt-sm-d616b73b.webp",
    "position": 107,
-   "caption": "Bottom sheet over review screen displaying frequency options for purchasing crypto."
+   "caption": "Bottom sheet over review screen displaying frequency options for purchasing crypto.",
+   "types": [],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp1dbwc1cw10bv2r4f-sm-abb929d4.webp",
    "position": 108,
-   "caption": "Recurring schedule settings sheet showing monthly options, start date, time, and cadence."
+   "caption": "Recurring schedule settings sheet showing monthly options, start date, time, and cadence.",
+   "types": [],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pps70wzwva3tfabfyg-sm-3d9d325a.webp",
    "position": 109,
-   "caption": "Date picker sheet showing a monthly calendar view for selecting a start date."
+   "caption": "Date picker sheet showing a monthly calendar view for selecting a start date.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp0j27r08yk04b9496-sm-8cf61e46.webp",
    "position": 110,
-   "caption": "Calendar date picker sheet viewing September 2026 with the first day selected."
+   "caption": "Calendar date picker sheet viewing September 2026 with the first day selected.",
+   "types": [
+    "Calendar",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppm6nqaspsf399a09p-sm-06aeb2f1.webp",
    "position": 111,
-   "caption": "Frequency options sheet with monthly recurrence configured including start date and time."
+   "caption": "Frequency options sheet with monthly recurrence configured including start date and time.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppjqhxsf8d5j6ngftz-sm-4a0e4fc1.webp",
    "position": 112,
-   "caption": "Order review screen displaying purchase amount, payment method, recurring schedule, and confirm button."
+   "caption": "Order review screen displaying purchase amount, payment method, recurring schedule, and confirm button.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp3aw68rk8rznyk8ax-sm-1663d887.webp",
    "position": 113,
-   "caption": "Time picker bottom sheet to schedule recurring crypto token purchases."
+   "caption": "Time picker bottom sheet to schedule recurring crypto token purchases.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp9ger2vxm8xw4f4q7-sm-509ad385.webp",
    "position": 114,
-   "caption": "Time picker wheel selecting 11:00 AM for scheduled token purchases."
+   "caption": "Time picker wheel selecting 11:00 AM for scheduled token purchases.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppgfw850nz7ep0mm2b-sm-732ea1b6.webp",
    "position": 115,
-   "caption": "Frequency selection bottom sheet showing daily, weekly, and monthly recurrence options."
+   "caption": "Frequency selection bottom sheet showing daily, weekly, and monthly recurrence options.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp2dtys5cgwxfb5b91-sm-0beffd96.webp",
    "position": 116,
-   "caption": "Bottom sheet overlay to select asset network over a stock token price chart."
+   "caption": "Bottom sheet overlay to select asset network over a stock token price chart.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pppp178zcvg4szar3m-sm-a8289e53.webp",
    "position": 117,
-   "caption": "Asset selection sheet listing token versions across Solana, Ethereum, and other chains."
+   "caption": "Asset selection sheet listing token versions across Solana, Ethereum, and other chains.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppbr1jqwqpmgkf8dje-sm-30037e48.webp",
    "position": 118,
-   "caption": "Asset selection list highlighting a specific chain version of the token."
+   "caption": "Asset selection list highlighting a specific chain version of the token.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pphnfrz1hdy3xy9zgg-sm-e216d312.webp",
    "position": 119,
-   "caption": "Token detail screen with an empty state illustration for unavailable price history."
+   "caption": "Token detail screen with an empty state illustration for unavailable price history.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppmvb7kkj1sk1n02ex-sm-d718f58e.webp",
    "position": 120,
-   "caption": "Token detail screen featuring a live price line chart and trading actions."
+   "caption": "Token detail screen featuring a live price line chart and trading actions.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppwmkrkwy4k98fn16s-sm-2414e974.webp",
    "position": 121,
-   "caption": "Token detail page with a candlestick price chart, live chat preview, and trade button."
+   "caption": "Token detail page with a candlestick price chart, live chat preview, and trade button.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppp0d4fnjjxv1drq5d-sm-40732988.webp",
    "position": 122,
-   "caption": "Bottom sheet displaying token position details, balance, and action buttons over a chart."
+   "caption": "Bottom sheet displaying token position details, balance, and action buttons over a chart.",
+   "types": [
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp72tga6n7djq9aq1s-sm-aa028027.webp",
    "position": 123,
-   "caption": "Token live chat room showing community memes and disabled message input bar."
+   "caption": "Token live chat room showing community memes and disabled message input bar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp990kq7r8mp0kyawt-sm-2d02e804.webp",
    "position": 124,
-   "caption": "Token live chat room displaying community image posts, message bar, and trade button."
+   "caption": "Token live chat room displaying community image posts, message bar, and trade button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp5vg3dvz8an3d20pm-sm-401d14f4.webp",
    "position": 125,
-   "caption": "Bottom sheet GIF and meme picker with search bar open over the token live chat."
+   "caption": "Bottom sheet GIF and meme picker with search bar open over the token live chat.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp9s7m2bxg7wxrhpm9-sm-30a1caa2.webp",
    "position": 126,
-   "caption": "Live chat with an attached meme thumbnail preview in the message input area."
+   "caption": "Live chat with an attached meme thumbnail preview in the message input area.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp9ww4y6tth9kn3jt1-sm-3786ea7c.webp",
    "position": 127,
-   "caption": "Live chat composition screen with on-screen keyboard open, typed text, and attached meme."
+   "caption": "Live chat composition screen with on-screen keyboard open, typed text, and attached meme.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppdyss72xz0pscrf42-sm-d0d43a64.webp",
    "position": 128,
-   "caption": "Live chat feed displaying newly posted text message and meme image."
+   "caption": "Live chat feed displaying newly posted text message and meme image.",
+   "types": [],
+   "elements": [
+    "Full-Screen Overlay",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppzxx9w6rggv865ttn-sm-b8323f35.webp",
    "position": 129,
-   "caption": "Information sheet about a token with company description, external links, and key market metrics."
+   "caption": "Information sheet about a token with company description, external links, and key market metrics.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppznv6h1aw69e5g0y0-sm-266c0825.webp",
    "position": 130,
-   "caption": "Token metrics list displaying market cap, 24-hour volume, mint address, and supply details."
+   "caption": "Token metrics list displaying market cap, 24-hour volume, mint address, and supply details.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pprre4nga3kfka4w8c-sm-02f0c29f.webp",
    "position": 131,
-   "caption": "Token detail view featuring a live interactive price chart, price change stats, and a trade button."
+   "caption": "Token detail view featuring a live interactive price chart, price change stats, and a trade button.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp0sjt9xn4kre95k8f-sm-aecf7033.webp",
    "position": 132,
-   "caption": "Token details page with an open overflow menu showing actions like receive, share, and report."
+   "caption": "Token details page with an open overflow menu showing actions like receive, share, and report.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp7cj2fc5d529mfw90-sm-09e5fa70.webp",
    "position": 133,
-   "caption": "Token options menu featuring a report as not spam action alongside sharing and explorer links."
+   "caption": "Token options menu featuring a report as not spam action alongside sharing and explorer links.",
+   "types": [
+    "Action Option",
+    "Flag and Report"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppn9wwx30bb76qfxvk-sm-e340b073.webp",
    "position": 134,
-   "caption": "Manage tokens list with a search bar and toggle switches for enabling or hiding specific assets."
+   "caption": "Manage tokens list with a search bar and toggle switches for enabling or hiding specific assets.",
+   "types": [
+    "Settings and Preferences",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppcv0kfcv6mq8mpd5a-sm-a4682371.webp",
    "position": 135,
-   "caption": "Manage tokens screen showing the Solana toggle switch turned off to hide it from view."
+   "caption": "Manage tokens screen showing the Solana toggle switch turned off to hide it from view.",
+   "types": [
+    "Settings and Preferences",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppceddjjnt559npjp6-sm-5314de9b.webp",
    "position": 136,
-   "caption": "Tokens overview displaying total balance and a filtered list showing only active assets."
+   "caption": "Tokens overview displaying total balance and a filtered list showing only active assets.",
+   "types": [
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pprdvm2mmd4tmygw5q-sm-329cc5d5.webp",
    "position": 137,
-   "caption": "Watchlist displaying tracked crypto tokens with live prices and percentages under category filter chips."
+   "caption": "Watchlist displaying tracked crypto tokens with live prices and percentages under category filter chips.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppxx0cddpqyh1r8e7p-sm-918455f2.webp",
    "position": 138,
-   "caption": "Empty watchlist view under the Perps filter tab indicating no items are saved."
+   "caption": "Empty watchlist view under the Perps filter tab indicating no items are saved.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppyxev30ha6w91pqqm-sm-59c463cb.webp",
    "position": 139,
-   "caption": "Predictions tab in the watchlist showing a tracked prediction market event."
+   "caption": "Predictions tab in the watchlist showing a tracked prediction market event.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp40tyh33pmaybfd03-sm-6ac82008.webp",
    "position": 140,
-   "caption": "Lists tab in the watchlist displaying custom curated token collections."
+   "caption": "Lists tab in the watchlist displaying custom curated token collections.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppbkb66xhf9dqfe8yy-sm-d8d48cad.webp",
    "position": 141,
-   "caption": "Introduction screen explaining perpetual futures trading with key benefits and a Continue button."
+   "caption": "Introduction screen explaining perpetual futures trading with key benefits and a Continue button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppcnyzg30d2924jw9s-sm-f07931b7.webp",
    "position": 142,
-   "caption": "Perps trading dashboard with empty balance, category filter chips, and explore list."
+   "caption": "Perps trading dashboard with empty balance, category filter chips, and explore list.",
+   "types": [
+    "Browse and Discover",
+    "Dashboard"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppzbvdggw1pcdbq6s0-sm-108a4cea.webp",
    "position": 143,
-   "caption": "Perps trading dashboard showing funded balance, quick actions, and top perpetual pairs."
+   "caption": "Perps trading dashboard showing funded balance, quick actions, and top perpetual pairs.",
+   "types": [
+    "Browse and Discover",
+    "Dashboard"
+   ],
+   "elements": [
+    "Button",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppk0vg9ty39bc58fb8-sm-27075d8d.webp",
    "position": 144,
-   "caption": "List of perpetual market contracts with prices and related crypto news feed below."
+   "caption": "List of perpetual market contracts with prices and related crypto news feed below.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppy11pasaxfxspj2my-sm-f55f6dc1.webp",
    "position": 145,
-   "caption": "Educational guide links and FAQ list for perpetual futures trading."
+   "caption": "Educational guide links and FAQ list for perpetual futures trading.",
+   "types": [
+    "Help and Support",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppbkgdd21tzr472k69-sm-32a56573.webp",
    "position": 146,
-   "caption": "Tutorial screen introducing perpetual futures concepts with an infinity knot illustration."
+   "caption": "Tutorial screen introducing perpetual futures concepts with an infinity knot illustration.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppv0x3x053b68j6fn2-sm-7e75e8dc.webp",
    "position": 147,
-   "caption": "Risk tolerance selection screen with three unselected options for leverage setting."
+   "caption": "Risk tolerance selection screen with three unselected options for leverage setting.",
+   "types": [
+    "Account Setup",
+    "Set"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppz91886tgzpe035j8-sm-4dc01c86.webp",
    "position": 148,
-   "caption": "Risk tolerance selection screen with low risk selected and active Start Trading button."
+   "caption": "Risk tolerance selection screen with low risk selected and active Start Trading button.",
+   "types": [
+    "Account Setup",
+    "Set"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppshqgrhxmcyvwh516-sm-c4465964.webp",
    "position": 149,
-   "caption": "Perpetual contracts market list with prices, leverage tiers, and 24-hour volume."
+   "caption": "Perpetual contracts market list with prices, leverage tiers, and 24-hour volume.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp8ftqgtjds2t6vm0h-sm-a7d70943.webp",
    "position": 150,
-   "caption": "Amount entry keypad for shorting SOL with leverage selection and percentage presets."
+   "caption": "Amount entry keypad for shorting SOL with leverage selection and percentage presets.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppvgp00ygmj6f0qeh9-sm-52ea57d0.webp",
    "position": 151,
-   "caption": "Short order amount entry displaying an inline minimum margin requirement error."
+   "caption": "Short order amount entry displaying an inline minimum margin requirement error.",
+   "types": [
+    "Error"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppyyfh85rytr0adxq0-sm-39b28bee.webp",
    "position": 152,
-   "caption": "Short order entry screen with an entered margin amount and enabled review button."
+   "caption": "Short order entry screen with an entered margin amount and enabled review button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppv4c4ca3p661sjavv-sm-6fd328d1.webp",
    "position": 153,
-   "caption": "Order review screen with contract details and a minimum margin alert card."
+   "caption": "Order review screen with contract details and a minimum margin alert card.",
+   "types": [
+    "Confirmation",
+    "Error"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp0sda6t9ckcjepskq-sm-4e94370f.webp",
    "position": 154,
-   "caption": "Short position review screen detailing leverage, execution price, fees, and confirm CTA."
+   "caption": "Short position review screen detailing leverage, execution price, fees, and confirm CTA.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp44jk2qac9098xqk0-sm-457f1d32.webp",
    "position": 155,
-   "caption": "Solana price chart view showing a top toast preparing funds to open a position."
+   "caption": "Solana price chart view showing a top toast preparing funds to open a position.",
+   "types": [
+    "Loading",
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppr0zr0gj9xx6tsjfv-sm-c833759b.webp",
    "position": 156,
-   "caption": "Price chart view with a floating status toast showing the short position opening."
+   "caption": "Price chart view with a floating status toast showing the short position opening.",
+   "types": [
+    "Loading",
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp5ha7sfy4x89gepxk-sm-2bee984a.webp",
    "position": 157,
-   "caption": "Perpetual trading chart showing an order error notification overlay."
+   "caption": "Perpetual trading chart showing an order error notification overlay.",
+   "types": [
+    "Error",
+    "Charts"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp5wdgvcq8jtdpfd2s-sm-d020bd1e.webp",
    "position": 158,
-   "caption": "Leverage adjustment bottom sheet with a slider set to 2x."
+   "caption": "Leverage adjustment bottom sheet with a slider set to 2x.",
+   "types": [
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppznzc3jj7awmxvvsc-sm-51180567.webp",
    "position": 159,
-   "caption": "Leverage slider sheet displaying a warning message for setting leverage below market minimum."
+   "caption": "Leverage slider sheet displaying a warning message for setting leverage below market minimum.",
+   "types": [
+    "Error",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppjte0vkdqjm00nef3-sm-6109d508.webp",
    "position": 160,
-   "caption": "Leverage selection sheet showing 6x multiplier selected on a slider."
+   "caption": "Leverage selection sheet showing 6x multiplier selected on a slider.",
+   "types": [
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp7c77c3zqnrxpkgk3-sm-0800d6d2.webp",
    "position": 161,
-   "caption": "Order amount input screen with a numeric keypad and updated 6x leverage."
+   "caption": "Order amount input screen with a numeric keypad and updated 6x leverage.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppj7hrctgfsrhczdvn-sm-1da458eb.webp",
    "position": 162,
-   "caption": "Trade settings bottom sheet with display currency and order type items."
+   "caption": "Trade settings bottom sheet with display currency and order type items.",
+   "types": [
+    "Settings and Preferences",
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp28xnb10j8avtzkxy-sm-4aeaa177.webp",
    "position": 163,
-   "caption": "Display currency selector bottom sheet with radio choices for USD and SOL."
+   "caption": "Display currency selector bottom sheet with radio choices for USD and SOL.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp2449zhaj6gbmhrym-sm-fb2e73f7.webp",
    "position": 164,
-   "caption": "Order amount entry denominated in SOL with percentage shortcut chips."
+   "caption": "Order amount entry denominated in SOL with percentage shortcut chips.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppfrj6stezy3nc7zz0-sm-3de34d69.webp",
    "position": 165,
-   "caption": "Order type selection bottom sheet open over a perpetual trade entry screen."
+   "caption": "Order type selection bottom sheet open over a perpetual trade entry screen.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppw257qwn5g7g22kcg-sm-848dd44c.webp",
    "position": 166,
-   "caption": "Limit order option selected within a trading order type bottom sheet."
+   "caption": "Limit order option selected within a trading order type bottom sheet.",
+   "types": [
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppawdke6x9vh3m6rfv-sm-d352a50b.webp",
    "position": 167,
-   "caption": "Order type bottom sheet showing an updated limit price for a short contract."
+   "caption": "Order type bottom sheet showing an updated limit price for a short contract.",
+   "types": [
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppy2dbbbzc1pbgv74f-sm-72d21027.webp",
    "position": 168,
-   "caption": "Trade entry screen with order value and a numeric keypad above a review button."
+   "caption": "Trade entry screen with order value and a numeric keypad above a review button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppdakhn07g4k6af7db-sm-e19c3077.webp",
    "position": 169,
-   "caption": "Auto close bottom sheet displaying empty fields for take profit and stop loss."
+   "caption": "Auto close bottom sheet displaying empty fields for take profit and stop loss.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppkvhr023t5366ed0f-sm-fcc31f1b.webp",
    "position": 170,
-   "caption": "Auto close setup with take profit and stop loss targets, percentage chips, and keypad."
+   "caption": "Auto close setup with take profit and stop loss targets, percentage chips, and keypad.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp28zk3g3fz7r8978m-sm-63760057.webp",
    "position": 171,
-   "caption": "Trade review screen summarizing short position details, auto close levels, and confirm button."
+   "caption": "Trade review screen summarizing short position details, auto close levels, and confirm button.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppjwa3dy8pvr5r498j-sm-a0e6c198.webp",
    "position": 172,
-   "caption": "Feedback input sheet with empty text field and submit button overlaid on perps market view."
+   "caption": "Feedback input sheet with empty text field and submit button overlaid on perps market view.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppjbgm4degydd5s8v2-sm-e1f14fb9.webp",
    "position": 173,
-   "caption": "Feedback sheet with typed user comments and active submit button."
+   "caption": "Feedback sheet with typed user comments and active submit button.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp89etmhga5zk5eqe8-sm-9c05db65.webp",
    "position": 174,
-   "caption": "Perps trading screen displaying a green feedback confirmation banner at the top."
+   "caption": "Perps trading screen displaying a green feedback confirmation banner at the top.",
+   "types": [
+    "Acknowledgement and Success",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppzs79dsfhbzyykx3y-sm-57ba3c20.webp",
    "position": 175,
-   "caption": "Troubleshooting page for pending deposits and withdrawals with transit balances."
+   "caption": "Troubleshooting page for pending deposits and withdrawals with transit balances.",
+   "types": [
+    "Help and Support",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppjh6t8765fshk0bx5-sm-aa582e18.webp",
    "position": 176,
-   "caption": "Deposit and withdrawal issues screen with expanded advanced balance details."
+   "caption": "Deposit and withdrawal issues screen with expanded advanced balance details.",
+   "types": [
+    "Help and Support",
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppd5qqd5x1kygc6749-sm-6883795c.webp",
    "position": 177,
-   "caption": "Empty state history view indicating no recent activity."
+   "caption": "Empty state history view indicating no recent activity.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp2emaqfzzxnb2njwh-sm-61121562.webp",
    "position": 178,
-   "caption": "Transaction history listing a completed USDC deposit for perps trading."
+   "caption": "Transaction history listing a completed USDC deposit for perps trading.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppyap9sy1zjbw5cth1-sm-0539e3df.webp",
    "position": 179,
-   "caption": "Stocks watchlist showing 24-hour volume and percentage changes for equity tokens."
+   "caption": "Stocks watchlist showing 24-hour volume and percentage changes for equity tokens.",
+   "types": [
+    "Browse and Discover",
+    "Dashboard"
+   ],
+   "elements": [
+    "Chip",
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppge46h6ctqhhwdxtn-sm-55587a05.webp",
    "position": 180,
-   "caption": "Bottom sheet overlay prompting to view the FAQ and learn about wallet features."
+   "caption": "Bottom sheet overlay prompting to view the FAQ and learn about wallet features.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppmvczeqqeawccbyq0-sm-341266c1.webp",
    "position": 181,
-   "caption": "Token swap screen with pay and receive inputs above trending tokens and perps."
+   "caption": "Token swap screen with pay and receive inputs above trending tokens and perps.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp9sb6kvbzhkfz1h3d-sm-07dbe038.webp",
    "position": 182,
-   "caption": "Ranked list of crypto tokens with current prices, market cap, and percentage changes."
+   "caption": "Ranked list of crypto tokens with current prices, market cap, and percentage changes.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp5knpnhxmk874k92e-sm-c3e50fe7.webp",
    "position": 183,
-   "caption": "Perpetuals trading list showing crypto contracts, leverage amounts, and 24-hour volume."
+   "caption": "Perpetuals trading list showing crypto contracts, leverage amounts, and 24-hour volume.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppznnpyyf1tyt4y9k2-sm-6e18d5df.webp",
    "position": 184,
-   "caption": "Blue chips list displaying traded volume, token names, and 24-hour market changes."
+   "caption": "Blue chips list displaying traded volume, token names, and 24-hour market changes.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp9rqgej0tne22zkyt-sm-f7f4814b.webp",
    "position": 185,
-   "caption": "Token swap order summary with pay and receive amounts, slippage, and fees."
+   "caption": "Token swap order summary with pay and receive amounts, slippage, and fees.",
+   "types": [
+    "Confirmation",
+    "Other Action"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppf1jv6stcgj149xwq-sm-f3309da6.webp",
    "position": 186,
-   "caption": "Token list with a sort dropdown menu open displaying options like volume, price, and market cap."
+   "caption": "Token list with a sort dropdown menu open displaying options like volume, price, and market cap.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppn04rnmv1069n21kp-sm-e296efe2.webp",
    "position": 187,
-   "caption": "Ranked list of crypto tokens sorted by market cap with token logos and valuation metrics."
+   "caption": "Ranked list of crypto tokens sorted by market cap with token logos and valuation metrics.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppgaq14wqpntm7p59s-sm-e37589f4.webp",
    "position": 188,
-   "caption": "Token list with a network filter dropdown menu open showing options like Solana, Ethereum, and Base."
+   "caption": "Token list with a network filter dropdown menu open showing options like Solana, Ethereum, and Base.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pptt7wsha1atavc32r-sm-079b4e03.webp",
    "position": 189,
-   "caption": "Filtered list of Ethereum tokens sorted by market cap with valuation and price statistics."
+   "caption": "Filtered list of Ethereum tokens sorted by market cap with valuation and price statistics.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppvvbmq9tvns8na89y-sm-8788b7f7.webp",
    "position": 190,
-   "caption": "Prediction markets feed displaying sports, upcoming events, and crypto price target cards."
+   "caption": "Prediction markets feed displaying sports, upcoming events, and crypto price target cards.",
+   "types": [
+    "Browse and Discover",
+    "Charts"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pppehtj11af5e9035k-sm-363c8c66.webp",
    "position": 191,
-   "caption": "Predict feed section showing a Bitcoin price chart and quick 5-minute market tiles."
+   "caption": "Predict feed section showing a Bitcoin price chart and quick 5-minute market tiles.",
+   "types": [
+    "Browse and Discover",
+    "Charts",
+    "Date and Time"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppa7at3j19myk5m4he-sm-97f4ff19.webp",
    "position": 192,
-   "caption": "Prediction feed showing 5-minute crypto markets and 2028 Democratic presidential nominee odds."
+   "caption": "Prediction feed showing 5-minute crypto markets and 2028 Democratic presidential nominee odds.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppvwz89528nvbv91x5-sm-895d92ee.webp",
    "position": 193,
-   "caption": "Finance prediction markets showing probability brackets for Nasdaq 100 and S&P 500 year-end close."
+   "caption": "Finance prediction markets showing probability brackets for Nasdaq 100 and S&P 500 year-end close.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppbfwf3ayd2acg7j7x-sm-41da1aa3.webp",
    "position": 194,
-   "caption": "Expanded probability brackets for Nasdaq 100 year-end closing levels."
+   "caption": "Expanded probability brackets for Nasdaq 100 year-end closing levels.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppeevssgfky774dsep-sm-54c217ef.webp",
    "position": 195,
-   "caption": "Bitcoin 5-minute prediction detail with live price chart and Up or Down voting buttons."
+   "caption": "Bitcoin 5-minute prediction detail with live price chart and Up or Down voting buttons.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppxtfrh1sr451h88hk-sm-70d9a1d6.webp",
    "position": 196,
-   "caption": "Prediction details showing live chart, trading volume, live chat access, and market overview."
+   "caption": "Prediction details showing live chart, trading volume, live chat access, and market overview.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp8grehpd32g7ssx80-sm-0df93e00.webp",
    "position": 197,
-   "caption": "Insider trading attestation bottom sheet with legal disclaimer and agreement button."
+   "caption": "Insider trading attestation bottom sheet with legal disclaimer and agreement button.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppkrpdf0met461rx6v-sm-1512406f.webp",
    "position": 198,
-   "caption": "Amount entry screen to buy a down prediction with keypad and percentage chips."
+   "caption": "Amount entry screen to buy a down prediction with keypad and percentage chips.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppna251ag8w0nzejs4-sm-d63e9e5b.webp",
    "position": 199,
-   "caption": "Amount entry showing quote unavailable error with disabled review button and keypad."
+   "caption": "Amount entry showing quote unavailable error with disabled review button and keypad.",
+   "types": [
+    "Error"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp5wyc1ahh68c1dke4-sm-32548ac3.webp",
    "position": 200,
-   "caption": "Market selection sheet with radio options for timeframe and crypto assets."
+   "caption": "Market selection sheet with radio options for timeframe and crypto assets.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp5nenh4h2jyjgbm73-sm-54a74643.webp",
    "position": 201,
-   "caption": "Market selection sheet with 15min timeframe and Solana asset selected."
+   "caption": "Market selection sheet with 15min timeframe and Solana asset selected.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp089z8e2sqzyy6bpf-sm-b57047dd.webp",
    "position": 202,
-   "caption": "Solana prediction chart screen displaying a paused market notice."
+   "caption": "Solana prediction chart screen displaying a paused market notice.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp79y557vkf8fsq53a-sm-f6737538.webp",
    "position": 203,
-   "caption": "Bitcoin prediction screen with an event dropdown selector overlaying the chart."
+   "caption": "Bitcoin prediction screen with an event dropdown selector overlaying the chart.",
+   "types": [
+    "Charts"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppj0s7az18tv7208xc-sm-7741312d.webp",
    "position": 204,
-   "caption": "Resolved Bitcoin prediction detail screen with price chart and market summary."
+   "caption": "Resolved Bitcoin prediction detail screen with price chart and market summary.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp7md2zft2kpxht9a9-sm-522fdd0d.webp",
    "position": 205,
-   "caption": "Notice indicating trading is paused for a financial prediction market over a list of outcomes."
+   "caption": "Notice indicating trading is paused for a financial prediction market over a list of outcomes.",
+   "types": [
+    "Action Option",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppmk56h8t9rskeybt1-sm-c466cd39.webp",
    "position": 206,
-   "caption": "Prediction market chart and details with a paused trading alert and live chat entry."
+   "caption": "Prediction market chart and details with a paused trading alert and live chat entry.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pphn1kr8qyrj8y69fg-sm-1ee2e15d.webp",
    "position": 207,
-   "caption": "Market prediction detail view showing description, trading rules, and volume stats."
+   "caption": "Market prediction detail view showing description, trading rules, and volume stats.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppmama8vdaxqy0xzq9-sm-81edb9c7.webp",
    "position": 208,
-   "caption": "Market information screen with trading timeline, stats, and resolution rules."
+   "caption": "Market information screen with trading timeline, stats, and resolution rules.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp745mnn0eh1rcqs9y-sm-dd99e8d3.webp",
    "position": 209,
-   "caption": "Market selection bottom sheet showing various numerical target ranges."
+   "caption": "Market selection bottom sheet showing various numerical target ranges.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pphn850y67kg5xh43d-sm-7adebede.webp",
    "position": 210,
-   "caption": "Market details updated with newly selected price range and resolution terms."
+   "caption": "Market details updated with newly selected price range and resolution terms.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppeyga19c8q79vwa4z-sm-7c911aaa.webp",
    "position": 211,
-   "caption": "Explore feed displaying market news headlines and category shortcut chips."
+   "caption": "Explore feed displaying market news headlines and category shortcut chips.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppbvmbnn6q1ceacb7r-sm-c66a4cf7.webp",
    "position": 212,
-   "caption": "Explore feed sections for market categories, corporate earnings, and trending perps."
+   "caption": "Explore feed sections for market categories, corporate earnings, and trending perps.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp02fc4v3sz43rhznp-sm-171b7885.webp",
    "position": 213,
-   "caption": "Preview of top traders with profit percentages alongside trending DeFi sites."
+   "caption": "Preview of top traders with profit percentages alongside trending DeFi sites.",
+   "types": [
+    "Browse and Discover",
+    "Leaderboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppwyyhjng5980wgptp-sm-f0b3fa22.webp",
    "position": 214,
-   "caption": "Educational guide links for beginners covering Solana, memecoins, and prediction markets."
+   "caption": "Educational guide links for beginners covering Solana, memecoins, and prediction markets.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp2kes6vzg3yyfsa53-sm-4cd8f6e3.webp",
    "position": 215,
-   "caption": "Ranked token list displaying current prices, market capitalization, and percentage changes."
+   "caption": "Ranked token list displaying current prices, market capitalization, and percentage changes.",
+   "types": [
+    "Browse and Discover",
+    "Leaderboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppq87zamfrvjyrmxy8-sm-913263ae.webp",
    "position": 216,
-   "caption": "Leaderboard of top traders ranked by 7-day gains with follow buttons."
+   "caption": "Leaderboard of top traders ranked by 7-day gains with follow buttons.",
+   "types": [
+    "Followers and Following",
+    "Leaderboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppfwehb4dm9wakm06p-sm-8983e417.webp",
    "position": 217,
-   "caption": "Top traders leaderboard with an unfollow state shown for the leading trader."
+   "caption": "Top traders leaderboard with an unfollow state shown for the leading trader.",
+   "types": [
+    "Followers and Following",
+    "Leaderboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppza3c6my69pd8an7h-sm-32b01d92.webp",
    "position": 218,
-   "caption": "Trader profile with stats, action buttons, and recent trade activity cards with price charts."
+   "caption": "Trader profile with stats, action buttons, and recent trade activity cards with price charts.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pps34p92y4qxzazyqh-sm-4cdc123b.webp",
    "position": 219,
-   "caption": "Private trader profile showing an illustration and a message that the user is private."
+   "caption": "Private trader profile showing an illustration and a message that the user is private.",
+   "types": [
+    "Empty State",
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp8fk2eyb3teday5t2-sm-131290c5.webp",
    "position": 220,
-   "caption": "Trader profile displaying an unfollow button and trading activity feed."
+   "caption": "Trader profile displaying an unfollow button and trading activity feed.",
+   "types": [
+    "User / Group Profile",
+    "Follow and Subscribe"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppkhg1qcnkjz393t5k-sm-23fcbf21.webp",
    "position": 221,
-   "caption": "Story preview card showing trade performance and chart with a share button at the bottom."
+   "caption": "Story preview card showing trade performance and chart with a share button at the bottom.",
+   "types": [
+    "Share"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp4zx3vvnswh053tsf-sm-64aaedb8.webp",
    "position": 222,
-   "caption": "Trader profile with an open emoji reaction sheet over a trade activity post."
+   "caption": "Trader profile with an open emoji reaction sheet over a trade activity post.",
+   "types": [
+    "Action Option",
+    "Like and Upvote"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppf7pqxgesgdckwnr9-sm-12a9caeb.webp",
    "position": 223,
-   "caption": "Trader profile with a selected emoji reaction displayed on a recent trade card."
+   "caption": "Trader profile with a selected emoji reaction displayed on a recent trade card.",
+   "types": [
+    "User / Group Profile",
+    "Like and Upvote"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp2q0d9nrbmnngvnvh-sm-ce84a627.webp",
    "position": 224,
-   "caption": "Trader profile showing an open options menu with share, block, and report options."
+   "caption": "Trader profile showing an open options menu with share, block, and report options.",
+   "types": [
+    "Action Option",
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppeye9y90wt90s1fwh-sm-7aa02182.webp",
    "position": 225,
-   "caption": "Blocked trader profile featuring a prominent red unblock button."
+   "caption": "Blocked trader profile featuring a prominent red unblock button.",
+   "types": [
+    "User / Group Profile",
+    "Ban and Block"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppg17q45mf9dtkynyr-sm-dd89d343.webp",
    "position": 226,
-   "caption": "Report user screen with reason options and disabled report button."
+   "caption": "Report user screen with reason options and disabled report button.",
+   "types": [
+    "Flag and Report"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppvc8brxgv7nzd5113-sm-8ec9bb6e.webp",
    "position": 227,
-   "caption": "Report user modal with spam option selected and active report button."
+   "caption": "Report user modal with spam option selected and active report button.",
+   "types": [
+    "Flag and Report"
+   ],
+   "elements": [
+    "Checkbox",
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp05tcmvh01f0mh95v-sm-814b803e.webp",
    "position": 228,
-   "caption": "Trader profile with user report submitted toast notification and recent activity chart."
+   "caption": "Trader profile with user report submitted toast notification and recent activity chart.",
+   "types": [
+    "Acknowledgement and Success",
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppb8a9t7swxetvbedr-sm-724e8ef3.webp",
    "position": 229,
-   "caption": "News feed showing a list of trending headlines with source counts and timestamps."
+   "caption": "News feed showing a list of trending headlines with source counts and timestamps.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppd97ab19zvs4pzhr8-sm-9c15a6bd.webp",
    "position": 230,
-   "caption": "News detail view with sentiment breakdown progress indicator and list of related sources."
+   "caption": "News detail view with sentiment breakdown progress indicator and list of related sources.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppf82axyq861vvh61b-sm-7735346f.webp",
    "position": 231,
-   "caption": "List of news articles with sentiment tags and a trade button at the bottom."
+   "caption": "List of news articles with sentiment tags and a trade button at the bottom.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp0cs36bn4jrva80az-sm-eb7d7bbc.webp",
    "position": 232,
-   "caption": "Browse market categories list grouped by crypto, stocks, sports, and current events."
+   "caption": "Browse market categories list grouped by crypto, stocks, sports, and current events.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp3py5tsjjx1xm926f-sm-211fcad4.webp",
    "position": 233,
-   "caption": "Stock earnings tracker with tab filters and list of companies showing beat or miss results."
+   "caption": "Stock earnings tracker with tab filters and list of companies showing beat or miss results.",
+   "types": [
+    "Browse and Discover",
+    "Charts"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppctbgc0asen3886az-sm-f27d70ce.webp",
    "position": 234,
-   "caption": "Upcoming stock earnings list with filter chips and release dates."
+   "caption": "Upcoming stock earnings list with filter chips and release dates.",
+   "types": [
+    "Browse and Discover",
+    "Calendar",
+    "Date and Time"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp3vgr6fdhnkaxyk36-sm-ced7d893.webp",
    "position": 235,
-   "caption": "Ranked list of trending perpetual contracts with search bar, leverage, and price changes."
+   "caption": "Ranked list of trending perpetual contracts with search bar, leverage, and price changes.",
+   "types": [
+    "Browse and Discover",
+    "Leaderboard"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppqmyg6rwx8qh7ccyz-sm-e3041063.webp",
    "position": 236,
-   "caption": "Leaderboard of top Web3 and Solana sites with ranking badges and category tags."
+   "caption": "Leaderboard of top Web3 and Solana sites with ranking badges and category tags.",
+   "types": [
+    "Browse and Discover",
+    "Leaderboard"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp3e40pj8mz3yv5kyc-sm-a961cf8d.webp",
    "position": 237,
-   "caption": "Details page for a DeFi platform showing hero image, key metrics, and an open button."
+   "caption": "Details page for a DeFi platform showing hero image, key metrics, and an open button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp0e2hq7r1gk2tn06h-sm-8ab1ad37.webp",
    "position": 238,
-   "caption": "Dapp detail screen showing metrics and a horizontal row of suggested apps."
+   "caption": "Dapp detail screen showing metrics and a horizontal row of suggested apps.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppgcg3ngszghtjtc9q-sm-4cc337f5.webp",
    "position": 239,
-   "caption": "Dapp detail view with an active bookmark icon indicating the site is saved."
+   "caption": "Dapp detail view with an active bookmark icon indicating the site is saved.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppp3bskv7rxgz8evdr-sm-c322ffb0.webp",
    "position": 240,
-   "caption": "Educational guide directory listing crypto and Web3 starter topics."
+   "caption": "Educational guide directory listing crypto and Web3 starter topics.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppsw03zkrc62jcyfqj-sm-3442dfa5.webp",
    "position": 241,
-   "caption": "Side navigation menu with profile, account switcher, chat, history, and settings options."
+   "caption": "Side navigation menu with profile, account switcher, chat, history, and settings options.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Side Navigation",
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pprb47bpc3qcdvr416-sm-3afc5197.webp",
    "position": 242,
-   "caption": "Crypto deposit address list across multiple blockchain networks with copy buttons."
+   "caption": "Crypto deposit address list across multiple blockchain networks with copy buttons.",
+   "types": [
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppnwankmw7kc5c1de8-sm-febd22c8.webp",
    "position": 243,
-   "caption": "Crypto receive screen displaying an address copied toast notification."
+   "caption": "Crypto receive screen displaying an address copied toast notification.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp6srbnddrdzz2hz2z-sm-0a4fcd02.webp",
    "position": 244,
-   "caption": "Account management sheet showing a single wallet account and its balance."
+   "caption": "Account management sheet showing a single wallet account and its balance.",
+   "types": [
+    "My Account and Profile",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp3txjn26qvd4xj236-sm-e2170ddb.webp",
    "position": 245,
-   "caption": "Account switcher sheet showing multiple wallet accounts and their current balances."
+   "caption": "Account switcher sheet showing multiple wallet accounts and their current balances.",
+   "types": [
+    "My Account and Profile",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pph2frry525hhbma20-sm-b4e722cb.webp",
    "position": 246,
-   "caption": "Account settings screen to edit wallet name, view addresses, and access recovery phrase."
+   "caption": "Account settings screen to edit wallet name, view addresses, and access recovery phrase.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp1hrjssed8ac6d6qy-sm-788bf51b.webp",
    "position": 247,
-   "caption": "Avatar selection sheet with emoji categories, a search bar, and suggested emojis."
+   "caption": "Avatar selection sheet with emoji categories, a search bar, and suggested emojis.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp7rf9cje8h5wdf5xq-sm-a63040e7.webp",
    "position": 248,
-   "caption": "Avatar selection sheet with a ghost emoji selected for the profile avatar."
+   "caption": "Avatar selection sheet with a ghost emoji selected for the profile avatar.",
+   "types": [
+    "My Account and Profile",
+    "Suggestions and Similar Items",
+    "Edit"
+   ],
+   "elements": [
+    "Tab"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp5wfvxw2zxterzfy5-sm-2e3d661f.webp",
    "position": 249,
-   "caption": "Edit account menu showing the updated ghost avatar and account settings options."
+   "caption": "Edit account menu showing the updated ghost avatar and account settings options.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp4r75c1a5qk9bwvdz-sm-6f8e63de.webp",
    "position": 250,
-   "caption": "Text input screen for editing the account name with a disabled save button."
+   "caption": "Text input screen for editing the account name with a disabled save button.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppnr628j07etg18rd9-sm-47c81b4e.webp",
    "position": 251,
-   "caption": "Text input screen with a modified account name and an enabled save button."
+   "caption": "Text input screen with a modified account name and an enabled save button.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppcftn1pry3szf4ktr-sm-fa254044.webp",
    "position": 252,
-   "caption": "Edit account screen displaying the updated account name in the settings list."
+   "caption": "Edit account screen displaying the updated account name in the settings list.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppek3a80kpn3zaas6p-sm-b35ea604.webp",
    "position": 253,
-   "caption": "Notification preferences screen prompting the user to enable permissions in system settings."
+   "caption": "Notification preferences screen prompting the user to enable permissions in system settings.",
+   "types": [
+    "Settings and Preferences",
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppm0nnkrqex4qvj446-sm-9083bd07.webp",
    "position": 254,
-   "caption": "Warning screen explaining risks before revealing secret recovery phrase with unchecked confirmation box."
+   "caption": "Warning screen explaining risks before revealing secret recovery phrase with unchecked confirmation box.",
+   "types": [
+    "Confirmation",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppdv67zkhadsmqgmh5-sm-59c38e22.webp",
    "position": 255,
-   "caption": "Warning screen to reveal recovery phrase with checked acknowledgment checkbox and active continue button."
+   "caption": "Warning screen to reveal recovery phrase with checked acknowledgment checkbox and active continue button.",
+   "types": [
+    "Confirmation",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppk4tdj6m6dfb2krrq-sm-913fc71c.webp",
    "position": 256,
-   "caption": "Alert modal asking confirmation to proceed with displaying the secret recovery phrase."
+   "caption": "Alert modal asking confirmation to proceed with displaying the secret recovery phrase.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppcz097t2avxe5q0cd-sm-4cf9e09a.webp",
    "position": 257,
-   "caption": "Hidden recovery phrase view displaying blurred or placeholder tiles with a warning banner at top."
+   "caption": "Hidden recovery phrase view displaying blurred or placeholder tiles with a warning banner at top.",
+   "types": [],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp01rjp1t2s4j8aam3-sm-5d697d21.webp",
    "position": 258,
-   "caption": "Numbered secret recovery phrase list displayed in two columns with copy to clipboard option."
+   "caption": "Numbered secret recovery phrase list displayed in two columns with copy to clipboard option.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp9gterj2zsy768v36-sm-c971e6e6.webp",
    "position": 259,
-   "caption": "Full numbered list of 24 recovery words with action button to copy to clipboard."
+   "caption": "Full numbered list of 24 recovery words with action button to copy to clipboard.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppsyhf9x16zn2nscwv-sm-74a26645.webp",
    "position": 260,
-   "caption": "Bottom sheet reminder warning to keep secret recovery phrase private before copying."
+   "caption": "Bottom sheet reminder warning to keep secret recovery phrase private before copying.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppjdhjbg2d5gzph5wd-sm-fe22236b.webp",
    "position": 261,
-   "caption": "Menu with options to create, connect a hardware wallet, or import an account."
+   "caption": "Menu with options to create, connect a hardware wallet, or import an account.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppf360khrwcq11p5ag-sm-76d36209.webp",
    "position": 262,
-   "caption": "Text input field to enter a new account name with a create button."
+   "caption": "Text input field to enter a new account name with a create button.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppxeqedbjtqwbm7g78-sm-abb6bba9.webp",
    "position": 263,
-   "caption": "Wallet home dashboard displaying account balance, cash, and a list of tokens."
+   "caption": "Wallet home dashboard displaying account balance, cash, and a list of tokens.",
+   "types": [
+    "Wallet and Balance",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp58vvqst7v8m6g8da-sm-78830599.webp",
    "position": 264,
-   "caption": "Step-by-step instruction screen for connecting a Ledger hardware wallet via Bluetooth."
+   "caption": "Step-by-step instruction screen for connecting a Ledger hardware wallet via Bluetooth.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppdtbg1evf7dgv4ej0-sm-a513bae3.webp",
    "position": 265,
-   "caption": "Searching screen with a Bluetooth graphic indicating scanning for nearby Ledger devices."
+   "caption": "Searching screen with a Bluetooth graphic indicating scanning for nearby Ledger devices.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppt63vmhqaj6z2a9vb-sm-cc885df8.webp",
    "position": 266,
-   "caption": "Import recovery phrase screen with an empty text field, paste shortcut, and active keyboard."
+   "caption": "Import recovery phrase screen with an empty text field, paste shortcut, and active keyboard.",
+   "types": [
+    "Account Setup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppnk82jpw0d7tsr957-sm-fba8a2ab.webp",
    "position": 267,
-   "caption": "Recovery phrase input filled with masked content and an enabled Import button above the keyboard."
+   "caption": "Recovery phrase input filled with masked content and an enabled Import button above the keyboard.",
+   "types": [
+    "Account Setup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppv4228mpx70q25m16-sm-e3902feb.webp",
    "position": 268,
-   "caption": "Loading state showing a circular progress spinner while searching for active blockchain accounts."
+   "caption": "Loading state showing a circular progress spinner while searching for active blockchain accounts.",
+   "types": [
+    "Loading",
+    "Progress"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppm5tf8cnkggbkd5n4-sm-b5eb207f.webp",
    "position": 269,
-   "caption": "Confirmation screen reporting one account found with activity, offering Continue and View options."
+   "caption": "Confirmation screen reporting one account found with activity, offering Continue and View options.",
+   "types": [
+    "Acknowledgement and Success",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppabyxtn30zya5z84m-sm-38212e49.webp",
    "position": 270,
-   "caption": "Wallet home dashboard displaying overall account balance, cash, and list of cryptocurrency holdings."
+   "caption": "Wallet home dashboard displaying overall account balance, cash, and list of cryptocurrency holdings.",
+   "types": [
+    "Wallet and Balance",
+    "Home",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp91a0ec1r7n80t8rf-sm-e7e41a76.webp",
    "position": 271,
-   "caption": "Private key entry form with network selection dropdown and text field with paste button."
+   "caption": "Private key entry form with network selection dropdown and text field with paste button.",
+   "types": [
+    "Account Setup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp1nk8f2v8s082kgk4-sm-8ffc0b4f.webp",
    "position": 272,
-   "caption": "Private key form with masked input, resolved account address, and ready Import button."
+   "caption": "Private key form with masked input, resolved account address, and ready Import button.",
+   "types": [
+    "Account Setup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppwh0ef0h7txa05dgx-sm-c79587c3.webp",
    "position": 273,
-   "caption": "Form to add a watch-only address with network selection and input fields."
+   "caption": "Form to add a watch-only address with network selection and input fields.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pph6bn7bhme99tjagz-sm-b9a428de.webp",
    "position": 274,
-   "caption": "Filled form to import a watch-only Solana wallet address."
+   "caption": "Filled form to import a watch-only Solana wallet address.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp23p0qjab2tvtd488-sm-33bce50e.webp",
    "position": 275,
-   "caption": "Home dashboard displaying a watched account balance, tokens, and perpetuals."
+   "caption": "Home dashboard displaying a watched account balance, tokens, and perpetuals.",
+   "types": [
+    "Wallet and Balance",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp292yeb4g1p8012fx-sm-b857baea.webp",
    "position": 276,
-   "caption": "Account editing menu with options to change name, view addresses, or remove account."
+   "caption": "Account editing menu with options to change name, view addresses, or remove account.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp2sray8c8jx7c1d5r-sm-d49c1d08.webp",
    "position": 277,
-   "caption": "Confirmation screen to remove an account with cancel and delete buttons."
+   "caption": "Confirmation screen to remove an account with cancel and delete buttons.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp1jva556cwnk83wbs-sm-0528371b.webp",
    "position": 278,
-   "caption": "User profile screen showing trade volume, follower counts, and an empty activity state."
+   "caption": "User profile screen showing trade volume, follower counts, and an empty activity state.",
+   "types": [
+    "My Account and Profile",
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppge70xb7q0xeg0260-sm-73dafbfa.webp",
    "position": 279,
-   "caption": "User profile screen with stats and a recent activity card showing a followed asset chart."
+   "caption": "User profile screen with stats and a recent activity card showing a followed asset chart.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppv21r09wgm1ajmd01-sm-6556d266.webp",
    "position": 280,
-   "caption": "List of followed accounts showing profile names, follower counts, and follow status."
+   "caption": "List of followed accounts showing profile names, follower counts, and follow status.",
+   "types": [
+    "Followers and Following"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppndh5htevd1hxp6dg-sm-ce7f3f13.webp",
    "position": 281,
-   "caption": "Profile management options with links to edit username, bio, connected accounts, and privacy."
+   "caption": "Profile management options with links to edit username, bio, connected accounts, and privacy.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppzj673khxd51tfff6-sm-730f18ee.webp",
    "position": 282,
-   "caption": "Profile settings menu displaying account details and management options."
+   "caption": "Profile settings menu displaying account details and management options.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppxyhd67f4sznqmse3-sm-751328df.webp",
    "position": 283,
-   "caption": "Text area for editing bio with an on-screen keyboard and save button."
+   "caption": "Text area for editing bio with an on-screen keyboard and save button.",
+   "types": [
+    "Account Setup",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppvjmgdh79npf2hzy0-sm-45216d58.webp",
    "position": 284,
-   "caption": "Bio input field with entered text and an enabled save button."
+   "caption": "Bio input field with entered text and an enabled save button.",
+   "types": [
+    "Account Setup",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp026kmw4fj6a4as9v-sm-462c729c.webp",
    "position": 285,
-   "caption": "Manage profile screen showing updated bio text and account settings."
+   "caption": "Manage profile screen showing updated bio text and account settings.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp8x06qjpesnxay0em-sm-4f2504f1.webp",
    "position": 286,
-   "caption": "Profile overview displaying trading volume, follower counts, bio, and recent activity card with a chart."
+   "caption": "Profile overview displaying trading volume, follower counts, bio, and recent activity card with a chart.",
+   "types": [
+    "My Account and Profile",
+    "Charts"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp95yfcs1m80j54dak-sm-e1450523.webp",
    "position": 287,
-   "caption": "Followers screen with tabs for followers and following showing an empty state message."
+   "caption": "Followers screen with tabs for followers and following showing an empty state message.",
+   "types": [
+    "Empty State",
+    "Followers and Following"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppjv3f8bqk2nq9acmh-sm-6aac304c.webp",
    "position": 288,
-   "caption": "Followers screen displaying a list of followers with a user row and status."
+   "caption": "Followers screen displaying a list of followers with a user row and status.",
+   "types": [
+    "Followers and Following"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppz09ngyd62nnzz1vj-sm-b4601f3f.webp",
    "position": 289,
-   "caption": "Auth factors list with recovery phrase login options on a bottom sheet modal."
+   "caption": "Auth factors list with recovery phrase login options on a bottom sheet modal.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppa7ae4fatcaq7xabz-sm-78b31eba.webp",
    "position": 290,
-   "caption": "Privacy options list with radio buttons for public, private, and invisible visibility."
+   "caption": "Privacy options list with radio buttons for public, private, and invisible visibility.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppwexgg84pcp796zwb-sm-6a101ea8.webp",
    "position": 291,
-   "caption": "Privacy settings modal with Invisible selected and public addresses disabled."
+   "caption": "Privacy settings modal with Invisible selected and public addresses disabled.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppxhv36qtjpbv06dpj-sm-0b4da781.webp",
    "position": 292,
-   "caption": "List of supported blockchains to configure associated public addresses."
+   "caption": "List of supported blockchains to configure associated public addresses.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppva2y14shsdyz119a-sm-f63e5a11.webp",
    "position": 293,
-   "caption": "Selection list for choosing the active Solana address tied to the username."
+   "caption": "Selection list for choosing the active Solana address tied to the username.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppchpvm3zhmgzat76c-sm-7f2c0e46.webp",
    "position": 294,
-   "caption": "Email entry screen for logging in or creating a Stripe Link account."
+   "caption": "Email entry screen for logging in or creating a Stripe Link account.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp0xmpw3th4t73ay9e-sm-cc0fcf67.webp",
    "position": 295,
-   "caption": "Email entry field populated with blurred text and an active continue button."
+   "caption": "Email entry field populated with blurred text and an active continue button.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pphj4ag1fg4ypdksa7-sm-e72472ae.webp",
    "position": 296,
-   "caption": "Empty form fields to enter legal first and last name matching government ID."
+   "caption": "Empty form fields to enter legal first and last name matching government ID.",
+   "types": [
+    "Account Setup",
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp6kx5dkj16qxv9rww-sm-7702c190.webp",
    "position": 297,
-   "caption": "First and last name fields filled in with an active continue button."
+   "caption": "First and last name fields filled in with an active continue button.",
+   "types": [
+    "Account Setup",
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp79ty8hn9x49e2sjh-sm-1f85965a.webp",
    "position": 298,
-   "caption": "Address lookup screen with a search bar and a manual entry button."
+   "caption": "Address lookup screen with a search bar and a manual entry button.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppxwqjtfc8hzt2qyfv-sm-b40252a4.webp",
    "position": 299,
-   "caption": "Address search results list displaying matching street suggestions."
+   "caption": "Address search results list displaying matching street suggestions.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppc3vw0nn53qaf87yn-sm-60f58af2.webp",
    "position": 300,
-   "caption": "Address confirmation form with street, suite, city, state, and zip code fields."
+   "caption": "Address confirmation form with street, suite, city, state, and zip code fields.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pptx2snkfv9vwpr7gw-sm-681eba78.webp",
    "position": 301,
-   "caption": "Verification requirements screen detailing date of birth and SSN needed before proceeding."
+   "caption": "Verification requirements screen detailing date of birth and SSN needed before proceeding.",
+   "types": [
+    "Verification",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppftjw51fmpjnj6f55-sm-8ee86b65.webp",
    "position": 302,
-   "caption": "Six-digit verification code entry modal with a numeric keypad to confirm identity via Stripe Link."
+   "caption": "Six-digit verification code entry modal with a numeric keypad to confirm identity via Stripe Link.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp45wr950w8nzhtqjz-sm-0dfc4c20.webp",
    "position": 303,
-   "caption": "Entered six-digit verification code in an overlay modal for Stripe Link confirmation."
+   "caption": "Entered six-digit verification code in an overlay modal for Stripe Link confirmation.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pphn3r7mqvek60ga4k-sm-c3d9a88d.webp",
    "position": 304,
-   "caption": "Permission authorization modal prompting to connect Phantom wallet with Stripe Link."
+   "caption": "Permission authorization modal prompting to connect Phantom wallet with Stripe Link.",
+   "types": [
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppntykmffpkp4kac1j-sm-9ce848cf.webp",
    "position": 305,
-   "caption": "Identity verification checklist screen outlining required personal information."
+   "caption": "Identity verification checklist screen outlining required personal information.",
+   "types": [
+    "Verification",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp3ws2xr36jtpst8m3-sm-142c31d6.webp",
    "position": 306,
-   "caption": "Chats screen displaying trending crypto channels and an empty state for recent chats."
+   "caption": "Chats screen displaying trending crypto channels and an empty state for recent chats.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppcqwcg3kf06q8qk4b-sm-30fb155c.webp",
    "position": 307,
-   "caption": "Chats screen displaying trending crypto channels and a recent conversation."
+   "caption": "Chats screen displaying trending crypto channels and a recent conversation.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppxwzvvxav7xagakfm-sm-3076a8f4.webp",
    "position": 308,
-   "caption": "Transaction history screen with category filter chips showing recent crypto activity."
+   "caption": "Transaction history screen with category filter chips showing recent crypto activity.",
+   "types": [],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppxvjxzp9zpx6srxat-sm-70ab35c9.webp",
    "position": 309,
-   "caption": "Settings menu featuring a search bar and grouped wallet preferences and options."
+   "caption": "Settings menu featuring a search bar and grouped wallet preferences and options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppa7qrtsf3zgdvy02q-sm-9caf26c3.webp",
    "position": 310,
-   "caption": "List of app preferences with options for language, currency, notifications, and appearance."
+   "caption": "List of app preferences with options for language, currency, notifications, and appearance.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pphy5g6w5jgjvbbbfv-sm-957a8117.webp",
    "position": 311,
-   "caption": "Language selection list with radio buttons to choose the app display language."
+   "caption": "Language selection list with radio buttons to choose the app display language.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppkq4kt0567sb29sht-sm-1229e3e9.webp",
    "position": 312,
-   "caption": "App preferences menu displayed in Spanish after updating the language setting."
+   "caption": "App preferences menu displayed in Spanish after updating the language setting.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppytkxchgs2419ts2x-sm-16c02f28.webp",
    "position": 313,
-   "caption": "Crypto wallet dashboard displaying account balance, cash, tokens, and perpetuals."
+   "caption": "Crypto wallet dashboard displaying account balance, cash, tokens, and perpetuals.",
+   "types": [
+    "Wallet and Balance",
+    "Home",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppr2vwhfrs7t9xysgv-sm-e45bac08.webp",
    "position": 314,
-   "caption": "Action options menu overlay with shortcuts to send, receive, add cash, or trade."
+   "caption": "Action options menu overlay with shortcuts to send, receive, add cash, or trade.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp40b4wnv03m1qg9yj-sm-376b5fb9.webp",
    "position": 315,
-   "caption": "Token swap screen with input fields to exchange crypto assets alongside token trends."
+   "caption": "Token swap screen with input fields to exchange crypto assets alongside token trends.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppjjzbkhqhq1629p2v-sm-412ce29a.webp",
    "position": 316,
-   "caption": "Price prediction market screen with a live Bitcoin chart and 5-minute market tiles."
+   "caption": "Price prediction market screen with a live Bitcoin chart and 5-minute market tiles.",
+   "types": [
+    "Browse and Discover",
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppp8z152kefktwkg88-sm-ff1bbbb6.webp",
    "position": 317,
-   "caption": "Explore screen showing trending tokens and a crypto news feed with market updates."
+   "caption": "Explore screen showing trending tokens and a crypto news feed with market updates.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pphmd2rh5z263m45es-sm-44650dc4.webp",
    "position": 318,
-   "caption": "List of blockchain networks with selectable block explorer options and radio buttons."
+   "caption": "List of blockchain networks with selectable block explorer options and radio buttons.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppc9ck3qv6mhfgsx72-sm-9027001a.webp",
    "position": 319,
-   "caption": "Preferred explorer settings with Solana Beach selected for Solana network."
+   "caption": "Preferred explorer settings with Solana Beach selected for Solana network.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pphkpsg9c978j5t2cy-sm-d21d96c6.webp",
    "position": 320,
-   "caption": "App icon preference list showing thumbnail previews of available icons with radio buttons."
+   "caption": "App icon preference list showing thumbnail previews of available icons with radio buttons.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppwfvvxhfycv0pec60-sm-083a9ced.webp",
    "position": 321,
-   "caption": "System alert dialog confirming that the app icon has been successfully changed."
+   "caption": "System alert dialog confirming that the app icon has been successfully changed.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp50h6tw65t497fdpe-sm-1019a67b.webp",
    "position": 322,
-   "caption": "Bitcoin address preferences with checkboxes for Native Segwit and Taproot options."
+   "caption": "Bitcoin address preferences with checkboxes for Native Segwit and Taproot options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp4r38401r26xrn4nh-sm-c06dbde8.webp",
    "position": 323,
-   "caption": "Bitcoin address options with Native Segwit enabled and Taproot disabled."
+   "caption": "Bitcoin address options with Native Segwit enabled and Taproot disabled.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp7gqkb9nccdyd7khq-sm-e399097b.webp",
    "position": 324,
-   "caption": "Security and privacy settings menu with switches and navigation items for wallet protection."
+   "caption": "Security and privacy settings menu with switches and navigation items for wallet protection.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp9w7e8rznfje29d7m-sm-f9bd7cf7.webp",
    "position": 325,
-   "caption": "System passcode prompt with four passcode dots, a numeric dial pad, and a cancel button."
+   "caption": "System passcode prompt with four passcode dots, a numeric dial pad, and a cancel button.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppdvjcqawaj61pgaym-sm-0146d39e.webp",
    "position": 326,
-   "caption": "Security and privacy menu with toggles for PIN authentication, shortcuts, and analytics."
+   "caption": "Security and privacy menu with toggles for PIN authentication, shortcuts, and analytics.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppfw1y43mxsq9e78es-sm-a1ef5441.webp",
    "position": 327,
-   "caption": "Confirmation alert asking whether to disable authentication, with Cancel and Yes buttons."
+   "caption": "Confirmation alert asking whether to disable authentication, with Cancel and Yes buttons.",
+   "types": [
+    "Settings and Preferences",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp7gqkb9nccdyd7khq-sm-e399097b.webp",
    "position": 328,
-   "caption": "Security and privacy settings showing PIN authentication toggled off."
+   "caption": "Security and privacy settings showing PIN authentication toggled off.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppxz63xeff866t3gn8-sm-3a9b08ed.webp",
    "position": 329,
-   "caption": "Selection list for authentication timeout intervals with radio options from immediately to 1 day."
+   "caption": "Selection list for authentication timeout intervals with radio options from immediately to 1 day.",
+   "types": [
+    "Settings and Preferences",
+    "Select",
+    "Set"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppqeeg3txz3p4tzfz8-sm-4d173db8.webp",
    "position": 330,
-   "caption": "Security and privacy menu reflecting a 30-minute authentication interval setting."
+   "caption": "Security and privacy menu reflecting a 30-minute authentication interval setting.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppc9dj51st96hh9ydp-sm-a45e93c6.webp",
    "position": 331,
-   "caption": "Empty state in the Blocked section showing a message indicating no accounts are blocked."
+   "caption": "Empty state in the Blocked section showing a message indicating no accounts are blocked.",
+   "types": [
+    "Empty State",
+    "Ban and Block"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppw2eqxg5sqm96xh4c-sm-c36a5d85.webp",
    "position": 332,
-   "caption": "Blocked accounts list showing a blocked user card with an avatar, handle, and an Unblock button."
+   "caption": "Blocked accounts list showing a blocked user card with an avatar, handle, and an Unblock button.",
+   "types": [
+    "Settings and Preferences",
+    "Ban and Block"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppy6dn9ph9ggcv1tn4-sm-da4283b1.webp",
    "position": 333,
-   "caption": "Information screen explaining app log contents with action buttons to visit support or download logs."
+   "caption": "Information screen explaining app log contents with action buttons to visit support or download logs.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pptdtr4n83pnwpzyhk-sm-1e277ba8.webp",
    "position": 334,
-   "caption": "Warning and confirmation screen before resetting the app and clearing stored data."
+   "caption": "Warning and confirmation screen before resetting the app and clearing stored data.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppdp8jg5vqtka8aw2b-sm-8df4710f.webp",
    "position": 335,
-   "caption": "Notice prompt explaining updated privacy policy with link to learn more and continue button."
+   "caption": "Notice prompt explaining updated privacy policy with link to learn more and continue button.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppdb2198wv1dr10mk0-sm-e2792c40.webp",
    "position": 336,
-   "caption": "Settings list of supported blockchain networks with checkmarks showing all active networks selected."
+   "caption": "Settings list of supported blockchain networks with checkmarks showing all active networks selected.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp1wdt5eyznqx7j7pj-sm-62be6d2c.webp",
    "position": 337,
-   "caption": "List of blockchain networks with two unselected options displaying toggled-off states."
+   "caption": "List of blockchain networks with two unselected options displaying toggled-off states.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp2ge1mpt1ab8x4ccj-sm-44150687.webp",
    "position": 338,
-   "caption": "Settings menu showing categorized options including accounts, preferences, active networks, and contacts."
+   "caption": "Settings menu showing categorized options including accounts, preferences, active networks, and contacts.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp44c3dpj54w4k1373-sm-a5f00409.webp",
    "position": 339,
-   "caption": "Saved contacts list displaying an Ethereum address contact and an add button in the top bar."
+   "caption": "Saved contacts list displaying an Ethereum address contact and an add button in the top bar.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp1kewgrybwjwgah29-sm-87a19032.webp",
    "position": 340,
-   "caption": "Empty state screen showing no trusted or connected decentralized applications."
+   "caption": "Empty state screen showing no trusted or connected decentralized applications.",
+   "types": [
+    "Settings and Preferences",
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppy1hv95t4kqngrzak-sm-2872746a.webp",
    "position": 341,
-   "caption": "Developer settings list with toggles for testnet mode and browser options."
+   "caption": "Developer settings list with toggles for testnet mode and browser options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppmrbhxyy6m7vaxycv-sm-bac1195d.webp",
    "position": 342,
-   "caption": "Developer settings with network choices for Solana, EVM, and Sui testnets."
+   "caption": "Developer settings with network choices for Solana, EVM, and Sui testnets.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp7gg6psacs08smvpe-sm-9bd3471a.webp",
    "position": 343,
-   "caption": "Developer settings showing EVM testnet chains and browser options."
+   "caption": "Developer settings showing EVM testnet chains and browser options.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/ppjrg5hs3gmgbnvv8e-sm-f1c6bd65.webp",
    "position": 344,
-   "caption": "Home tab with a testnet mode banner, token prices, and trading cards."
+   "caption": "Home tab with a testnet mode banner, token prices, and trading cards.",
+   "types": [
+    "Wallet and Balance",
+    "Home"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M5Z6KZWCYDSE1EXDVXAWYSKB/pp3gjwan155cz4yq8a-sm-3c1c0789.webp",
    "position": 345,
-   "caption": "About screen with app branding, version build number, and policy links."
+   "caption": "About screen with app branding, version build number, and policy links.",
+   "types": [],
+   "elements": [
+    "Logo"
+   ]
   }
  ]
 }

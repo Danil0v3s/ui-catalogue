@@ -5,6 +5,8 @@
 """
 
 import json
+import os
+import re
 import subprocess
 import sys
 import unittest
@@ -15,7 +17,8 @@ SERVER = Path(__file__).resolve().parent / "server.py"
 
 class MCPClient:
     def __init__(self):
-        self.proc = subprocess.Popen([sys.executable, str(SERVER)], stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True)
+        env = {k: v for k, v in os.environ.items() if k != "UI_CATALOGUE_UI"}
+        self.proc = subprocess.Popen([sys.executable, str(SERVER)], stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True, env=env)
         self.next_id = 0
 
     def request(self, method, params=None):
@@ -62,7 +65,7 @@ class ServerTest(unittest.TestCase):
 
     def test_tools_list(self):
         names = {t["name"] for t in self.c.request("tools/list")["result"]["tools"]}
-        self.assertEqual(names, {"search_designs", "get_design", "similar_designs", "search_screens", "list_apps", "get_app", "view_images", "list_filters"})
+        self.assertEqual(names, {"search_designs", "get_design", "similar_designs", "search_screens", "search_flows", "list_apps", "get_app", "view_images", "list_filters"})
 
     def test_unknown_method(self):
         self.assertEqual(self.c.request("resources/list")["error"]["code"], -32601)
@@ -123,10 +126,94 @@ class ServerTest(unittest.TestCase):
         self.assertIn("caption", json.loads(r["content"][2]["text"]))
         self.assertIn("error", json.loads(r["content"][4]["text"]))
 
+    def test_app_name_in_query(self):
+        r = self.c.call_json("search_screens", query="spotify onboarding", limit=10)
+        self.assertTrue(r["interpreted"]["apps"])
+        self.assertTrue(all(x["app"] == "Spotify" for x in r["results"]))
+
+    def test_synonyms(self):
+        r = self.c.call_json("search_screens", query="2fa code entry", limit=5)
+        self.assertIn("otp", r["interpreted"]["also_matching"]["2fa"])
+        self.assertTrue(all(re.search(r"code|verif|otp|two-factor", x["caption"], re.I) for x in r["results"]))
+
+    def test_phrases_dont_leak(self):
+        # "pull to refresh" must not match pull requests
+        r = self.c.call_json("search_screens", query="pull to refresh", limit=10)
+        self.assertFalse(any("pull request" in x["caption"].lower() for x in r["results"]))
+
+    def test_at_most_two_per_app(self):
+        r = self.c.call_json("search_screens", query="settings", limit=20)
+        counts = {}
+        for x in r["results"]:
+            counts[x["app_id"]] = counts.get(x["app_id"], 0) + 1
+        self.assertLessEqual(max(counts.values()), 2)
+
+    def test_search_flows(self):
+        r = self.c.call_json("search_flows", query="reset password", limit=3)
+        self.assertEqual(len(r["flows"]), 3)
+        for f in r["flows"]:
+            pos = [s["position"] for s in f["screens"]]
+            self.assertEqual(pos, list(range(pos[0], pos[0] + len(pos))))
+            self.assertGreaterEqual(len(pos), 3)
+            self.assertTrue(any(s["match"] for s in f["screens"]))
+        self.assertEqual(len({f["app_id"] for f in r["flows"]}), 3)
+
+    def test_no_gallery_without_ui_extension(self):
+        tools = self.c.request("tools/list")["result"]["tools"]
+        self.assertFalse(any("_meta" in t for t in tools))
+        r = self.c.call("search_screens", query="checkout")
+        self.assertNotIn("structuredContent", r)
+
     def test_list_filters(self):
         r = self.c.call_json("list_filters", tag_query="mode")
         self.assertIn("Dark mode", r["tags"])
         self.assertIn("UI Elements", r["sections"])
+
+
+class GalleryTest(unittest.TestCase):
+    """A client that advertises MCP Apps gets the gallery view."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.c = MCPClient()
+        cls.init = cls.c.request("initialize", {
+            "protocolVersion": "2025-11-25",
+            "capabilities": {"extensions": {"io.modelcontextprotocol/ui": {"mimeTypes": ["text/html;profile=mcp-app"]}}},
+            "clientInfo": {"name": "test", "version": "0"},
+        })["result"]
+        cls.c.notify("notifications/initialized")
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.c.close()
+
+    def test_negotiation(self):
+        self.assertIn("io.modelcontextprotocol/ui", self.init["capabilities"]["extensions"])
+        self.assertIn("resources", self.init["capabilities"])
+
+    def test_tools_point_at_the_view(self):
+        tools = {t["name"]: t for t in self.c.request("tools/list")["result"]["tools"]}
+        uri = tools["search_screens"]["_meta"]["ui"]["resourceUri"]
+        self.assertTrue(uri.startswith("ui://"))
+        self.assertNotIn("_meta", tools["view_images"])
+        listed = [r["uri"] for r in self.c.request("resources/list")["result"]["resources"]]
+        self.assertIn(uri, listed)
+        res = self.c.request("resources/read", {"uri": uri})["result"]["contents"][0]
+        self.assertEqual(res["mimeType"], "text/html;profile=mcp-app")
+        self.assertIn("ui/initialize", res["text"])
+        self.assertIn("https://raw.githubusercontent.com", res["_meta"]["ui"]["csp"]["resourceDomains"])
+
+    def test_structured_content(self):
+        r = self.c.call("search_flows", query="onboarding", limit=2)
+        sc = r["structuredContent"]
+        self.assertEqual(sc["view"], "flows")
+        self.assertTrue(sc["flows"][0]["items"][0]["img"].startswith("https://"))
+        r = self.c.call("search_designs", query="pricing", limit=3)
+        self.assertEqual(r["structuredContent"]["view"], "designs")
+        self.assertTrue(json.loads(r["content"][0]["text"])["results"])  # text stays for the model
+
+    def test_unknown_resource(self):
+        self.assertEqual(self.c.request("resources/read", {"uri": "ui://nope"})["error"]["code"], -32002)
 
 
 if __name__ == "__main__":

@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """UI Catalogue MCP server.
 
-Search 5,600+ designs and 66,000+ captioned app screens and let the model look
-at them, in the spirit of the Mobbin MCP. Python 3.9+ standard library only.
+Search 5,600+ designs and 66,000+ captioned app screens, find whole flows, and
+let the model look at them, in the spirit of the Mobbin MCP. Python 3.9+
+standard library only.
 
-Runs over stdio (newline-delimited JSON-RPC, as the MCP spec describes).
+Runs over stdio (newline-delimited JSON-RPC, as the MCP spec describes). Hosts
+that support MCP Apps also get an interactive gallery for search results.
 
 Data source, in order:
   1. A local clone: the repo this file sits in, or UI_CATALOGUE_DIR.
@@ -18,8 +20,10 @@ Data source, in order:
 """
 
 import base64
+import bisect
 import gzip
 import json
+import math
 import os
 import re
 import sys
@@ -27,11 +31,12 @@ import threading
 import time
 import urllib.error
 import urllib.request
+from array import array
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 SERVER_NAME = "ui-catalogue"
-SERVER_VERSION = "1.1.0"
+SERVER_VERSION = "2.0.0"
 PROTOCOL_VERSIONS = ["2025-11-25", "2025-06-18", "2025-03-26", "2024-11-05"]
 REPO_SLUG = os.environ.get("UI_CATALOGUE_REPO", "Danil0v3s/ui-catalogue")
 RAW_BASE = f"https://raw.githubusercontent.com/{REPO_SLUG}/main/"
@@ -48,12 +53,12 @@ IMAGE_MIME = {"webp": "image/webp", "png": "image/png", "jpg": "image/jpeg", "jp
 IO_POOL = ThreadPoolExecutor(max_workers=8, thread_name_prefix="io")
 
 INSTRUCTIONS = """\
-UI Catalogue: a free design reference library. 5,627 designs (sites, UI elements, motion, graphics, ads, app shots; images and videos) and 192 real apps with 66,846 captioned screens.
+UI Catalogue: a free design reference library. 5,627 designs (sites, UI elements, motion, graphics, ads, app shots; images and videos) and 192 real apps with 66,846 captioned screens, each labelled with its screen type (Login, Checkout, Subscription and Paywall…) and UI elements.
 
 Typical flow:
-- Designs: search_designs (free text plus section/category/tag filters; list_filters gives valid values), then view_images on the ids you want to look at. similar_designs finds more like one you liked.
-- App screens: search_screens finds screens by what they show across every app ("checkout", "paywall", "empty state"). list_apps and get_app browse one app's screens in order, which shows its flows. Pass screen paths to view_images.
-- Look before you recommend: descriptions and captions are good, but view_images shows the real thing. Videos are viewed through their poster frame; give the user the video url to watch it.
+- App screens: search_screens finds screens by what they show, across every app ("paywall with annual plan", "2fa code entry", "spotify onboarding"). Write queries the way you'd describe the screen; app names and platform words in the query are understood. search_flows returns whole sequences (onboarding, checkout, cancelling a subscription) as ordered screens. get_app walks one app end to end.
+- Designs: search_designs (free text plus section/category/tag filters; list_filters gives valid values). similar_designs finds more like one you liked.
+- Look before you recommend: captions are good, but view_images shows the real thing. Videos are viewed through their poster frame; give the user the video url to watch it.
 
 Attribution: none of this work belongs to the catalogue. When you use or cite a design, credit creator.name and link source_url (or creator.url). App screens belong to the company that makes the app."""
 
@@ -129,13 +134,19 @@ class Source:
                 return str(p)
         return None
 
-    def data_file(self, rel):
+    def data_file(self, rel, optional=False):
         if self.root:
-            return self.root / rel
+            p = self.root / rel
+            return p if p.is_file() or not optional else None
         p = self.cache / rel
         if not p.is_file():
             log(f"downloading {rel} from GitHub…")
-            _write_atomic(p, _http_get(self.url(rel), timeout=300))
+            try:
+                _write_atomic(p, _http_get(self.url(rel), timeout=300))
+            except urllib.error.HTTPError as e:
+                if optional and e.code == 404:
+                    return None
+                raise
         return p
 
     def read_media(self, rel):
@@ -150,94 +161,356 @@ class Source:
         return data
 
 
-# ---------------------------------------------------------------- search
+# ---------------------------------------------------------------- text analysis
 
 _WORD = re.compile(r"[a-z0-9]+")
 
 
+_DOUBLE = re.compile(r"([bdfgkmnprt])\1$")
+
+
 def stem(w):
+    """A light suffix stripper: plurals, -ing, -ed and a final -e, so "pricing",
+    "prices" and "price" meet, as do "finishing" and "finished"."""
     if len(w) > 4 and w.endswith("ies"):
-        return w[:-3] + "y"
-    if len(w) > 4 and w.endswith(("ches", "shes", "sses", "xes")):
-        return w[:-2]
-    if len(w) > 3 and w.endswith("s") and not w.endswith("ss"):
-        return w[:-1]
+        w = w[:-3] + "y"
+    elif len(w) > 4 and w.endswith(("ches", "shes", "sses", "xes")):
+        w = w[:-2]
+    elif len(w) > 3 and w.endswith("s") and not w.endswith(("ss", "us", "is")):
+        w = w[:-1]
+    if len(w) > 5 and w.endswith("ing"):
+        w = _DOUBLE.sub(r"\1", w[:-3])
+    elif len(w) > 4 and w.endswith("ed") and not w.endswith("eed"):
+        w = _DOUBLE.sub(r"\1", w[:-2])
+    if len(w) > 4 and w.endswith("e") and not w.endswith("ee"):
+        w = w[:-1]
     return w
 
 
-def tokens(text):
-    return {stem(w) for w in _WORD.findall((text or "").lower())}
+def words(text):
+    return _WORD.findall((text or "").lower())
 
 
-def query_terms(query):
-    return [stem(w) for w in dict.fromkeys(_WORD.findall((query or "").lower()))]
+# Skipped when pairing adjacent words, so "list of items" pairs as list_item
+# and "drag and drop" as drag_drop. Phrasal words (in, out, up, to, on, off)
+# stay, so "sign in" and "log out" remain phrases.
+PAIR_SKIP = {"a", "an", "the", "and", "with", "of", "for", "at", "by", "from", "its", "it", "their", "this", "that", "as", "is", "are", "or", "your", "his", "her", "s"}
+
+
+def _pairs(ws):
+    ws = [w for w in ws if w not in PAIR_SKIP]
+    return [f"{a}_{b}" for a, b in zip(ws, ws[1:])]
+
+
+def analyze(text):
+    """Stemmed words plus adjacent-word pairs ("sign_in"), so phrases can be
+    matched exactly and "pull to refresh" doesn't match "pull request"."""
+    ws = [stem(w) for w in words(text)]
+    toks = set(ws)
+    toks.update(_pairs(ws))
+    return toks
+
+
+def phrase_tokens(phrase):
+    """Index tokens that a phrase must all match: the word for one word, the
+    adjacent pairs for several."""
+    ws = [stem(w) for w in words(phrase)]
+    if len(ws) == 1:
+        return tuple(ws)
+    return tuple(_pairs(ws)) or tuple(ws)
+
+
+def norm(text):
+    return " ".join(words(text))
 
 
 _popcount = getattr(int, "bit_count", None) or (lambda x: bin(x).count("1"))  # int.bit_count is 3.10+
 
+# Words that carry no meaning in a search query.
+STOP = set("""
+a an the and or of for to in on at by with from into onto over under about as is are was were be been being it its
+this that these those there here how what which who whom whose where when why do does did doing can could should would
+will shall may might must i me my we our you your they them their he she his her him s show shows showing shown find
+finding give get gets looking look want need some any all example examples like such very really just please good great
+best nice cool one ones lets let using use used way ways after before when while than then also into user users people
+someone
+""".split())
+# Extra filler when searching app screens: every result is a screen of an app.
+SCREEN_FILLER = {"screen", "screens", "page", "pages", "view", "views", "ui", "ux", "app", "apps", "interface", "design", "designs", "mobile", "web", "flow", "flows"}
+PLATFORM_WORDS = {"ios": "mobile", "iphone": "mobile", "android": "mobile", "mobile": "mobile", "phone": "mobile",
+                  "web": "web", "desktop": "web", "website": "web", "browser": "web", "webapp": "web"}
 
-def norm(text):
-    return " ".join(_WORD.findall((text or "").lower()))
+# UI vocabulary: phrases that mean the same thing. A query using any of them
+# also matches the others, at a slightly lower weight than the words typed.
+SYNONYMS = [
+    ["sign in", "log in", "login", "signin", "log on"],
+    ["sign up", "signup", "register", "registration", "create account", "create an account"],
+    ["log out", "logout", "sign out", "signout"],
+    ["2fa", "two factor", "otp", "one time code", "one time password", "verification code", "security code", "sms code", "authentication code", "passcode"],
+    ["cart", "basket", "shopping bag", "bag"],
+    ["settings", "preferences", "setting", "preference"],
+    ["paywall", "subscription", "premium", "upgrade", "membership"],
+    ["delete", "remove", "deactivate"],
+    ["empty state", "no results", "nothing found", "no items", "empty"],
+    ["pull to refresh", "refresh", "reload"],
+    ["toggle", "switch"],
+    ["dark mode", "dark theme", "night mode"],
+    ["popup", "pop up", "modal", "dialog", "overlay"],
+    ["toast", "snackbar"],
+    ["nav", "navigation", "navbar", "nav bar", "navigation bar", "menu"],
+    ["tab bar", "tabbar", "bottom navigation", "bottom nav", "dock"],
+    ["ecommerce", "e commerce", "online store", "shop", "store", "retail"],
+    ["onboarding", "onboard", "welcome", "get started", "walkthrough", "intro"],
+    ["chatbot", "chat bot", "ai assistant", "assistant", "chat"],
+    ["ai", "artificial intelligence", "llm", "gpt"],
+    ["forgot password", "reset password", "password reset", "recover password"],
+    ["invite", "refer", "referral"],
+    ["date picker", "datepicker", "calendar"],
+    ["chart", "graph"],
+    ["credit card", "debit card", "payment card", "card details", "payment method"],
+    ["glassmorphism", "glass", "frosted"],
+    ["loading", "loader", "spinner", "skeleton", "progress indicator"],
+    ["upload", "drag and drop", "dropzone"],
+    ["rate", "rating", "star rating"],
+    ["error", "failed", "failure", "declined", "went wrong"],
+    ["workout", "exercise", "training"],
+    ["testimonial", "testimonials", "customer quotes"],
+    ["push notification", "notification", "notifications"],
+    ["permission", "allow access", "enable access"],
+    ["profile", "account page", "my account"],
+    ["dashboard", "analytics"],
+    ["send money", "transfer money", "money transfer"],
+    ["ad", "ads", "advert", "advertisement", "advertising"],
+]
+SYNONYM_WEIGHT = 0.85
 
 
-class TextIndex:
-    """Inverted index over weighted fields: field -> token -> [item index].
+def _build_synonyms():
+    table = {}
+    for group in SYNONYMS:
+        alts = [(phrase_tokens(p), p) for p in group]
+        for p in group:
+            key = tuple(stem(w) for w in words(p))
+            table[key] = alts
+    return table
 
-    A query matches an item when every term is found in some field. If no item
-    matches every term, items matching the most terms are returned instead.
-    A term found nowhere is widened to the words it is a prefix of ("nav" ->
-    "navigation"), so partial words still work."""
+
+SYNONYM_TABLE = _build_synonyms()
+SYNONYM_MAXLEN = max(len(k) for k in SYNONYM_TABLE)
+
+
+# ---------------------------------------------------------------- ranking
+
+# Field weights. Screen types are pixlpin's human labels, so they count about
+# as much as the caption; UI elements and the app name a little.
+DESIGN_FIELDS = {"title": 3.0, "tags": 2.0, "category": 2.0, "creator": 1.0, "description": 1.0}
+SCREEN_FIELDS = {"caption": 1.0, "types": 0.8, "elements": 0.4, "app": 0.5}
+
+class Corpus:
+    """BM25F over a few weighted fields with an inverted index.
+
+    Documents are token sets per field. A query is a list of slots; each slot
+    has alternative token tuples (a word, a phrase, synonyms) and matches a
+    document when any alternative does. Scores add up over slots, then are
+    scaled by how much of the query (by rarity) the document covers, so a
+    document missing a rare word ranks well below one that has them all, and
+    a document missing only a common word loses little."""
+
+    K1 = 1.2
+    B = 0.75
 
     def __init__(self, fields):
-        self.fields = sorted(fields, key=lambda f: -f[1])  # [(name, weight)], heaviest first
-        self.post = {name: {} for name, _ in fields}
+        self.fields = fields  # {name: weight}
+        self.post = {f: {} for f in fields}
+        self.lens = {f: array("H") for f in fields}
+        self.n = 0
+        self.fac = None
+        self._cache = {}
+        self._cache_lock = threading.Lock()
         self._vocab = None
 
-    def add(self, i, field, toks):
-        p = self.post[field]
-        for t in toks:
-            lst = p.get(t)
-            if lst is None:
-                p[t] = [i]
-            else:
-                lst.append(i)
+    def add(self, doc):
+        i = self.n
+        self.n += 1
+        for f in self.fields:
+            toks = doc.get(f) or ()
+            self.lens[f].append(min(len(toks), 65535))
+            p = self.post[f]
+            for t in toks:
+                lst = p.get(t)
+                if lst is None:
+                    p[t] = [i]
+                else:
+                    lst.append(i)
+        return i
 
-    def _variants(self, term):
-        if any(term in p for p in self.post.values()):
-            return [term]
-        if len(term) < 3:
-            return []
+    def finalize(self):
+        self.fac = {}
+        for f, w in self.fields.items():
+            lens = self.lens[f]
+            avg = (sum(lens) / len(lens)) if lens else 1.0
+            avg = avg or 1.0
+            self.fac[f] = array("d", (w / ((1 - self.B) + self.B * (n / avg)) for n in lens))
+
+    def has(self, t):
+        return any(t in p for p in self.post.values())
+
+    def prefix_variants(self, t, limit=30):
         if self._vocab is None:
-            self._vocab = sorted(set().union(*self.post.values()))
-        import bisect
-
-        out, j = [], bisect.bisect_left(self._vocab, term)
-        while j < len(self._vocab) and self._vocab[j].startswith(term) and len(out) < 50:
+            self._vocab = sorted({t for p in self.post.values() for t in p if "_" not in t})
+        out, j = [], bisect.bisect_left(self._vocab, t)
+        while j < len(self._vocab) and self._vocab[j].startswith(t) and len(out) < limit:
             out.append(self._vocab[j])
             j += 1
         return out
 
-    def search(self, terms, allowed=None):
-        """-> (ids, matched, score, partial). ids are unsorted."""
-        matched, score = {}, {}
-        for t in terms:
-            best = {}
-            for v in self._variants(t):
-                for name, w in self.fields:
-                    for i in self.post[name].get(v, ()):
-                        if best.get(i, 0) < w:
-                            best[i] = w
-            for i, w in best.items():
-                matched[i] = matched.get(i, 0) + 1
-                score[i] = score.get(i, 0.0) + w
+    def contrib(self, t):
+        """-> ({doc: bm25 score of token t}, idf)"""
+        hit = self._cache.get(t)
+        if hit is not None:
+            return hit
+        tf = {}
+        df = 0
+        for f in self.fields:
+            lst = self.post[f].get(t)
+            if not lst:
+                continue
+            df = max(df, len(lst))
+            fac = self.fac[f]
+            get = tf.get
+            for i in lst:
+                tf[i] = get(i, 0.0) + fac[i]
+        idf = math.log(1 + (self.n - df + 0.5) / (df + 0.5)) if df else 0.0
+        k1 = self.K1
+        out = ({i: idf * x * (k1 + 1) / (x + k1) for i, x in tf.items()}, idf)
+        with self._cache_lock:
+            if len(self._cache) > 2048:
+                self._cache.clear()
+            self._cache[t] = out
+        return out
+
+    def score(self, slots, allowed=None):
+        """-> (sorted [(score, doc)], coverage {doc: 0..1}, best coverage)"""
+        total, covered = {}, {}
+        need = 0.0
+        for slot in slots:
+            best, slot_idf = {}, 0.0
+            # a synonym never counts for more than the word typed: a rare
+            # synonym ("membership") must not outrank the word itself ("paywall")
+            typed_idf = 0.0
+            for n_alt, (toks, w) in enumerate(slot["alts"]):
+                if len(toks) == 1:
+                    d, idf = self.contrib(toks[0])
+                    if not d:
+                        continue
+                    if n_alt == 0 and "synonyms" in slot:
+                        typed_idf = idf
+                    elif typed_idf and idf > typed_idf:
+                        w *= typed_idf / idf
+                    slot_idf = max(slot_idf, idf * w)
+                    for i, s in d.items():
+                        v = w * s
+                        if v > best.get(i, 0.0):
+                            best[i] = v
+                else:
+                    ds = [self.contrib(t) for t in toks]
+                    if not all(d for d, _ in ds):
+                        continue
+                    idf = sum(x for _, x in ds) / len(ds)
+                    if n_alt == 0 and "synonyms" in slot:
+                        typed_idf = idf
+                    elif typed_idf and idf > typed_idf:
+                        w *= typed_idf / idf
+                    slot_idf = max(slot_idf, w * idf)
+                    ds.sort(key=lambda x: len(x[0]))
+                    first, rest = ds[0][0], [d for d, _ in ds[1:]]
+                    for i, s in first.items():
+                        if all(i in d for d in rest):
+                            v = w * (s + sum(d[i] for d in rest)) / len(ds)
+                            if v > best.get(i, 0.0):
+                                best[i] = v
+            if not best:
+                if slot["required"]:
+                    slot["missing"] = True
+                continue
+            weight = slot.get("weight", 1.0)
+            for i, v in best.items():
+                total[i] = total.get(i, 0.0) + v * weight
+            if slot["required"]:
+                need += slot_idf
+                for i in best:
+                    covered[i] = covered.get(i, 0.0) + slot_idf
+        if not total:
+            return [], {}, 0.0
+        need = need or 1.0
+        cov = {i: covered.get(i, 0.0) / need for i in total}
         if allowed is not None:
-            ids = [i for i in matched if i in allowed]
+            neg = [(-(s * cov[i] * cov[i]), i) for i, s in total.items() if cov[i] > 0 and i in allowed]
         else:
-            ids = list(matched)
-        full = [i for i in ids if matched[i] == len(terms)]
-        if full:
-            return full, matched, score, False
-        return ids, matched, score, bool(ids)
+            neg = [(-(s * cov[i] * cov[i]), i) for i, s in total.items() if cov[i] > 0]
+        neg.sort()  # plain tuple sort: best first, ties by document order
+        best_cov = max((cov[i] for _, i in neg), default=0.0)
+        return [(-ns, i) for ns, i in neg], cov, best_cov
+
+
+def build_slots(ws, corpus, notes):
+    """Turn query words (already filtered for apps/platforms) into slots."""
+    slots = []
+    stems = [stem(w) for w in ws]
+    i = 0
+    content = []  # (stemmed word, original) kept for bigram bonuses
+    while i < len(ws):
+        # longest synonym phrase starting here
+        for n in range(min(SYNONYM_MAXLEN, len(ws) - i), 0, -1):
+            key = tuple(stems[i : i + n])
+            if key in SYNONYM_TABLE and not (n == 1 and ws[i] in STOP):
+                typed = phrase_tokens(" ".join(ws[i : i + n]))
+                others = [(a, p) for a, p in SYNONYM_TABLE[key] if a != typed]
+                alts = [(typed, 1.0)] + [(a, SYNONYM_WEIGHT) for a, _ in others]
+                slots.append({"label": " ".join(ws[i : i + n]), "alts": alts, "required": True, "synonyms": [p for _, p in others]})
+                content.extend(stems[i : i + n])
+                i += n
+                break
+        else:
+            w, s = ws[i], stems[i]
+            i += 1
+            if w in STOP or not s:
+                continue
+            alts = [((s,), 1.0)]
+            if not corpus.has(s):
+                variants = corpus.prefix_variants(s) if len(s) >= 3 else []
+                if variants:
+                    alts = [((v,), 0.9) for v in variants]
+                    notes.append(f"'{w}' read as a prefix of: {', '.join(variants[:5])}{'…' if len(variants) > 5 else ''}")
+            slots.append({"label": w, "alts": alts, "required": True})
+            content.append(s)
+    # adjacent pairs of typed words reward phrases ("kanban board", "apple pay")
+    for pair in _pairs(stems):
+        a, b = pair.split("_", 1)
+        if a in STOP and b in STOP:
+            continue
+        slots.append({"label": f"{a} {b}", "alts": [((pair,), 1.0)], "required": False, "weight": 0.5})
+    return slots
+
+
+def diversify(ids, key_of, cap, need):
+    """Keep at most `cap` results per key in order; the rest follow after.
+    Stops once `need` results are placed: the order up to there is the same
+    whatever `need` is, so pages stay consistent."""
+    if not cap:
+        return ids
+    seen, first, rest = {}, [], []
+    n = 0
+    for n, i in enumerate(ids, 1):
+        k = key_of[i]
+        c = seen.get(k, 0)
+        (first if c < cap else rest).append(i)
+        seen[k] = c + 1
+        if len(first) >= need:
+            break
+    else:
+        n = len(ids)
+    return first + rest + list(ids[n:])
 
 
 # ---------------------------------------------------------------- catalogue
@@ -270,25 +543,24 @@ class Catalogue:
     def _load_designs(self):
         t0 = time.perf_counter()
         items, by_id = [], {}
-        index = TextIndex([("title", 5), ("tags", 4), ("category", 3), ("creator", 2), ("description", 1.5)])
+        corpus = Corpus(dict(DESIGN_FIELDS))
         by_tag, by_section, by_category, by_type = {}, {}, {}, {}
-        tag_names, tag_counts, tag_bits = {}, {}, {}
+        tag_counts, tag_bits = {}, {}
         with open(self.src.data_file("data/designs.jsonl"), encoding="utf-8") as f:
             for line in f:
                 if not line.strip():
                     continue
                 d = json.loads(line)
-                i = len(items)
                 tags = d.get("tags") or []
                 creator = (d.get("creator") or {}).get("name") or ""
-                title_tok = tokens(d.get("title")) | tokens(d.get("slug"))
-                index.add(i, "title", title_tok)
-                index.add(i, "tags", set().union(*map(tokens, tags)) if tags else ())
-                index.add(i, "category", tokens(d.get("category")) | tokens(d.get("section")))
-                index.add(i, "creator", tokens(creator))
-                index.add(i, "description", tokens(d.get("description")))
+                i = corpus.add({
+                    "title": analyze(d.get("title")) | analyze((d.get("slug") or "").replace("-", " ")),
+                    "tags": set().union(*map(analyze, tags)) if tags else set(),
+                    "category": analyze(d.get("category")) | analyze(d.get("section")),
+                    "creator": analyze(creator),
+                    "description": analyze(d.get("description")),
+                })
                 d["_i"] = i
-                d["_title_tok"] = title_tok
                 d["_title_norm"] = norm(d.get("title"))
                 d["_creator_lower"] = creator.lower()
                 d["_tags_lower"] = frozenset(t.lower() for t in tags)
@@ -297,9 +569,7 @@ class Catalogue:
                     mask |= 1 << tag_bits.setdefault(tl, len(tag_bits))
                 d["_tagmask"], d["_ntags"] = mask, len(d["_tags_lower"])
                 for t in tags:
-                    tl = t.lower()
-                    by_tag.setdefault(tl, set()).add(i)
-                    tag_names.setdefault(tl, t)
+                    by_tag.setdefault(t.lower(), set()).add(i)
                     tag_counts[t] = tag_counts.get(t, 0) + 1
                 by_section.setdefault((d.get("section") or "").lower(), set()).add(i)
                 by_category.setdefault((d.get("category") or "").lower(), set()).add(i)
@@ -307,10 +577,10 @@ class Catalogue:
                 items.append(d)
                 by_id[d["id"]] = d
                 by_id[d["slug"]] = d
+        corpus.finalize()
         self.design_by_id = by_id
-        self.design_index = index
+        self.design_corpus = corpus
         self.by_tag, self.by_section, self.by_category, self.by_type = by_tag, by_section, by_category, by_type
-        self.tag_names = tag_names
         self.tag_counts = dict(sorted(tag_counts.items(), key=lambda kv: (-kv[1], kv[0])))
         sections = {}
         for d in items:
@@ -326,33 +596,79 @@ class Catalogue:
 
     def _load_apps(self):
         t0 = time.perf_counter()
+        # screen types and UI elements with their synonym words (optional file)
+        type_words = {}
+        tax_path = self.src.data_file("data/screen_taxonomy.json", optional=True)
+        self.taxonomy = json.loads(Path(tax_path).read_text()) if tax_path else {}
+        for group in ("screens", "elements"):
+            for t in self.taxonomy.get(group, []):
+                type_words[t["name"]] = analyze(t["name"]).union(*(analyze(w) for w in t.get("words") or []))
+        type_counts = {}
+
         apps, screens = [], []
-        app_index = TextIndex([("name", 3), ("topics", 1)])
-        screen_index = TextIndex([("caption", 2), ("app", 1)])
+        app_corpus = Corpus({"name": 3.0, "topics": 1.0})
+        corpus = Corpus(dict(SCREEN_FIELDS))
         by_platform = {}
         with open(self.src.data_file("data/apps.jsonl"), encoding="utf-8") as f:
             for line in f:
                 if not line.strip():
                     continue
                 a = json.loads(line)
-                ai = len(apps)
-                name_tok = tokens(a["name"]) | tokens(a["slug"])
-                app_index.add(ai, "name", name_tok)
-                app_index.add(ai, "topics", tokens(" ".join(a.get("screen_topics") or [])))
+                name_tok = analyze(a["name"]) | analyze(a["slug"].replace("-", " "))
+                app_corpus.add({"name": name_tok, "topics": analyze(" ".join(a.get("screen_topics") or []))})
                 start = len(screens)
                 for s in a.get("screens") or []:
-                    i = len(screens)
                     s["app_id"], s["app"], s["platform"] = a["id"], a["name"], a["platform"]
-                    screen_index.add(i, "caption", tokens(s.get("caption")))
-                    screen_index.add(i, "app", name_tok)
+                    types, elements = s.get("types") or [], s.get("elements") or []
+                    for t in types:
+                        type_counts[t] = type_counts.get(t, 0) + 1
+                    corpus.add({
+                        "caption": analyze(s.get("caption")),
+                        "types": set().union(*(type_words.get(t) or analyze(t) for t in types)) if types else (),
+                        "elements": set().union(*(type_words.get(t) or analyze(t) for t in elements)) if elements else (),
+                        "app": name_tok,
+                    })
                     screens.append(s)
                 a["_range"] = range(start, len(screens))
                 by_platform.setdefault(a["platform"], set()).update(a["_range"])
                 apps.append(a)
+        corpus.finalize()
+        app_corpus.finalize()
         self.screens = screens
+        self.screen_app = [s["app_id"] for s in screens]
         self.screen_by_file = {s["file"]: s for s in screens}
-        self.app_index, self.screen_index = app_index, screen_index
+        self.app_corpus, self.screen_corpus = app_corpus, corpus
         self.screens_by_platform = by_platform
+        self.type_counts = dict(sorted(type_counts.items(), key=lambda kv: -kv[1]))
+
+        # App names that can be recognised inside a query ("spotify onboarding").
+        # A name is only used that way when it rarely appears in other apps'
+        # captions, so "Open" or "Shop" stay ordinary words.
+        by_name = {}
+        for a in apps:
+            by_name.setdefault(tuple(words(a["name"])), []).append(a)
+        # Brand names other apps mention ("Share to Instagram") are still used:
+        # they show up capitalised mid-sentence, unlike "plain" or "open".
+        self.query_app_names = {}
+        for key, group in by_name.items():
+            if not key or (len(key) == 1 and len(key[0]) < 3):
+                continue
+            tok = phrase_tokens(" ".join(key))
+            own = set().union(*(a["_range"] for a in group))
+            post = [set(corpus.post["caption"].get(t, ())) for t in tok]
+            foreign = set.intersection(*post) - own if post else set()
+            if len(foreign) > 25:
+                name = group[0]["name"]
+                pat = re.compile(r"(?<![.!?]\s)(?<!^)\b" + r"\W+".join(map(re.escape, name.split())) + r"\b", re.I)
+                found = capital = 0
+                for i in list(foreign)[:400]:
+                    for m in pat.finditer(screens[i].get("caption") or ""):
+                        found += 1
+                        capital += m.group(0)[0].isupper()
+                if not found or capital / found < 0.9 or len(foreign) > 200:
+                    continue
+            self.query_app_names[key] = group
+        self.query_app_maxlen = max((len(k) for k in self.query_app_names), default=1)
         log(f"loaded {len(apps)} apps, {len(screens)} screens in {(time.perf_counter() - t0) * 1000:.0f}ms ({self.src.mode})")
         return apps
 
@@ -394,7 +710,10 @@ class Catalogue:
 
     @staticmethod
     def screen_summary(s):
-        return {"app": s["app"], "app_id": s["app_id"], "platform": s["platform"], "position": s["position"], "caption": s.get("caption"), "path": s["file"]}
+        out = {"app": s["app"], "app_id": s["app_id"], "platform": s["platform"], "position": s["position"], "caption": s.get("caption"), "path": s["file"]}
+        if s.get("types"):
+            out["types"] = s["types"]
+        return out
 
     @staticmethod
     def app_summary(a):
@@ -418,6 +737,57 @@ class Catalogue:
         if platform:
             hits = [a for a in hits if a["platform"] == platform]
         return hits
+
+    # -- query understanding for screens
+
+    def read_screen_query(self, query, args):
+        """Split a screen query into app filter, platform filter and slots."""
+        self.apps
+        ws = words(query)
+        notes, interpreted = [], {}
+        apps = None
+        platform = args.get("platform")
+        if "app" in args:
+            apps = self.find_apps(args["app"], platform)
+            if not apps:
+                raise ToolError(f"No app matches {args['app']!r}{' on ' + platform if platform else ''}. Use list_apps to find one.")
+        else:
+            # app names inside the query
+            i, kept = 0, []
+            while i < len(ws):
+                for n in range(min(self.query_app_maxlen, len(ws) - i), 0, -1):
+                    key = tuple(ws[i : i + n])
+                    if key in self.query_app_names:
+                        apps = (apps or []) + self.query_app_names[key]
+                        i += n
+                        break
+                else:
+                    kept.append(ws[i])
+                    i += 1
+            ws = kept
+        if not platform:
+            hits = [PLATFORM_WORDS[w] for w in ws if w in PLATFORM_WORDS]
+            if len(set(hits)) == 1 and len(ws) > len(hits):
+                platform = hits[0]
+                interpreted["platform"] = platform
+                ws = [w for w in ws if w not in PLATFORM_WORDS]
+        if platform and apps:
+            apps = [a for a in apps if a["platform"] == platform] or apps
+        if apps and "app" not in args:
+            interpreted["apps"] = sorted({f"{a['name']} ({a['platform']})" for a in apps})
+        ws = [w for w in ws if w not in SCREEN_FILLER] or ws
+        slots = build_slots(ws, self.screen_corpus, notes)
+        allowed = None
+        if apps:
+            allowed = set().union(*(a["_range"] for a in apps))
+        elif platform:
+            allowed = self.screens_by_platform.get(platform, set())
+        if slots:
+            interpreted["terms"] = [s["label"] for s in slots if s["required"]]
+            syn = {s["label"]: s["synonyms"][:4] for s in slots if s.get("synonyms")}
+            if syn:
+                interpreted["also_matching"] = syn
+        return slots, allowed, interpreted, notes, bool(apps)
 
 
 class ToolError(Exception):
@@ -530,29 +900,33 @@ def tool_search_designs(cat, args):
         if ids:
             allowed = (allowed if allowed is not None else set(range(len(designs)))) - ids
 
-    terms = query_terms(args.get("query"))
-    if terms:
-        ids, matched, score, partial = cat.design_index.search(terms, allowed)
-        qn = norm(args.get("query"))
-
-        def key(i):
-            d = designs[i]
-            bonus = 20 if d["_title_norm"] == qn else 0
-            if d["_title_tok"]:
-                bonus += 2 * sum(t in d["_title_tok"] for t in terms) / len(d["_title_tok"])
-            return (matched[i], score[i] + bonus, d.get("published") or "")
-
-        ids.sort(key=key, reverse=True)
-        if partial:
-            notes.append("No design matched every word of the query; these match some of them.")
+    query = args.get("query", "")
+    slots = build_slots(words(query), cat.design_corpus, notes)
+    interpreted = None
+    if any(s["required"] for s in slots):
+        ranked, cov, best_cov = cat.design_corpus.score(slots, allowed)
+        qn = norm(query)
+        ranked.sort(key=lambda x: (-(x[0] + (50 if designs[x[1]]["_title_norm"] == qn else 0)), -cov[x[1]], designs[x[1]].get("published") or "", x[1]))
+        ids = [i for _, i in ranked]
+        if ranked and best_cov < 0.999:
+            notes.append("No design matched every word of the query; these match most of them.")
+        missing = [s["label"] for s in slots if s.get("missing")]
+        if missing:
+            notes.append(f"Nothing in the catalogue matches: {missing}")
+        interpreted = {"terms": [s["label"] for s in slots if s["required"]]}
+        syn = {s["label"]: s["synonyms"][:4] for s in slots if s.get("synonyms")}
+        if syn:
+            interpreted["also_matching"] = syn
     else:
         ids = sorted(allowed) if allowed is not None else range(len(designs))  # file order: newest first
-    ranked = [designs[i] for i in ids]
-    page, meta = _page(ranked, args)
+    ranked_items = [designs[i] for i in ids]
+    page, meta = _page(ranked_items, args)
     out = {**meta, "results": [cat.design_summary(d) for d in page]}
+    if interpreted:
+        out["interpreted"] = interpreted
     if notes:
         out["notes"] = notes
-    if not ranked:
+    if not ranked_items:
         out["hint"] = "Try fewer words or filters, or list_filters to see sections, categories and tags."
     return out
 
@@ -593,43 +967,182 @@ def tool_similar_designs(cat, args):
     return {"like": {"id": d["id"], "title": d.get("title")}, **meta, "results": [cat.design_summary(cat.designs[i]) for _, i in page]}
 
 
+_RANK_CACHE = {}
+_RANK_LOCK = threading.Lock()
+
+
+def _rank_screens(cat, args):
+    """Ranked screens for a query as aligned arrays (ids, scores, coverage),
+    cached in compact form so paging and repeats are instant."""
+    key = (id(cat), args.get("query", ""), args.get("app"), args.get("platform"))
+    with _RANK_LOCK:
+        hit = _RANK_CACHE.get(key)
+    if hit is None:
+        ranked, cov, interpreted, notes, app_scoped = _rank_screens_uncached(cat, args)
+        ids = array("i", [i for _, i in ranked])
+        hit = (ids, array("d", [sc for sc, _ in ranked]), array("d", [cov[i] for i in ids]), interpreted, notes, app_scoped)
+        with _RANK_LOCK:
+            if len(_RANK_CACHE) >= 12:
+                _RANK_CACHE.pop(next(iter(_RANK_CACHE)))
+            _RANK_CACHE[key] = hit
+    ids, scores, covs, interpreted, notes, app_scoped = hit
+    return ids, scores, covs, dict(interpreted), list(notes), app_scoped
+
+
+def _rank_screens_uncached(cat, args):
+    slots, allowed, interpreted, notes, app_scoped = cat.read_screen_query(args.get("query", ""), args)
+    if not any(s["required"] for s in slots):
+        raise ToolError("query must contain words that describe the screen, e.g. 'checkout with apple pay'.")
+    ranked, cov, best_cov = cat.screen_corpus.score(slots, allowed)
+    if not ranked and allowed is not None and interpreted.get("apps") and "app" not in args:
+        notes.append(f"No screens in {interpreted['apps']} match; searched every app instead.")
+        interpreted.pop("apps")
+        ranked, cov, best_cov = cat.screen_corpus.score(slots, cat.screens_by_platform.get(interpreted.get("platform")) if interpreted.get("platform") else None)
+        app_scoped = False
+    if ranked and best_cov < 0.999:
+        notes.append("No screen matched every word of the query; these match most of them.")
+    missing = [s["label"] for s in slots if s.get("missing")]
+    if missing:
+        notes.append(f"Nothing in the catalogue matches: {missing}")
+    return ranked, cov, interpreted, notes, app_scoped
+
+
 def tool_search_screens(cat, args):
-    apps = cat.apps
-    screens = cat.screens
-    platform = args.get("platform")
-    allowed = cat.screens_by_platform.get(platform, set()) if platform else None
-    if "app" in args:
-        hits = cat.find_apps(args["app"], platform)
-        if not hits:
-            raise ToolError(f"No app matches {args['app']!r}{' on ' + platform if platform else ''}. Use list_apps to find one.")
-        allowed = set().union(*(a["_range"] for a in hits))
-    terms = query_terms(args.get("query"))
-    if not terms:
-        raise ToolError("query must contain words: describe what the screen shows, e.g. 'checkout with apple pay'.")
-    ids, matched, score, partial = cat.screen_index.search(terms, allowed)
-    ids.sort(key=lambda i: (matched[i], score[i], -i), reverse=True)
+    screens = cat.screens if cat.apps else []
+    ids, _, _, interpreted, notes, app_scoped = _rank_screens(cat, args)
+    ids = list(ids)
+    cap = 1 if args["one_per_app"] else (0 if app_scoped else args["max_per_app"])
     if args["one_per_app"]:
         seen, uniq = set(), []
         for i in ids:
-            a = screens[i]["app_id"]
-            if a not in seen:
-                seen.add(a)
+            if screens[i]["app_id"] not in seen:
+                seen.add(screens[i]["app_id"])
                 uniq.append(i)
         ids = uniq
+    else:
+        ids = diversify(ids, cat.screen_app, cap, args["offset"] + args["limit"])
     page, meta = _page(ids, args)
-    out = {**meta, "results": [cat.screen_summary(screens[i]) for i in page]}
-    if partial:
-        out["notes"] = ["No screen matched every word of the query; these match some of them."]
+    out = {**meta, "interpreted": interpreted, "results": [cat.screen_summary(screens[i]) for i in page]}
+    if notes:
+        out["notes"] = notes
+    return out
+
+
+FLOW_CONTINUITY = 0.1  # adjacent-screen similarity that keeps a flow going
+FLOW_MAX = 40
+
+
+def _content(s):
+    c = s.get("_content")
+    if c is None:
+        c = s["_content"] = frozenset(stem(w) for w in words(s.get("caption")) if w not in STOP and w not in SCREEN_FILLER)
+    return c
+
+
+def _continuity(a, b):
+    """How much screen b looks like it continues screen a's flow: shared screen
+    types and shared caption words. Inside real flows this averages about 0.3,
+    across flow boundaries about 0.1."""
+    ta, tb = set(a.get("types") or ()), set(b.get("types") or ())
+    ca, cb = _content(a), _content(b)
+    jt = len(ta & tb) / len(ta | tb) if ta | tb else 0.0
+    jc = len(ca & cb) / len(ca | cb) if ca | cb else 0.0
+    return 0.5 * jt + 0.5 * jc
+
+
+def _grow_flow(screens, seed, lo, hi, rel):
+    """Extend from the seed screen while the next screens continue it (similar
+    screen, or one that matches the query), bridging a single odd screen."""
+    def joins(cur, nxt):
+        return nxt in rel or _continuity(screens[cur], screens[nxt]) >= FLOW_CONTINUITY
+
+    end = seed
+    while end + 1 < hi and end - seed < FLOW_MAX - 1:
+        if joins(end, end + 1):
+            end += 1
+        elif end + 2 < hi and joins(end, end + 2) and end + 2 - seed < FLOW_MAX:
+            end += 2
+        else:
+            break
+    start = seed
+    while start - 1 >= lo and seed - start < 5 and joins(start - 1, start) and (start - 1 in rel or _continuity(screens[start - 1], screens[start]) >= 2 * FLOW_CONTINUITY):
+        start -= 1
+    return start, end
+
+
+def tool_search_flows(cat, args):
+    screens = cat.screens if cat.apps else []
+    ids, scores, covs, interpreted, notes, _ = _rank_screens(cat, args)
+    if not ids:
+        return {"total": 0, "interpreted": interpreted, "flows": [], "notes": notes + ["No screens match; try other words."]}
+    app_of = {}
+    for a in cat.apps:
+        app_of[a["id"]] = a
+    top = scores[0]
+    rel = {i: sc for i, sc, cv in zip(ids, scores, covs) if sc >= 0.35 * top and cv >= 0.5}
+    # seeds: the best screens, a few per app
+    seeds, per_app_seeds = [], {}
+    for i, sc in zip(ids, scores):
+        a = screens[i]["app_id"]
+        if per_app_seeds.get(a, 0) >= 3 * args["max_per_app"]:
+            continue
+        per_app_seeds[a] = per_app_seeds.get(a, 0) + 1
+        seeds.append((sc, i))
+        if len(seeds) >= 60:
+            break
+    flows, taken = [], {}
+    for sc, i in seeds:
+        a = screens[i]["app_id"]
+        if any(lo <= i <= hi for lo, hi in taken.get(a, [])):
+            continue  # already inside a flow we found
+        rng = app_of[a]["_range"]
+        lo, hi = _grow_flow(screens, i, rng.start, rng.stop, rel)
+        if hi - lo + 1 < args["min_screens"]:
+            continue
+        taken.setdefault(a, []).append((lo, hi))
+        score = sc + 0.5 * sum(rel.get(k, 0.0) for k in range(lo, hi + 1) if k != i)
+        flows.append((score, lo, hi, i))
+    flows.sort(key=lambda f: -f[0])
+    per_app, picked = {}, []
+    for f in flows:
+        a = screens[f[1]]["app_id"]
+        if per_app.get(a, 0) >= args["max_per_app"]:
+            continue
+        per_app[a] = per_app.get(a, 0) + 1
+        picked.append(f)
+    page, meta = _page(picked, args)
+    out_flows = []
+    for score, lo, hi, seed in page:
+        span = list(range(lo, hi + 1))
+        first = screens[lo]
+        types = {}
+        for i in span:
+            for t in screens[i].get("types") or []:
+                types[t] = types.get(t, 0) + 1
+        step = max(1, len(span) // 4)
+        out_flows.append({
+            "app": first["app"], "app_id": first["app_id"], "platform": first["platform"],
+            "positions": f"{first['position']}–{screens[hi]['position']}",
+            "length": len(span),
+            "best_match": screens[seed]["position"],
+            "screen_types": sorted(types, key=lambda t: -types[t])[:3],
+            "preview": [screens[i]["file"] for i in span[::step][:4]],
+            "screens": [{"position": screens[i]["position"], "caption": screens[i].get("caption"), "path": screens[i]["file"], "match": i in rel} for i in span],
+        })
+    out = {**meta, "interpreted": interpreted, "flows": out_flows}
+    if notes:
+        out["notes"] = notes
     return out
 
 
 def tool_list_apps(cat, args):
     apps = cat.apps
-    ids = range(len(apps))
-    terms = query_terms(args.get("query"))
-    if terms:
-        ids, matched, score, _ = cat.app_index.search(terms)
-        ids.sort(key=lambda i: (matched[i], score[i], -i), reverse=True)
+    ids = list(range(len(apps)))
+    notes = []
+    slots = build_slots(words(args.get("query", "")), cat.app_corpus, notes)
+    if any(s["required"] for s in slots):
+        ranked, _, _ = cat.app_corpus.score(slots)
+        ids = [i for _, i in ranked]
     items = [apps[i] for i in ids if "platform" not in args or apps[i]["platform"] == args["platform"]]
     page, meta = _page(items, args)
     return {**meta, "results": [cat.app_summary(a) for a in page]}
@@ -645,11 +1158,17 @@ def tool_get_app(cat, args):
         return {"ambiguous": True, "matches": [cat.app_summary(a) for a in apps[:20]], "hint": hint}
     a = apps[0]
     page, meta = _page(a.get("screens") or [], args)
-    return {**cat.app_summary(a), "screens": {**meta, "items": [{"position": s["position"], "caption": s.get("caption"), "path": s["file"]} for s in page]}}
+    items = []
+    for s in page:
+        item = {"position": s["position"], "caption": s.get("caption"), "path": s["file"]}
+        if s.get("types"):
+            item["types"] = s["types"]
+        items.append(item)
+    return {**cat.app_summary(a), "screens": {**meta, "items": items}}
 
 
 def tool_list_filters(cat, args):
-    cat.designs
+    cat.designs, cat.apps
     tags = cat.tag_counts
     q = args.get("tag_query", "").lower()
     if q:
@@ -659,6 +1178,7 @@ def tool_list_filters(cat, args):
         "types": ["image", "video"],
         "app_platforms": ["web", "mobile"],
         "tags": tags,
+        "screen_types": cat.type_counts,
         "totals": {"designs": len(cat.designs), "apps": len(cat.apps), "screens": len(cat.screens)},
     }
 
@@ -740,7 +1260,7 @@ TOOLS = [
     {
         "name": "search_designs",
         "title": "Search designs",
-        "description": "Search 5,627 designs (sites, UI elements, motion, graphics, ads, app shots) by free text over titles, tags, categories, creators and descriptions, with optional filters. Returns ids, descriptions, tags, credits and a preview path; pass ids to view_images to see them. Examples: query='pricing table', tags=['Dark mode']; section='UI Elements', category='Buttons'; query='onboarding', type='video'.",
+        "description": "Search 5,627 designs (sites, UI elements, motion, graphics, ads, app shots) by free text over titles, tags, categories, creators and descriptions, with optional filters. Understands UI synonyms (popup/modal/dialog, nav/menu…). Returns ids, descriptions, tags, credits and a preview path; pass ids to view_images to see them. Examples: query='pricing table', tags=['Dark mode']; section='UI Elements', category='Buttons'; query='onboarding', type='video'.",
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -781,15 +1301,34 @@ TOOLS = [
     {
         "name": "search_screens",
         "title": "Search app screens",
-        "description": "Search 66,846 screens from 192 real web and mobile apps by what the screen shows (captions), e.g. 'checkout apple pay', 'paywall annual plan', 'empty state inbox', 'two-factor code'. Filter by app or platform. Pass result paths to view_images.",
+        "description": "Search 66,846 screens from 192 real web and mobile apps by what the screen shows. Write it the way you'd describe the screen: 'paywall with annual and monthly plans', '2fa code entry', 'spotify onboarding', 'empty inbox on ios'. Matches captions, screen types (Login, Checkout, Subscription and Paywall…), UI elements and UI synonyms; app names and platform words in the query filter by app and platform. Shows at most 2 screens per app unless you ask for one app. 'interpreted' shows how the query was read. Pass result paths to view_images.",
         "inputSchema": {
             "type": "object",
             "properties": {
                 "query": _str("What the screen shows."),
-                "app": _str("App name, slug or id to search within."),
+                "app": _str("App name, slug or id to search within (or just name the app in the query)."),
                 "platform": _str("Platform.", enum=["web", "mobile"]),
-                "one_per_app": {"type": "boolean", "default": False, "description": "Keep only the best screen per app, for comparing how different apps solve the same screen."},
+                "max_per_app": _int("Most screens per app in the results (0 for no limit).", 2, 0, 50),
+                "one_per_app": {"type": "boolean", "default": False, "description": "Only the best screen per app, for comparing how different apps solve the same screen."},
                 **_paging(15),
+            },
+            "required": ["query"],
+            "additionalProperties": False,
+        },
+    },
+    {
+        "name": "search_flows",
+        "title": "Search flows",
+        "description": "Find whole user flows: runs of consecutive screens in an app that match the query, in order, e.g. 'onboarding', 'checkout with apple pay', 'cancel subscription', 'duolingo signup', 'reset password on web'. Each flow lists every screen with its caption and whether it matched, plus 4 preview paths to pass to view_images.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "query": _str("The flow, e.g. 'onboarding', 'adding a payment method'."),
+                "app": _str("App name, slug or id (or name the app in the query)."),
+                "platform": _str("Platform.", enum=["web", "mobile"]),
+                "min_screens": _int("Shortest flow to return.", 3, 2, 50),
+                "max_per_app": _int("Most flows per app.", 1, 1, 10),
+                **_paging(5, 20),
             },
             "required": ["query"],
             "additionalProperties": False,
@@ -808,7 +1347,7 @@ TOOLS = [
     {
         "name": "get_app",
         "title": "Get an app's screens",
-        "description": "One app's screens in app order with captions, which shows its flows end to end (onboarding, checkout, settings…). Page through with offset. Pass paths to view_images.",
+        "description": "One app's screens in app order with captions and screen types, which shows its flows end to end (onboarding, checkout, settings…). Page through with offset. Pass paths to view_images.",
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -823,7 +1362,7 @@ TOOLS = [
     {
         "name": "view_images",
         "title": "View images",
-        "description": f"Return up to {MAX_IMAGES} images so you can look at them: design ids/slugs (videos give their poster frame) and/or media paths from search_screens, get_app or get_design. Each image comes with its credit.",
+        "description": f"Return up to {MAX_IMAGES} images so you can look at them: design ids/slugs (videos give their poster frame) and/or media paths from search_screens, search_flows, get_app or get_design. Each image comes with its credit.",
         "inputSchema": {
             "type": "object",
             "properties": {"items": {"type": "array", "items": {"type": "string"}, "minItems": 1, "maxItems": MAX_IMAGES, "description": "Design ids/slugs or 'media/...' paths."}},
@@ -834,7 +1373,7 @@ TOOLS = [
     {
         "name": "list_filters",
         "title": "List filters",
-        "description": "Sections and categories with counts, every tag with its count (colors, theme, platform, layout, components, motion, industry) and app platforms. Use it to pick exact filter values for search_designs.",
+        "description": "Sections and categories with counts, every design tag with its count (colors, theme, platform, layout, components, motion, industry), app platforms, and the screen types app screens are labelled with. Use it to pick exact filter values.",
         "inputSchema": {
             "type": "object",
             "properties": {"tag_query": _str("Only tags containing this text.")},
@@ -853,6 +1392,7 @@ HANDLERS = {
     "get_design": tool_get_design,
     "similar_designs": tool_similar_designs,
     "search_screens": tool_search_screens,
+    "search_flows": tool_search_flows,
     "list_apps": tool_list_apps,
     "get_app": tool_get_app,
     "view_images": tool_view_images,
@@ -860,12 +1400,13 @@ HANDLERS = {
 }
 
 
-def call_tool(cat, name, args):
+def call_tool(cat, name, args, ui=False):
     handler = HANDLERS.get(name)
     if not handler:
         return {"content": [{"type": "text", "text": f"Unknown tool: {name}. Available: {', '.join(HANDLERS)}"}], "isError": True}
     try:
-        result = handler(cat, validate(TOOLS_BY_NAME[name], args))
+        clean = validate(TOOLS_BY_NAME[name], args)
+        result = handler(cat, clean)
     except ToolError as e:
         return {"content": [{"type": "text", "text": str(e)}], "isError": True}
     except Exception as e:  # keep the server alive
@@ -876,7 +1417,60 @@ def call_tool(cat, name, args):
     images = []
     if isinstance(result, tuple):
         result, images = result
-    return {"content": [{"type": "text", "text": dumps(result)}] + images}
+    out = {"content": [{"type": "text", "text": dumps(result)}] + images}
+    if ui and name in UI_TOOLS:
+        try:
+            out["structuredContent"] = ui_payload(cat, name, clean, result)
+        except Exception as e:
+            log(f"gallery payload for {name} failed: {e!r}")
+    return out
+
+
+# ---------------------------------------------------------------- gallery (MCP Apps)
+
+GALLERY_URI = "ui://ui-catalogue/gallery.html"
+GALLERY_MIME = "text/html;profile=mcp-app"
+UI_EXTENSION = "io.modelcontextprotocol/ui"
+UI_TOOLS = {"search_screens", "search_flows", "search_designs", "similar_designs", "get_app"}
+
+
+def ui_payload(cat, name, args, result):
+    """What the gallery view needs: image URLs and short labels. Hosts give it
+    to the view only; the model reads the text content as usual."""
+    url = cat.src.url
+
+    def screen_item(s, extra=None):
+        item = {"img": url(s["path"]), "ref": s["path"], "title": s.get("app"), "text": s.get("caption"),
+                "platform": s.get("platform"), "position": s.get("position"), "chips": s.get("types") or []}
+        if extra:
+            item.update(extra)
+        return item
+
+    def design_item(d):
+        creator = d.get("creator") or {}
+        return {"img": url(d.get("preview")), "ref": d["id"], "title": d.get("title"), "text": d.get("description"),
+                "chips": (d.get("tags") or [])[:4], "credit": creator.get("name"), "link": d.get("source_url") or creator.get("url"),
+                "video": d.get("type") == "video", "section": d.get("section")}
+
+    base = {"tool": name, "args": {k: v for k, v in args.items() if k not in ("offset",)}, "query": args.get("query"),
+            "interpreted": result.get("interpreted"), "notes": result.get("notes"),
+            "total": result.get("total"), "next_offset": result.get("next_offset")}
+    if name == "search_screens":
+        return {**base, "view": "screens", "items": [screen_item(s) for s in result["results"]]}
+    if name in ("search_designs", "similar_designs"):
+        return {**base, "view": "designs", "like": result.get("like"), "items": [design_item(d) for d in result["results"]]}
+    if name == "search_flows":
+        return {**base, "view": "flows", "flows": [
+            {"title": f"{f['app']} · {f['platform']}", "subtitle": f"Screens {f['positions']} · {f['length']} steps", "chips": f.get("screen_types") or [],
+             "items": [screen_item({**sc, "app": f["app"], "platform": f["platform"]}, {"match": sc["match"]}) for sc in f["screens"]]}
+            for f in result["flows"]]}
+    if name == "get_app":
+        if result.get("ambiguous"):
+            return {**base, "view": "message", "text": result.get("hint"), "items": []}
+        sc = result["screens"]
+        return {**base, "view": "app", "title": f"{result['name']} · {result['platform']}", "total": sc["total"], "next_offset": sc["next_offset"],
+                "items": [screen_item({**it, "app": result["name"], "platform": result["platform"]}) for it in sc["items"]]}
+    return {**base, "view": "message", "items": []}
 
 
 # ---------------------------------------------------------------- JSON-RPC
@@ -888,6 +1482,9 @@ class Server:
         # tools/call runs here, so a slow call (say, images over the network)
         # doesn't hold up pings or other calls.
         self.pool = ThreadPoolExecutor(max_workers=workers, thread_name_prefix="tool")
+        # MCP Apps: on when the client says it can show HTML views (or forced on)
+        self.ui = os.environ.get("UI_CATALOGUE_UI") == "1"
+        self._gallery = None
 
     def send(self, msg):
         data = dumps(msg) + "\n"
@@ -922,18 +1519,33 @@ class Server:
             if method == "initialize":
                 requested = params.get("protocolVersion")
                 version = requested if requested in PROTOCOL_VERSIONS else PROTOCOL_VERSIONS[0]
+                ext = ((params.get("capabilities") or {}).get("extensions") or {}).get(UI_EXTENSION) or {}
+                if GALLERY_MIME in (ext.get("mimeTypes") or []):
+                    self.ui = True
                 # Load the indexes in the background so the first call is fast.
                 threading.Thread(target=self._warm, daemon=True).start()
+                caps = {"tools": {"listChanged": False}}
+                if self.ui:
+                    caps["resources"] = {}
+                    caps["extensions"] = {UI_EXTENSION: {}}
                 result = {
                     "protocolVersion": version,
-                    "capabilities": {"tools": {"listChanged": False}},
+                    "capabilities": caps,
                     "serverInfo": {"name": SERVER_NAME, "title": "UI Catalogue", "version": SERVER_VERSION},
                     "instructions": INSTRUCTIONS,
                 }
             elif method == "ping":
                 result = {}
             elif method == "tools/list":
-                result = {"tools": TOOLS}
+                result = {"tools": self.tool_list()}
+            elif method == "resources/list" and self.ui:
+                result = {"resources": [{"uri": GALLERY_URI, "name": "gallery", "title": "UI Catalogue gallery",
+                                         "description": "Interactive gallery for search results", "mimeType": GALLERY_MIME}]}
+            elif method == "resources/read" and self.ui:
+                if params.get("uri") != GALLERY_URI:
+                    return self.error(mid, -32002, f"Resource not found: {params.get('uri')}")
+                result = {"contents": [{"uri": GALLERY_URI, "mimeType": GALLERY_MIME, "text": self.gallery_html(),
+                                        "_meta": {"ui": {"csp": {"resourceDomains": ["https://raw.githubusercontent.com"]}, "prefersBorder": False}}}]}
             elif method.startswith("notifications/"):
                 return
             else:
@@ -948,9 +1560,29 @@ class Server:
         if mid is not None:
             self.send({"jsonrpc": "2.0", "id": mid, "result": result})
 
+    def tool_list(self):
+        if not self.ui:
+            return TOOLS
+        out = []
+        for t in TOOLS:
+            if t["name"] in UI_TOOLS:
+                t = {**t, "_meta": {"ui": {"resourceUri": GALLERY_URI}, "ui/resourceUri": GALLERY_URI}}
+            out.append(t)
+        return out
+
+    def gallery_html(self):
+        if self._gallery is None:
+            local = Path(__file__).resolve().parent / "gallery.html"
+            if local.is_file():
+                self._gallery = local.read_text(encoding="utf-8")
+            else:
+                p = self.cat.src.data_file("mcp/gallery.html")
+                self._gallery = Path(p).read_text(encoding="utf-8")
+        return self._gallery
+
     def _tools_call(self, mid, params):
         try:
-            result = call_tool(self.cat, params.get("name"), params.get("arguments"))
+            result = call_tool(self.cat, params.get("name"), params.get("arguments"), ui=self.ui)
             self.send({"jsonrpc": "2.0", "id": mid, "result": result})
         except Exception as e:
             log(f"tools/call failed: {e!r}")

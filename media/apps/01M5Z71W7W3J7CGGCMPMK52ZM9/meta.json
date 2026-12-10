@@ -14,727 +14,1512 @@
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp5wd0w4acg30sjpjy-lg-a17d6835.webp",
    "position": 1,
-   "caption": "Welcome screen with vehicle imagery and buttons to sign in, create an account, or continue as guest."
+   "caption": "Welcome screen with vehicle imagery and buttons to sign in, create an account, or continue as guest.",
+   "types": [
+    "Login"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp6xmvyk2thwqj0jbz-lg-8e9dd113.webp",
    "position": 2,
-   "caption": "Account creation form showing region, language, name inputs, and a captcha verification box."
+   "caption": "Account creation form showing region, language, name inputs, and a captcha verification box.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp87kkh0t11zxmryd2-lg-f5950213.webp",
    "position": 3,
-   "caption": "Country selection dropdown with an active search field and software keyboard."
+   "caption": "Country selection dropdown with an active search field and software keyboard.",
+   "types": [
+    "Signup",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppwchm04rtff1d7882-lg-8685e837.webp",
    "position": 4,
-   "caption": "Region search field filtered by country query with an on-screen keyboard displayed."
+   "caption": "Region search field filtered by country query with an on-screen keyboard displayed.",
+   "types": [
+    "Signup",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppgmjs8s2mrr4318p5-lg-03847e7f.webp",
    "position": 5,
-   "caption": "Account registration step displaying selected region, language, and personal name fields."
+   "caption": "Account registration step displaying selected region, language, and personal name fields.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp7qpk3aad4kszrah1-lg-873c56be.webp",
    "position": 6,
-   "caption": "Registration form with filled name fields, completed captcha verification, and a Next button."
+   "caption": "Registration form with filled name fields, completed captcha verification, and a Next button.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppa8p10b3bknqhvkq9-lg-c1c72a90.webp",
    "position": 7,
-   "caption": "Account creation step with empty fields for email, password, and password confirmation."
+   "caption": "Account creation step with empty fields for email, password, and password confirmation.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppg93ns7xwt5san3y8-lg-298023f2.webp",
    "position": 8,
-   "caption": "Account credentials screen with filled email, masked passwords, and an active Next button."
+   "caption": "Account credentials screen with filled email, masked passwords, and an active Next button.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppvhs4avr3c5ynm25g-lg-bda3f5d7.webp",
    "position": 9,
-   "caption": "Email verification form with a six-digit code entry and resend code button."
+   "caption": "Email verification form with a six-digit code entry and resend code button.",
+   "types": [
+    "Signup",
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppy88spmzzs6mkgt5s-lg-169c083d.webp",
    "position": 10,
-   "caption": "Vehicle status dashboard showing remaining charge time, battery percentage, and quick actions."
+   "caption": "Vehicle status dashboard showing remaining charge time, battery percentage, and quick actions.",
+   "types": [
+    "Home",
+    "Dashboard",
+    "Date and Time"
+   ],
+   "elements": [
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppnhx2zdtft04nnnty-lg-70862b36.webp",
    "position": 11,
-   "caption": "Vehicle charging settings card with slider and list of controls, climate, and location."
+   "caption": "Vehicle charging settings card with slider and list of controls, climate, and location.",
+   "types": [
+    "Settings and Preferences",
+    "Home",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp916yhmceqh4h7yn9-lg-019778db.webp",
    "position": 12,
-   "caption": "Vehicle management list showing options for roadside service, upgrades, dashcam, and specs."
+   "caption": "Vehicle management list showing options for roadside service, upgrades, dashcam, and specs.",
+   "types": [
+    "Settings and Preferences",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppmwcbdwz01c3fngpz-lg-89b31d56.webp",
    "position": 13,
-   "caption": "Top-down view of vehicle with buttons to open the trunk, frunk, and trigger vehicle actions."
+   "caption": "Top-down view of vehicle with buttons to open the trunk, frunk, and trigger vehicle actions.",
+   "types": [
+    "Action Option",
+    "Dashboard",
+    "Misc"
+   ],
+   "elements": [
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppcpve7n4y51ezdpsk-lg-6c6e4de7.webp",
    "position": 14,
-   "caption": "Tire pressure monitoring display showing cold pressure recommendation and individual tire PSI."
+   "caption": "Tire pressure monitoring display showing cold pressure recommendation and individual tire PSI.",
+   "types": [
+    "Action Option",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppg9stxvxmaach2p3v-lg-871cf048.webp",
    "position": 15,
-   "caption": "Vehicle climate control settings with car interior diagram, temperature controls, and defrost toggle."
+   "caption": "Vehicle climate control settings with car interior diagram, temperature controls, and defrost toggle.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppwkmbawq9bamvz6jc-lg-465a20c6.webp",
    "position": 16,
-   "caption": "Expanded climate controls list showing Camp Mode, Dog Mode, and Cabin Overheat Protection options."
+   "caption": "Expanded climate controls list showing Camp Mode, Dog Mode, and Cabin Overheat Protection options.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp61y269qdtheq6s6c-lg-f3b42222.webp",
    "position": 17,
-   "caption": "Climate settings with Dog Mode activated and interior camera view option."
+   "caption": "Climate settings with Dog Mode activated and interior camera view option.",
+   "types": [
+    "Settings and Preferences",
+    "Select",
+    "Set"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppvm6nskrw1bc52b5y-lg-e61196a5.webp",
    "position": 18,
-   "caption": "Map view with vehicle location indicator and navigation search bar sheet."
+   "caption": "Map view with vehicle location indicator and navigation search bar sheet.",
+   "types": [],
+   "elements": [
+    "Search Bar",
+    "Tab"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppekk1yxcphwydk4nq-lg-0783a826.webp",
    "position": 19,
-   "caption": "Map displaying supercharger stations with a bottom sheet showing nearby charger details."
+   "caption": "Map displaying supercharger stations with a bottom sheet showing nearby charger details.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppdxxq1j9r535ayk0m-lg-650adedf.webp",
    "position": 20,
-   "caption": "List of nearby Superchargers showing distance, price per kWh, and charging speed."
+   "caption": "List of nearby Superchargers showing distance, price per kWh, and charging speed.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Chip",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppfwv39j0zv0wbf2qh-sm-e429cab7.webp",
    "position": 21,
-   "caption": "Location search results for train stations with an active virtual keyboard."
+   "caption": "Location search results for train stations with an active virtual keyboard.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppyc1eb8hh839a6m4r-sm-8018ecf8.webp",
    "position": 22,
-   "caption": "Trip route overview on map with estimated battery levels and button to send destination to car."
+   "caption": "Trip route overview on map with estimated battery levels and button to send destination to car.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppgd97cnn6qc1me7j9-sm-dbc863fc.webp",
    "position": 23,
-   "caption": "Trip editor bottom sheet showing current route stops with an option to add another stop."
+   "caption": "Trip editor bottom sheet showing current route stops with an option to add another stop.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppx2503jpanvap3qkq-sm-be4ca21b.webp",
    "position": 24,
-   "caption": "Search destination overlay with active search field, onscreen keyboard, and location results."
+   "caption": "Search destination overlay with active search field, onscreen keyboard, and location results.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp2x99ne5kpk4swvc6-sm-91ff6f9e.webp",
    "position": 25,
-   "caption": "Trip editor bottom sheet displaying the updated sequence of route stops."
+   "caption": "Trip editor bottom sheet displaying the updated sequence of route stops.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp2dff1tdq2w0t504n-sm-8eb51e18.webp",
    "position": 26,
-   "caption": "Charger filter screen displaying charging speed tiles and unselected amenity checkboxes."
+   "caption": "Charger filter screen displaying charging speed tiles and unselected amenity checkboxes.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppvhj2f939736krjcn-sm-1cc21fc5.webp",
    "position": 27,
-   "caption": "Charger filter screen showing selected high-speed chargers and checked amenities."
+   "caption": "Charger filter screen showing selected high-speed chargers and checked amenities.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Button",
+    "Checkbox",
+    "Tile",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp1dmga9e3e3kprd02-sm-fb313168.webp",
    "position": 28,
-   "caption": "Map view showing charging stations with pins and a bottom sheet displaying station info."
+   "caption": "Map view showing charging stations with pins and a bottom sheet displaying station info.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pptnq7w806bsp9r5m5-sm-7117ec8e.webp",
    "position": 29,
-   "caption": "Vehicle charging dashboard displaying battery level, charge limit slider, and charging actions."
+   "caption": "Vehicle charging dashboard displaying battery level, charge limit slider, and charging actions.",
+   "types": [
+    "Settings and Preferences",
+    "Dashboard"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppbs51tfnb70s4vh7k-sm-b0a2c56a.webp",
    "position": 30,
-   "caption": "Charging preferences screen featuring power toggles and previous charging session details."
+   "caption": "Charging preferences screen featuring power toggles and previous charging session details.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppzv22tr2rhqz53d35-sm-e0da96ef.webp",
    "position": 31,
-   "caption": "Vehicle charge stats dashboard with a monthly bar graph, total spent, and petrol savings estimates."
+   "caption": "Vehicle charge stats dashboard with a monthly bar graph, total spent, and petrol savings estimates.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp4n00wq3d5racszwv-sm-6812c760.webp",
    "position": 32,
-   "caption": "Breakdown of charging costs per kWh and time-of-use percentages at home."
+   "caption": "Breakdown of charging costs per kWh and time-of-use percentages at home.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppawewssr4smr88j4b-sm-d2403066.webp",
    "position": 33,
-   "caption": "Lower section of charging stats showing peak hours breakdown, tips, and settings options."
+   "caption": "Lower section of charging stats showing peak hours breakdown, tips, and settings options.",
+   "types": [
+    "Settings and Preferences",
+    "Dashboard",
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppdzztnqpy9jpr054c-sm-f9cdb29e.webp",
    "position": 34,
-   "caption": "Charging costs settings list with rates for home, work, and other locations."
+   "caption": "Charging costs settings list with rates for home, work, and other locations.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pps8pzp270yr07w6cb-sm-e35f62a6.webp",
    "position": 35,
-   "caption": "Electricity rate plan summary showing weekday and weekend schedules with color-coded timelines."
+   "caption": "Electricity rate plan summary showing weekday and weekend schedules with color-coded timelines.",
+   "types": [
+    "Settings and Preferences",
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppkpy7s36xp5p0sz52-sm-60d76760.webp",
    "position": 36,
-   "caption": "Rate plan summary showing buy and sell pricing per kWh across peak, mid-peak, and off-peak periods."
+   "caption": "Rate plan summary showing buy and sell pricing per kWh across peak, mid-peak, and off-peak periods.",
+   "types": [
+    "Settings and Preferences",
+    "Pricing"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppybkwjrh4jqgtpp13-sm-3a06dbb2.webp",
    "position": 37,
-   "caption": "Feature explanation screen introducing work charging cost setup with a car illustration."
+   "caption": "Feature explanation screen introducing work charging cost setup with a car illustration.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp5a9zfve8w8vhsm4f-sm-f5b29e00.webp",
    "position": 38,
-   "caption": "Form to select or enter a custom rate per kWh for charging at other locations."
+   "caption": "Form to select or enter a custom rate per kWh for charging at other locations.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp5bf41c75japm9ykd-sm-8f19ac47.webp",
    "position": 39,
-   "caption": "Schedule settings list with toggles for preconditioning, charging routines, and light shows."
+   "caption": "Schedule settings list with toggles for preconditioning, charging routines, and light shows.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppxt3z7kwmny4qa9j5-sm-6d772891.webp",
    "position": 40,
-   "caption": "Bottom sheet form to create a charging schedule with start time, end time, and days of week."
+   "caption": "Bottom sheet form to create a charging schedule with start time, end time, and days of week.",
+   "types": [],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppqnwch1z51nne5mrp-sm-8cbb02d7.webp",
    "position": 41,
-   "caption": "Charging schedule creation sheet displaying a warning about conflicting existing schedules."
+   "caption": "Charging schedule creation sheet displaying a warning about conflicting existing schedules.",
+   "types": [
+    "Error"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppmr0rnx51r6hv9tbj-sm-9ab19fa4.webp",
    "position": 42,
-   "caption": "Bottom sheet with start time configured and a single day selected for weekly charging."
+   "caption": "Bottom sheet with start time configured and a single day selected for weekly charging.",
+   "types": [],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppa4fmnn5t691b335c-sm-0cdbf416.webp",
    "position": 43,
-   "caption": "Schedule settings list displaying updated next scheduled times for preconditioning and charging."
+   "caption": "Schedule settings list displaying updated next scheduled times for preconditioning and charging.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pphnpfkd9a5h09v8a8-sm-49d51c23.webp",
    "position": 44,
-   "caption": "Light show scheduling configuration with song choice, volume slider, time, and dance moves toggle."
+   "caption": "Light show scheduling configuration with song choice, volume slider, time, and dance moves toggle.",
+   "types": [
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp6ysemj27mkx8sg3r-sm-3dc62e2e.webp",
    "position": 45,
-   "caption": "Bottom sheet list of available light show audio tracks with durations to select from."
+   "caption": "Bottom sheet list of available light show audio tracks with durations to select from.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppe81qjmcze6cva4rw-sm-a4679c07.webp",
    "position": 46,
-   "caption": "Bottom sheet time picker wheel for setting a scheduled light show start time."
+   "caption": "Bottom sheet time picker wheel for setting a scheduled light show start time.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pphnpfkd9a5h09v8a8-sm-49d51c23.webp",
    "position": 47,
-   "caption": "Light show schedule form with chosen start time, volume slider, and confirmation action."
+   "caption": "Light show schedule form with chosen start time, volume slider, and confirmation action.",
+   "types": [
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppjegbxsvbmh6eq0f3-sm-59ff723e.webp",
    "position": 48,
-   "caption": "Schedule overview list displaying preconditioning, charging, and light show timers."
+   "caption": "Schedule overview list displaying preconditioning, charging, and light show timers.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppqmx9aqz1wem2hqw2-sm-3421cef9.webp",
    "position": 49,
-   "caption": "Payment management options showing saved billing address and payment card."
+   "caption": "Payment management options showing saved billing address and payment card.",
+   "types": [
+    "Billing",
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp1v4vv6bjdbs483yq-sm-d96f6f9d.webp",
    "position": 50,
-   "caption": "Form to edit account billing address with account name, personal or business type, and street fields."
+   "caption": "Form to edit account billing address with account name, personal or business type, and street fields.",
+   "types": [
+    "Billing",
+    "Edit"
+   ],
+   "elements": [
+    "Radio Button",
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppjks0edn3ce4qx8py-sm-5f9a3d15.webp",
    "position": 51,
-   "caption": "Payment management screen displaying a bottom sheet to choose or add a payment method."
+   "caption": "Payment management screen displaying a bottom sheet to choose or add a payment method.",
+   "types": [
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppwr5fhgxpf7hbsr1t-sm-92a94d57.webp",
    "position": 52,
-   "caption": "Form for adding a new credit card with card details and billing address fields."
+   "caption": "Form for adding a new credit card with card details and billing address fields.",
+   "types": [
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pps8926q413tm3cb7b-sm-8de38878.webp",
    "position": 53,
-   "caption": "Supercharging session summary showing fees, energy delivered, time, and location map."
+   "caption": "Supercharging session summary showing fees, energy delivered, time, and location map.",
+   "types": [
+    "Billing"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppyf6r92n73pvjznax-sm-cb1a8e89.webp",
    "position": 54,
-   "caption": "Security and drivers settings menu with toggles for sentry mode, valet mode, and parental controls."
+   "caption": "Security and drivers settings menu with toggles for sentry mode, valet mode, and parental controls.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pps1yk2zam0667vjnb-sm-a187470a.webp",
    "position": 55,
-   "caption": "Lower section of security and drivers settings with speed limit mode, PIN to drive, and keys."
+   "caption": "Lower section of security and drivers settings with speed limit mode, PIN to drive, and keys.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp5sgyrdj33tg5dgah-sm-43b5ed39.webp",
    "position": 56,
-   "caption": "Dashcam clips list with segmented tabs for all, sentry, and dashcam recordings."
+   "caption": "Dashcam clips list with segmented tabs for all, sentry, and dashcam recordings.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp9mkgvs7mf2tqtq7m-sm-d2fd2e47.webp",
    "position": 57,
-   "caption": "Security settings screen with sentry mode enabled and an option to view live camera."
+   "caption": "Security settings screen with sentry mode enabled and an option to view live camera.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp0mmhek5nq265v3qj-sm-2f7c357b.webp",
    "position": 58,
-   "caption": "Live camera view showing camera angle selectors around a top-down car graphic, honk, and flash."
+   "caption": "Live camera view showing camera angle selectors around a top-down car graphic, honk, and flash.",
+   "types": [
+    "Misc"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppq9myptvvmqxn8by7-sm-834c76b9.webp",
    "position": 59,
-   "caption": "Valet mode bottom sheet with a numeric keypad prompt to set a 4-digit PIN."
+   "caption": "Valet mode bottom sheet with a numeric keypad prompt to set a 4-digit PIN.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppqnbkk7ffxhyq85f6-sm-09988e97.webp",
    "position": 60,
-   "caption": "Valet mode bottom sheet displaying an entered PIN with masked digits and a submit button."
+   "caption": "Valet mode bottom sheet displaying an entered PIN with masked digits and a submit button.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppfm0hq5bttkrksz9v-sm-c04c1f94.webp",
    "position": 61,
-   "caption": "Manage Drivers screen listing current drivers with options to restrict location and add a driver."
+   "caption": "Manage Drivers screen listing current drivers with options to restrict location and add a driver.",
+   "types": [
+    "Settings and Preferences",
+    "Invite Teammates"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp0qy52cgh5hw6x8f4-sm-f330a467.webp",
    "position": 62,
-   "caption": "Confirmation dialog overlay to create a driver invitation to access the vehicle."
+   "caption": "Confirmation dialog overlay to create a driver invitation to access the vehicle.",
+   "types": [
+    "Confirmation",
+    "Invite Teammates"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp8tn3dga9n7t5f6b5-sm-28d3a8b8.webp",
    "position": 63,
-   "caption": "Manage Drivers screen showing a pending invite status with expiration details."
+   "caption": "Manage Drivers screen showing a pending invite status with expiration details.",
+   "types": [
+    "Settings and Preferences",
+    "Invite Teammates"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp1vzkfgfrc4t24fz1-sm-ae8f7cda.webp",
    "position": 64,
-   "caption": "Phone key troubleshooting sheet with connected phone status and reset options."
+   "caption": "Phone key troubleshooting sheet with connected phone status and reset options.",
+   "types": [
+    "Feature Info",
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppqdjhzecv9r3yqfd9-sm-6889e2fa.webp",
    "position": 65,
-   "caption": "Instructional bottom sheet showing a 3D graphic of tapping a key card on the center console."
+   "caption": "Instructional bottom sheet showing a 3D graphic of tapping a key card on the center console.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppkhtbk6a6xr3h16qf-sm-74da3273.webp",
    "position": 66,
-   "caption": "Upgrades menu displaying cards for software upgrades and accessories."
+   "caption": "Upgrades menu displaying cards for software upgrades and accessories.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp6g8ykenyn99bsn04-sm-78855245.webp",
    "position": 67,
-   "caption": "Software upgrade subscriptions list showing Full Self-Driving monthly option."
+   "caption": "Software upgrade subscriptions list showing Full Self-Driving monthly option.",
+   "types": [
+    "Shop and Storefront",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp7g28de9485ty8vza-sm-87af0438.webp",
    "position": 68,
-   "caption": "Software upgrades buy tab showing owned upgrades and a link to the Tesla accessories shop."
+   "caption": "Software upgrades buy tab showing owned upgrades and a link to the Tesla accessories shop.",
+   "types": [
+    "Empty State",
+    "Shop and Storefront"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppj2229zgacys039w8-sm-6d832a59.webp",
    "position": 69,
-   "caption": "Vehicle accessories store catalog showing best sellers and interior products."
+   "caption": "Vehicle accessories store catalog showing best sellers and interior products.",
+   "types": [
+    "Pricing",
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Tab",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppx8crp7y6xykdamtr-sm-ca476f0d.webp",
    "position": 70,
-   "caption": "Vehicle accessories catalog filtered to best sellers."
+   "caption": "Vehicle accessories catalog filtered to best sellers.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppypz8w1pc84kb7jf3-sm-5298fef8.webp",
    "position": 71,
-   "caption": "Product page for a glass roof sunshade with option selectors and an add to cart button."
+   "caption": "Product page for a glass roof sunshade with option selectors and an add to cart button.",
+   "types": [
+    "Shop and Storefront"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppk450832z3f2zq039-sm-6e3d48b2.webp",
    "position": 72,
-   "caption": "Product details showing quantity selector, specifications, and package contents."
+   "caption": "Product details showing quantity selector, specifications, and package contents.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppt07dqms9mmvxnmcn-sm-d1517c35.webp",
    "position": 73,
-   "caption": "Product details showing included items, compatibility information, and add to cart action."
+   "caption": "Product details showing included items, compatibility information, and add to cart action.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp7jpcs3x1hh8jsqg8-sm-a7031c6c.webp",
    "position": 74,
-   "caption": "Product details overlayed with an added to cart confirmation modal."
+   "caption": "Product details overlayed with an added to cart confirmation modal.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp97bkj9a459grbf3g-sm-189aa4d3.webp",
    "position": 75,
-   "caption": "Product details page showing an accessory with option selection and cart floating action button."
+   "caption": "Product details page showing an accessory with option selection and cart floating action button.",
+   "types": [],
+   "elements": [
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp2wkyw8rw2xtss85p-sm-2baf9773.webp",
    "position": 76,
-   "caption": "Shopping cart showing items, shipping address, billing address, and payment method."
+   "caption": "Shopping cart showing items, shipping address, billing address, and payment method.",
+   "types": [
+    "Checkout",
+    "Cart and Bag"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppavh9h1n33rbxy905-sm-1a86d217.webp",
    "position": 77,
-   "caption": "Vehicle service menu with request service button, car graphic, and support options."
+   "caption": "Vehicle service menu with request service button, car graphic, and support options.",
+   "types": [
+    "Settings and Preferences",
+    "Action Option",
+    "Help and Support"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppsa1xe1j44zarz6t7-sm-152fd120.webp",
    "position": 78,
-   "caption": "Menu of vehicle service categories with an emergency roadside help button."
+   "caption": "Menu of vehicle service categories with an emergency roadside help button.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp2gs0xmkhemc2xm1j-sm-094c777f.webp",
    "position": 79,
-   "caption": "List of recommended and optional maintenance services with checkboxes."
+   "caption": "List of recommended and optional maintenance services with checkboxes.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppq44pfgrafej6hesc-sm-5dede667.webp",
    "position": 80,
-   "caption": "Service request summary displaying selected maintenance issues and photo upload option."
+   "caption": "Service request summary displaying selected maintenance issues and photo upload option.",
+   "types": [
+    "Action Option",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppwr8n6jtnzqyb2w57-sm-4a479a87.webp",
    "position": 81,
-   "caption": "Address search field with keyboard open to find nearby service options."
+   "caption": "Address search field with keyboard open to find nearby service options.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pptxq4fbtkcpk8ktq2-sm-f53254de.webp",
    "position": 82,
-   "caption": "Selection of mobile service or nearby service centers for appointment."
+   "caption": "Selection of mobile service or nearby service centers for appointment.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp732qsdhjhfxkd2vs-sm-4d0e4a0e.webp",
    "position": 83,
-   "caption": "Nearby service center selected with details on appointment availability."
+   "caption": "Nearby service center selected with details on appointment availability.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Tile",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppa0z4gk23tpt1dkcx-sm-66feaa30.webp",
    "position": 84,
-   "caption": "Appointment confirmation screen detailing location, contact info, billing, and requested services."
+   "caption": "Appointment confirmation screen detailing location, contact info, billing, and requested services.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppbehj40p17g65t22t-sm-b9a1d9fc.webp",
    "position": 85,
-   "caption": "Chat assistant screen featuring common topic prompt buttons and an input field."
+   "caption": "Chat assistant screen featuring common topic prompt buttons and an input field.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp6hnvmj6w374x5atj-sm-0efcd6b6.webp",
    "position": 86,
-   "caption": "Virtual assistant providing a troubleshooting guide with feedback action buttons."
+   "caption": "Virtual assistant providing a troubleshooting guide with feedback action buttons.",
+   "types": [
+    "Help and Support",
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppadyqv4y9s2mf4as6-sm-dca341b7.webp",
    "position": 87,
-   "caption": "Service history list displaying past appointments and remote resolution logs."
+   "caption": "Service history list displaying past appointments and remote resolution logs.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppmcwqa8wgc2cwehk8-sm-0f218e9f.webp",
    "position": 88,
-   "caption": "Service appointment details displayed in a bottom sheet overlay."
+   "caption": "Service appointment details displayed in a bottom sheet overlay.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppp27qjjqwcjggs0at-sm-89167836.webp",
    "position": 89,
-   "caption": "List of video guides with thumbnail previews and brief descriptions."
+   "caption": "List of video guides with thumbnail previews and brief descriptions.",
+   "types": [
+    "Help and Support",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp5znsmr5m85e2jp09-sm-78a024f2.webp",
    "position": 90,
-   "caption": "Video player playing a guide tutorial above a playlist of video topics."
+   "caption": "Video player playing a guide tutorial above a playlist of video topics.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppx321r13pxxqb3vdj-sm-ef81d448.webp",
    "position": 91,
-   "caption": "Modal dialog confirming healthy battery status with informational text."
+   "caption": "Modal dialog confirming healthy battery status with informational text.",
+   "types": [
+    "Acknowledgement and Success",
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppxgvp4xdj21mzst87-sm-0afe0ee3.webp",
    "position": 92,
-   "caption": "Menu listing roadside assistance categories including flat tire and battery."
+   "caption": "Menu listing roadside assistance categories including flat tire and battery.",
+   "types": [
+    "Action Option",
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pppzwhbf92nfctwwnm-sm-79d38402.webp",
    "position": 93,
-   "caption": "Tire selection screen showing an overhead car graphic with tire pressure readings and a continue button."
+   "caption": "Tire selection screen showing an overhead car graphic with tire pressure readings and a continue button.",
+   "types": [
+    "Help and Support",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppbz9w8x8c8se7c580-sm-1ca65674.webp",
    "position": 94,
-   "caption": "Accident assistance screen with roadside alert banner, troubleshooting links, and a next button."
+   "caption": "Accident assistance screen with roadside alert banner, troubleshooting links, and a next button.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppy57xd9bjk40ks3gt-sm-faf24f6a.webp",
    "position": 95,
-   "caption": "Product selection dropdown overlay listing vehicles and home charging options."
+   "caption": "Product selection dropdown overlay listing vehicles and home charging options.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp20bj7vjz0pffda2m-sm-6a5468eb.webp",
    "position": 96,
-   "caption": "Home charging dashboard featuring an architectural 3D illustration and links to energy, history, and settings."
+   "caption": "Home charging dashboard featuring an architectural 3D illustration and links to energy, history, and settings.",
+   "types": [
+    "Home",
+    "Dashboard"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp0zbe3gvxjjf5gpye-sm-5feb46bd.webp",
    "position": 97,
-   "caption": "Energy overview screen with annual charging statistics and a bar chart."
+   "caption": "Energy overview screen with annual charging statistics and a bar chart.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppvrvy8kzrcmk714xr-sm-bbd3bf0b.webp",
    "position": 98,
-   "caption": "Charge history list displaying dates, durations, and kWh consumed per session."
+   "caption": "Charge history list displaying dates, durations, and kWh consumed per session.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppb2jc2m12h4czyabv-sm-7956a4bc.webp",
    "position": 99,
-   "caption": "Settings menu for home charging options including utility rate plan and access management."
+   "caption": "Settings menu for home charging options including utility rate plan and access management.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppm9d0pwj195qd85ak-sm-5817a2b6.webp",
    "position": 100,
-   "caption": "Vehicle charging settings screen with a schedule switch and access control preferences."
+   "caption": "Vehicle charging settings screen with a schedule switch and access control preferences.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppk8rcxxjm6degt7zt-sm-273c8693.webp",
    "position": 101,
-   "caption": "Information screen explaining utility rate plans with guidance on where to find the details."
+   "caption": "Information screen explaining utility rate plans with guidance on where to find the details.",
+   "types": [
+    "Settings and Preferences",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppzxx93ddtwc5qgafn-sm-8426b0af.webp",
    "position": 102,
-   "caption": "Options menu to choose between setting a custom rate plan or a fixed rate."
+   "caption": "Options menu to choose between setting a custom rate plan or a fixed rate.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppdwr2tf84jvk2qwnz-sm-09a48a54.webp",
    "position": 103,
-   "caption": "Form with text fields to enter the utility provider name and rate plan name."
+   "caption": "Form with text fields to enter the utility provider name and rate plan name.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppq6bj4vqjpgg7bkf6-sm-e7ef39e7.webp",
    "position": 104,
-   "caption": "Instructions to scan a Wall Connector QR code from the quickstart guide with action buttons."
+   "caption": "Instructions to scan a Wall Connector QR code from the quickstart guide with action buttons.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppspg4mcgrphvcv4nb-sm-319f2c64.webp",
    "position": 105,
-   "caption": "Access management page to add members or transfer ownership of the home energy system."
+   "caption": "Access management page to add members or transfer ownership of the home energy system.",
+   "types": [
+    "Settings and Preferences",
+    "Invite Teammates"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppbesf6h6kfpap7z2h-sm-44400b2f.webp",
    "position": 106,
-   "caption": "Home info screen showing a 3D house wireframe, address map, and Wall Connector specs."
+   "caption": "Home info screen showing a 3D house wireframe, address map, and Wall Connector specs.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Button",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp73113kq2sje5y4tr-sm-f4a91c27.webp",
    "position": 107,
-   "caption": "Home info view displaying Wall Connector firmware details, product addition, and grid limits."
+   "caption": "Home info view displaying Wall Connector firmware details, product addition, and grid limits.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppp7gbe0sr6zf09vz8-sm-b5bc13b1.webp",
    "position": 108,
-   "caption": "Support page with a 3D house illustration, support links, and a contact support button."
+   "caption": "Support page with a 3D house illustration, support links, and a contact support button.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppakjb5x566q10rg9w-sm-2c43e4f7.webp",
    "position": 109,
-   "caption": "Support directory with troubleshooting and quick links for Wall Connector charging."
+   "caption": "Support directory with troubleshooting and quick links for Wall Connector charging.",
+   "types": [
+    "Help and Support",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppt09yzvbw2g2dg1mm-sm-ab43d2a2.webp",
    "position": 110,
-   "caption": "Bottom sheet menu to select and add a vehicle, charging, or energy product."
+   "caption": "Bottom sheet menu to select and add a vehicle, charging, or energy product.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppzkr1dkqrxgxn8qzx-sm-cbec7dfc.webp",
    "position": 111,
-   "caption": "Dialog prompt explaining how to add a vehicle previously owned by someone else."
+   "caption": "Dialog prompt explaining how to add a vehicle previously owned by someone else.",
+   "types": [
+    "Confirmation",
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppa4sdj7r629wr3bxm-sm-3cec3a66.webp",
    "position": 112,
-   "caption": "Informational checklist outlining required documents and steps to add a vehicle."
+   "caption": "Informational checklist outlining required documents and steps to add a vehicle.",
+   "types": [
+    "Account Setup",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp33wpamnq2h9v819a-sm-4cc12bcc.webp",
    "position": 113,
-   "caption": "Instruction screen prompting the user to bring their phone near their charging product to continue setup."
+   "caption": "Instruction screen prompting the user to bring their phone near their charging product to continue setup.",
+   "types": [
+    "Account Setup",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp8gfr484hbxhgzcjj-sm-da3afd13.webp",
    "position": 114,
-   "caption": "Selection list showing a Wall Connector option to add as a charging product."
+   "caption": "Selection list showing a Wall Connector option to add as a charging product.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppqpbahpssp1e8sg9h-sm-24ae367f.webp",
    "position": 115,
-   "caption": "Welcome and introduction screen for Wall Connector setup with product details."
+   "caption": "Welcome and introduction screen for Wall Connector setup with product details.",
+   "types": [
+    "Account Setup",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppxzq1cv0rvnqqry77-sm-82baab64.webp",
    "position": 116,
-   "caption": "Instructions to scan the QR code on the packaging quickstart guide to connect the Wall Connector."
+   "caption": "Instructions to scan the QR code on the packaging quickstart guide to connect the Wall Connector.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp5xh7ke3y4w503jnq-sm-441adb59.webp",
    "position": 117,
-   "caption": "List of Tesla Energy products to choose from for setup, including Powerwall models and Solar Inverter."
+   "caption": "List of Tesla Energy products to choose from for setup, including Powerwall models and Solar Inverter.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Card",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pphbr62ej86dztdgg8-sm-c8b1652c.webp",
    "position": 118,
-   "caption": "Searching screen with a spinner indicating the app is looking for a nearby Powerwall device."
+   "caption": "Searching screen with a spinner indicating the app is looking for a nearby Powerwall device.",
+   "types": [
+    "Account Setup",
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppz4zm4rmm1qaw6w1p-sm-b1122370.webp",
    "position": 119,
-   "caption": "List of recent service notifications, updates, and messages."
+   "caption": "List of recent service notifications, updates, and messages.",
+   "types": [
+    "Notifications",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp75p8d04hdxq5z4zd-sm-e5e0090a.webp",
    "position": 120,
-   "caption": "Conversation view showing service chat history and a closed conversation notice."
+   "caption": "Conversation view showing service chat history and a closed conversation notice.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp6p3gz7bakz3ggje1-sm-e09faa05.webp",
    "position": 121,
-   "caption": "Main menu listing account profile, charging, products, referral program, shop, and EV charging services."
+   "caption": "Main menu listing account profile, charging, products, referral program, shop, and EV charging services.",
+   "types": [
+    "Settings and Preferences",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp26wcb8djqn8f1wcp-sm-39329e65.webp",
    "position": 122,
-   "caption": "Scrolled menu showing app version details alongside privacy and legal links."
+   "caption": "Scrolled menu showing app version details alongside privacy and legal links.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppz9jqcqtfenz55e74-sm-408e99fb.webp",
    "position": 123,
-   "caption": "User profile screen displaying avatar, account settings options, calendar sync toggle, and sign out."
+   "caption": "User profile screen displaying avatar, account settings options, calendar sync toggle, and sign out.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppjc6wmm5kgnxabdc1-sm-d675c6f7.webp",
    "position": 124,
-   "caption": "Personal information menu showing rows for full name, primary email, verified phone, and address."
+   "caption": "Personal information menu showing rows for full name, primary email, verified phone, and address.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pph13ybn6yhf1stwbx-sm-1e79b4fa.webp",
    "position": 125,
-   "caption": "Notification settings categories for vehicle, energy products, and communication preferences."
+   "caption": "Notification settings categories for vehicle, energy products, and communication preferences.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppwxzry52qrk4hydn8-sm-39865f6d.webp",
    "position": 126,
-   "caption": "Push notification preferences for vehicle security, charging events, updates, and climate alerts."
+   "caption": "Push notification preferences for vehicle security, charging events, updates, and climate alerts.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppr2g6tvjpe65r257a-sm-157cc8b9.webp",
    "position": 127,
-   "caption": "Wallet view displaying a saved credit card and an option to add new payment methods."
+   "caption": "Wallet view displaying a saved credit card and an option to add new payment methods.",
+   "types": [
+    "Payment Method",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppw75xgjqd2dx2k4ec-sm-dbaeaca4.webp",
    "position": 128,
-   "caption": "Saved credit card details with options to set as default or remove the card."
+   "caption": "Saved credit card details with options to set as default or remove the card.",
+   "types": [
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppvsare2m3dm6s0k5c-sm-bf52c5b0.webp",
    "position": 129,
-   "caption": "Bottom sheet prompt to replace a payment method for active subscriptions before removing a card."
+   "caption": "Bottom sheet prompt to replace a payment method for active subscriptions before removing a card.",
+   "types": [
+    "Confirmation",
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp8y2dwykwemdq2wgs-sm-88ee6b5c.webp",
    "position": 130,
-   "caption": "Empty order history with a t-shirt icon, description, and button linking to the shop."
+   "caption": "Empty order history with a t-shirt icon, description, and button linking to the shop.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp5vns5197czr92j10-sm-b9071fe2.webp",
    "position": 131,
-   "caption": "Security and privacy menu with list items and an option to delete account."
+   "caption": "Security and privacy menu with list items and an option to delete account.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppp9jpj0sc6w4sa5qc-sm-59b6082a.webp",
    "position": 132,
-   "caption": "Sign-in management settings listing verified email, phone number, and security options."
+   "caption": "Sign-in management settings listing verified email, phone number, and security options.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppkqjar407q9196hyr-sm-ebbebb2e.webp",
    "position": 133,
-   "caption": "Driver profile settings displaying an avatar silhouette, description, and profile reset button."
+   "caption": "Driver profile settings displaying an avatar silhouette, description, and profile reset button.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppvtp6s4h2me1tw8jy-sm-29596a8c.webp",
    "position": 134,
-   "caption": "Charging overview displaying recent session cost, energy stats, and management links."
+   "caption": "Charging overview displaying recent session cost, energy stats, and management links.",
+   "types": [
+    "Billing",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppx44w9jk915ks3j75-sm-3a10cf1f.webp",
    "position": 135,
-   "caption": "Vehicle details form with input fields for make, model, year, and max range."
+   "caption": "Vehicle details form with input fields for make, model, year, and max range.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp8a9b43arvz18b93f-sm-c58fd842.webp",
    "position": 136,
-   "caption": "Vehicle details summary displaying make, model, year, and range with a remove button."
+   "caption": "Vehicle details summary displaying make, model, year, and range with a remove button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppgvqhnd4prcsmvv5f-sm-8615d6c7.webp",
    "position": 137,
-   "caption": "Membership plan comparison highlighting benefits and monthly pricing for EV charging."
+   "caption": "Membership plan comparison highlighting benefits and monthly pricing for EV charging.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppb7a1s4xcnap3pdvb-sm-a3761a60.webp",
    "position": 138,
-   "caption": "Review and pay screen for a membership subscription with billing address and total cost."
+   "caption": "Review and pay screen for a membership subscription with billing address and total cost.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pppwbccgqdypvfb053-sm-281ec5c8.webp",
    "position": 139,
-   "caption": "List of registered products showing a vehicle and home energy system with an add button."
+   "caption": "List of registered products showing a vehicle and home energy system with an add button.",
+   "types": [
+    "My Account and Profile",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppkjma38e4ef466mc6-sm-810dc43d.webp",
    "position": 140,
-   "caption": "Vehicle product detail page displaying driver access settings and management options."
+   "caption": "Vehicle product detail page displaying driver access settings and management options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pphzf83ytjfy7k8znr-sm-14e9bdba.webp",
    "position": 141,
-   "caption": "Home energy product detail page with user access management and ownership options."
+   "caption": "Home energy product detail page with user access management and ownership options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/ppfqb901n1qht5g9yw-sm-f5dd9bff.webp",
    "position": 142,
-   "caption": "Referral dashboard showing reward info, a CTA to refer, and options to redeem earnings."
+   "caption": "Referral dashboard showing reward info, a CTA to refer, and options to redeem earnings.",
+   "types": [
+    "Promotions and Rewards",
+    "Invite and Refer Friends"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp1ra0d8qargwwjhmz-sm-6113671f.webp",
    "position": 143,
-   "caption": "Screen prompting to share a referral link or allow contact access to invite friends."
+   "caption": "Screen prompting to share a referral link or allow contact access to invite friends.",
+   "types": [
+    "Permission",
+    "Invite and Refer Friends"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp3k7kydcn5zfqdeye-sm-cac9e3c9.webp",
    "position": 144,
-   "caption": "Discover page promoting test drives and vehicle models with a scheduling option."
+   "caption": "Discover page promoting test drives and vehicle models with a scheduling option.",
+   "types": [
+    "Feature Info",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M5Z71W7W3J7CGGCMPMK52ZM9/pp45qwjcv8wtf5m0cm-sm-ded533bf.webp",
    "position": 145,
-   "caption": "Discover feed showing vehicle models and an interactive app demo preview."
+   "caption": "Discover feed showing vehicle models and an interactive app demo preview.",
+   "types": [
+    "Feature Info",
+    "Browse and Discover"
+   ],
+   "elements": []
   }
  ]
 }

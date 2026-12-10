@@ -14,357 +14,752 @@
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppqyv7djjekf6mjjt6-lg-dec5fe83.webp",
    "position": 1,
-   "caption": "Welcome page with a large serif logo and tagline, surrounded by painted image cards and a Get Started button."
+   "caption": "Welcome page with a large serif logo and tagline, surrounded by painted image cards and a Get Started button.",
+   "types": [],
+   "elements": [
+    "Button",
+    "Illustration",
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/pph7w4jdgx7p9ca66q-lg-5b0a184c.webp",
    "position": 2,
-   "caption": "Sign up or log in choices with Google, Apple, Facebook and phone number buttons."
+   "caption": "Sign up or log in choices with Google, Apple, Facebook and phone number buttons.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppcmpx1jy2kvyy1m8k-lg-768b34e3.webp",
    "position": 3,
-   "caption": "Phone number entry form with a country picker field, number field and disabled Continue button."
+   "caption": "Phone number entry form with a country picker field, number field and disabled Continue button.",
+   "types": [
+    "Signup",
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppsbws6yzk8g1w7q9e-lg-5a1da49c.webp",
    "position": 4,
-   "caption": "Country code dropdown list open over a phone number form, listing countries with dialing codes."
+   "caption": "Country code dropdown list open over a phone number form, listing countries with dialing codes.",
+   "types": [
+    "Signup",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/pp64t2q4zexn3gapjy-lg-b5bb8535.webp",
    "position": 5,
-   "caption": "Phone number form with United States (+1) selected and an empty US-formatted number field."
+   "caption": "Phone number form with United States (+1) selected and an empty US-formatted number field.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/pp5a62se3gknfe1gqh-lg-7f4b1854.webp",
    "position": 6,
-   "caption": "Phone number entered in the form with an active Continue button and a numeric keypad below."
+   "caption": "Phone number entered in the form with an active Continue button and a numeric keypad below.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/pp04yg3wfcgek80aww-lg-511810cc.webp",
    "position": 7,
-   "caption": "Filled phone number form with a spinner inside the Continue button while the code is sent."
+   "caption": "Filled phone number form with a spinner inside the Continue button while the code is sent.",
+   "types": [
+    "Signup",
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/pp2pvvm1p9vyptzxk8-lg-38b6214f.webp",
    "position": 8,
-   "caption": "Name entry form for creating an account with a full name field and a Create an account button."
+   "caption": "Name entry form for creating an account with a full name field and a Create an account button.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/pp4bw21k8e9jg6w1dz-lg-67fc4e2e.webp",
    "position": 9,
-   "caption": "Name entry field with a filled-in name, a Create an account button and the keyboard open."
+   "caption": "Name entry field with a filled-in name, a Create an account button and the keyboard open.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppj9tzwz35h8xc3zvp-lg-2a05b2ae.webp",
    "position": 10,
-   "caption": "Empty six-digit security code entry with a resend link, disabled Continue button and number pad."
+   "caption": "Empty six-digit security code entry with a resend link, disabled Continue button and number pad.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppg8xrwkp6w9zh7qv0-lg-4eb5f769.webp",
    "position": 11,
-   "caption": "Six-digit security code filled in with an active Continue button above the number pad."
+   "caption": "Six-digit security code filled in with an active Continue button above the number pad.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppse5yg8ssj9p0qy5r-lg-b5f5de04.webp",
    "position": 12,
-   "caption": "Greeting form asking for a nickname and age range, with privacy note and terms consent text."
+   "caption": "Greeting form asking for a nickname and age range, with privacy note and terms consent text.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Radio Button",
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/pp8gc8r2fhc103d55t-lg-d255b187.webp",
    "position": 13,
-   "caption": "Nickname and age form with the 18 or over option selected and Continue button enabled."
+   "caption": "Nickname and age form with the 18 or over option selected and Continue button enabled.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Radio Button",
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/pp6nte59dz2nt0x8h0-lg-32d9e0e3.webp",
    "position": 14,
-   "caption": "Mostly blank cream page with the user's name fading in as a transition animation."
+   "caption": "Mostly blank cream page with the user's name fading in as a transition animation.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/pp99ymv7f43fbcrxzb-lg-f749f32a.webp",
    "position": 15,
-   "caption": "Personal greeting message welcoming the user by name with a flower emoji in large serif text."
+   "caption": "Personal greeting message welcoming the user by name with a flower emoji in large serif text.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/pp1fnkgt87dedzfwds-lg-3ab0b47b.webp",
    "position": 16,
-   "caption": "Prompt inviting a voice call with the AI, with a Call Pi button and a skip link."
+   "caption": "Prompt inviting a voice call with the AI, with a Call Pi button and a skip link.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppe7z0pnwr24a2bxpe-lg-0a26a68f.webp",
    "position": 17,
-   "caption": "Onboarding prompt asking to call and get to know each other, with a single decline option."
+   "caption": "Onboarding prompt asking to call and get to know each other, with a single decline option.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppsc6rtser756v1v1y-lg-2a2ce522.webp",
    "position": 18,
-   "caption": "AI chat opening with a welcome message, empty message field, call button and keyboard."
+   "caption": "AI chat opening with a welcome message, empty message field, call button and keyboard.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/pp5rcn44hwcy0hpnfd-lg-2c799601.webp",
    "position": 19,
-   "caption": "Ongoing AI conversation with user message bubbles, assistant replies and a message input."
+   "caption": "Ongoing AI conversation with user message bubbles, assistant replies and a message input.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/pp745w2gtwm4w5qsd0-lg-2742447b.webp",
    "position": 20,
-   "caption": "AI chat with a typed message in the input field and a green send button above the keyboard."
+   "caption": "AI chat with a typed message in the input field and a green send button above the keyboard.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/pp26eare54hedexdr2-sm-65682916.webp",
    "position": 21,
-   "caption": "AI chat thread split by Yesterday and Today dividers, showing the user's intro and the reply."
+   "caption": "AI chat thread split by Yesterday and Today dividers, showing the user's intro and the reply.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": [
+    "Divider"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/pp8fcs6895htttcgm5-sm-76472d02.webp",
    "position": 22,
-   "caption": "AI chat where the copy icon under a reply has turned into a checkmark after copying."
+   "caption": "AI chat where the copy icon under a reply has turned into a checkmark after copying.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppy3zhwp6na4755pgd-sm-a64c1108.webp",
    "position": 23,
-   "caption": "Emoji reaction picker popover open over an AI reply in the chat thread."
+   "caption": "Emoji reaction picker popover open over an AI reply in the chat thread.",
+   "types": [
+    "Like and Upvote"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppw1pgvrwmc4dn03ck-sm-b338a466.webp",
    "position": 24,
-   "caption": "AI chat reply showing a lightbulb emoji reaction applied below the message."
+   "caption": "AI chat reply showing a lightbulb emoji reaction applied below the message.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppbt6qe9x01aj2tsja-sm-a80d8804.webp",
    "position": 25,
-   "caption": "Voice call connecting state with a green spinner and faded call controls above a green wave."
+   "caption": "Voice call connecting state with a green spinner and faded call controls above a green wave.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/pp1d2wne3fmmgq6656-sm-ac9a1f52.webp",
    "position": 26,
-   "caption": "Voice chat transcript with an AI assistant, captions on and call control buttons at the bottom."
+   "caption": "Voice chat transcript with an AI assistant, captions on and call control buttons at the bottom.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppcr8rxf12ascc26zf-sm-0c6a7e6d.webp",
    "position": 27,
-   "caption": "AI voice chat transcript with a tooltip pointing to the menu button to change voice selection."
+   "caption": "AI voice chat transcript with a tooltip pointing to the menu button to change voice selection.",
+   "types": [
+    "Guided Tour and Tutorial"
+   ],
+   "elements": [
+    "Tooltip",
+    "Coach Marks"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/pptxw3cr1x23663s8f-sm-25ca0a47.webp",
    "position": 28,
-   "caption": "Live captions of a voice conversation with an AI, with the user's speech appearing in bubbles."
+   "caption": "Live captions of a voice conversation with an AI, with the user's speech appearing in bubbles.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppx0e4z595wckp5x5j-sm-f4276601.webp",
    "position": 29,
-   "caption": "AI voice chat transcript with the assistant's reply to the user's spoken message."
+   "caption": "AI voice chat transcript with the assistant's reply to the user's spoken message.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/pp4gj2mbxsj190bnfw-sm-263ab5c8.webp",
    "position": 30,
-   "caption": "Voice call with captions off, showing a \"Pi is listening\" message above green hills and call controls."
+   "caption": "Voice call with captions off, showing a \"Pi is listening\" message above green hills and call controls.",
+   "types": [],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppm31ztym64a46my37-sm-e37ba839.webp",
    "position": 31,
-   "caption": "AI voice chat transcript with the microphone button muted and shown in red."
+   "caption": "AI voice chat transcript with the microphone button muted and shown in red.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppg98pbzd5fs3648hr-sm-5b4a7b4f.webp",
    "position": 32,
-   "caption": "AI chat conversation with a pop-up menu offering continue in new chat, report message and delete."
+   "caption": "AI chat conversation with a pop-up menu offering continue in new chat, report message and delete.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/pphgy7knbrrcersty0-sm-d85f523d.webp",
    "position": 33,
-   "caption": "Report message form with a content type dropdown, optional details field and disabled submit button."
+   "caption": "Report message form with a content type dropdown, optional details field and disabled submit button.",
+   "types": [
+    "Feedback",
+    "Flag and Report"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppgzejb5x34pp19tfm-sm-84f1a4cf.webp",
    "position": 34,
-   "caption": "Report form with an open dropdown listing report categories like harassment and misinformation."
+   "caption": "Report form with an open dropdown listing report categories like harassment and misinformation.",
+   "types": [
+    "Select",
+    "Flag and Report"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/pptmmcbxjwbgr9mfmx-sm-8a2f8a89.webp",
    "position": 35,
-   "caption": "Scrolled report reason dropdown showing privacy, self-harm, spam, violence and other options."
+   "caption": "Scrolled report reason dropdown showing privacy, self-harm, spam, violence and other options.",
+   "types": [
+    "Select",
+    "Flag and Report"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppkt3ac9q0kbcnrrmk-sm-d05a3383.webp",
    "position": 36,
-   "caption": "Report form with Other selected as content type and an enabled dark green submit button."
+   "caption": "Report form with Other selected as content type and an enabled dark green submit button.",
+   "types": [
+    "Flag and Report"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppp3pvc404gaxte9yv-sm-8f244cb1.webp",
    "position": 37,
-   "caption": "Report form with Other selected, typed details in the text box and a submit button."
+   "caption": "Report form with Other selected, typed details in the text box and a submit button.",
+   "types": [
+    "Flag and Report"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppgbsjp5mzwvk3m81q-sm-d21613b5.webp",
    "position": 38,
-   "caption": "AI chat conversation with a toast at the top confirming the report was submitted."
+   "caption": "AI chat conversation with a toast at the top confirming the report was submitted.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppb8wcp03z1arv4wrm-sm-c114ed62.webp",
    "position": 39,
-   "caption": "Chat messages in selection mode with one AI reply checked and a red Delete button below."
+   "caption": "Chat messages in selection mode with one AI reply checked and a red Delete button below.",
+   "types": [
+    "Delete",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppwwevj28r15fqygnp-sm-02cbe898.webp",
    "position": 40,
-   "caption": "Chat in multi-select mode with two messages checked and a red Delete button with clear selection link."
+   "caption": "Chat in multi-select mode with two messages checked and a red Delete button with clear selection link.",
+   "types": [
+    "Delete",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/pphqj42eavbd5dmddw-sm-d63665b5.webp",
    "position": 41,
-   "caption": "AI chat conversation showing a deleted message notice and a message field with call button."
+   "caption": "AI chat conversation showing a deleted message notice and a message field with call button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppazmx51jw167y6yyk-sm-6549d644.webp",
    "position": 42,
-   "caption": "Side menu with new chat, discover, home chat preview and settings over a dimmed chat."
+   "caption": "Side menu with new chat, discover, home chat preview and settings over a dimmed chat.",
+   "types": [],
+   "elements": [
+    "Side Navigation",
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppj5j088jxdydqksht-sm-53ae336a.webp",
    "position": 43,
-   "caption": "Grid of illustrated topic cards like first-aid kit, writing and how to say no for AI conversations."
+   "caption": "Grid of illustrated topic cards like first-aid kit, writing and how to say no for AI conversations.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/pp540a3mn3fxf6h5qm-sm-2c4b6eab.webp",
    "position": 44,
-   "caption": "Discover page with a green Daily moment feature banner above illustrated topic cards."
+   "caption": "Discover page with a green Daily moment feature banner above illustrated topic cards.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Banner",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppb76yy4mh1e8eey8s-sm-413ce0ff.webp",
    "position": 45,
-   "caption": "Scrolled grid of painted topic cards such as relationship advice, news and acts of kindness."
+   "caption": "Scrolled grid of painted topic cards such as relationship advice, news and acts of kindness.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/pprtv4ksbssjk596ax-sm-299569ba.webp",
    "position": 46,
-   "caption": "First-aid kit article with a large header photo, bulleted item list and a chat input with a call button."
+   "caption": "First-aid kit article with a large header photo, bulleted item list and a chat input with a call button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/pp2e80kq7f5g62kjp0-sm-8060bd79.webp",
    "position": 47,
-   "caption": "End of first-aid article with suggested follow-up topic cards in a sideways row and a More ideas button."
+   "caption": "End of first-aid article with suggested follow-up topic cards in a sideways row and a More ideas button.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppddjd61h36z2htrw3-sm-1f52b25e.webp",
    "position": 48,
-   "caption": "Suggested topic cards scrolled sideways showing emergency preparedness and CPR ideas below an article."
+   "caption": "Suggested topic cards scrolled sideways showing emergency preparedness and CPR ideas below an article.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppaarp22tnyca40wta-sm-3e96b27c.webp",
    "position": 49,
-   "caption": "Scrolled first-aid article body with a bulleted list of supplies and a chat input at the bottom."
+   "caption": "Scrolled first-aid article body with a bulleted list of supplies and a chat input at the bottom.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppyy0688aa4j4pm9ey-sm-04e7c95a.webp",
    "position": 50,
-   "caption": "Daily message intro with three colorful checked topic cards and a Get a reminder button."
+   "caption": "Daily message intro with three colorful checked topic cards and a Get a reminder button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Checkbox",
+    "Card",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppm26nzsdaet807hv4-sm-cddb23ca.webp",
    "position": 51,
-   "caption": "Success message with a firework rocket illustration confirming the daily moment is set and a Done button."
+   "caption": "Success message with a firework rocket illustration confirming the daily moment is set and a Done button.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppp47f2ptqw2p0kndt-sm-c6b41c96.webp",
    "position": 52,
-   "caption": "Profile menu with name, phone number, settings rows for account, voice, notifications and log out."
+   "caption": "Profile menu with name, phone number, settings rows for account, voice, notifications and log out.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/pp1yhjtw881fjyqmwf-sm-758debf8.webp",
    "position": 53,
-   "caption": "Account settings with a name field, data usage checkboxes, chat history download and delete account button."
+   "caption": "Account settings with a name field, data usage checkboxes, chat history download and delete account button.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Checkbox",
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppd8hq8xkky9z6bb3h-sm-8a6bce48.webp",
    "position": 54,
-   "caption": "Account settings with a name field, unchecked data usage boxes, chat history download and delete account button."
+   "caption": "Account settings with a name field, unchecked data usage boxes, chat history download and delete account button.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Button",
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppc1hvzjhyabx8qq47-sm-52526b25.webp",
    "position": 55,
-   "caption": "Account settings with checked data usage boxes and a chat history retrieval in progress notice."
+   "caption": "Account settings with checked data usage boxes and a chat history retrieval in progress notice.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppqqf8jjq32j6sac79-sm-31aa626b.webp",
    "position": 56,
-   "caption": "Delete account confirmation dialog with Cancel and Delete buttons over dimmed account settings."
+   "caption": "Delete account confirmation dialog with Cancel and Delete buttons over dimmed account settings.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/pp5kp9wedt2fz8mm98-sm-0692e94c.webp",
    "position": 57,
-   "caption": "Voice settings with a playback speed slider at normal and a grid of eight voice options."
+   "caption": "Voice settings with a playback speed slider at normal and a grid of eight voice options.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/pp6mvb1s3zypnn4k01-sm-3c86ab40.webp",
    "position": 58,
-   "caption": "Voice settings with the playback speed slider moved to 1.25x fast above a grid of voices."
+   "caption": "Voice settings with the playback speed slider moved to 1.25x fast above a grid of voices.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/pp7xsaja299ppaynmx-sm-4a4681a9.webp",
    "position": 59,
-   "caption": "Voice grid with the Pi 4 tile loading its sample after being selected, below a speed slider."
+   "caption": "Voice grid with the Pi 4 tile loading its sample after being selected, below a speed slider.",
+   "types": [
+    "Settings and Preferences",
+    "Loading",
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/pp1g4214gjj7mxfxa3-sm-816e518a.webp",
    "position": 60,
-   "caption": "Voice grid with the selected Pi 4 tile playing a preview, shown by a sound wave icon."
+   "caption": "Voice grid with the selected Pi 4 tile playing a preview, shown by a sound wave icon.",
+   "types": [
+    "Settings and Preferences",
+    "Select",
+    "Set"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppqkkd9pb8mnqpy8t8-sm-0a714858.webp",
    "position": 61,
-   "caption": "Voice settings with 1.25x playback speed and the Pi 4 voice tile selected."
+   "caption": "Voice settings with 1.25x playback speed and the Pi 4 voice tile selected.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/pp40f3gy0sm3kvyajr-sm-3c366dac.webp",
    "position": 62,
-   "caption": "Notification settings with a single Daily moment toggle switched off on a cream background."
+   "caption": "Notification settings with a single Daily moment toggle switched off on a cream background.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppeez3ef29b222290m-sm-9b17f1c9.webp",
    "position": 63,
-   "caption": "Notification settings with the Daily moment toggle switched on in green."
+   "caption": "Notification settings with the Daily moment toggle switched on in green.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppecyv6gv6qgec13v0-sm-7992e8bb.webp",
    "position": 64,
-   "caption": "Legal menu with a stack of books illustration and buttons for terms, privacy policy and third party notices."
+   "caption": "Legal menu with a stack of books illustration and buttons for terms, privacy policy and third party notices.",
+   "types": [],
+   "elements": [
+    "Button",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppvmzfx6jvqbv657qm-sm-e6c5e8be.webp",
    "position": 65,
-   "caption": "Phone number entry form with a country/region dropdown set to Singapore and a disabled Continue button."
+   "caption": "Phone number entry form with a country/region dropdown set to Singapore and a disabled Continue button.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/pppvys5pezg5sn82xd-sm-8d8f1ff1.webp",
    "position": 66,
-   "caption": "Phone number form with an open country list showing calling codes for each country."
+   "caption": "Phone number form with an open country list showing calling codes for each country.",
+   "types": [
+    "Login",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppfpaet0xzsncpy83v-sm-8a92635a.webp",
    "position": 67,
-   "caption": "Phone number form with United States (+1) chosen and an empty number field formatted for US numbers."
+   "caption": "Phone number form with United States (+1) chosen and an empty number field formatted for US numbers.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/pppfrj97yjhp3vh26d-sm-3cadfedd.webp",
    "position": 68,
-   "caption": "Filled US phone number with an active Continue button above a numeric keypad."
+   "caption": "Filled US phone number with an active Continue button above a numeric keypad.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/ppzb2z6bp0vzmgvgsy-sm-de536d02.webp",
    "position": 69,
-   "caption": "Six empty security code boxes with a resend link, disabled Continue button and number pad."
+   "caption": "Six empty security code boxes with a resend link, disabled Continue button and number pad.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/pp6a342rnmwz37hfpr-sm-5ede85f4.webp",
    "position": 70,
-   "caption": "Six-digit security code filled into separate boxes with an active Continue button and number pad."
+   "caption": "Six-digit security code filled into separate boxes with an active Continue button and number pad.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623KKDM5XE81CV4W4JE7Y8P/pp9v16dzbwthq57641-sm-6227f419.webp",
    "position": 71,
-   "caption": "Conversation with an AI assistant showing message bubbles, reaction icons and a message input with call button."
+   "caption": "Conversation with an AI assistant showing message bubbles, reaction icons and a message input with call button.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   }
  ]
 }

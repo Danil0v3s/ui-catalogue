@@ -14,997 +14,2198 @@
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppyhb5m04rgqexvj4j-lg-57ed2413.webp",
    "position": 1,
-   "caption": "Landing page with floating media tiles, headline, search bar, and sign up button."
+   "caption": "Landing page with floating media tiles, headline, search bar, and sign up button.",
+   "types": [
+    "Signup",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppt2y0tp2eg95wqdwq-lg-f06f2b96.webp",
    "position": 2,
-   "caption": "Sign-up step with an email address field beside a curated moodboard gallery."
+   "caption": "Sign-up step with an email address field beside a curated moodboard gallery.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppm92hjpgbtwnz5g35-lg-2c1d3960.webp",
    "position": 3,
-   "caption": "Email address input completed with an active Next button and adjacent image collage."
+   "caption": "Email address input completed with an active Next button and adjacent image collage.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp7sdvh6jq3jgnkjhk-lg-d276aa9d.webp",
    "position": 4,
-   "caption": "Password creation step with an empty password input and a curated fashion collage."
+   "caption": "Password creation step with an empty password input and a curated fashion collage.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppavzx054c0cqdbx07-lg-01554a16.webp",
    "position": 5,
-   "caption": "Password entry step with masked password text and an active Next button."
+   "caption": "Password entry step with masked password text and an active Next button.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp6g7crgaem30nyw22-lg-312e3dba.webp",
    "position": 6,
-   "caption": "Password entry with revealed plaintext characters and an enabled Next button."
+   "caption": "Password entry with revealed plaintext characters and an enabled Next button.",
+   "types": [
+    "Account Setup",
+    "Signup",
+    "Progress"
+   ],
+   "elements": [
+    "Text Field",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppjsc9h870mz10mxxb-lg-1e016916.webp",
    "position": 7,
-   "caption": "Password form showing a loading spinner on the submit button."
+   "caption": "Password form showing a loading spinner on the submit button.",
+   "types": [
+    "Signup",
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp3zjcxf9832j76wxz-lg-08d2c22f.webp",
    "position": 8,
-   "caption": "Full name prompt with an input field next to an artistic photography collage."
+   "caption": "Full name prompt with an input field next to an artistic photography collage.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pph15j0zmeertx9vnq-lg-8cd218a1.webp",
    "position": 9,
-   "caption": "Name entry screen during onboarding with curated photos on the right."
+   "caption": "Name entry screen during onboarding with curated photos on the right.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppca8tntgdkz46jdpn-lg-d7c1b212.webp",
    "position": 10,
-   "caption": "Empty age input field with a prompt explaining it helps curate content."
+   "caption": "Empty age input field with a prompt explaining it helps curate content.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pphntev9sp44586skw-lg-34152bf5.webp",
    "position": 11,
-   "caption": "Age entry screen with an error message requiring users to be 13 or older."
+   "caption": "Age entry screen with an error message requiring users to be 13 or older.",
+   "types": [
+    "Account Setup",
+    "Error"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppz03zsmxgk7xcee2e-lg-a6871c88.webp",
    "position": 12,
-   "caption": "Age input filled with an active next button and inspiration imagery."
+   "caption": "Age input filled with an active next button and inspiration imagery.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppffwyjt2j5nz0m0gn-lg-839c7535.webp",
    "position": 13,
-   "caption": "Username selection showing a prompt that the entered handle requires premium."
+   "caption": "Username selection showing a prompt that the entered handle requires premium.",
+   "types": [
+    "Account Setup",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppgt47kpyjzq0fbywp-lg-efbe8d6c.webp",
    "position": 14,
-   "caption": "Username input screen displaying an available handle and a next button."
+   "caption": "Username input screen displaying an available handle and a next button.",
+   "types": [
+    "Account Setup",
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp2s4w2211pahsxf4j-lg-30452048.webp",
    "position": 15,
-   "caption": "Category selection list with interest pills grouped by themes and an empty count button."
+   "caption": "Category selection list with interest pills grouped by themes and an empty count button.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppmneg6j067pgq2j8e-lg-e34b0f3a.webp",
    "position": 16,
-   "caption": "Topic selection step with one category selected and an updated progress button."
+   "caption": "Topic selection step with one category selected and an updated progress button.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Tile",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppsh709wpts48wbs6d-lg-d10f8c6a.webp",
    "position": 17,
-   "caption": "Topic selection screen with interest chips and a curated moodboard preview."
+   "caption": "Topic selection screen with interest chips and a curated moodboard preview.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppnzbhbszva9fzg5ye-lg-dc5ee13b.webp",
    "position": 18,
-   "caption": "Masonry feed home page displaying skeleton loading placeholder cards."
+   "caption": "Masonry feed home page displaying skeleton loading placeholder cards.",
+   "types": [
+    "Loading",
+    "Home"
+   ],
+   "elements": [
+    "Skeleton"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppgx2fmajebaxgqaev-lg-7c513c06.webp",
    "position": 19,
-   "caption": "Discovery home feed showcasing a visual masonry grid of curated inspiration images."
+   "caption": "Discovery home feed showcasing a visual masonry grid of curated inspiration images.",
+   "types": [
+    "Browse and Discover",
+    "Home",
+    "Social Feed"
+   ],
+   "elements": [
+    "Search Bar",
+    "Card",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pprz3g4eq0rj3dyrsa-lg-4263255b.webp",
    "position": 20,
-   "caption": "Inspiration feed with an open menu showing options to create a collection, element, or import."
+   "caption": "Inspiration feed with an open menu showing options to create a collection, element, or import.",
+   "types": [
+    "Action Option",
+    "Home"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppgngdegrsh6a2d1dt-sm-1886da0b.webp",
    "position": 21,
-   "caption": "Modal dialog for creating a collection with title entry, privacy toggle, and collaborator search."
+   "caption": "Modal dialog for creating a collection with title entry, privacy toggle, and collaborator search.",
+   "types": [],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pppmqkxabe96cc75j6-sm-80bba788.webp",
    "position": 22,
-   "caption": "New collection modal with title text field filled with Cute GIF."
+   "caption": "New collection modal with title text field filled with Cute GIF.",
+   "types": [],
+   "elements": [
+    "Switch",
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp06svhyx3qppm4gys-sm-260c029c.webp",
    "position": 23,
-   "caption": "New collection modal with the make private switch toggled on."
+   "caption": "New collection modal with the make private switch toggled on.",
+   "types": [],
+   "elements": [
+    "Button",
+    "Switch",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp7jepy7zqe9b2rt30-sm-6f1400b2.webp",
    "position": 24,
-   "caption": "Feed view with a bottom toast confirming collection creation."
+   "caption": "Feed view with a bottom toast confirming collection creation.",
+   "types": [
+    "Acknowledgement and Success",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppjgej2b5faqxkpdv2-sm-4ab594e3.webp",
    "position": 25,
-   "caption": "Dialog with a grid of suggested visual elements to connect to the new collection."
+   "caption": "Dialog with a grid of suggested visual elements to connect to the new collection.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Select"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp48an9wrs5ymz51c9-sm-925214cc.webp",
    "position": 26,
-   "caption": "Suggested elements dialog with an illustration selected with a checkmark."
+   "caption": "Suggested elements dialog with an illustration selected with a checkmark.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Select"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pprhvpmc81n48rpmzx-sm-79826853.webp",
    "position": 27,
-   "caption": "Collection page showing collection title, private badge, action buttons, and added element."
+   "caption": "Collection page showing collection title, private badge, action buttons, and added element.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppvepvpmwv0ks0yzj6-sm-fc6b6888.webp",
    "position": 28,
-   "caption": "Grid of visual art, illustrations, and design inspiration with a header reading More ideas for."
+   "caption": "Grid of visual art, illustrations, and design inspiration with a header reading More ideas for.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppp6s9arjq2z5qw7mr-sm-a85772b9.webp",
    "position": 29,
-   "caption": "Modal overlay offering options to browse files, create a note, or add from a URL over a feed."
+   "caption": "Modal overlay offering options to browse files, create a note, or add from a URL over a feed.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp32fpkpmh3b62jdab-sm-48273f9c.webp",
    "position": 30,
-   "caption": "Destination selector popup to choose a profile or collection for saving an element."
+   "caption": "Destination selector popup to choose a profile or collection for saving an element.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppeqzyrtqq9c4k101f-sm-80ddbb74.webp",
    "position": 31,
-   "caption": "Collection selection dialog with the public profile chosen and an active Save button."
+   "caption": "Collection selection dialog with the public profile chosen and an active Save button.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Checkbox",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pphcvmc5naf5cpkb9p-sm-7d7ecea6.webp",
    "position": 32,
-   "caption": "Visual grid feed with a floating confirmation toast indicating one element has been added."
+   "caption": "Visual grid feed with a floating confirmation toast indicating one element has been added.",
+   "types": [
+    "Acknowledgement and Success",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pphx2bqkpv6ng8038w-sm-2aeffca6.webp",
    "position": 33,
-   "caption": "Modal popup for writing a text note with formatting options over an inspiration grid."
+   "caption": "Modal popup for writing a text note with formatting options over an inspiration grid.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp5bbz3p1sxrv46615-sm-9caef949.webp",
    "position": 34,
-   "caption": "Note creation modal populated with quote text and an active Add note button."
+   "caption": "Note creation modal populated with quote text and an active Add note button.",
+   "types": [],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppqpej7wekw2g3ze3t-sm-a7bea578.webp",
    "position": 35,
-   "caption": "Dialog list for selecting a collection or profile destination to save an element."
+   "caption": "Dialog list for selecting a collection or profile destination to save an element.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppekayqj1ee43zd0xv-sm-13b9558a.webp",
    "position": 36,
-   "caption": "Collection selection dialog with public profile checked and an active Save button."
+   "caption": "Collection selection dialog with public profile checked and an active Save button.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppxr8ycdgxyfby5rkw-sm-bf5487b8.webp",
    "position": 37,
-   "caption": "Grid gallery showing a bottom toast confirming that one element was added."
+   "caption": "Grid gallery showing a bottom toast confirming that one element was added.",
+   "types": [
+    "Acknowledgement and Success",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppnm526yvqdt5xc8yr-sm-1387fa77.webp",
    "position": 38,
-   "caption": "Modal note editor with text formatting options over an image discovery feed."
+   "caption": "Modal note editor with text formatting options over an image discovery feed.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppy71r6d0qe4h8ya4y-sm-18851520.webp",
    "position": 39,
-   "caption": "Note creation modal with text formatting controls over an image gallery."
+   "caption": "Note creation modal with text formatting controls over an image gallery.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp0ns9w3redj4mk068-sm-261dc198.webp",
    "position": 40,
-   "caption": "Note editor dialog with selected body text and formatting toolbar over a visual feed."
+   "caption": "Note editor dialog with selected body text and formatting toolbar over a visual feed.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppfwvqqkhk6h2j99ds-sm-7b1dbc11.webp",
    "position": 41,
-   "caption": "Note editor dialog showing formatted italic and underlined text over a visual feed."
+   "caption": "Note editor dialog showing formatted italic and underlined text over a visual feed.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp3yhj7j91j5n5sv1a-sm-b1fd6a2d.webp",
    "position": 42,
-   "caption": "Floating URL input bar with an Add URL button centered over an image inspiration feed."
+   "caption": "Floating URL input bar with an Add URL button centered over an image inspiration feed.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp300e8aajddrafhsb-sm-1c5a100a.webp",
    "position": 43,
-   "caption": "Floating URL input with animated avatar overlays displayed over the inspiration grid."
+   "caption": "Floating URL input with animated avatar overlays displayed over the inspiration grid.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp6b052we86qfk2wnv-sm-c3f506fe.webp",
    "position": 44,
-   "caption": "Modal dialog listing collections and destinations to save the added element."
+   "caption": "Modal dialog listing collections and destinations to save the added element.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp9nhnv6cvbr3ss722-sm-edd58a45.webp",
    "position": 45,
-   "caption": "Save modal with the public profile option selected and an enabled Save button."
+   "caption": "Save modal with the public profile option selected and an enabled Save button.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp6qgj0k7xeyktyg86-sm-00d3b2e4.webp",
    "position": 46,
-   "caption": "Toast notification at the bottom confirming one element was added with a View button."
+   "caption": "Toast notification at the bottom confirming one element was added with a View button.",
+   "types": [
+    "Acknowledgement and Success",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp695tv505kzfxfd9h-sm-8a13b3cd.webp",
    "position": 47,
-   "caption": "Profile grid showing a new element tile in an uploading loading state."
+   "caption": "Profile grid showing a new element tile in an uploading loading state.",
+   "types": [
+    "My Account and Profile",
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppnwrjr221jb4e2afe-sm-3a29305b.webp",
    "position": 48,
-   "caption": "User profile page displaying newly uploaded bookmark element alongside existing media."
+   "caption": "User profile page displaying newly uploaded bookmark element alongside existing media.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppv5xgamaedakn2bj6-sm-31ea35be.webp",
    "position": 49,
-   "caption": "Detail view of a saved web link element with thumbnail, source URL, and creator attribution."
+   "caption": "Detail view of a saved web link element with thumbnail, source URL, and creator attribution.",
+   "types": [],
+   "elements": [
+    "Link"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp0q4ff9cjte1ce9gx-sm-71660f79.webp",
    "position": 50,
-   "caption": "Feed of visual inspiration with an open import dropdown listing Pinterest, Tumblr, and are.na options."
+   "caption": "Feed of visual inspiration with an open import dropdown listing Pinterest, Tumblr, and are.na options.",
+   "types": [
+    "Home",
+    "Import and Export"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp6666mkxm4pn7zvev-sm-4bfb05dd.webp",
    "position": 51,
-   "caption": "Modal dialog prompting for a Pinterest username to start importing boards over an image grid."
+   "caption": "Modal dialog prompting for a Pinterest username to start importing boards over an image grid.",
+   "types": [
+    "Import and Export"
+   ],
+   "elements": [
+    "Dialog",
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp3z1w8225j007wy0z-sm-d2bdb66f.webp",
    "position": 52,
-   "caption": "Import from Pinterest dialog with active import button ready to submit."
+   "caption": "Import from Pinterest dialog with active import button ready to submit.",
+   "types": [
+    "Import and Export"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp0qhaghxcc6mn3j9a-sm-58edd376.webp",
    "position": 53,
-   "caption": "Full-screen loading view with spinner and status message reading 'Finding your account...'."
+   "caption": "Full-screen loading view with spinner and status message reading 'Finding your account...'.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppq2dpkcsc425ggkvp-sm-a5f0e920.webp",
    "position": 54,
-   "caption": "List of discovered Pinterest boards with checkboxes and an import button."
+   "caption": "List of discovered Pinterest boards with checkboxes and an import button.",
+   "types": [
+    "Select",
+    "Import and Export"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppqzmk8ep3cqezz5nw-sm-105ec281.webp",
    "position": 55,
-   "caption": "Inspiration grid showing a floating toast notification indicating import has started."
+   "caption": "Inspiration grid showing a floating toast notification indicating import has started.",
+   "types": [
+    "Loading",
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppkh962bhgw8f9x147-sm-fefadd01.webp",
    "position": 56,
-   "caption": "Inspiration feed with a bottom toast notification announcing import completion with a view link."
+   "caption": "Inspiration feed with a bottom toast notification announcing import completion with a view link.",
+   "types": [
+    "Acknowledgement and Success",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppxd5xtcy76j68nfb9-sm-49ddb2d8.webp",
    "position": 57,
-   "caption": "User profile showing imported collections organized in cards with private badges."
+   "caption": "User profile showing imported collections organized in cards with private badges.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": [
+    "Card",
+    "Grid List"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppvnnqp11sf52bj3zz-sm-2b7f25a5.webp",
    "position": 58,
-   "caption": "Inspiration feed with a grid of images, a top search bar, navigation tabs, and a back to top button."
+   "caption": "Inspiration feed with a grid of images, a top search bar, navigation tabs, and a back to top button.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppjghwg91xjqt6e0zc-sm-57cbae71.webp",
    "position": 59,
-   "caption": "Image grid feed with hover overlay on an item displaying a save button and collection selector."
+   "caption": "Image grid feed with hover overlay on an item displaying a save button and collection selector.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp8pqjxpgytg98bmwm-sm-25586c95.webp",
    "position": 60,
-   "caption": "Feed view with a bottom confirmation toast indicating the element was saved to a collection."
+   "caption": "Feed view with a bottom confirmation toast indicating the element was saved to a collection.",
+   "types": [
+    "Acknowledgement and Success",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppk07x7vgzxchxhfan-sm-053540e5.webp",
    "position": 61,
-   "caption": "Detail view of a curated product element showing product image, description, links, and save button."
+   "caption": "Detail view of a curated product element showing product image, description, links, and save button.",
+   "types": [],
+   "elements": [
+    "Button",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp2xxbd5y8s6zp7ha6-sm-fbe6a1c3.webp",
    "position": 62,
-   "caption": "Related elements grid section displaying footwear recommendations under the main item."
+   "caption": "Related elements grid section displaying footwear recommendations under the main item.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp19d3tz4xjwr2j6e8-sm-9058698a.webp",
    "position": 63,
-   "caption": "Element detail view with an open context menu showing options like copy link, visual search, and download."
+   "caption": "Element detail view with an open context menu showing options like copy link, visual search, and download.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppqxmyjzf94zdhw1ha-sm-98f195f5.webp",
    "position": 64,
-   "caption": "Element detail view displaying a floating toast notification confirming the link was copied."
+   "caption": "Element detail view displaying a floating toast notification confirming the link was copied.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppat2emnvdtwfj8tyw-sm-616c7f11.webp",
    "position": 65,
-   "caption": "Confirmation dialog over an element detail page reminding users to honor the artist."
+   "caption": "Confirmation dialog over an element detail page reminding users to honor the artist.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp451pqyfs40z8vpmt-sm-faddaaba.webp",
    "position": 66,
-   "caption": "Element detail page displaying an image of loafers, price, description, and save options."
+   "caption": "Element detail page displaying an image of loafers, price, description, and save options.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppbrncjw0p4mcpv6zh-sm-a896f73a.webp",
    "position": 67,
-   "caption": "Report dialog overlay with radio button options for reporting an element."
+   "caption": "Report dialog overlay with radio button options for reporting an element.",
+   "types": [
+    "Flag and Report"
+   ],
+   "elements": [
+    "Radio Button",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppy7a7b99ahdtgx34t-sm-0722e7cf.webp",
    "position": 68,
-   "caption": "Report dialog with the inaccurate caption option selected."
+   "caption": "Report dialog with the inaccurate caption option selected.",
+   "types": [
+    "Flag and Report"
+   ],
+   "elements": [
+    "Radio Button",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp3bcgnhzxj3w7dc89-sm-c5319c66.webp",
    "position": 69,
-   "caption": "Report dialog prompting the user to explain what is incorrect about the caption."
+   "caption": "Report dialog prompting the user to explain what is incorrect about the caption.",
+   "types": [
+    "Flag and Report"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppf6chjbcgbqa0z6m6-sm-1777bb6e.webp",
    "position": 70,
-   "caption": "Report dialog with an explanation typed into the text field."
+   "caption": "Report dialog with an explanation typed into the text field.",
+   "types": [
+    "Flag and Report"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppv5qc1exd8jpnxena-sm-d4ac5a3e.webp",
    "position": 71,
-   "caption": "Success dialog confirming that the report has been received."
+   "caption": "Success dialog confirming that the report has been received.",
+   "types": [
+    "Acknowledgement and Success",
+    "Flag and Report"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppp72stf77130hj7js-sm-2b379fd8.webp",
    "position": 72,
-   "caption": "Image inspiration feed with an open context menu on an item displaying visual search options."
+   "caption": "Image inspiration feed with an open context menu on an item displaying visual search options.",
+   "types": [
+    "Action Option",
+    "Browse and Discover",
+    "Social Feed"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pphk5fabe1fx95d3bx-sm-8b381dd1.webp",
    "position": 73,
-   "caption": "Visual search results page displaying a gallery of shoes similar to the selected item."
+   "caption": "Visual search results page displaying a gallery of shoes similar to the selected item.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppq7ff414180jqw8qn-sm-4f77ed84.webp",
    "position": 74,
-   "caption": "Feed view showing an item marked not interested with an undo option and a bottom confirmation toast."
+   "caption": "Feed view showing an item marked not interested with an undo option and a bottom confirmation toast.",
+   "types": [
+    "Acknowledgement and Success",
+    "Social Feed"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppd0gxqxymydkk310x-sm-74b3513f.webp",
    "position": 75,
-   "caption": "Following feed with a multi-item collection card and a suggested profiles sidebar."
+   "caption": "Following feed with a multi-item collection card and a suggested profiles sidebar.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Social Feed"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppwhz905wme0gep713-sm-3fe0648d.webp",
    "position": 76,
-   "caption": "Following feed showing the next slide of a collection carousel with suggested accounts on the side."
+   "caption": "Following feed showing the next slide of a collection carousel with suggested accounts on the side.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Social Feed"
+   ],
+   "elements": [
+    "Badge",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppmth6v94rk4tx1xry-sm-79c8b8f9.webp",
    "position": 77,
-   "caption": "Explore feed with category chips, curated collection previews, and an inspiration image grid."
+   "caption": "Explore feed with category chips, curated collection previews, and an inspiration image grid.",
+   "types": [
+    "Browse and Discover",
+    "Social Feed"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppc7mb4mqepbh3d9tz-sm-90440f7a.webp",
    "position": 78,
-   "caption": "Shop discovery feed showing curated product categories, price filters, and items for sale."
+   "caption": "Shop discovery feed showing curated product categories, price filters, and items for sale.",
+   "types": [
+    "Pricing",
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Tab",
+    "Badge",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppz2fhg3d80c13gfg2-sm-d317749c.webp",
    "position": 79,
-   "caption": "Architecture category view with visual topic chips, curated collections, and an image grid."
+   "caption": "Architecture category view with visual topic chips, curated collections, and an image grid.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppyqwbmww78reet6as-sm-dceda2a2.webp",
    "position": 80,
-   "caption": "Search results for Brutalism with category tabs and a masonry photo grid."
+   "caption": "Search results for Brutalism with category tabs and a masonry photo grid.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pps5xsn35rxr8kv2mc-sm-93cf4ec0.webp",
    "position": 81,
-   "caption": "Collection details showing creator info, follower count, follow button, and pinned images."
+   "caption": "Collection details showing creator info, follower count, follow button, and pinned images.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp6yza5jqmj3efnnmx-sm-8d4eb7f5.webp",
    "position": 82,
-   "caption": "Collection details page with a confirmation toast acknowledging that the collection is followed."
+   "caption": "Collection details page with a confirmation toast acknowledging that the collection is followed.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppz6c7tzz15k6h0r9z-sm-315dffd2.webp",
    "position": 83,
-   "caption": "User profile with bio, follower count, and a grid of saved elements."
+   "caption": "User profile with bio, follower count, and a grid of saved elements.",
+   "types": [
+    "My Account and Profile",
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Grid List"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pph2esx3qv5qvc8ezt-sm-a0832f70.webp",
    "position": 84,
-   "caption": "User profile with collections tab selected showing a grid of curated mood boards."
+   "caption": "User profile with collections tab selected showing a grid of curated mood boards.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": [
+    "Grid List"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppgbbe48zpspbh82p4-sm-4540b8f2.webp",
    "position": 85,
-   "caption": "Modal dialog displaying a searchable list of followers with follow buttons."
+   "caption": "Modal dialog displaying a searchable list of followers with follow buttons.",
+   "types": [
+    "My Account and Profile",
+    "Followers and Following"
+   ],
+   "elements": [
+    "Search Bar",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppad3fc7j9vkzqz4kc-sm-0318d236.webp",
    "position": 86,
-   "caption": "Modal dialog displaying a searchable list of followed collections with follow buttons."
+   "caption": "Modal dialog displaying a searchable list of followed collections with follow buttons.",
+   "types": [
+    "Followers and Following"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppjajfympnb5ndp46r-sm-e5b51e4c.webp",
    "position": 87,
-   "caption": "User profile with a confirmation toast notification after following the user."
+   "caption": "User profile with a confirmation toast notification after following the user.",
+   "types": [
+    "My Account and Profile",
+    "Acknowledgement and Success",
+    "Follow and Subscribe"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppq27yamtcrtq9gtcq-sm-c61c1e5c.webp",
    "position": 88,
-   "caption": "User profile with an action menu open showing options to copy link, block, or report."
+   "caption": "User profile with an action menu open showing options to copy link, block, or report.",
+   "types": [
+    "My Account and Profile",
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp6qwyf4cxsrg3a9m5-sm-ba0ff3fa.webp",
    "position": 89,
-   "caption": "User profile with a toast notification confirming the user has been blocked."
+   "caption": "User profile with a toast notification confirming the user has been blocked.",
+   "types": [
+    "Acknowledgement and Success",
+    "Ban and Block"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppctm3fqdjkz8x03am-sm-5b273dbe.webp",
    "position": 90,
-   "caption": "Confirmation modal asking whether to report a user over their profile and image grid."
+   "caption": "Confirmation modal asking whether to report a user over their profile and image grid.",
+   "types": [
+    "Confirmation",
+    "Flag and Report"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp3ej3e9nap1n7ad36-sm-34a39e61.webp",
    "position": 91,
-   "caption": "Profile page showing a toast confirmation that the user has been reported."
+   "caption": "Profile page showing a toast confirmation that the user has been reported.",
+   "types": [
+    "Acknowledgement and Success",
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppe9p33kg15wnqxpax-sm-90232414.webp",
    "position": 92,
-   "caption": "Search bar with an open dropdown displaying color filters and recently viewed items."
+   "caption": "Search bar with an open dropdown displaying color filters and recently viewed items.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Color Picker",
+    "Search Bar",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp8sa6qr2z5ah0nyd9-sm-4abf19d2.webp",
    "position": 93,
-   "caption": "Search bar with predictive query suggestions and matched user profiles in a dropdown."
+   "caption": "Search bar with predictive query suggestions and matched user profiles in a dropdown.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppn7zx7dzy60rht4hb-sm-d320b1d5.webp",
    "position": 94,
-   "caption": "Image grid search results for a color query with category filter tabs."
+   "caption": "Image grid search results for a color query with category filter tabs.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppnb77de0h4xr2chxj-sm-d0168d40.webp",
    "position": 95,
-   "caption": "Search results page displaying curated moodboard collections in a card grid."
+   "caption": "Search results page displaying curated moodboard collections in a card grid.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppc2sc4x7vd3najtmk-sm-05b82929.webp",
    "position": 96,
-   "caption": "Search results filtered by people, displaying profile cards with avatars and handles."
+   "caption": "Search results filtered by people, displaying profile cards with avatars and handles.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp4wg33twjzn57j7z3-sm-71837abb.webp",
    "position": 97,
-   "caption": "Visual search overlay with options to drag and drop, upload a file, or paste a URL over an image grid."
+   "caption": "Visual search overlay with options to drag and drop, upload a file, or paste a URL over an image grid.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppk90rsgmdh9q70xd8-sm-8a63daf6.webp",
    "position": 98,
-   "caption": "Visual search dialog showing a loading spinner while processing the uploaded image."
+   "caption": "Visual search dialog showing a loading spinner while processing the uploaded image.",
+   "types": [
+    "Loading",
+    "Search"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppv4ayh7fxbh894b6s-sm-2419b03f.webp",
    "position": 99,
-   "caption": "Search results displaying a masonry grid of visually similar interior design photos."
+   "caption": "Search results displaying a masonry grid of visually similar interior design photos.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pptf1mcwxzgtq0s91s-sm-65a3f15c.webp",
    "position": 100,
-   "caption": "Visual search popup with an error toast notification reading Failed to proxy image."
+   "caption": "Visual search popup with an error toast notification reading Failed to proxy image.",
+   "types": [
+    "Error",
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppe5rsrewy87vhsqep-sm-3815a8fc.webp",
    "position": 101,
-   "caption": "Color picker search overlay with a gradient spectrum, hue slider, and hex code text field."
+   "caption": "Color picker search overlay with a gradient spectrum, hue slider, and hex code text field.",
+   "types": [
+    "Filter and Sort",
+    "Search"
+   ],
+   "elements": [
+    "Color Picker"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppxw5acw5hre5qz8w8-sm-4e0c8003.webp",
    "position": 102,
-   "caption": "Color search popover with purple selected on the color spectrum and hex code entered."
+   "caption": "Color search popover with purple selected on the color spectrum and hex code entered.",
+   "types": [
+    "Filter and Sort",
+    "Search"
+   ],
+   "elements": [
+    "Color Picker"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppj68r8ew7pqtrx4me-sm-ae26e5ef.webp",
    "position": 103,
-   "caption": "Search results displaying artwork and graphic design cards matching a selected purple hex color."
+   "caption": "Search results displaying artwork and graphic design cards matching a selected purple hex color.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppez43h5jyhegr6b5p-sm-babcc914.webp",
    "position": 104,
-   "caption": "Grid of inspirational images with an open sort menu showing Relevant, Latest, Oldest, Popular, and Random."
+   "caption": "Grid of inspirational images with an open sort menu showing Relevant, Latest, Oldest, Popular, and Random.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp1d3qya9aadjgvdfn-sm-0a4b8588.webp",
    "position": 105,
-   "caption": "Image gallery filtered by a purple hex color code, sorted by oldest."
+   "caption": "Image gallery filtered by a purple hex color code, sorted by oldest.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp70vcq8bzx8fn38e3-sm-5c9d47c0.webp",
    "position": 106,
-   "caption": "Search results by color code with an open filter menu showing Image, Video, Product, Link, and Note options."
+   "caption": "Search results by color code with an open filter menu showing Image, Video, Product, Link, and Note options.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppgvscdrxt0jvdmyc4-sm-9c548716.webp",
    "position": 107,
-   "caption": "Grid of video cards filtered by color code and media type."
+   "caption": "Grid of video cards filtered by color code and media type.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp35t8cydn1vn6p0xk-sm-46d20b16.webp",
    "position": 108,
-   "caption": "Overlay panel displaying all activity notifications, invites, and follows."
+   "caption": "Overlay panel displaying all activity notifications, invites, and follows.",
+   "types": [
+    "Notifications",
+    "Date and Time"
+   ],
+   "elements": [
+    "Tab",
+    "Avatar",
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppm1jqqgja504e9q2x-sm-838a5c5a.webp",
    "position": 109,
-   "caption": "Notification popover displaying new follower activity with follow back buttons."
+   "caption": "Notification popover displaying new follower activity with follow back buttons.",
+   "types": [
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppsg94jvjf591xmfxt-sm-2565d818.webp",
    "position": 110,
-   "caption": "Notification dropdown showing suggested profiles to follow."
+   "caption": "Notification dropdown showing suggested profiles to follow.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppmc8bt0sjwhf5shej-sm-d2e4c5ae.webp",
    "position": 111,
-   "caption": "Collection invitation popup overlay on a shared board with accept and decline buttons."
+   "caption": "Collection invitation popup overlay on a shared board with accept and decline buttons.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog",
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppyvr24y8q46066t8j-sm-6b9fdf50.webp",
    "position": 112,
-   "caption": "Private collection view showing a toast confirmation that the collection was joined."
+   "caption": "Private collection view showing a toast confirmation that the collection was joined.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppwtsp920919htytrb-sm-c866e4d4.webp",
    "position": 113,
-   "caption": "Library view featuring a photo and artwork grid with an open collections sidebar."
+   "caption": "Library view featuring a photo and artwork grid with an open collections sidebar.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppcw7q3d4jezg1jrba-sm-3708eaf3.webp",
    "position": 114,
-   "caption": "Empty profile elements tab with a prompt to explore and save items."
+   "caption": "Empty profile elements tab with a prompt to explore and save items.",
+   "types": [
+    "My Account and Profile",
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp47n20yt9fk08zcxc-sm-e6ac8740.webp",
    "position": 115,
-   "caption": "User profile displaying saved elements in a masonry gallery layout."
+   "caption": "User profile displaying saved elements in a masonry gallery layout.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": [
+    "Badge",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppha1d10p8dshx7dth-sm-c5638576.webp",
    "position": 116,
-   "caption": "User profile collections tab showing folder cards for saved categories."
+   "caption": "User profile collections tab showing folder cards for saved categories.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppnptmszhb61sqw0rc-sm-e5f586c0.webp",
    "position": 117,
-   "caption": "Empty collection view presenting suggested elements to begin curating."
+   "caption": "Empty collection view presenting suggested elements to begin curating.",
+   "types": [
+    "Empty State",
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppn270dn7mvs36xtya-sm-8a3dbe82.webp",
    "position": 118,
-   "caption": "Collection detail page displaying a grid of curated nature photographs."
+   "caption": "Collection detail page displaying a grid of curated nature photographs.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp87w1pp6xp7880fk0-sm-3210da35.webp",
    "position": 119,
-   "caption": "Suggested elements dialog displaying photo thumbnails in a grid to add to a collection."
+   "caption": "Suggested elements dialog displaying photo thumbnails in a grid to add to a collection.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppxzy6axvgkp1pnb6x-sm-70a2f02f.webp",
    "position": 120,
-   "caption": "Suggested elements dialog with selected photo thumbnails showing checkmarks."
+   "caption": "Suggested elements dialog with selected photo thumbnails showing checkmarks.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppk5exq7g6atcwcab8-sm-583ffda1.webp",
    "position": 121,
-   "caption": "Invite collaborators dialog with a user search bar and a list of suggested contacts."
+   "caption": "Invite collaborators dialog with a user search bar and a list of suggested contacts.",
+   "types": [
+    "Action Option",
+    "Invite Teammates"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pphpyw242gp8ea6q1c-sm-ac68144b.webp",
    "position": 122,
-   "caption": "Invite collaborators dialog displaying an invited contact status and an invite sent toast."
+   "caption": "Invite collaborators dialog displaying an invited contact status and an invite sent toast.",
+   "types": [
+    "Acknowledgement and Success",
+    "Invite Teammates"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppcj7h2spn78cnr4f9-sm-d165eb74.webp",
    "position": 123,
-   "caption": "Collection detail view showing title, collaborator avatars, action pills, and a photo grid."
+   "caption": "Collection detail view showing title, collaborator avatars, action pills, and a photo grid.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Grid List"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppctcjpjv7e2n9v8q9-sm-12439ba7.webp",
    "position": 124,
-   "caption": "Invite collaborators dialog with a copied to clipboard confirmation message on the action button."
+   "caption": "Invite collaborators dialog with a copied to clipboard confirmation message on the action button.",
+   "types": [
+    "Acknowledgement and Success",
+    "Invite Teammates"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pprv9cje230zfgaqr7-sm-67ac0944.webp",
    "position": 125,
-   "caption": "Photo gallery in multi-select mode with an action bar at the bottom."
+   "caption": "Photo gallery in multi-select mode with an action bar at the bottom.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp06ncjst1pakpjrct-sm-f78a3ff7.webp",
    "position": 126,
-   "caption": "Image grid with four photos selected and action options in the bottom floating bar."
+   "caption": "Image grid with four photos selected and action options in the bottom floating bar.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp3m4b2e86mp5jehpx-sm-b44ff8ef.webp",
    "position": 127,
-   "caption": "Modal dialog overlay for creating a new subcollection with privacy settings."
+   "caption": "Modal dialog overlay for creating a new subcollection with privacy settings.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppq6mxb463yjet5q0s-sm-4ee3bca3.webp",
    "position": 128,
-   "caption": "Modal dialog titled New subcollection with a custom name entered and a create button."
+   "caption": "Modal dialog titled New subcollection with a custom name entered and a create button.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppazxh2de63x16dh8f-sm-d2029b60.webp",
    "position": 129,
-   "caption": "Subcollection page displaying selected images with a success confirmation toast at the bottom."
+   "caption": "Subcollection page displaying selected images with a success confirmation toast at the bottom.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppcnfmevrm2k5zzs8s-sm-0a282f5c.webp",
    "position": 130,
-   "caption": "Subcollection page displaying four curated images with management actions and user details."
+   "caption": "Subcollection page displaying four curated images with management actions and user details.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp26tvcv7c3b7mkrh0-sm-adc6746e.webp",
    "position": 131,
-   "caption": "Collection view with an open context menu showing options to edit, make private, or delete."
+   "caption": "Collection view with an open context menu showing options to edit, make private, or delete.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp321t65w7pkzq8bpa-sm-b2111853.webp",
    "position": 132,
-   "caption": "Modal dialog for editing collection details including name, description, cover, and privacy."
+   "caption": "Modal dialog for editing collection details including name, description, cover, and privacy.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pppav67rm73cq94scp-sm-89ba20cf.webp",
    "position": 133,
-   "caption": "Modal dialog displaying a grid of images to select a new cover for the collection."
+   "caption": "Modal dialog displaying a grid of images to select a new cover for the collection.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppmgnvm8h49kfhapz0-sm-c0952f28.webp",
    "position": 134,
-   "caption": "Image cropping modal to move and scale a selected cover photo."
+   "caption": "Image cropping modal to move and scale a selected cover photo.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppfy8pcvbtj3afd6v8-sm-f6119c36.webp",
    "position": 135,
-   "caption": "Edit collection modal showing the updated cover image ready for further details."
+   "caption": "Edit collection modal showing the updated cover image ready for further details.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppevw6fj6tdgv766cv-sm-406cf2d6.webp",
    "position": 136,
-   "caption": "Edit collection modal with an entered description and updated cover photo."
+   "caption": "Edit collection modal with an entered description and updated cover photo.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppmfng1a9f4x0nn8tp-sm-d8268bb1.webp",
    "position": 137,
-   "caption": "Collection page with updated description and a toast notification confirming changes saved."
+   "caption": "Collection page with updated description and a toast notification confirming changes saved.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp122phyfvp25envhq-sm-c4c089f4.webp",
    "position": 138,
-   "caption": "Collection page displaying a toast confirmation that the collection was made private."
+   "caption": "Collection page displaying a toast confirmation that the collection was made private.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp4vmq6me40ycsbrqn-sm-f2940fd6.webp",
    "position": 139,
-   "caption": "Dialog confirming export of collection elements to a ZIP file over a gallery grid."
+   "caption": "Dialog confirming export of collection elements to a ZIP file over a gallery grid.",
+   "types": [
+    "Confirmation",
+    "Import and Export"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp1k67sy8y31w9gtej-sm-ff255fe5.webp",
    "position": 140,
-   "caption": "Progress dialog showing collection export status with a progress bar and preview image."
+   "caption": "Progress dialog showing collection export status with a progress bar and preview image.",
+   "types": [
+    "Loading",
+    "Progress",
+    "Import and Export"
+   ],
+   "elements": [
+    "Loading Indicator",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp0me8xwy42950qdj9-sm-e45baa70.webp",
    "position": 141,
-   "caption": "Export completion dialog confirming the collection has been exported with a Done button."
+   "caption": "Export completion dialog confirming the collection has been exported with a Done button.",
+   "types": [
+    "Acknowledgement and Success",
+    "Import and Export"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp7tyz0ak0zzfmzxtk-sm-38d4c409.webp",
    "position": 142,
-   "caption": "Confirmation dialog asking to delete collection and remove connected elements."
+   "caption": "Confirmation dialog asking to delete collection and remove connected elements.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp7w1jpzqvf6ta3drz-sm-f5569c81.webp",
    "position": 143,
-   "caption": "Profile collections view with a toast notification confirming collection deletion."
+   "caption": "Profile collections view with a toast notification confirming collection deletion.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppfgshytavva0exs6w-sm-41776ac5.webp",
    "position": 144,
-   "caption": "Context menu open on a collection card showing options including Pin collection."
+   "caption": "Context menu open on a collection card showing options including Pin collection.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppt2jcgmpke4ztc9qj-sm-ac5cb867.webp",
    "position": 145,
-   "caption": "Profile collections page displaying pinned collection and a confirmation toast notification."
+   "caption": "Profile collections page displaying pinned collection and a confirmation toast notification.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppjw1bt9b250424ys2-sm-993832c3.webp",
    "position": 146,
-   "caption": "User profile grid in organize mode with a bottom toolbar for rearranging content."
+   "caption": "User profile grid in organize mode with a bottom toolbar for rearranging content.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppy1ezy5vp139y95bq-sm-a89ccf31.webp",
    "position": 147,
-   "caption": "User profile grid showing an element being dragged across cards to reorder."
+   "caption": "User profile grid showing an element being dragged across cards to reorder.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppddmb1bszgw874gnx-sm-783adfc4.webp",
    "position": 148,
-   "caption": "User profile grid after moving an element to a new slot with bottom action controls."
+   "caption": "User profile grid after moving an element to a new slot with bottom action controls.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppsreryepxbyg5t650-sm-cb47ad21.webp",
    "position": 149,
-   "caption": "User profile showing an arranged moodboard grid of photos and quotes."
+   "caption": "User profile showing an arranged moodboard grid of photos and quotes.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppqw56z9xmvcedz6gm-sm-4c47ce9b.webp",
    "position": 150,
-   "caption": "Inspiration feed with an open side menu panel displaying account and display preferences."
+   "caption": "Inspiration feed with an open side menu panel displaying account and display preferences.",
+   "types": [
+    "Action Option",
+    "Home"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppgr2tqg7r4md0jtg0-sm-53f07ab1.webp",
    "position": 151,
-   "caption": "Split login screen with email and password fields beside an interior photography gallery."
+   "caption": "Split login screen with email and password fields beside an interior photography gallery.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp50twctnj56en0bdw-sm-3aa03d6c.webp",
    "position": 152,
-   "caption": "Feed overlay dialog prompting to watch a featured film with a play button."
+   "caption": "Feed overlay dialog prompting to watch a featured film with a play button.",
+   "types": [
+    "Action Option",
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppy7m04p3mw715s62k-sm-ca7b41d7.webp",
    "position": 153,
-   "caption": "Video player playing a cinematic film with a bottom playback progress bar."
+   "caption": "Video player playing a cinematic film with a bottom playback progress bar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp81ygqtc4bcrmtgj6-sm-04a0c939.webp",
    "position": 154,
-   "caption": "Curated visual inspiration feed displaying an image grid in dark mode."
+   "caption": "Curated visual inspiration feed displaying an image grid in dark mode.",
+   "types": [
+    "Browse and Discover",
+    "Social Feed",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Grid List"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppxaa10wfknwzy44x6-sm-6ae4f5ce.webp",
    "position": 155,
-   "caption": "Following feed showing recent profile updates alongside a suggested accounts sidebar."
+   "caption": "Following feed showing recent profile updates alongside a suggested accounts sidebar.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Social Feed",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp4pkkkemh6823zs49-sm-2af358c1.webp",
    "position": 156,
-   "caption": "Explore page featuring category filter chips, curated collections, and visual elements."
+   "caption": "Explore page featuring category filter chips, curated collections, and visual elements.",
+   "types": [
+    "Browse and Discover",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Chip",
+    "Grid List"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp1535ty8z4s5wmpm0-sm-13daa509.webp",
    "position": 157,
-   "caption": "Profile page with user details, follower statistics, and a grid of saved visual elements."
+   "caption": "Profile page with user details, follower statistics, and a grid of saved visual elements.",
+   "types": [
+    "My Account and Profile",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp4x93gvsegh74pe1x-sm-ca9dd6a4.webp",
    "position": 158,
-   "caption": "Modal prompt to upgrade to Premium over an inspiration feed with a side menu open."
+   "caption": "Modal prompt to upgrade to Premium over an inspiration feed with a side menu open.",
+   "types": [
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Badge",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp654685zq1pkrwze4-sm-35e63576.webp",
    "position": 159,
-   "caption": "Inspiration feed in a four-column grid with a user menu open showing grid size options."
+   "caption": "Inspiration feed in a four-column grid with a user menu open showing grid size options.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp10s168kxbdata2cd-sm-0e40f39d.webp",
    "position": 160,
-   "caption": "Inspiration feed adjusted to a larger three-column grid layout with user settings menu visible."
+   "caption": "Inspiration feed adjusted to a larger three-column grid layout with user settings menu visible.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppxegtqzwfeta9vr2x-sm-9204ed66.webp",
    "position": 161,
-   "caption": "Inspiration feed adjusted to a denser five-column grid layout with the settings menu open."
+   "caption": "Inspiration feed adjusted to a denser five-column grid layout with the settings menu open.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppt2fq2gk33n7sg1cn-sm-0a3431ae.webp",
    "position": 162,
-   "caption": "Full view of the inspiration feed in a dense grid format with navigation bar at top."
+   "caption": "Full view of the inspiration feed in a dense grid format with navigation bar at top.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp0mah3ww34fxjr85v-sm-6a51b8f5.webp",
    "position": 163,
-   "caption": "Settings modal displaying profile editing fields over an image grid background."
+   "caption": "Settings modal displaying profile editing fields over an image grid background.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp7f3vxvhyyef4qkpt-sm-dfc7d3fe.webp",
    "position": 164,
-   "caption": "Account details modal with fields for email, password, birthday, country, and close account option."
+   "caption": "Account details modal with fields for email, password, birthday, country, and close account option.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Tab",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp7hmxrvm42bt1fbnp-sm-2042131a.webp",
    "position": 165,
-   "caption": "Content filtering settings modal with display controls for AI, suggestive, and explicit content."
+   "caption": "Content filtering settings modal with display controls for AI, suggestive, and explicit content.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp9r5m473qs4j6tsmg-sm-88bc1329.webp",
    "position": 166,
-   "caption": "Subscription modal presenting features and perks of a premium membership."
+   "caption": "Subscription modal presenting features and perks of a premium membership.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppzqma7dt2bn36kabp-sm-cd1b4e82.webp",
    "position": 167,
-   "caption": "Import content modal showing input fields to connect Pinterest, Are.na, and Tumblr accounts."
+   "caption": "Import content modal showing input fields to connect Pinterest, Are.na, and Tumblr accounts.",
+   "types": [
+    "Settings and Preferences",
+    "Import and Export"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pptbem70w1704gyt86-sm-acb4ffa8.webp",
    "position": 168,
-   "caption": "Blocked users modal listing blocked accounts with unblock action buttons."
+   "caption": "Blocked users modal listing blocked accounts with unblock action buttons.",
+   "types": [
+    "Settings and Preferences",
+    "Ban and Block"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppbf7z7hppmnwa89w4-sm-d0ffcec7.webp",
    "position": 169,
-   "caption": "Profile editing form inside a modal showing input fields and a Save button."
+   "caption": "Profile editing form inside a modal showing input fields and a Save button.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pphhhg8m0v1f6nrezd-sm-0abd4b30.webp",
    "position": 170,
-   "caption": "Profile editing dialog displaying a 'Profile updated' toast notification at the bottom."
+   "caption": "Profile editing dialog displaying a 'Profile updated' toast notification at the bottom.",
+   "types": [
+    "My Account and Profile",
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp4vc9n0e4vd4j4405-sm-39738b91.webp",
    "position": 171,
-   "caption": "Password update modal overlaying a photo grid with text fields for current and new passwords."
+   "caption": "Password update modal overlaying a photo grid with text fields for current and new passwords.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp0k5er9z25t4vch29-sm-fcc1686c.webp",
    "position": 172,
-   "caption": "Password update modal with filled current and new password fields and an active save button."
+   "caption": "Password update modal with filled current and new password fields and an active save button.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppc9k3nkkazkk8nfh1-sm-4b399464.webp",
    "position": 173,
-   "caption": "Account settings modal overlay with a toast notification confirming password update."
+   "caption": "Account settings modal overlay with a toast notification confirming password update.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp72n2f76axcdpzhf8-sm-cedf3cfc.webp",
    "position": 174,
-   "caption": "Account details modal with fields for email, password, birthday, country, and language."
+   "caption": "Account details modal with fields for email, password, birthday, country, and language.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppxdx6qdkgjnbttgsa-sm-8ed81bb7.webp",
    "position": 175,
-   "caption": "Account details modal with an expanded country selection dropdown menu."
+   "caption": "Account details modal with an expanded country selection dropdown menu.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Dialog",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppcr8jh26wyjf00y7d-sm-e365415c.webp",
    "position": 176,
-   "caption": "Account details modal showing updated country selection and an active save button."
+   "caption": "Account details modal showing updated country selection and an active save button.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppqtbfkn3zapmr7bhr-sm-b3cabd72.webp",
    "position": 177,
-   "caption": "Account details modal displaying a toast notification indicating account details updated."
+   "caption": "Account details modal displaying a toast notification indicating account details updated.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp25raj1jnntyfjd3m-sm-b85f7ca2.webp",
    "position": 178,
-   "caption": "Account details modal with an expanded language selection dropdown."
+   "caption": "Account details modal with an expanded language selection dropdown.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Dialog",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppq1fb1gfw11d4hm12-sm-54f6fef5.webp",
    "position": 179,
-   "caption": "Account details modal displayed in Spanish after updating the language setting."
+   "caption": "Account details modal displayed in Spanish after updating the language setting.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppx1fy3k6qt0rv1kvw-sm-02ba96d2.webp",
    "position": 180,
-   "caption": "Explore feed in Spanish with category pills and photo curation cards."
+   "caption": "Explore feed in Spanish with category pills and photo curation cards.",
+   "types": [
+    "Browse and Discover",
+    "Social Feed"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp27y23ahcg2cxbc7s-sm-62538f7b.webp",
    "position": 181,
-   "caption": "Account deletion confirmation modal with an explanation and continue button."
+   "caption": "Account deletion confirmation modal with an explanation and continue button.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp71b17ssetee87nz7-sm-6d45943e.webp",
    "position": 182,
-   "caption": "Settings modal with an 'Email sent' confirmation toast at the bottom."
+   "caption": "Settings modal with an 'Email sent' confirmation toast at the bottom.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppkxdygfr9cjvadgna-sm-87631ce1.webp",
    "position": 183,
-   "caption": "Empty page displaying an 'Account deleted' toast message with a checkmark."
+   "caption": "Empty page displaying an 'Account deleted' toast message with a checkmark.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp79fjvfdfndkm8tb3-sm-8de1dd09.webp",
    "position": 184,
-   "caption": "Split screen login page with username and password fields alongside curated interior photos."
+   "caption": "Split screen login page with username and password fields alongside curated interior photos.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppvdt02ar3dzk6ec6p-sm-ca7e0bb0.webp",
    "position": 185,
-   "caption": "Modal with content filtering options for AI, suggestive, and explicit material over a photo grid."
+   "caption": "Modal with content filtering options for AI, suggestive, and explicit material over a photo grid.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppwd27qrz4ryzjj9fd-sm-610895f7.webp",
    "position": 186,
-   "caption": "Modal with content filtering preferences showing a confirmation toast notification at the bottom."
+   "caption": "Modal with content filtering preferences showing a confirmation toast notification at the bottom.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp9ad146cn3n0vs4qq-sm-e7413368.webp",
    "position": 187,
-   "caption": "Premium upgrade overlay with annual and monthly subscription options and payment card fields."
+   "caption": "Premium upgrade overlay with annual and monthly subscription options and payment card fields.",
+   "types": [
+    "Checkout",
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp4ercq5bf9w693psw-sm-8e8e13a7.webp",
    "position": 188,
-   "caption": "Subscription checkout screen with monthly billing plan selected and payment inputs ready."
+   "caption": "Subscription checkout screen with monthly billing plan selected and payment inputs ready.",
+   "types": [
+    "Checkout",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp7rjvz8bn4nwdvpyj-sm-ac4bea99.webp",
    "position": 189,
-   "caption": "Subscription checkout screen with filled credit card details and an Upgrade to Premium button."
+   "caption": "Subscription checkout screen with filled credit card details and an Upgrade to Premium button.",
+   "types": [
+    "Checkout",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp89e48xjzw02rd4ky-sm-45fd0674.webp",
    "position": 190,
-   "caption": "Loading screen with a central spinner and payment processing status message."
+   "caption": "Loading screen with a central spinner and payment processing status message.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppw2vb2f1dyppwqa74-sm-f31a7641.webp",
    "position": 191,
-   "caption": "Settings modal displaying active subscription plan details and included premium features."
+   "caption": "Settings modal displaying active subscription plan details and included premium features.",
+   "types": [
+    "Settings and Preferences",
+    "Billing"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppg1z9dcv725eg9vad-sm-e63aaf74.webp",
    "position": 192,
-   "caption": "Login form with email and password fields alongside curated interior photography."
+   "caption": "Login form with email and password fields alongside curated interior photography.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp3bjkk148hrac2mmx-sm-54f44c05.webp",
    "position": 193,
-   "caption": "Login form displaying a password incorrect error message under the password field."
+   "caption": "Login form displaying a password incorrect error message under the password field.",
+   "types": [
+    "Login",
+    "Error"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp1qyb3aa201qqz7np-sm-400e0687.webp",
    "position": 194,
-   "caption": "Login form with email and a completed password entered before continuing."
+   "caption": "Login form with email and a completed password entered before continuing.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppq53a6q1xttq2zcy4-sm-91dca45e.webp",
    "position": 195,
-   "caption": "Password reset screen with an empty email or username input field and back button."
+   "caption": "Password reset screen with an empty email or username input field and back button.",
+   "types": [
+    "Forgot Password"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/pp6dkvye7mhga22e0g-sm-b2609289.webp",
    "position": 196,
-   "caption": "Password reset screen with an email address entered and active submit button."
+   "caption": "Password reset screen with an email address entered and active submit button.",
+   "types": [
+    "Forgot Password"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppf9d10b4fmt0rs9an-sm-fe02d113.webp",
    "position": 197,
-   "caption": "Confirmation screen stating a password reset email has been sent to the inbox."
+   "caption": "Confirmation screen stating a password reset email has been sent to the inbox.",
+   "types": [
+    "Acknowledgement and Success",
+    "Forgot Password"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppd6w1vxh65mh02s2c-sm-602abbe8.webp",
    "position": 198,
-   "caption": "Create new password screen with empty password confirmation input fields."
+   "caption": "Create new password screen with empty password confirmation input fields.",
+   "types": [
+    "Set",
+    "Forgot Password"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4J56KZNNGM9EK2FHFSDRR6Z/ppdgy0yt67aqsnyyev-sm-dce9a5ca.webp",
    "position": 199,
-   "caption": "New password form with entered credentials and an enabled save button."
+   "caption": "New password form with entered credentials and an enabled save button.",
+   "types": [
+    "Set",
+    "Forgot Password"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   }
  ]
 }

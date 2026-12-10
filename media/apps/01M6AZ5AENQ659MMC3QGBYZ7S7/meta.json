@@ -14,1662 +14,3387 @@
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp406hr88nj8c665bn-lg-c759d931.webp",
    "position": 1,
-   "caption": "Marketing homepage hero with a large green headline, demo and trial buttons, and a product preview below."
+   "caption": "Marketing homepage hero with a large green headline, demo and trial buttons, and a product preview below.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppt58p77wsp8fqaskr-lg-d88dbb0d.webp",
    "position": 2,
-   "caption": "Split-layout free trial signup form asking for a work email and referral source beside a benefits list."
+   "caption": "Split-layout free trial signup form asking for a work email and referral source beside a benefits list.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp6gxp4ft3vk5qqxwm-lg-ade62bcb.webp",
    "position": 3,
-   "caption": "Free trial signup form filled with a blurred email and \"social media\" as the referral source."
+   "caption": "Free trial signup form filled with a blurred email and \"social media\" as the referral source.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Button",
+    "Text Field",
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pprhngnqecqhsgp8pp-lg-1bd929e7.webp",
    "position": 4,
-   "caption": "Centered sign up card with a Continue with Google button and a sign in link."
+   "caption": "Centered sign up card with a Continue with Google button and a sign in link.",
+   "types": [
+    "Signup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppjxq4p2hh2phf7myf-lg-dd48ee78.webp",
    "position": 5,
-   "caption": "Empty state saying there are no active workspaces, with a button to create a new workspace."
+   "caption": "Empty state saying there are no active workspaces, with a button to create a new workspace.",
+   "types": [
+    "Account Setup",
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pph9j7qamrt0j1hw0q-lg-f4ef8879.webp",
    "position": 6,
-   "caption": "Workspace naming form with empty public name and internal name fields and a save and continue button."
+   "caption": "Workspace naming form with empty public name and internal name fields and a save and continue button.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppc3afadqk7g50h64h-lg-53dca02d.webp",
    "position": 7,
-   "caption": "Workspace naming form filled in with a blurred public name and \"Product Design\" as the internal name."
+   "caption": "Workspace naming form filled in with a blurred public name and \"Product Design\" as the internal name.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Button",
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppp50nt683j0m73404-lg-61f804a1.webp",
    "position": 8,
-   "caption": "Empty support inbox with a getting started checklist of setup cards and a feature announcement popover."
+   "caption": "Empty support inbox with a getting started checklist of setup cards and a feature announcement popover.",
+   "types": [
+    "Empty State",
+    "Home"
+   ],
+   "elements": [
+    "Banner",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppe8xdv1xzr2e7335m-lg-2307cd40.webp",
    "position": 9,
-   "caption": "Support inbox with an empty thread list and a getting-started card to connect a channel, add integrations or read docs."
+   "caption": "Support inbox with an empty thread list and a getting-started card to connect a channel, add integrations or read docs.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Empty State",
+    "Home"
+   ],
+   "elements": [
+    "Button",
+    "Card",
+    "Stacked List",
+    "Link"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppw36r71dm25199zy8-lg-ddbb8643.webp",
    "position": 10,
-   "caption": "Slack authorization page asking to allow access, with a workspace selector and a list of app permissions."
+   "caption": "Slack authorization page asking to allow access, with a workspace selector and a list of app permissions.",
+   "types": [
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp3hyv1mg84pqjv2tx-lg-9ffb273c.webp",
    "position": 11,
-   "caption": "Support inbox showing an empty thread list with an inbox zero message."
+   "caption": "Support inbox showing an empty thread list with an inbox zero message.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppn4zsfjyzz5grwdz4-lg-e54f9ba4.webp",
    "position": 12,
-   "caption": "Empty personal thread queue with an inbox icon, explanation text and a set up your queue button."
+   "caption": "Empty personal thread queue with an inbox icon, explanation text and a set up your queue button.",
+   "types": [
+    "Empty State",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pptbnqcym9k8c8pa7n-lg-fc4500e2.webp",
    "position": 13,
-   "caption": "Task list with My tasks, All tasks and Done tabs, two tracking tasks with checkboxes and assignees."
+   "caption": "Task list with My tasks, All tasks and Done tabs, two tracking tasks with checkboxes and assignees.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp39esszgxr945a86y-lg-fa0d464f.webp",
    "position": 14,
-   "caption": "Unassigned support threads listed by customer with subject, preview message and time received."
+   "caption": "Unassigned support threads listed by customer with subject, preview message and time received.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp7112az5rh86zvjdp-lg-a6b9dc7d.webp",
    "position": 15,
-   "caption": "Empty saved views page with a no saved views message and Create view buttons."
+   "caption": "Empty saved views page with a no saved views message and Create view buttons.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp1fzzj9fj55a36wgq-lg-3fd71b8c.webp",
    "position": 16,
-   "caption": "Empty companies table with ARR and account owner columns, a search field and a Create company button."
+   "caption": "Empty companies table with ARR and account owner columns, a search field and a Create company button.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppw95h96z9xt0ta9h7-lg-805ef605.webp",
    "position": 17,
-   "caption": "Support threads grouped under no labels, with priority, time received and a manage labels option."
+   "caption": "Support threads grouped under no labels, with priority, time received and a manage labels option.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppmsq1qzqfvbhy92wn-lg-235e6bfd.webp",
    "position": 18,
-   "caption": "Support inbox listing four customer threads under a Todo filter, with a sidebar of views and channels."
+   "caption": "Support inbox listing four customer threads under a Todo filter, with a sidebar of views and channels.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppsenhcwb1xv4p8438-lg-57c09442.webp",
    "position": 19,
-   "caption": "Support inbox with the All threads menu expanded into status filters like First response and Waiting."
+   "caption": "Support inbox with the All threads menu expanded into status filters like First response and Waiting.",
+   "types": [
+    "Home",
+    "Filter and Sort",
+    "Date and Time",
+    "Multi-Column Layout"
+   ],
+   "elements": [
+    "Tab",
+    "Top Navigation Bar",
+    "Side Navigation",
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppbwhqt76yn069mkfq-lg-9f030745.webp",
    "position": 20,
-   "caption": "Three-column support ticket view with thread list, customer email, AI summary and ticket details panel."
+   "caption": "Three-column support ticket view with thread list, customer email, AI summary and ticket details panel.",
+   "types": [
+    "Date and Time",
+    "Multi-Column Layout"
+   ],
+   "elements": [
+    "Tab",
+    "Top Navigation Bar",
+    "Avatar",
+    "Pagination"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppx24ke3tsrb1wphnd-sm-b7de709f.webp",
    "position": 21,
-   "caption": "Support ticket detail with customer message, status history, AI summary and a details sidebar."
+   "caption": "Support ticket detail with customer message, status history, AI summary and a details sidebar.",
+   "types": [
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppbf3mjxrk9wqmx9b4-sm-db48ec68.webp",
    "position": 22,
-   "caption": "Support inbox thread list with a filters dropdown listing attributes like assignee, label, priority and channel."
+   "caption": "Support inbox thread list with a filters dropdown listing attributes like assignee, label, priority and channel.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp7atpj0wgsqdrkghp-sm-c51e3aca.webp",
    "position": 23,
-   "caption": "Assignee filter submenu with a search field and checkboxes for users, machine users and inactive assignees."
+   "caption": "Assignee filter submenu with a search field and checkboxes for users, machine users and inactive assignees.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppxh9sdf3art02qad0-sm-52df39ae.webp",
    "position": 24,
-   "caption": "Participant filter submenu with Alex checked and a filter chip applied above a single urgent thread."
+   "caption": "Participant filter submenu with Alex checked and a filter chip applied above a single urgent thread.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Checkbox",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppbfpqs0qfbxj5whvb-sm-9e02d3ba.webp",
    "position": 25,
-   "caption": "Priority filter submenu listing urgent, high, normal and low options beside an applied assignee filter."
+   "caption": "Priority filter submenu listing urgent, high, normal and low options beside an applied assignee filter.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppt0k0hrfrzd39zmr2-sm-066abd10.webp",
    "position": 26,
-   "caption": "Urgent priority checked in a filter submenu, adding a second filter chip with a match-all toggle."
+   "caption": "Urgent priority checked in a filter submenu, adding a second filter chip with a match-all toggle.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pphjwbkbczdrp5t5k6-sm-e578d767.webp",
    "position": 27,
-   "caption": "Created-at filter opening a month calendar picker beside the filters menu in a support inbox."
+   "caption": "Created-at filter opening a month calendar picker beside the filters menu in a support inbox.",
+   "types": [
+    "Filter and Sort",
+    "Date and Time"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppx4grqmqfnenz9cxp-sm-355f152c.webp",
    "position": 28,
-   "caption": "Calendar picker with June 5 selected, adding date-range filter chips to the thread list."
+   "caption": "Calendar picker with June 5 selected, adding date-range filter chips to the thread list.",
+   "types": [
+    "Filter and Sort",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppkdv9cxcyfxe65na0-sm-17352b9c.webp",
    "position": 29,
-   "caption": "Support thread list narrowed to one urgent thread under a row of assignee, priority and date filter chips."
+   "caption": "Support thread list narrowed to one urgent thread under a row of assignee, priority and date filter chips.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppmqx5k48bf8fw87z2-sm-53cd32dc.webp",
    "position": 30,
-   "caption": "Support thread list in table view with a display popover for group by, sort by and properties."
+   "caption": "Support thread list in table view with a display popover for group by, sort by and properties.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppbafs7pnd6jy5yj0w-sm-c6baba4c.webp",
    "position": 31,
-   "caption": "Support threads shown as a kanban board by status, with the display popover set to board view."
+   "caption": "Support threads shown as a kanban board by status, with the display popover set to board view.",
+   "types": [
+    "Settings and Preferences",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp7mggnbrvd0kcpv1p-sm-c6ae0ff1.webp",
    "position": 32,
-   "caption": "Ticket board with a group-by dropdown listing priority, status, company, label, tier and assignee."
+   "caption": "Ticket board with a group-by dropdown listing priority, status, company, label, tier and assignee.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppbrps0230npdngmk1-sm-921bc2ce.webp",
    "position": 33,
-   "caption": "Support ticket board grouped into urgent, high and normal priority columns with the display popover open."
+   "caption": "Support ticket board grouped into urgent, high and normal priority columns with the display popover open.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppyrw5bkcnaz92gjvz-sm-628769dd.webp",
    "position": 34,
-   "caption": "Properties popover with toggles for which thread fields appear on support board cards."
+   "caption": "Properties popover with toggles for which thread fields appear on support board cards.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch",
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pphcrxcnf52kdx6jwt-sm-4330859d.webp",
    "position": 35,
-   "caption": "Properties popover with several fields switched off, and board cards now showing only titles."
+   "caption": "Properties popover with several fields switched off, and board cards now showing only titles.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch",
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppwzrf2phxacbpw0qr-sm-358284f5.webp",
    "position": 36,
-   "caption": "Support threads on a kanban board grouped by priority, with compact cards showing only titles."
+   "caption": "Support threads on a kanban board grouped by priority, with compact cards showing only titles.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppdva41ks5bhspxjbh-sm-9497912f.webp",
    "position": 37,
-   "caption": "Support thread view with a dropdown menu offering to copy the thread reference, ID or link."
+   "caption": "Support thread view with a dropdown menu offering to copy the thread reference, ID or link.",
+   "types": [
+    "Share"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppxm1024dqh5d3kdh9-sm-30ed41a9.webp",
    "position": 38,
-   "caption": "Support thread view with a dark toast confirming the thread link was copied."
+   "caption": "Support thread view with a dark toast confirming the thread link was copied.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppmm6b3hzdj5h7t6f1-sm-9a3d6705.webp",
    "position": 39,
-   "caption": "Support thread with the AI summary collapsed into a single line below the activity log."
+   "caption": "Support thread with the AI summary collapsed into a single line below the activity log.",
+   "types": [
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp4fhyytkqffb7m66w-sm-ef96a0ce.webp",
    "position": 40,
-   "caption": "Three-pane support inbox with a thread list, an email conversation with an empty reply box, and thread details."
+   "caption": "Three-pane support inbox with a thread list, an email conversation with an empty reply box, and thread details.",
+   "types": [
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp5etkkznb2ny3nppj-sm-9d7eb8c4.webp",
    "position": 41,
-   "caption": "Email reply composer opened with To and Cc fields under a support thread's activity history."
+   "caption": "Email reply composer opened with To and Cc fields under a support thread's activity history.",
+   "types": [
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppcxbgjyf4a0n7n8am-sm-e814ebdf.webp",
    "position": 42,
-   "caption": "Email reply composer with a recipient added to the Cc field in a support ticket thread."
+   "caption": "Email reply composer with a recipient added to the Cc field in a support ticket thread.",
+   "types": [
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppd3192pf5545xazra-sm-0e6a6ca7.webp",
    "position": 43,
-   "caption": "Reply composer filled with a subject and a long apology message to a customer about a delayed order."
+   "caption": "Reply composer filled with a subject and a long apology message to a customer about a delayed order.",
+   "types": [
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pprw08b1cnw77gwnp7-sm-0dda9e2c.webp",
    "position": 44,
-   "caption": "Edited email reply with a tracking link code block and attached PDF and image files ready to send."
+   "caption": "Edited email reply with a tracking link code block and attached PDF and image files ready to send.",
+   "types": [],
+   "elements": [
+    "Button",
+    "Text Field",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppvp4cwebhe12qfrnw-sm-c829b467.webp",
    "position": 45,
-   "caption": "Sent email reply with attachments shown in the thread, and the status changed to waiting for customer."
+   "caption": "Sent email reply with attachments shown in the thread, and the status changed to waiting for customer.",
+   "types": [
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppx69y6q8b8pc47c29-sm-59c3b560.webp",
    "position": 46,
-   "caption": "Snippets popover over the reply composer listing saved reply templates and a new snippet option."
+   "caption": "Snippets popover over the reply composer listing saved reply templates and a new snippet option.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp1pbvc77jzcnprg7b-sm-d243f269.webp",
    "position": 47,
-   "caption": "Reply composer with a tracking link snippet inserted into the middle of the email message."
+   "caption": "Reply composer with a tracking link snippet inserted into the middle of the email message.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppvb335ew53q56adm0-sm-7107dcdd.webp",
    "position": 48,
-   "caption": "Support inbox with an email reply composer showing an attached PDF file and image thumbnail above the toolbar."
+   "caption": "Support inbox with an email reply composer showing an attached PDF file and image thumbnail above the toolbar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp4ybak1z8ztgbhymh-sm-bed3bdb6.webp",
    "position": 49,
-   "caption": "Email reply composer in a support thread with one sentence highlighted for formatting."
+   "caption": "Email reply composer in a support thread with one sentence highlighted for formatting.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppwz0ymh6zxjy5mv8a-sm-a5adfd32.webp",
    "position": 50,
-   "caption": "Support email composer with selected text and a formatting toolbar for bold, italic, lists, link and code."
+   "caption": "Support email composer with selected text and a formatting toolbar for bold, italic, lists, link and code.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppj2t09pyxngge9433-sm-efaca39c.webp",
    "position": 51,
-   "caption": "Email reply with a bolded line and highlighted placeholder link while the formatting toolbar stays open."
+   "caption": "Email reply with a bolded line and highlighted placeholder link while the formatting toolbar stays open.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppcsm6ctr2myp2hj9x-sm-96bffcb3.webp",
    "position": 52,
-   "caption": "Support email reply with a bold heading and a tracking link placeholder formatted as a dark code block."
+   "caption": "Support email reply with a bold heading and a tracking link placeholder formatted as a dark code block.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp3srvea6wkamwe1y7-sm-56145f20.webp",
    "position": 53,
-   "caption": "Email reply composer with a slash typed at the end of the message to call an AI command."
+   "caption": "Email reply composer with a slash typed at the end of the message to call an AI command.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppqjwhn3y4317avemm-sm-2d7d2a30.webp",
    "position": 54,
-   "caption": "Email reply composer with a \"/make it shorter\" AI prompt typed below the message."
+   "caption": "Email reply composer with a \"/make it shorter\" AI prompt typed below the message.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppcng53hvte62rqt5x-sm-20f43bed.webp",
    "position": 55,
-   "caption": "Three-column support inbox with an email thread and an empty yellow internal note composer."
+   "caption": "Three-column support inbox with an email thread and an empty yellow internal note composer.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pps2nnhqbv1rfbyw1d-sm-52642885.webp",
    "position": 56,
-   "caption": "Support thread with an internal note typed into the yellow composer, ready to submit."
+   "caption": "Support thread with an internal note typed into the yellow composer, ready to submit.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp0h23ne6q1dzrvww8-sm-56c4066b.webp",
    "position": 57,
-   "caption": "Support thread timeline showing a newly added yellow internal note hidden from the customer."
+   "caption": "Support thread timeline showing a newly added yellow internal note hidden from the customer.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppzxjwf4fvnz9s76kf-sm-148f12a2.webp",
    "position": 58,
-   "caption": "Support thread with an AI assistant side panel offering suggested prompts and a message box."
+   "caption": "Support thread with an AI assistant side panel offering suggested prompts and a message box.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp9gtjzemx985nah1k-sm-2a9f29ad.webp",
    "position": 59,
-   "caption": "AI assistant panel thinking after a question about how to resolve the open support thread."
+   "caption": "AI assistant panel thinking after a question about how to resolve the open support thread.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppv2n09whbfe8t686a-sm-1f6c51b0.webp",
    "position": 60,
-   "caption": "AI assistant panel with a detailed answer outlining the thread problem and next steps to take."
+   "caption": "AI assistant panel with a detailed answer outlining the thread problem and next steps to take.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppthrvb1v3vzphp0b9-sm-53f19823.webp",
    "position": 61,
-   "caption": "Support inbox with a customer email thread, AI summary card and ticket details sidebar."
+   "caption": "Support inbox with a customer email thread, AI summary card and ticket details sidebar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pphtp1107b1gge0bk0-sm-b1bb8df3.webp",
    "position": 62,
-   "caption": "Support inbox with a thread open and a more-actions menu offering merge, lock and copy as markdown."
+   "caption": "Support inbox with a thread open and a more-actions menu offering merge, lock and copy as markdown.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppdvj3k1px3tbwymxp-sm-756f0d84.webp",
    "position": 63,
-   "caption": "Merge threads dialog with a parent thread picker, the child thread and a note on what will happen."
+   "caption": "Merge threads dialog with a parent thread picker, the child thread and a note on what will happen.",
+   "types": [
+    "Other Action",
+    "Select"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppx2dqgv5k4kqagxrv-sm-016825b1.webp",
    "position": 64,
-   "caption": "Merge threads dialog with a parent ticket chosen and the merge button enabled."
+   "caption": "Merge threads dialog with a parent ticket chosen and the merge button enabled.",
+   "types": [
+    "Confirmation",
+    "Other Action"
+   ],
+   "elements": [
+    "Banner",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp3k3vqmq140504ach-sm-76b3bcc5.webp",
    "position": 65,
-   "caption": "Merged support thread marked as ignored, with an activity log and a link to the parent thread."
+   "caption": "Merged support thread marked as ignored, with an activity log and a link to the parent thread.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppft79x1s30qdna28r-sm-6c5d94a9.webp",
    "position": 66,
-   "caption": "Lock thread dialog warning that locking can't be undone, with cancel and a red lock button."
+   "caption": "Lock thread dialog warning that locking can't be undone, with cancel and a red lock button.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp2reer11kb9wmtfpv-sm-c58656fd.webp",
    "position": 67,
-   "caption": "Support thread marked done and locked, with a success toast and a locked banner in the timeline."
+   "caption": "Support thread marked done and locked, with a success toast and a locked banner in the timeline.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppb02dhn1kvajhvrr9-sm-4aa3c311.webp",
    "position": 68,
-   "caption": "Support thread with a searchable status dropdown listing states from needs response to done."
+   "caption": "Support thread with a searchable status dropdown listing states from needs response to done.",
+   "types": [
+    "Edit",
+    "Select",
+    "Set"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp04jrrhcx79sjnqf1-sm-7071a6b5.webp",
    "position": 69,
-   "caption": "Support thread after the status changed to done, with a green done banner and updated details panel."
+   "caption": "Support thread after the status changed to done, with a green done banner and updated details panel.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppc7xjx373rh21g4b8-sm-89cefba1.webp",
    "position": 70,
-   "caption": "Three-pane support inbox with a priority dropdown open in the thread details panel showing Urgent to Low."
+   "caption": "Three-pane support inbox with a priority dropdown open in the thread details panel showing Urgent to Low.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pptj3nkn4cnvvqmxpw-sm-b2425269.webp",
    "position": 71,
-   "caption": "Support thread with priority set to Urgent, shown in the thread list, details panel and activity log."
+   "caption": "Support thread with priority set to Urgent, shown in the thread list, details panel and activity log.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppz393pgqnaxagr704-sm-c9572884.webp",
    "position": 72,
-   "caption": "Labels dropdown with search and checkbox options opened from a support thread's details panel."
+   "caption": "Labels dropdown with search and checkbox options opened from a support thread's details panel.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp7t19acz1jqsf5dn7-sm-22cb40db.webp",
    "position": 73,
-   "caption": "Labels dropdown with Project and Brand Kit checked, and the chosen labels shown on the support thread."
+   "caption": "Labels dropdown with Project and Brand Kit checked, and the chosen labels shown on the support thread.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppd3sbh25b1ba8fqvp-sm-fc468b8b.webp",
    "position": 74,
-   "caption": "Support thread details with Project and Brand Kit labels added, next to the activity log and thread list."
+   "caption": "Support thread details with Project and Brand Kit labels added, next to the activity log and thread list.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppmqefd3fd47j8v6j7-sm-478f04ab.webp",
    "position": 75,
-   "caption": "Filtered thread list and ticket details showing a VIP thread tier added to the support thread."
+   "caption": "Filtered thread list and ticket details showing a VIP thread tier added to the support thread.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp5df0efeyrytdswae-sm-2683d3b8.webp",
    "position": 76,
-   "caption": "Support thread timeline with a link task side panel searching tasks and an option to create a new task."
+   "caption": "Support thread timeline with a link task side panel searching tasks and an option to create a new task.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp3grh21f871t32ypf-sm-336113f3.webp",
    "position": 77,
-   "caption": "Support thread detail with sidebar showing status, assignee, labels and a newly linked task."
+   "caption": "Support thread detail with sidebar showing status, assignee, labels and a newly linked task.",
+   "types": [
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppqjfpe2z2c4n4a5a4-sm-cdc8abd8.webp",
    "position": 78,
-   "caption": "Hover card previewing a linked task with its description, assignee and related threads."
+   "caption": "Hover card previewing a linked task with its description, assignee and related threads.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": [
+    "Tooltip",
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppvn2w52g5ws8ztt84-sm-3d1510a5.webp",
    "position": 79,
-   "caption": "Customer sidebar with a menu option to add a company to the thread's customer."
+   "caption": "Customer sidebar with a menu option to add a company to the thread's customer.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pppf1yqd80wcdwg116-sm-ed1545f7.webp",
    "position": 80,
-   "caption": "Company submenu with a search field, create new company option and an existing company."
+   "caption": "Company submenu with a search field, create new company option and an existing company.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp6m8fc4fq0828xsa8-sm-1ba8839a.webp",
    "position": 81,
-   "caption": "Confirmation dialog warning that the customer's email domain does not match the company domain."
+   "caption": "Confirmation dialog warning that the customer's email domain does not match the company domain.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppemygt8jntqt915aw-sm-49f03c0d.webp",
    "position": 82,
-   "caption": "Support thread sidebar showing the added company with account owner, tier, Slack channels and domain."
+   "caption": "Support thread sidebar showing the added company with account owner, tier, Slack channels and domain.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp7afypk3g9t4recht-sm-8989594a.webp",
    "position": 83,
-   "caption": "Support thread view with a customer actions menu open showing rename, copy ID, delete and mark as spam."
+   "caption": "Support thread view with a customer actions menu open showing rename, copy ID, delete and mark as spam.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp9dcz8ypvczstr6hf-sm-c0170a60.webp",
    "position": 84,
-   "caption": "Rename customer dialog with a full name field prefilled with the current name over a dimmed thread."
+   "caption": "Rename customer dialog with a full name field prefilled with the current name over a dimmed thread.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppwyhzm50yxw5hdvkf-sm-7caabbfb.webp",
    "position": 85,
-   "caption": "Rename customer dialog with a new full name typed in and Save and Cancel buttons."
+   "caption": "Rename customer dialog with a new full name typed in and Save and Cancel buttons.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pptaep5zr9bvd68v44-sm-ee282649.webp",
    "position": 86,
-   "caption": "Support thread with a dark Customer renamed toast and the updated name shown in the customer sidebar."
+   "caption": "Support thread with a dark Customer renamed toast and the updated name shown in the customer sidebar.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp3qvrenvqxfkxzd4j-sm-95281617.webp",
    "position": 87,
-   "caption": "Change customer dialog with a customer picker field over a support thread view."
+   "caption": "Change customer dialog with a customer picker field over a support thread view.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppw26hhr1073vs1sm6-sm-f6aea584.webp",
    "position": 88,
-   "caption": "Change customer dialog with an open dropdown showing an empty customer search field."
+   "caption": "Change customer dialog with an open dropdown showing an empty customer search field.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": [
+    "Dialog",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp4ej4v8ha8rgwdzrr-sm-3377eca3.webp",
    "position": 89,
-   "caption": "Customer search dropdown in a dialog showing a matching result for a typed name."
+   "caption": "Customer search dropdown in a dialog showing a matching result for a typed name.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": [
+    "Dialog",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppxy7xmg3zxgdxtnt4-sm-73ef2aa9.webp",
    "position": 90,
-   "caption": "Change customer dialog with a selected customer and a confirm button over a thread."
+   "caption": "Change customer dialog with a selected customer and a confirm button over a thread.",
+   "types": [
+    "Confirmation",
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pper7gyqz72qdscj14-sm-9dff0072.webp",
    "position": 91,
-   "caption": "Support thread with activity log, customer details panel and a toast confirming the customer update."
+   "caption": "Support thread with activity log, customer details panel and a toast confirming the customer update.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppd4dvsp3qm3vvx7bm-sm-bd6a06f7.webp",
    "position": 92,
-   "caption": "Empty search page with a hint card for finding threads, customers and companies beside a sidebar."
+   "caption": "Empty search page with a hint card for finding threads, customers and companies beside a sidebar.",
+   "types": [
+    "Empty State",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp7eqwe1kj8kzx991q-sm-fb047b36.webp",
    "position": 93,
-   "caption": "Search results grouped into threads and customers for a typed name, with a sidebar inbox."
+   "caption": "Search results grouped into threads and customers for a typed name, with a sidebar inbox.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppjqv7r76ap2c2vzaz-sm-e3cd076f.webp",
    "position": 94,
-   "caption": "Empty new task dialog with title, description, assignee, company and thread options over a threads inbox."
+   "caption": "Empty new task dialog with title, description, assignee, company and thread options over a threads inbox.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp3tkx44k07yrvepxy-sm-05b41d46.webp",
    "position": 95,
-   "caption": "Task dialog filled with an order tracking title and a description about a frustrated client."
+   "caption": "Task dialog filled with an order tracking title and a description about a frustrated client.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pptxwvn5jr7xpv12b4-sm-4ffdbda6.webp",
    "position": 96,
-   "caption": "Task dialog with an assignee dropdown showing a search field and the current user to select."
+   "caption": "Task dialog with an assignee dropdown showing a search field and the current user to select.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dialog",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppqgw19jkm678g5gk1-sm-ab59a6cd.webp",
    "position": 97,
-   "caption": "Task dialog with title and description filled in, now showing the task assigned to the user."
+   "caption": "Task dialog with title and description filled in, now showing the task assigned to the user.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pph3djb4ykc75qpf2k-sm-15840cd9.webp",
    "position": 98,
-   "caption": "Task dialog with a thread search dropdown listing support threads to link with checkboxes."
+   "caption": "Task dialog with a thread search dropdown listing support threads to link with checkboxes.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dialog",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppmxb102c9846cpj27-sm-1ba611d5.webp",
    "position": 99,
-   "caption": "Completed task dialog with assignee and a linked tracking order thread, ready to create."
+   "caption": "Completed task dialog with assignee and a linked tracking order thread, ready to create.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp951v96rxdt6t0rta-sm-edd87baa.webp",
    "position": 100,
-   "caption": "Support threads inbox with an empty personal queue and a toast confirming the task was created."
+   "caption": "Support threads inbox with an empty personal queue and a toast confirming the task was created.",
+   "types": [
+    "Acknowledgement and Success",
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp0rvz921dax0nmhfq-sm-0082eb6c.webp",
    "position": 101,
-   "caption": "Side drawer with form fields to create a new customer support thread."
+   "caption": "Side drawer with form fields to create a new customer support thread.",
+   "types": [],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pptp15599zf94mmmp9-sm-83afe7f7.webp",
    "position": 102,
-   "caption": "Drawer form displaying an open customer search input field."
+   "caption": "Drawer form displaying an open customer search input field.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppbm28bvdqxbtdcgek-sm-400466ee.webp",
    "position": 103,
-   "caption": "Customer search dropdown showing a matching user result."
+   "caption": "Customer search dropdown showing a matching user result.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Drawer",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppag3m09msyf6c2k63-sm-66ac5110.webp",
    "position": 104,
-   "caption": "Thread creation drawer with a selected customer and empty title field."
+   "caption": "Thread creation drawer with a selected customer and empty title field.",
+   "types": [],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp7fj3zdsstnhqs474-sm-8544c500.webp",
    "position": 105,
-   "caption": "Filled thread creation drawer with title entered and active submit button."
+   "caption": "Filled thread creation drawer with title entered and active submit button.",
+   "types": [],
+   "elements": [
+    "Button",
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp2k8eg61w20jvwmg5-sm-5c1bd47e.webp",
    "position": 106,
-   "caption": "Support inbox showing a list of customer threads with statuses."
+   "caption": "Support inbox showing a list of customer threads with statuses.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppscz72hrykrpystf0-sm-44adac29.webp",
    "position": 107,
-   "caption": "Multi-panel detail workspace for a newly created customer support thread."
+   "caption": "Multi-panel detail workspace for a newly created customer support thread.",
+   "types": [
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp2r2dckqqw4epzj3c-sm-173f3f4e.webp",
    "position": 108,
-   "caption": "Task list with My tasks, All tasks and Done tabs beside a side panel showing the selected task's details."
+   "caption": "Task list with My tasks, All tasks and Done tabs beside a side panel showing the selected task's details.",
+   "types": [
+    "Goal and Task",
+    "Multi-Column Layout"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppjj6h10h6netst1bz-sm-a26942b0.webp",
    "position": 109,
-   "caption": "Support thread with an activity log, AI summary, next-step task and a details sidebar of status and links."
+   "caption": "Support thread with an activity log, AI summary, next-step task and a details sidebar of status and links.",
+   "types": [
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pph3v1wrxfd4ztq2nc-sm-5ca685a5.webp",
    "position": 110,
-   "caption": "Done tab of the task list showing a completed task, with its details panel showing Done status."
+   "caption": "Done tab of the task list showing a completed task, with its details panel showing Done status.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pptgnvrme3r7zcbad2-sm-0e7e3300.webp",
    "position": 111,
-   "caption": "Task list with an open more-options menu on a task row offering a Delete task action."
+   "caption": "Task list with an open more-options menu on a task row offering a Delete task action.",
+   "types": [
+    "Action Option",
+    "Goal and Task"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp2ckmhdc167wy9kgj-sm-253aa888.webp",
    "position": 112,
-   "caption": "Confirmation dialog asking whether to delete a task, with Cancel and a red Delete task button."
+   "caption": "Confirmation dialog asking whether to delete a task, with Cancel and a red Delete task button.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppepk14w6xq9nwhd04-sm-12bc3872.webp",
    "position": 113,
-   "caption": "Task list with one remaining task and a dark toast confirming the task was deleted."
+   "caption": "Task list with one remaining task and a dark toast confirming the task was deleted.",
+   "types": [
+    "Acknowledgement and Success",
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp3e2v363brmgjjmb6-sm-97bccf4f.webp",
    "position": 114,
-   "caption": "List of saved views with a search field, favorite stars, owner avatars and a Create view button."
+   "caption": "List of saved views with a search field, favorite stars, owner avatars and a Create view button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp2wx6dbh6aqb2gf1v-sm-111c55eb.webp",
    "position": 115,
-   "caption": "New unsaved view of support threads with filter and display options plus Cancel and Save view buttons."
+   "caption": "New unsaved view of support threads with filter and display options plus Cancel and Save view buttons.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppr7n552w2agk57rg3-sm-3f3f33af.webp",
    "position": 116,
-   "caption": "Support thread list with a named custom view being set up, ready to save with Save view."
+   "caption": "Support thread list with a named custom view being set up, ready to save with Save view.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppwtcasar88g8129cn-sm-7e354f96.webp",
    "position": 117,
-   "caption": "Views page listing a saved custom view with its owner, a search field and a Create view button."
+   "caption": "Views page listing a saved custom view with its owner, a search field and a Create view button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp4h3vvnjmbexhsp6a-sm-4df64d48.webp",
    "position": 118,
-   "caption": "Views list with a Favorites section added to the sidebar after starring a saved view."
+   "caption": "Views list with a Favorites section added to the sidebar after starring a saved view.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppgm706z665pdw3d68-sm-8127c5c1.webp",
    "position": 119,
-   "caption": "Companies table with ARR and account owner columns, filter tabs, search and a Create company button."
+   "caption": "Companies table with ARR and account owner columns, filter tabs, search and a Create company button.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Tab",
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp8xdaxp96a3exf3n4-sm-503d8074.webp",
    "position": 120,
-   "caption": "Create company side panel with empty company name and domain fields over the companies list."
+   "caption": "Create company side panel with empty company name and domain fields over the companies list.",
+   "types": [],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppns5erpe9c4vbdy8z-sm-ba314cf8.webp",
    "position": 121,
-   "caption": "Create company side panel with the company name and domain fields filled in, ready to submit."
+   "caption": "Create company side panel with the company name and domain fields filled in, ready to submit.",
+   "types": [],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pph5348d2vcqs12pp8-sm-55c50aa6.webp",
    "position": 122,
-   "caption": "New company page with tabs for threads and tasks, an empty threads message and a details side panel."
+   "caption": "New company page with tabs for threads and tasks, an empty threads message and a details side panel.",
+   "types": [
+    "Empty State",
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppmkbcer2a6ej8z6m8-sm-b34ef3d1.webp",
    "position": 123,
-   "caption": "Company details view displaying active support threads, customer info, and metadata sidebar."
+   "caption": "Company details view displaying active support threads, customer info, and metadata sidebar.",
+   "types": [
+    "Dashboard",
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp58nmy64nxt41vpfm-sm-06eaee47.webp",
    "position": 124,
-   "caption": "People tab in company details listing associated customer contacts and accounts."
+   "caption": "People tab in company details listing associated customer contacts and accounts.",
+   "types": [
+    "Dashboard",
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp6gkr7864s1s3yj61-sm-6c5e6c6d.webp",
    "position": 125,
-   "caption": "Company details pane displaying updated contract value, account owner, and VIP tier."
+   "caption": "Company details pane displaying updated contract value, account owner, and VIP tier.",
+   "types": [
+    "Dashboard",
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp50nkd14h8g79ynmj-sm-ff62f0ff.webp",
    "position": 126,
-   "caption": "Slack channel search dialog overlaying company details view."
+   "caption": "Slack channel search dialog overlaying company details view.",
+   "types": [
+    "Action Option",
+    "Search"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppdgv0ymf53hppnvd5-sm-402b581f.webp",
    "position": 127,
-   "caption": "Company support view showing updated details and ticket list."
+   "caption": "Company support view showing updated details and ticket list.",
+   "types": [
+    "Dashboard",
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppykypb42g3k86azpk-sm-4daf1d5a.webp",
    "position": 128,
-   "caption": "Empty state for workflows with an option to create a new automation."
+   "caption": "Empty state for workflows with an option to create a new automation.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp778acbzghryckaze-sm-571c14f7.webp",
    "position": 129,
-   "caption": "Workflows table listing automated support processes with status and trigger info."
+   "caption": "Workflows table listing automated support processes with status and trigger info.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": [
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppqretj9qj8s6wace9-sm-a478de6e.webp",
    "position": 130,
-   "caption": "Empty workflow canvas with a Start block and a side panel listing logic and action blocks to add."
+   "caption": "Empty workflow canvas with a Start block and a side panel listing logic and action blocks to add.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp70t8kpwa38gy30mj-sm-a715c9d3.webp",
    "position": 131,
-   "caption": "Named workflow canvas with a manual Start trigger and a block library panel on the right."
+   "caption": "Named workflow canvas with a manual Start trigger and a block library panel on the right.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppp6jcfr77y94f5xhe-sm-65088616.webp",
    "position": 132,
-   "caption": "Workflow canvas with Start, If/else, Apply labels and Send message blocks placed but not yet connected."
+   "caption": "Workflow canvas with Start, If/else, Apply labels and Send message blocks placed but not yet connected.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppy7ec3qdrxhwk061a-sm-55ff5f59.webp",
    "position": 133,
-   "caption": "Workflow canvas with blocks being linked by curved connector lines between Start, If/else and actions."
+   "caption": "Workflow canvas with blocks being linked by curved connector lines between Start, If/else and actions.",
+   "types": [],
+   "elements": [
+    "Card",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppcnp180bxae67yw31-sm-af7663cc.webp",
    "position": 134,
-   "caption": "Arranged workflow with an If/else branch leading to Apply labels and Send message blocks on a dotted canvas."
+   "caption": "Arranged workflow with an If/else branch leading to Apply labels and Send message blocks on a dotted canvas.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppe1b1ajva09eczpf7-sm-11111a52.webp",
    "position": 135,
-   "caption": "Completed workflow on the canvas with a dark 'Workflow created' toast at the top right."
+   "caption": "Completed workflow on the canvas with a dark 'Workflow created' toast at the top right.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppk6xr3qvvhp3hefy2-sm-c9628b9c.webp",
    "position": 136,
-   "caption": "Workflow canvas with an if/else block and a side panel to configure a label condition."
+   "caption": "Workflow canvas with an if/else block and a side panel to configure a label condition.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp5wmjwa8ne175e28n-sm-0f4a8077.webp",
    "position": 137,
-   "caption": "Workflow canvas with an if/else block set to a support email condition in the configuration panel."
+   "caption": "Workflow canvas with an if/else block set to a support email condition in the configuration panel.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp2tmyd2wm21e206hk-sm-b6256874.webp",
    "position": 138,
-   "caption": "If/else workflow block with a support email condition and an entered email value in the side panel."
+   "caption": "If/else workflow block with a support email condition and an entered email value in the side panel.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppaepk30wsm00qya4k-sm-31a34b89.webp",
    "position": 139,
-   "caption": "Workflow canvas with a side panel listing logic and action blocks to add, with a search field."
+   "caption": "Workflow canvas with a side panel listing logic and action blocks to add, with a search field.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppy65ajmbdw775wnr4-sm-93a55f59.webp",
    "position": 140,
-   "caption": "New apply labels block on a workflow canvas with an empty add labels configuration panel."
+   "caption": "New apply labels block on a workflow canvas with an empty add labels configuration panel.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp7rerhff7tgq0vzjk-sm-5332f589.webp",
    "position": 141,
-   "caption": "Apply labels workflow block with a Project label added in the action configuration panel."
+   "caption": "Apply labels workflow block with a Project label added in the action configuration panel.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppqnvcrnpymz14w45p-sm-1ef95692.webp",
    "position": 142,
-   "caption": "Workflow with if/else and apply labels blocks beside a searchable list of blocks to add."
+   "caption": "Workflow with if/else and apply labels blocks beside a searchable list of blocks to add.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppstvf9182stm7r4q8-sm-a239f1c5.webp",
    "position": 143,
-   "caption": "Workflows table with an open context menu showing options to copy ID, publish, or delete."
+   "caption": "Workflows table with an open context menu showing options to copy ID, publish, or delete.",
+   "types": [
+    "Settings and Preferences",
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp4bzdtr5dqbyjb81k-sm-abc25013.webp",
    "position": 144,
-   "caption": "Workflows list displaying a toast confirmation banner reading Workflow deleted."
+   "caption": "Workflows list displaying a toast confirmation banner reading Workflow deleted.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppgafz3amnwhas47rx-sm-b7051e57.webp",
    "position": 145,
-   "caption": "Plain AI overview dashboard showing thread participation metrics and knowledge sources."
+   "caption": "Plain AI overview dashboard showing thread participation metrics and knowledge sources.",
+   "types": [
+    "Settings and Preferences",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppwjpza1ydgbyzmrnp-sm-295b3465.webp",
    "position": 146,
-   "caption": "Introduction card for the Ari AI agent with preview chat bubbles and a Get started button."
+   "caption": "Introduction card for the Ari AI agent with preview chat bubbles and a Get started button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pppaet7kgvdvh2kacs-sm-f99829dc.webp",
    "position": 147,
-   "caption": "Sidekick AI configuration page with custom instructions text field and beta information banner."
+   "caption": "Sidekick AI configuration page with custom instructions text field and beta information banner.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppr09y72ywf03t0f2f-sm-0820357f.webp",
    "position": 148,
-   "caption": "Knowledge sources settings with inputs for help centers, sitemaps, and individual URLs."
+   "caption": "Knowledge sources settings with inputs for help centers, sitemaps, and individual URLs.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppc8xbf070azyqka57-sm-235b1a67.webp",
    "position": 149,
-   "caption": "Tone of voice settings displaying cards for empathy, language, formality, personality, and warmth."
+   "caption": "Tone of voice settings displaying cards for empathy, language, formality, personality, and warmth.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Card",
+    "Grid List"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp1fwvq9c2dkpjfspg-sm-1ec2521c.webp",
    "position": 150,
-   "caption": "Ask Cursor integration settings with an upgrade plan prompt card."
+   "caption": "Ask Cursor integration settings with an upgrade plan prompt card.",
+   "types": [
+    "Settings and Preferences",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp6q59as62vqat8b0z-sm-0e9c1159.webp",
    "position": 151,
-   "caption": "AI agent overview with thread participation donut chart, handoff breakdown and knowledge source list."
+   "caption": "AI agent overview with thread participation donut chart, handoff breakdown and knowledge source list.",
+   "types": [
+    "Charts",
+    "Dashboard",
+    "Progress"
+   ],
+   "elements": [
+    "Card",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppjk9ye7dpqvh2g1eq-sm-b8bd4fc7.webp",
    "position": 152,
-   "caption": "AI agent activity page with handoff stats, status filter tabs and a list of customer support threads."
+   "caption": "AI agent activity page with handoff stats, status filter tabs and a list of customer support threads.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pppcrzvc24kk433674-sm-f87d6c86.webp",
    "position": 153,
-   "caption": "AI overview dashboard with an overflow menu open showing a Disable Plain AI option."
+   "caption": "AI overview dashboard with an overflow menu open showing a Disable Plain AI option.",
+   "types": [
+    "Action Option",
+    "Dashboard"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pph8738qxgsraqqhv2-sm-4457252b.webp",
    "position": 154,
-   "caption": "Confirmation dialog warning that disabling AI turns off all AI features, with Cancel and red Disable buttons."
+   "caption": "Confirmation dialog warning that disabling AI turns off all AI features, with Cancel and red Disable buttons.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppjgnw6e491cwjg1m6-sm-10709f4a.webp",
    "position": 155,
-   "caption": "Enable AI prompt with a button and feature previews of an AI agent and assistant with sample chats."
+   "caption": "Enable AI prompt with a button and feature previews of an AI agent and assistant with sample chats.",
+   "types": [
+    "Empty State",
+    "Feature Info"
+   ],
+   "elements": [
+    "Banner",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppzvj3t7c4hsmp8gxn-sm-7cdcfe2e.webp",
    "position": 156,
-   "caption": "AI agent page showing active status with knowledge sources, assignment workflows and tone rules."
+   "caption": "AI agent page showing active status with knowledge sources, assignment workflows and tone rules.",
+   "types": [
+    "Settings and Preferences",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppexb85y60pjmqfk9x-sm-fa1701f3.webp",
    "position": 157,
-   "caption": "AI agent creation form with public name field, avatar upload and live preview of the agent's message card."
+   "caption": "AI agent creation form with public name field, avatar upload and live preview of the agent's message card.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp6ny0tdwhhprqgqnx-sm-2ff3e5a6.webp",
    "position": 158,
-   "caption": "AI agent creation form with a custom name typed in and the preview card updated to match."
+   "caption": "AI agent creation form with a custom name typed in and the preview card updated to match.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppphw4s5w7q78t258a-sm-547e32b7.webp",
    "position": 159,
-   "caption": "AI agent setup form with a custom avatar uploaded, a delete option and an updated preview card."
+   "caption": "AI agent setup form with a custom avatar uploaded, a delete option and an updated preview card.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp1wdzpqf8phfj0hsm-sm-0ac55912.webp",
    "position": 160,
-   "caption": "AI agent status card showing limited knowledge with setup steps for sources, workflows and tone rules."
+   "caption": "AI agent status card showing limited knowledge with setup steps for sources, workflows and tone rules.",
+   "types": [
+    "Goal and Task",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppqfn770t68b9x51q7-sm-f8a25e6d.webp",
    "position": 161,
-   "caption": "AI agent on standby status with three knowledge sources added and workflows and tone still to set up."
+   "caption": "AI agent on standby status with three knowledge sources added and workflows and tone still to set up.",
+   "types": [
+    "Settings and Preferences",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp29j7ahst25m9bqfe-sm-e86111d8.webp",
    "position": 162,
-   "caption": "Active AI agent status card with green outline, knowledge sources and one assignment workflow added."
+   "caption": "Active AI agent status card with green outline, knowledge sources and one assignment workflow added.",
+   "types": [
+    "Dashboard",
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppbpx18yg9ygn28qzp-sm-cf713f64.webp",
    "position": 163,
-   "caption": "Knowledge sources settings with help center option, sitemap and URL inputs, and empty placeholders."
+   "caption": "Knowledge sources settings with help center option, sitemap and URL inputs, and empty placeholders.",
+   "types": [
+    "Settings and Preferences",
+    "Empty State"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pprgcwan4wtgy2vce5-sm-f791bf58.webp",
    "position": 164,
-   "caption": "Knowledge sources page with a linked help center listed above empty sitemap and URL sections."
+   "caption": "Knowledge sources page with a linked help center listed above empty sitemap and URL sections.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppf2qm9947wzfwsbwt-sm-da6ba3aa.webp",
    "position": 165,
-   "caption": "Sitemap URL typed into the input field on a knowledge sources page, ready to add."
+   "caption": "Sitemap URL typed into the input field on a knowledge sources page, ready to add.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp9rfp1jd37xwmxaxq-sm-069aa9c7.webp",
    "position": 166,
-   "caption": "Label dropdown with search and checkboxes opened beside the sitemap input on a knowledge sources page."
+   "caption": "Label dropdown with search and checkboxes opened beside the sitemap input on a knowledge sources page.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppmdtdj6f79f3bmxpe-sm-be5923e0.webp",
    "position": 167,
-   "caption": "Sitemap input with Sitemap and Project label chips applied below it before adding."
+   "caption": "Sitemap input with Sitemap and Project label chips applied below it before adding.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pppabef1nzammrt80v-sm-68658f65.webp",
    "position": 168,
-   "caption": "Newly added sitemap shown with an indexed check mark, labels and a more menu in knowledge sources."
+   "caption": "Newly added sitemap shown with an indexed check mark, labels and a more menu in knowledge sources.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pphwzc7z76amckh6k5-sm-b08d7808.webp",
    "position": 169,
-   "caption": "Knowledge sources with an indexed sitemap and an individual URL listed with added timestamps."
+   "caption": "Knowledge sources with an indexed sitemap and an individual URL listed with added timestamps.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pptqx9jcgmvrmqcsex-sm-6cda777b.webp",
    "position": 170,
-   "caption": "Help center creation form with name, description, subdomain fields, visibility radio options and an AI toggle."
+   "caption": "Help center creation form with name, description, subdomain fields, visibility radio options and an AI toggle.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": [
+    "Radio Button",
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp8s4jn28tdsfrstg9-sm-161e535d.webp",
    "position": 171,
-   "caption": "Help center creation form with a custom subdomain entered and visibility set to everyone."
+   "caption": "Help center creation form with a custom subdomain entered and visibility set to everyone.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppcx0k0tva9sfh528w-sm-113f2ab7.webp",
    "position": 172,
-   "caption": "Help center creation form with visibility switched to team-only access and an AI usage toggle on."
+   "caption": "Help center creation form with visibility switched to team-only access and an AI usage toggle on.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Radio Button",
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp46bvps7qgjy91b8g-sm-684545ba.webp",
    "position": 173,
-   "caption": "AI agent preferences page with appearance preview, public name, avatar upload and an empty assignment workflows list."
+   "caption": "AI agent preferences page with appearance preview, public name, avatar upload and an empty assignment workflows list.",
+   "types": [
+    "Account Setup",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp5yzd4qws6mgffds9-sm-21eb2e24.webp",
    "position": 174,
-   "caption": "Workflow builder canvas with connected if/else nodes and a side panel listing logic and action blocks to add."
+   "caption": "Workflow builder canvas with connected if/else nodes and a side panel listing logic and action blocks to add.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppvazxgax3nqk1n3fk-sm-b9e8a23d.webp",
    "position": 175,
-   "caption": "Workflow canvas with a new assign-to-user node and a configure action panel showing an assignee selector."
+   "caption": "Workflow canvas with a new assign-to-user node and a configure action panel showing an assignee selector.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppsdqj6pf46qxb7741-sm-02ca8912.webp",
    "position": 176,
-   "caption": "Workflow action panel with an open assignee dropdown listing people and AI agents with a search field."
+   "caption": "Workflow action panel with an open assignee dropdown listing people and AI agents with a search field.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppwvzr0m7ned4qqt67-sm-32170e84.webp",
    "position": 177,
-   "caption": "Workflow canvas with the assign-to-user node now set to the AI agent in the configure action panel."
+   "caption": "Workflow canvas with the assign-to-user node now set to the AI agent in the configure action panel.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppatp05jt8styf4f1e-sm-d473cae5.webp",
    "position": 178,
-   "caption": "Workflow canvas with the AI agent assignment node connected after apply labels and the add block panel."
+   "caption": "Workflow canvas with the AI agent assignment node connected after apply labels and the add block panel.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppnxjty8rp67wj4g43-sm-32827e9e.webp",
    "position": 179,
-   "caption": "AI agent preferences showing an active status and a new assignment workflow with a toggle switch."
+   "caption": "AI agent preferences showing an active status and a new assignment workflow with a toggle switch.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppnww6kgcathrvdkcr-sm-8d8fa4f1.webp",
    "position": 180,
-   "caption": "Tone of voice settings with empty Empathy, Language, Formality, Personality and Warmth rule cards."
+   "caption": "Tone of voice settings with empty Empathy, Language, Formality, Personality and Warmth rule cards.",
+   "types": [
+    "Settings and Preferences",
+    "Empty State"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppcr65qf5wq5bb85d6-sm-8447fdb3.webp",
    "position": 181,
-   "caption": "Generate rules popover asking to describe the team's tone in an empty text area."
+   "caption": "Generate rules popover asking to describe the team's tone in an empty text area.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pphefe714nv4w1pykb-sm-9b05a43c.webp",
    "position": 182,
-   "caption": "Tone description popover filled with a brand voice paragraph and an active Generate rules button."
+   "caption": "Tone description popover filled with a brand voice paragraph and an active Generate rules button.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp6znv4gdm6f27pg9f-sm-e638a55b.webp",
    "position": 183,
-   "caption": "Review of AI-suggested tone rules in cards with Discard all and Apply suggestions actions."
+   "caption": "Review of AI-suggested tone rules in cards with Discard all and Apply suggestions actions.",
+   "types": [
+    "Confirmation",
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp4bdywzzpqzgjwwcn-sm-d2258094.webp",
    "position": 184,
-   "caption": "Saved tone of voice rules in five editable cards with a Tone rules saved toast at the top."
+   "caption": "Saved tone of voice rules in five editable cards with a Tone rules saved toast at the top.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppb5kprytxsf3rc2h1-sm-9e4c06e5.webp",
    "position": 185,
-   "caption": "Sidekick AI agent page with a beta banner and a custom instructions text area with a Save button."
+   "caption": "Sidekick AI agent page with a beta banner and a custom instructions text area with a Save button.",
+   "types": [
+    "Settings and Preferences",
+    "Feature Info"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppaxjsbrwpv83phhah-sm-a9a35252.webp",
    "position": 186,
-   "caption": "Sidekick custom instructions page with a toast confirming the instructions were saved."
+   "caption": "Sidekick custom instructions page with a toast confirming the instructions were saved.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppfzwn51x2tsrn1kva-sm-6db81850.webp",
    "position": 187,
-   "caption": "AI automation settings with toggles for auto-labeling, urgency detection, thread titles and catch-ups."
+   "caption": "AI automation settings with toggles for auto-labeling, urgency detection, thread titles and catch-ups.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pptxqxwvxswc6yq730-sm-732995cd.webp",
    "position": 188,
-   "caption": "AI automation settings with auto-labeling and urgency detection toggles now switched on."
+   "caption": "AI automation settings with auto-labeling and urgency detection toggles now switched on.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppmgbf2p2wbhrywz43-sm-1a3e0466.webp",
    "position": 189,
-   "caption": "Support reporting dashboard with queue size, response time charts and daily thread volume bar charts."
+   "caption": "Support reporting dashboard with queue size, response time charts and daily thread volume bar charts.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pphwvznzx1sdtasq28-sm-227d68ce.webp",
    "position": 190,
-   "caption": "Top issues page with an empty card saying no tracked issues and a Learn more button."
+   "caption": "Top issues page with an empty card saying no tracked issues and a Learn more button.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppfspd5rtda63ycc8a-sm-b6c507a2.webp",
    "position": 191,
-   "caption": "Beta Themes page explaining AI-detected thread clusters with an empty card saying no themes found."
+   "caption": "Beta Themes page explaining AI-detected thread clusters with an empty card saying no themes found.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppe9hsf7337ayharfh-sm-07659f94.webp",
    "position": 192,
-   "caption": "Support reporting dashboard with queue size, response time and thread volume charts beside a reports sidebar."
+   "caption": "Support reporting dashboard with queue size, response time and thread volume charts beside a reports sidebar.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppc2ccay8wz8zvhe8c-sm-9f9c4f2a.webp",
    "position": 193,
-   "caption": "Support reporting dashboard with a tooltip showing the median first response time on a chart point."
+   "caption": "Support reporting dashboard with a tooltip showing the median first response time on a chart point.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppa9dh3rzyyjv9as02-sm-6ab08ac5.webp",
    "position": 194,
-   "caption": "Support volume charts with daily thread bar charts and a heatmap of new threads by time and day."
+   "caption": "Support volume charts with daily thread bar charts and a heatmap of new threads by time and day.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pppw6wezs88ga7a70f-sm-c1c45919.webp",
    "position": 195,
-   "caption": "First response time report with a median chart, SLA compliance and breakdowns by company, tier and label."
+   "caption": "First response time report with a median chart, SLA compliance and breakdowns by company, tier and label.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pppzzwhyq5nxh0xfnx-sm-522b177b.webp",
    "position": 196,
-   "caption": "Companies report with a volume bar and a table of response and resolution times per company."
+   "caption": "Companies report with a volume bar and a table of response and resolution times per company.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp789g2gf7y1ez87qm-sm-3761f8e7.webp",
    "position": 197,
-   "caption": "Priorities report with a colored stacked bar and a table of volume and response times by priority."
+   "caption": "Priorities report with a colored stacked bar and a table of volume and response times by priority.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppr709rx3cp5k7pv0p-sm-8e00b376.webp",
    "position": 198,
-   "caption": "Support reporting dashboard with a timeframe dropdown listing preset ranges like past week and month."
+   "caption": "Support reporting dashboard with a timeframe dropdown listing preset ranges like past week and month.",
+   "types": [
+    "Filter and Sort",
+    "Dashboard"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppmz2yeddfhq4x4swv-sm-a423ccc2.webp",
    "position": 199,
-   "caption": "Reporting dashboard with a custom timeframe selected and an empty date range field beside it."
+   "caption": "Reporting dashboard with a custom timeframe selected and an empty date range field beside it.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppm96zh5c1k2mcec5g-sm-1db545e4.webp",
    "position": 200,
-   "caption": "Reporting dashboard with a calendar popover open under a custom date range field."
+   "caption": "Reporting dashboard with a calendar popover open under a custom date range field.",
+   "types": [
+    "Filter and Sort",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppph2b1852q1ddc77h-sm-57c6e299.webp",
    "position": 201,
-   "caption": "Calendar with June 1 to 5 highlighted as a range while dashboard charts update with no data states."
+   "caption": "Calendar with June 1 to 5 highlighted as a range while dashboard charts update with no data states.",
+   "types": [
+    "Filter and Sort",
+    "Calendar",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppbdgs30bf7yjt15hy-sm-e0250923.webp",
    "position": 202,
-   "caption": "Reporting dashboard with a granularity dropdown offering hourly, daily, weekly and yearly options."
+   "caption": "Reporting dashboard with a granularity dropdown offering hourly, daily, weekly and yearly options.",
+   "types": [
+    "Filter and Sort",
+    "Dashboard"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppd4ey95vc35z982ck-sm-b9af4363.webp",
    "position": 203,
-   "caption": "Support reporting dashboard showing hourly line and bar charts for a custom June date range."
+   "caption": "Support reporting dashboard showing hourly line and bar charts for a custom June date range.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppxe7mzqjf23psq7ry-sm-dbb6c14a.webp",
    "position": 204,
-   "caption": "Help center general settings form with internal name, external name, description and custom code fields."
+   "caption": "Help center general settings form with internal name, external name, description and custom code fields.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppznwpjz39checks4x-sm-826305dc.webp",
    "position": 205,
-   "caption": "Help center access settings with visibility radio options, a warning notice and an AI access toggle."
+   "caption": "Help center access settings with visibility radio options, a warning notice and an AI access toggle.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppsys6zdarsc1j7eyw-sm-e1881592.webp",
    "position": 206,
-   "caption": "Help center appearance settings with a highlight color field and logo and favicon uploads for light and dark themes."
+   "caption": "Help center appearance settings with a highlight color field and logo and favicon uploads for light and dark themes.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp07m5tcbctpss31gd-sm-cf194000.webp",
    "position": 207,
-   "caption": "Customer inbox settings with a disabled toggle, warning notice and thread visibility checkboxes."
+   "caption": "Customer inbox settings with a disabled toggle, warning notice and thread visibility checkboxes.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppdbvfjfbzwnp5snx3-sm-3bf37086.webp",
    "position": 208,
-   "caption": "Help center domain settings with a subdomain URL field and a custom domain name field."
+   "caption": "Help center domain settings with a subdomain URL field and a custom domain name field.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp5ztmeywmafrchtsk-sm-9155a7cf.webp",
    "position": 209,
-   "caption": "Help center appearance settings with color configuration and image upload dropzones."
+   "caption": "Help center appearance settings with color configuration and image upload dropzones.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppw5tq4vygy68jpsmy-sm-b76a5f51.webp",
    "position": 210,
-   "caption": "Appearance settings with uploaded logos displayed for light and dark themes."
+   "caption": "Appearance settings with uploaded logos displayed for light and dark themes.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp99q8j11xagsksf1s-sm-48f90292.webp",
    "position": 211,
-   "caption": "Appearance settings showing disabled toggles for article copy and AI handoff actions."
+   "caption": "Appearance settings showing disabled toggles for article copy and AI handoff actions.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppr7z3kfaqtwvsxg5z-sm-645423b7.webp",
    "position": 212,
-   "caption": "Appearance settings showing enabled toggles for article copy actions and AI tools."
+   "caption": "Appearance settings showing enabled toggles for article copy actions and AI tools.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppr1z53ctp0gzz4qsb-sm-e31bd2df.webp",
    "position": 213,
-   "caption": "Customer inbox settings with customer and company access lists, recipients toggle and an empty custom form section."
+   "caption": "Customer inbox settings with customer and company access lists, recipients toggle and an empty custom form section.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppyqh6ysxw8qsa33a8-sm-724df6b9.webp",
    "position": 214,
-   "caption": "Empty form field creation form with name, field type select, placeholder and a required toggle."
+   "caption": "Empty form field creation form with name, field type select, placeholder and a required toggle.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp4d6bnad5dmeqzafc-sm-cd95dea4.webp",
    "position": 215,
-   "caption": "Form field creation filled with a Priority Level name, Dropdown type and a placeholder question."
+   "caption": "Form field creation filled with a Priority Level name, Dropdown type and a placeholder question.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppx6qxr1x68dmna854-sm-a77d9a2e.webp",
    "position": 216,
-   "caption": "Completed form field setup with the required toggle switched on before saving."
+   "caption": "Completed form field setup with the required toggle switched on before saving.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pph34wkxwtt8q1n76r-sm-4cb8f94d.webp",
    "position": 217,
-   "caption": "Dropdown options editor with two draggable default option labels, add action buttons and a delete section."
+   "caption": "Dropdown options editor with two draggable default option labels, add action buttons and a delete section.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppqm9jz6088s1zabm7-sm-957e7765.webp",
    "position": 218,
-   "caption": "Dropdown options editor with the first option renamed to Low and a second default option below."
+   "caption": "Dropdown options editor with the first option renamed to Low and a second default option below.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pper8k981kzteaae12-sm-47e90be0.webp",
    "position": 219,
-   "caption": "Option editor where the Low option has an action setting the thread priority to Low."
+   "caption": "Option editor where the Low option has an action setting the thread priority to Low.",
+   "types": [
+    "Edit",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppj7p278nhczxdd64a-sm-71539705.webp",
    "position": 220,
-   "caption": "Dropdown options Low and Urgent with actions setting priority and assigning urgent threads to an AI agent."
+   "caption": "Dropdown options Low and Urgent with actions setting priority and assigning urgent threads to an AI agent.",
+   "types": [
+    "Edit",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp2px707wgdva5g3pp-sm-bb290652.webp",
    "position": 221,
-   "caption": "Help center customer inbox settings with visibility overrides, recipients toggle and a custom form field list."
+   "caption": "Help center customer inbox settings with visibility overrides, recipients toggle and a custom form field list.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppxd1x5zp0j8z0v4bw-sm-6d865aa0.webp",
    "position": 222,
-   "caption": "Help center configuration page with a small menu open offering New article and New group options."
+   "caption": "Help center configuration page with a small menu open offering New article and New group options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp55zeytqt4ajpdh2y-sm-1d492333.webp",
    "position": 223,
-   "caption": "Blank new article editor with title placeholder, draft status dropdown and save changes button."
+   "caption": "Blank new article editor with title placeholder, draft status dropdown and save changes button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp0xagy9g7gr19942q-sm-944eeb8d.webp",
    "position": 224,
-   "caption": "Article editor with a typed title and empty body prompting to start writing or use slash commands."
+   "caption": "Article editor with a typed title and empty body prompting to start writing or use slash commands.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp59nwe9sqs3m2ted9-sm-7c6dbef1.webp",
    "position": 225,
-   "caption": "Article editor filled with headed sections of help text about orders, delivery and revisions."
+   "caption": "Article editor filled with headed sections of help text about orders, delivery and revisions.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp737mrses1gts2jrt-sm-8f647dd5.webp",
    "position": 226,
-   "caption": "Article editor with a status dropdown open showing Published and Draft options."
+   "caption": "Article editor with a status dropdown open showing Published and Draft options.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppt6rp8zr8s5fre08s-sm-85d1c2bd.webp",
    "position": 227,
-   "caption": "Article editor set to Published status with a Save and publish button in the header."
+   "caption": "Article editor set to Published status with a Save and publish button in the header.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppnmps3j3mbbq4v30m-sm-2c5fff3f.webp",
    "position": 228,
-   "caption": "Published help article about orders, delivery and revisions with saved changes and a disabled save button."
+   "caption": "Published help article about orders, delivery and revisions with saved changes and a disabled save button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppgtz4nsc1cnr7fy99-sm-4f033cef.webp",
    "position": 229,
-   "caption": "Create a new group dialog with an empty group name field over help center configuration settings."
+   "caption": "Create a new group dialog with an empty group name field over help center configuration settings.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppjz6spprc8cxzbqca-sm-43bbe010.webp",
    "position": 230,
-   "caption": "Create a new group dialog with a group name typed in, ready to save over help center settings."
+   "caption": "Create a new group dialog with a group name typed in, ready to save over help center settings.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppsnh5q5pwa3yrhzjs-sm-64df9a11.webp",
    "position": 231,
-   "caption": "Help center configuration with site name fields, description, custom code and a new article group in the sidebar."
+   "caption": "Help center configuration with site name fields, description, custom code and a new article group in the sidebar.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp6hg94yerj69n9pwt-sm-8a49d7bd.webp",
    "position": 232,
-   "caption": "Help center configuration with an expanded article group listing draft articles in the sidebar."
+   "caption": "Help center configuration with an expanded article group listing draft articles in the sidebar.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppr3b3a0fppmk3kj6t-sm-753920fe.webp",
    "position": 233,
-   "caption": "Help center article editor with an article being dragged into a group in the sidebar."
+   "caption": "Help center article editor with an article being dragged into a group in the sidebar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp7vb19q79pxnxhx0k-sm-b65eb720.webp",
    "position": 234,
-   "caption": "Help center article editor with the moved article now nested inside a group in the sidebar."
+   "caption": "Help center article editor with the moved article now nested inside a group in the sidebar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppnajyqjbfm2pnqdxr-sm-01e87bec.webp",
    "position": 235,
-   "caption": "Workspace switcher dropdown listing two workspaces and a create workspace option over the support inbox."
+   "caption": "Workspace switcher dropdown listing two workspaces and a create workspace option over the support inbox.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pphq1h8z89hny7es3g-sm-60a4ca70.webp",
    "position": 236,
-   "caption": "Support inbox in a new workspace with an inbox zero message and a trial upgrade prompt in the sidebar."
+   "caption": "Support inbox in a new workspace with an inbox zero message and a trial upgrade prompt in the sidebar.",
+   "types": [
+    "Empty State",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp0vcq4zn795v00q68-sm-2538206a.webp",
    "position": 237,
-   "caption": "Notifications panel slid out from the sidebar with an empty \"No notifications\" message over a thread list."
+   "caption": "Notifications panel slid out from the sidebar with an empty \"No notifications\" message over a thread list.",
+   "types": [
+    "Empty State",
+    "Notifications"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp3at7ha0x72j0jcy7-sm-e44e4926.webp",
    "position": 238,
-   "caption": "Get help menu opened from the sidebar with contact, keyboard shortcuts, docs and help center links."
+   "caption": "Get help menu opened from the sidebar with contact, keyboard shortcuts, docs and help center links.",
+   "types": [
+    "Action Option",
+    "Help and Support"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp829t4qgj1bmt9zyn-sm-62ae2141.webp",
    "position": 239,
-   "caption": "Help side panel on the Feedback tab with an empty text box asking how to improve the product."
+   "caption": "Help side panel on the Feedback tab with an empty text box asking how to improve the product.",
+   "types": [
+    "Feedback",
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppwn1sxpgawf22p7q7-sm-6cab39ee.webp",
    "position": 240,
-   "caption": "Help side panel Feedback tab with a typed message listing suggestions for the Slack integration setup."
+   "caption": "Help side panel Feedback tab with a typed message listing suggestions for the Slack integration setup.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppzenesydjw99dc6y0-sm-f22e5293.webp",
    "position": 241,
-   "caption": "Support thread inbox with a dark toast confirming the feedback was sent with a thank-you message."
+   "caption": "Support thread inbox with a dark toast confirming the feedback was sent with a thank-you message.",
+   "types": [
+    "Acknowledgement and Success",
+    "Feedback"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp2gzhxszkqhmtz4gr-sm-20715e1c.webp",
    "position": 242,
-   "caption": "Support inbox with a help chat widget popup offering to start a conversation or view past conversations."
+   "caption": "Support inbox with a help chat widget popup offering to start a conversation or view past conversations.",
+   "types": [
+    "Empty State",
+    "Help and Support"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp56yzgw8qmbkk1jsd-sm-3a658685.webp",
    "position": 243,
-   "caption": "Empty support chat widget with a message composer, formatting tools and a send button."
+   "caption": "Empty support chat widget with a message composer, formatting tools and a send button.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppp74z4eb7jaf6n6gq-sm-41569536.webp",
    "position": 244,
-   "caption": "Support chat widget with a typed question and an attached image file ready to send."
+   "caption": "Support chat widget with a typed question and an attached image file ready to send.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppbey1gyq4kdt1dawb-sm-0f45cfc2.webp",
    "position": 245,
-   "caption": "Support chat widget showing the sent question with an attached image in a new ticket thread."
+   "caption": "Support chat widget showing the sent question with an attached image in a new ticket thread.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp0gn8sttg2qnsqs8w-sm-ee277e7a.webp",
    "position": 246,
-   "caption": "Support chat widget with the user's question, attachments and an AI agent's reply."
+   "caption": "Support chat widget with the user's question, attachments and an AI agent's reply.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp440gq6ddvd38e0nk-sm-181cfc99.webp",
    "position": 247,
-   "caption": "Expanded support chat panel with the user's question, attachments and an AI agent's reply."
+   "caption": "Expanded support chat panel with the user's question, attachments and an AI agent's reply.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppsvmmx85vfp16x9pp-sm-c0eedac5.webp",
    "position": 248,
-   "caption": "Keyboard shortcuts side panel listing global and thread actions next to the support inbox."
+   "caption": "Keyboard shortcuts side panel listing global and thread actions next to the support inbox.",
+   "types": [
+    "Feature Info",
+    "Help and Support"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppzjb5a53y8xbbcvjn-sm-f1078bf2.webp",
    "position": 249,
-   "caption": "Support inbox with a user account menu open, offering offline and away status, preferences and logout."
+   "caption": "Support inbox with a user account menu open, offering offline and away status, preferences and logout.",
+   "types": [
+    "My Account and Profile",
+    "Action Option"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp9xahndqqg847cczn-sm-6526ee3b.webp",
    "position": 250,
-   "caption": "Support threads inbox with a top banner saying the user is offline and a Go online button."
+   "caption": "Support threads inbox with a top banner saying the user is offline and a Go online button.",
+   "types": [
+    "Notifications",
+    "Home"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp0xjpxa1ndyzj6esm-sm-69f684e9.webp",
    "position": 251,
-   "caption": "Preferences settings with toggles for keyboard shortcuts, workflow, timestamps and speech to text."
+   "caption": "Preferences settings with toggles for keyboard shortcuts, workflow, timestamps and speech to text.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppg92tw6afa0fge7jp-sm-4e646aef.webp",
    "position": 252,
-   "caption": "Profile settings with a profile picture upload button and full name and public name fields."
+   "caption": "Profile settings with a profile picture upload button and full name and public name fields.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppb1bt58rz4db1e89h-sm-7bf86b79.webp",
    "position": 253,
-   "caption": "Working hours schedule with an away mode toggle, weekday chips, timezone picker and daily time ranges."
+   "caption": "Working hours schedule with an away mode toggle, weekday chips, timezone picker and daily time ranges.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp11yxnf510acx3p7m-sm-ed0c5a65.webp",
    "position": 254,
-   "caption": "Appearance settings with system, light and dark theme previews and sound effect options."
+   "caption": "Appearance settings with system, light and dark theme previews and sound effect options.",
+   "types": [
+    "Settings and Preferences",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Radio Button",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp4rfvgjyswxv6ep0e-sm-803f29ae.webp",
    "position": 255,
-   "caption": "Email signature settings with a multiline text area and a Save button."
+   "caption": "Email signature settings with a multiline text area and a Save button.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp81epe8b1a9ykhby9-sm-d787e5e5.webp",
    "position": 256,
-   "caption": "Email notification settings with toggles for new threads, replies, mentions and assignment changes."
+   "caption": "Email notification settings with toggles for new threads, replies, mentions and assignment changes.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Switch",
+    "Divider"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pphaz061fbh54xc51r-sm-c1240320.webp",
    "position": 257,
-   "caption": "Profile settings with a photo, upload and delete buttons, and full name and public name fields."
+   "caption": "Profile settings with a photo, upload and delete buttons, and full name and public name fields.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppxqp1zvag4cyycmrf-sm-644cb7b4.webp",
    "position": 258,
-   "caption": "Profile settings with the full name blurred and the public name changed to Smith A."
+   "caption": "Profile settings with the full name blurred and the public name changed to Smith A.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppbszaprzxsdvpd7x5-sm-4ad9b2bc.webp",
    "position": 259,
-   "caption": "Working hours settings with an away mode toggle, weekday chips, timezone menu and 9 to 5 time fields."
+   "caption": "Working hours settings with an away mode toggle, weekday chips, timezone menu and 9 to 5 time fields.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp5fp4yftwmc7e0wgs-sm-f7e6faa8.webp",
    "position": 260,
-   "caption": "Working hours schedule with Wednesday to Friday hours changed to 07.00 to 12.00."
+   "caption": "Working hours schedule with Wednesday to Friday hours changed to 07.00 to 12.00.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp72506x7dx1nx7knm-sm-09d5f929.webp",
    "position": 261,
-   "caption": "Working hours schedule with Wednesday set to 07.00–12.00 and Thursday and Friday kept at 09.00–17.00."
+   "caption": "Working hours schedule with Wednesday set to 07.00–12.00 and Thursday and Friday kept at 09.00–17.00.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pppeqjmq1czpdfs4c9-sm-a6ccc8d1.webp",
    "position": 262,
-   "caption": "Appearance and sounds settings with System, Light and Dark theme cards and sound effect toggles."
+   "caption": "Appearance and sounds settings with System, Light and Dark theme cards and sound effect toggles.",
+   "types": [
+    "Settings and Preferences",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppcfzpqmtnbhxhg5hd-sm-faa51e58.webp",
    "position": 263,
-   "caption": "Support thread inbox in dark mode, with priority and status columns and a sidebar of status filters."
+   "caption": "Support thread inbox in dark mode, with priority and status columns and a sidebar of status filters.",
+   "types": [
+    "Home",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppsacw51da48qn7tz0-sm-a3bee212.webp",
    "position": 264,
-   "caption": "Support thread with an email reply and an internal note, between a thread list and a details panel."
+   "caption": "Support thread with an email reply and an internal note, between a thread list and a details panel.",
+   "types": [
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp3fwfq488pma9hq8z-sm-87878d0e.webp",
    "position": 265,
-   "caption": "Workflow builder canvas with connected if/else and action nodes and a searchable block library panel."
+   "caption": "Workflow builder canvas with connected if/else and action nodes and a searchable block library panel.",
+   "types": [
+    "Edit",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppd9ryap3vgrwvp6km-sm-162dc727.webp",
    "position": 266,
-   "caption": "AI agent overview with a thread participation donut chart, handoff breakdown and knowledge sources."
+   "caption": "AI agent overview with a thread participation donut chart, handoff breakdown and knowledge sources.",
+   "types": [
+    "Charts",
+    "Dashboard",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp19r1twm71vtdjxys-sm-96304229.webp",
    "position": 267,
-   "caption": "Support reporting with queue size line chart, response time stats and daily thread volume bar charts."
+   "caption": "Support reporting with queue size line chart, response time stats and daily thread volume bar charts.",
+   "types": [
+    "Charts",
+    "Dashboard",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppy360xhdrzz49e37z-sm-20e28bb0.webp",
    "position": 268,
-   "caption": "Email signature settings with a text box holding a signature and a Save button."
+   "caption": "Email signature settings with a text box holding a signature and a Save button.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppjzw65j5mva1etv77-sm-4f872621.webp",
    "position": 269,
-   "caption": "Email signature settings with a green Done check beside the Save button after saving."
+   "caption": "Email signature settings with a green Done check beside the Save button after saving.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppsb1krk9r4tgbvfk5-sm-7adc9ae8.webp",
    "position": 270,
-   "caption": "Login card with an email field, SSO button and a Google sign-in option tagged as last used."
+   "caption": "Login card with an email field, SSO button and a Google sign-in option tagged as last used.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp2kvabb0v9tb5hxgr-sm-2f0d5927.webp",
    "position": 271,
-   "caption": "Settings overview with a sidebar menu, a settings search field and a grid of workspace and workflow cards."
+   "caption": "Settings overview with a sidebar menu, a settings search field and a grid of workspace and workflow cards.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp7wez4vg4jn4a2p9n-sm-171688e9.webp",
    "position": 272,
-   "caption": "General workspace settings form with logo upload, workspace ID, public and internal names and domain names."
+   "caption": "General workspace settings form with logo upload, workspace ID, public and internal names and domain names.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pprqq9mbesdaag3w0f-sm-79505bc9.webp",
    "position": 273,
-   "caption": "Team members list with role counts, active and invited tabs, a member search field and an invite button."
+   "caption": "Team members list with role counts, active and invited tabs, a member search field and an invite button.",
+   "types": [
+    "Settings and Preferences",
+    "Invite Teammates"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pps3qex4nzd9gycgq3-sm-70debe5c.webp",
    "position": 274,
-   "caption": "Roles list describing owner, admin, support and viewer permissions with an upgrade prompt for custom roles."
+   "caption": "Roles list describing owner, admin, support and viewer permissions with an upgrade prompt for custom roles.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppazh9ev81js2yjg3z-sm-f1f401b3.webp",
    "position": 275,
-   "caption": "Workspace notification settings listing Slack channels and an empty Discord section with a setup button."
+   "caption": "Workspace notification settings listing Slack channels and an empty Discord section with a setup button.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppyzz9mhhcs4gbhwwd-sm-b59e6b66.webp",
    "position": 276,
-   "caption": "Billing page showing the current plan, billing portal, change and cancel buttons and subscription line items."
+   "caption": "Billing page showing the current plan, billing portal, change and cancel buttons and subscription line items.",
+   "types": [
+    "Billing",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppkwdjjp12hfv8y31s-sm-510d6536.webp",
    "position": 277,
-   "caption": "Support channel integrations with large Slack and email cards and a grid of other channels to set up."
+   "caption": "Support channel integrations with large Slack and email cards and a grid of other channels to set up.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppnentka067sqb0c8t-sm-edc269a9.webp",
    "position": 278,
-   "caption": "Workflow settings for sticky assignment, automatic assignment, away mode and status, each with a dropdown."
+   "caption": "Workflow settings for sticky assignment, automatic assignment, away mode and status, each with a dropdown.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppgjc7ejc6vm8a2vxn-sm-01ef6e9b.webp",
    "position": 279,
-   "caption": "Labels settings page with active and all labels toggle, a draggable label list and add buttons."
+   "caption": "Labels settings page with active and all labels toggle, a draggable label list and add buttons.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Side Navigation"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pprdpf456m91ccre55-sm-bd7c46ce.webp",
    "position": 280,
-   "caption": "Snippets settings with a search field, a new snippet button and a list of reusable message templates."
+   "caption": "Snippets settings with a search field, a new snippet button and a list of reusable message templates.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Side Navigation"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppzee7631en34ge1zw-sm-65bc2786.webp",
    "position": 281,
-   "caption": "Tiers settings listing Free and VIP customer tiers with entity counts and a new tier button."
+   "caption": "Tiers settings listing Free and VIP customer tiers with entity counts and a new tier button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Side Navigation"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppfjjvrqyqwccb3cdz-sm-44ef82e9.webp",
    "position": 282,
-   "caption": "Empty auto-responses settings page with an icon, short message and a new auto-response button."
+   "caption": "Empty auto-responses settings page with an icon, short message and a new auto-response button.",
+   "types": [
+    "Settings and Preferences",
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppjvzbfdfxav62g76f-sm-896802b9.webp",
    "position": 283,
-   "caption": "Empty customer groups page with an icon, explanation text and a new group button."
+   "caption": "Empty customer groups page with an icon, explanation text and a new group button.",
+   "types": [
+    "Settings and Preferences",
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp58zf20btnstasqcz-sm-389051a8.webp",
    "position": 284,
-   "caption": "Customer cards settings with a reorderable card list, documentation link and a customer ID preview panel."
+   "caption": "Customer cards settings with a reorderable card list, documentation link and a customer ID preview panel.",
+   "types": [
+    "Settings and Preferences",
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppn1hz2kn2nzq65t76-sm-cb09b9a8.webp",
    "position": 285,
-   "caption": "Workspace general settings with logo upload, workspace ID, public and internal names, and domain list."
+   "caption": "Workspace general settings with logo upload, workspace ID, public and internal names, and domain list.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppvap3y3a93a2rmnej-sm-ff2c2255.webp",
    "position": 286,
-   "caption": "Workspace general settings with a new domain added and an unsaved changes note beside Save."
+   "caption": "Workspace general settings with a new domain added and an unsaved changes note beside Save.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp8463gb56qvn625qg-sm-543fc619.webp",
    "position": 287,
-   "caption": "Workspace general settings with a green Workspace updated confirmation next to the Save button."
+   "caption": "Workspace general settings with a green Workspace updated confirmation next to the Save button.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppa1fwfykmktr7tfkw-sm-cac63e10.webp",
    "position": 288,
-   "caption": "Invite members form with an email field, role choices from owner to viewer, and a disabled Send invite button."
+   "caption": "Invite members form with an email field, role choices from owner to viewer, and a disabled Send invite button.",
+   "types": [
+    "Invite Teammates"
+   ],
+   "elements": [
+    "Radio Button",
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp6cds26q27s2r4y86-sm-bf999d89.webp",
    "position": 289,
-   "caption": "Invite members form with an email entered and role options not yet selected."
+   "caption": "Invite members form with an email entered and role options not yet selected.",
+   "types": [
+    "Invite Teammates"
+   ],
+   "elements": [
+    "Radio Button",
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp52k90r3rsja4y9mq-sm-6149b81b.webp",
    "position": 290,
-   "caption": "Invite form with the viewer role selected, a free viewer seat note, and an enabled Send invite button."
+   "caption": "Invite form with the viewer role selected, a free viewer seat note, and an enabled Send invite button.",
+   "types": [
+    "Invite Teammates",
+    "Select",
+    "Set"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp3patfykknpag3f56-sm-bdff2f9b.webp",
    "position": 291,
-   "caption": "Members list on the Invited tab showing two pending invites with more menus and pagination."
+   "caption": "Members list on the Invited tab showing two pending invites with more menus and pagination.",
+   "types": [
+    "Invite Teammates",
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Badge",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp9bgc2bvjrc8f7vcp-sm-dbe612e3.webp",
    "position": 292,
-   "caption": "Billing settings with a cancel plan confirmation dialog warning about losing paid features."
+   "caption": "Billing settings with a cancel plan confirmation dialog warning about losing paid features.",
+   "types": [
+    "Confirmation",
+    "Cancel"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppgz3bfpctqx0kwybh-sm-fb1ec40f.webp",
    "position": 293,
-   "caption": "Billing page with subscription phases and a toast confirming the plan has been cancelled."
+   "caption": "Billing page with subscription phases and a toast confirming the plan has been cancelled.",
+   "types": [
+    "Acknowledgement and Success",
+    "Billing"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp1z774qq1wkqwr0k0-sm-fa8e585b.webp",
    "position": 294,
-   "caption": "Create new label form with a name field, AI toggle and an AI description text area."
+   "caption": "Create new label form with a name field, AI toggle and an AI description text area.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppjf9sak63jtyfr0hs-sm-876bd422.webp",
    "position": 295,
-   "caption": "Create label form with an icon picker popover showing a grid of label icons."
+   "caption": "Create label form with an icon picker popover showing a grid of label icons.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppdmes3qnb6wg42hgs-sm-f8b26440.webp",
    "position": 296,
-   "caption": "Create new label form with a truck icon selected and the label name field still empty."
+   "caption": "Create new label form with a truck icon selected and the label name field still empty.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pppt5tswy25xywfxkt-sm-9ee20ae4.webp",
    "position": 297,
-   "caption": "Create new label form with the name Shipping entered and the create button enabled."
+   "caption": "Create new label form with the name Shipping entered and the create button enabled.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppy8gy21p5jbf4v62s-sm-86995aa3.webp",
    "position": 298,
-   "caption": "Create label form filled with the Shipping name and an AI description explaining when to apply it."
+   "caption": "Create label form filled with the Shipping name and an AI description explaining when to apply it.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppg8tw9j59br3hesqt-sm-031af986.webp",
    "position": 299,
-   "caption": "Edit label page with name, copyable label ID, AI settings toggle and an archive label section."
+   "caption": "Edit label page with name, copyable label ID, AI settings toggle and an archive label section.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppwgeqxcc69r3g8gev-sm-f2393347.webp",
    "position": 300,
-   "caption": "Empty add snippet form with name field, group dropdown and content box beside a settings sidebar."
+   "caption": "Empty add snippet form with name field, group dropdown and content box beside a settings sidebar.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppey9mts1p86tzdxm7-sm-2c530bf6.webp",
    "position": 301,
-   "caption": "Add snippet form with the name Shipping Update entered and an empty content box."
+   "caption": "Add snippet form with the name Shipping Update entered and an empty content box.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp5qr5cas85zjn4d96-sm-2e7ee005.webp",
    "position": 302,
-   "caption": "Add snippet form filled with a shipping update message using dynamic variables like customer name."
+   "caption": "Add snippet form filled with a shipping update message using dynamic variables like customer name.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp1h2zapy4jp53sja2-sm-ad34a170.webp",
    "position": 303,
-   "caption": "Snippets list with three saved reply templates, a search field and a new snippet button."
+   "caption": "Snippets list with three saved reply templates, a search field and a new snippet button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp47f83q7p33wyerp3-sm-1741e0a8.webp",
    "position": 304,
-   "caption": "Snippets list with an open menu offering edit snippet and delete snippet options."
+   "caption": "Snippets list with an open menu offering edit snippet and delete snippet options.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp97hz23eym33d4xdm-sm-594ec069.webp",
    "position": 305,
-   "caption": "Delete snippet dialog warning the template can't be used again, with red delete and cancel buttons."
+   "caption": "Delete snippet dialog warning the template can't be used again, with red delete and cancel buttons.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppgj916d6hse42mdvp-sm-b508d548.webp",
    "position": 306,
-   "caption": "Snippets list now showing two remaining templates after one was deleted."
+   "caption": "Snippets list now showing two remaining templates after one was deleted.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp48p0y3p8v8mdknq0-sm-010212ad.webp",
    "position": 307,
-   "caption": "Empty create tier form with name, external ID, default priority, company search and an SLA upgrade box."
+   "caption": "Empty create tier form with name, external ID, default priority, company search and an SLA upgrade box.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp0sw9qd1ea5z344tj-sm-a7bb60f6.webp",
    "position": 308,
-   "caption": "Create tier form with a color picker popover open next to the tier name field."
+   "caption": "Create tier form with a color picker popover open next to the tier name field.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Color Picker",
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppd3g480ks64ptgkrp-sm-2f2facf6.webp",
    "position": 309,
-   "caption": "Create tier form after picking a new orange color for the tier icon, with empty fields."
+   "caption": "Create tier form after picking a new orange color for the tier icon, with empty fields.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppaeq4mhr6er7yg8hy-sm-4593da51.webp",
    "position": 310,
-   "caption": "Create tier form filled with the name Premium Customer and its external ID, with the create button active."
+   "caption": "Create tier form filled with the name Premium Customer and its external ID, with the create button active.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppa3j4j6xkf1evjz0h-sm-e36cfe9b.webp",
    "position": 311,
-   "caption": "Create tier form with the default priority changed to Urgent, shown with a red badge."
+   "caption": "Create tier form with the default priority changed to Urgent, shown with a red badge.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppmdghzj4eqwbv6bfx-sm-2db514a6.webp",
    "position": 312,
-   "caption": "Create tier form with a company added to the tier under a Companies list, ready to create."
+   "caption": "Create tier form with a company added to the tier under a Companies list, ready to create.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppy928gtwspwxdjaq5-sm-1c854b85.webp",
    "position": 313,
-   "caption": "Tiers settings list showing Free, Premium Customer and VIP tiers with entity counts and a New tier button."
+   "caption": "Tiers settings list showing Free, Premium Customer and VIP tiers with entity counts and a New tier button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppe5zb4j4v21fydk8m-sm-9387c976.webp",
    "position": 314,
-   "caption": "Auto-response edit form with an enabled toggle, name and message fields, channel checkboxes and empty conditions."
+   "caption": "Auto-response edit form with an enabled toggle, name and message fields, channel checkboxes and empty conditions.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Checkbox",
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppr6bbxzbmwb2p4srm-sm-484c2536.webp",
    "position": 315,
-   "caption": "Auto-response edit form with the name field being changed, default message and all reply channels checked."
+   "caption": "Auto-response edit form with the name field being changed, default message and all reply channels checked.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppetfe880kk8tf4vqt-sm-51b421bc.webp",
    "position": 316,
-   "caption": "Auto-response message editor filled with a templated reply using customer name and ticket ID variables."
+   "caption": "Auto-response message editor filled with a templated reply using customer name and ticket ID variables.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp0jrmrv61tg7vg3yw-sm-cfae4872.webp",
    "position": 317,
-   "caption": "Auto-response form with conditions added for a Free tier and Low priority, plus channel checkboxes."
+   "caption": "Auto-response form with conditions added for a Free tier and Low priority, plus channel checkboxes.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppzycxcj0cy01p4b90-sm-5712c765.webp",
    "position": 318,
-   "caption": "Completed auto-response form with tier and priority conditions and a Done confirmation beside Save."
+   "caption": "Completed auto-response form with tier and priority conditions and a Done confirmation beside Save.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp42fskmpm33phadya-sm-e9a547b4.webp",
    "position": 319,
-   "caption": "Create customer group form with name field, icon button, API key field and disabled create button."
+   "caption": "Create customer group form with name field, icon button, API key field and disabled create button.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppaeahcg88rta4nfq6-sm-0a74d958.webp",
    "position": 320,
-   "caption": "Color picker popover with preset color swatches and hex value open over a create customer group form."
+   "caption": "Color picker popover with preset color swatches and hex value open over a create customer group form.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Color Picker",
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppe7yfre3qbrmahzzp-sm-62b7438f.webp",
    "position": 321,
-   "caption": "Create customer group form showing a red icon after picking a color, with empty name and key fields."
+   "caption": "Create customer group form showing a red icon after picking a color, with empty name and key fields.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp7ybstjg2nhfpqwwk-sm-cc693603.webp",
    "position": 322,
-   "caption": "Create customer group form with name and key filled in and an active create group button."
+   "caption": "Create customer group form with name and key filled in and an active create group button.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppbdesaq9c6vptcv86-sm-4036843c.webp",
    "position": 323,
-   "caption": "Edit customer group form with name, key, copyable group ID, save changes and delete group buttons."
+   "caption": "Edit customer group form with name, key, copyable group ID, save changes and delete group buttons.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppxr79twp6dwy3xn6t-sm-9dd288b2.webp",
    "position": 324,
-   "caption": "Customer groups settings list with one newly created group row and a new group button."
+   "caption": "Customer groups settings list with one newly created group row and a new group button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppdmh1tb437jwpeq88-sm-5c81aafc.webp",
    "position": 325,
-   "caption": "Empty customer card form with title, key, cache time and URL fields plus an add header button."
+   "caption": "Empty customer card form with title, key, cache time and URL fields plus an add header button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppb9cfnhdtmfcwfns6-sm-137c8c8f.webp",
    "position": 326,
-   "caption": "Customer card form filled with a Delivery Status title, key and an endpoint URL."
+   "caption": "Customer card form filled with a Delivery Status title, key and an endpoint URL.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppn98y1mgne436dtan-sm-e4feae91.webp",
    "position": 327,
-   "caption": "Customer card form with an added request header block for name and value, and a delete option."
+   "caption": "Customer card form with an added request header block for name and value, and a delete option.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp2j1gqwck4jb9m0k8-sm-b6de3c59.webp",
    "position": 328,
-   "caption": "Customer card form with an Authorization bearer header filled in and a Create card button."
+   "caption": "Customer card form with an Authorization bearer header filled in and a Create card button.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppd9me0sx8edxat5c6-sm-1b5224ee.webp",
    "position": 329,
-   "caption": "Draggable customer cards list beside a preview panel showing an error loading the new card."
+   "caption": "Draggable customer cards list beside a preview panel showing an error loading the new card.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppdsvw206w4g5zz32z-sm-9a46aa97.webp",
    "position": 330,
-   "caption": "Login card with an email field, SSO button and Google sign-in marked as last used."
+   "caption": "Login card with an email field, SSO button and Google sign-in marked as last used.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field",
+    "Divider"
+   ]
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppw0k0nb463xfpvf3j-sm-1484dd32.webp",
    "position": 331,
-   "caption": "Organization picker listing two workspaces to choose from before continuing."
+   "caption": "Organization picker listing two workspaces to choose from before continuing.",
+   "types": [
+    "Login",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppahkw4w1bc6bmgya6-sm-0ef1143c.webp",
    "position": 332,
-   "caption": "Support inbox listing customer threads with priorities, labels and a status sidebar."
+   "caption": "Support inbox listing customer threads with priorities, labels and a status sidebar.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Table"
+   ]
   }
  ]
 }
