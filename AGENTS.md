@@ -8,6 +8,10 @@ A design reference library: **5,627 designs** (1,147 images, 4,480 videos) acros
 
 Use it to find visual references for UI work, such as "dark-mode fintech dashboards", "onboarding flows on mobile" or "hover effects on cards". Search the data and read the descriptions, captions and tags first, then open only the media you need.
 
+## MCP server
+
+If your client has the `ui-catalogue` MCP server (registered by [.mcp.json](.mcp.json) inside this repo; see [mcp/README.md](mcp/README.md)), prefer its tools: `search_designs`, `search_screens`, `get_app`, `similar_designs` and `view_images` cover the recipes below and return images you can look at directly.
+
 ## Where to look
 
 | Need | Read |
