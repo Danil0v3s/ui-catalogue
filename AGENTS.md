@@ -10,7 +10,7 @@ Use it to find visual references for UI work, such as "dark-mode fintech dashboa
 
 ## MCP server
 
-If your client has the `ui-catalogue` MCP server (registered by [.mcp.json](.mcp.json) inside this repo; see [mcp/README.md](mcp/README.md)), prefer its tools: `search_designs`, `search_screens`, `search_flows`, `get_app`, `similar_designs` and `view_images` cover the recipes below and return images you can look at directly. Search takes plain sentences ("a screen where the user picks a subscription plan") and app names ("Spotify onboarding").
+If your client has the `ui-catalogue` MCP server (registered by [.mcp.json](.mcp.json) inside this repo; see [mcp/README.md](mcp/README.md)), prefer its tools: `search_designs`, `search_screens`, `search_flows`, `get_app`, `similar_designs` and `view_images` cover the recipes below and return images you can look at directly. `make_board` lays results out as an HTML file for the user to look at. Search takes plain sentences ("a screen where the user picks a subscription plan") and app names ("Spotify onboarding").
 
 ## Where to look
 

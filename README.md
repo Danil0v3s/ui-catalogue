@@ -51,8 +51,9 @@ Then ask things like:
 - *"Use ui-catalogue to show me how Duolingo, Headspace and Cal AI design their paywalls."*
 - *"Walk me through Airbnb's checkout flow."*
 - *"Find dark-mode fintech dashboards and show me the best three."*
+- *"Make me a board of three cancel-subscription flows so I can compare them."*
 
-The agent searches in plain language across designs, app screens and whole flows, looks at the images, and credits each one. **[Setup for Claude Desktop, Cursor, VS Code, Windsurf, Codex, T3 Code and Windows →](mcp/README.md#install)** Inside a clone, `.mcp.json` already registers it for Claude Code.
+The agent searches in plain language across designs, app screens and whole flows, looks at the images, and credits each one. It can also lay the results out as an HTML board you can open in a browser, or see right in the chat in apps that render HTML, such as T3 Code. **[Setup for Claude Desktop, Cursor, VS Code, Windsurf, Codex, T3 Code and Windows →](mcp/README.md#install)** Inside a clone, `.mcp.json` already registers it for Claude Code.
 
 ## For AI agents
 

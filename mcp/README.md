@@ -137,6 +137,7 @@ Ask your agent things like:
 - *"Show me three different ways apps handle cancelling a subscription."*
 - *"I like this card hover effect, find more like it."*
 - *"I'm designing a settings page for a fintech app. Find references and tell me what they have in common."*
+- *"Make me a board of three cancel-subscription flows so I can compare them."*
 
 The agent searches, then calls `view_images` to look at the results before it answers. Name the catalogue (*"use ui-catalogue…"*) if it doesn't pick the tools up on its own.
 
@@ -152,9 +153,10 @@ The agent searches, then calls `view_images` to look at the results before it an
 | `list_apps` | The 192 apps, with platform, screen count and main flows |
 | `get_app` | One app's screens in order, with captions and screen types, so you can follow its flows |
 | `view_images` | Up to 8 images at once (design ids or media paths), each labelled with its credit. Videos come back as their poster frame plus the video URL |
+| `make_board` | Lays out a search's results, or screens and designs the agent picked, as an HTML board (see below) |
 | `list_filters` | Sections, categories, tags and screen types with counts, for exact filter values |
 
-Every tool is read-only.
+Every tool is read-only except `make_board`, which writes a new HTML file each time and never overwrites one.
 
 ## How search reads a query
 
@@ -175,6 +177,18 @@ Clients that support [MCP Apps](https://modelcontextprotocol.io/docs/extensions/
 
 The view is [`gallery.html`](gallery.html), one file with no dependencies, served as `ui://ui-catalogue/gallery.html`. It has only been tested against a mock host, so report anything that looks off in a real client. `UI_CATALOGUE_UI=1` turns the view on for clients that don't announce the extension.
 
+## Boards
+
+`make_board` turns references into one HTML page you can look at, which works in every client:
+
+- **Flows** become numbered strips, one per app, with the steps that matched the query outlined.
+- **Screens and designs** become a grid with captions, screen types, credits, and links to the original post and any video.
+- Clicking a picture enlarges it. The page follows the system's light or dark mode, or the host's theme when the host provides one.
+
+The agent either re-runs a search (`tool` and the same `args`, so the board shows exactly the results it saw) or passes the screens and designs it picked (`items`). Images are embedded, so a board works offline and can be sent to someone. A board of 10 screens is about 0.5 MB; 8 long onboarding flows (133 screens) come to about 10 MB.
+
+Boards go to `~/.cache/ui-catalogue-mcp/boards/` (`UI_CATALOGUE_BOARDS` changes this), and the tool returns the file's path. Apps that render HTML in the chat can show the board right there; T3 Code does. Elsewhere, the agent gives you the path to open in a browser. Deleting the cache to update the data also deletes your boards.
+
 ## Settings
 
 | Environment variable | Default | Does |
@@ -184,6 +198,7 @@ The view is [`gallery.html`](gallery.html), one file with no dependencies, serve
 | `UI_CATALOGUE_CACHE` | `~/.cache/ui-catalogue-mcp` | Where downloaded indexes and images are kept |
 | `UI_CATALOGUE_REPO` | `Danil0v3s/ui-catalogue` | GitHub repo to read from in remote mode |
 | `UI_CATALOGUE_UI` | unset | `1` sends the gallery view even if the client doesn't announce MCP Apps |
+| `UI_CATALOGUE_BOARDS` | `~/.cache/ui-catalogue-mcp/boards` | Where `make_board` writes boards |
 
 Check what it loads with `python3 mcp/server.py --check`.
 

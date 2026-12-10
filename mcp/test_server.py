@@ -9,15 +9,18 @@ import os
 import re
 import subprocess
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
 SERVER = Path(__file__).resolve().parent / "server.py"
+BOARDS = tempfile.TemporaryDirectory(prefix="ui-catalogue-boards-")
 
 
 class MCPClient:
     def __init__(self):
         env = {k: v for k, v in os.environ.items() if k != "UI_CATALOGUE_UI"}
+        env["UI_CATALOGUE_BOARDS"] = BOARDS.name
         self.proc = subprocess.Popen([sys.executable, str(SERVER)], stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True, env=env)
         self.next_id = 0
 
@@ -65,7 +68,7 @@ class ServerTest(unittest.TestCase):
 
     def test_tools_list(self):
         names = {t["name"] for t in self.c.request("tools/list")["result"]["tools"]}
-        self.assertEqual(names, {"search_designs", "get_design", "similar_designs", "search_screens", "search_flows", "list_apps", "get_app", "view_images", "list_filters"})
+        self.assertEqual(names, {"search_designs", "get_design", "similar_designs", "search_screens", "search_flows", "list_apps", "get_app", "view_images", "make_board", "list_filters"})
 
     def test_unknown_method(self):
         self.assertEqual(self.c.request("resources/list")["error"]["code"], -32601)
@@ -157,6 +160,37 @@ class ServerTest(unittest.TestCase):
             self.assertGreaterEqual(len(pos), 3)
             self.assertTrue(any(s["match"] for s in f["screens"]))
         self.assertEqual(len({f["app_id"] for f in r["flows"]}), 3)
+
+    def test_make_board_from_flows(self):
+        r = self.c.call_json("make_board", tool="search_flows", args={"query": "cancel subscription", "limit": 2})
+        path = Path(r["path"])
+        self.assertEqual(os.path.realpath(path.parent), os.path.realpath(BOARDS.name))
+        page = path.read_text()
+        self.assertEqual(r["flows"], 2)
+        self.assertEqual(page.count('class="flow"'), 2)
+        self.assertEqual(page.count('<img src="'), r["items"])
+        self.assertEqual(page.count("data:image/"), r["items"])  # embedded, so it works offline
+        self.assertIn("App screens belong to", page)
+
+    def test_make_board_from_items(self):
+        shot = self.c.call_json("search_screens", query="paywall", limit=1)["results"][0]["path"]
+        design = self.c.call_json("search_designs", query="pricing", limit=1)["results"][0]
+        r = self.c.call_json("make_board", items=[shot, design["id"], "nope"], title="My <picks>")
+        page = Path(r["path"]).read_text()
+        self.assertEqual(r["items"], 2)
+        self.assertIn("nope", r["notes"][0])
+        self.assertIn("My &lt;picks&gt;", page)
+        self.assertNotIn("My <picks>", page)
+        self.assertIn(design["creator"]["name"], page)
+        again = self.c.call_json("make_board", items=[shot], title="My <picks>")
+        self.assertNotEqual(again["path"], r["path"])  # never overwrites
+
+    def test_make_board_errors(self):
+        for args in ({}, {"tool": "search_screens", "args": {"query": "x"}, "items": ["y"]}, {"tool": "search_screens", "args": {}},
+                     {"tool": "view_images", "args": {}}, {"items": ["nope"]}, {"tool": "search_screens", "args": "not json"}):
+            r = self.c.call("make_board", **args)
+            self.assertTrue(r.get("isError"), args)
+            self.assertNotIn("internal error", r["content"][0]["text"])
 
     def test_no_gallery_without_ui_extension(self):
         tools = self.c.request("tools/list")["result"]["tools"]

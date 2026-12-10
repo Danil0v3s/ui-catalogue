@@ -448,6 +448,8 @@ def load(requests, env=None, label="local"):
 
 
 def main():
+    boards = tempfile.TemporaryDirectory(prefix="ui-catalogue-boards-")  # fuzzed make_board calls write here
+    os.environ["UI_CATALOGUE_BOARDS"] = boards.name
     ap = argparse.ArgumentParser()
     ap.add_argument("--quick", action="store_true", help="smaller samples")
     ap.add_argument("--remote", action="store_true", help="also load-test GitHub mode (downloads ~5 MB)")

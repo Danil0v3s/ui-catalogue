@@ -22,6 +22,7 @@ Data source, in order:
 import base64
 import bisect
 import gzip
+import html
 import json
 import math
 import os
@@ -59,6 +60,7 @@ Typical flow:
 - App screens: search_screens finds screens by what they show, across every app ("paywall with annual plan", "2fa code entry", "spotify onboarding"). Write queries the way you'd describe the screen; app names and platform words in the query are understood. search_flows returns whole sequences (onboarding, checkout, cancelling a subscription) as ordered screens. get_app walks one app end to end.
 - Designs: search_designs (free text plus section/category/tag filters; list_filters gives valid values). similar_designs finds more like one you liked.
 - Look before you recommend: captions are good, but view_images shows the real thing. Videos are viewed through their poster frame; give the user the video url to watch it.
+- Show the user: make_board lays out a search's results (or references you picked) as an HTML file with the images embedded. If your app renders HTML files in the chat, show it there; otherwise give the user the path. Offer one when the user is comparing several screens, flows or designs.
 
 Attribution: none of this work belongs to the catalogue. When you use or cite a design, credit creator.name and link source_url (or creator.url). App screens belong to the company that makes the app."""
 
@@ -840,6 +842,16 @@ def validate(tool, args):
                 v = v.strip().lower() in ("true", "1", "yes")
             if not isinstance(v, bool):
                 raise ToolError(f"{key} must be true or false")
+        elif typ == "object":
+            if isinstance(v, str):
+                try:
+                    v = json.loads(v)
+                except ValueError:
+                    pass
+            if not isinstance(v, dict):
+                raise ToolError(f"{key} must be a JSON object")
+            if len(dumps(v)) > 4 * MAX_STRING:
+                raise ToolError(f"{key} is too long")
         elif typ == "array":
             if isinstance(v, str):
                 v = [v]
@@ -1250,6 +1262,245 @@ def tool_view_images(cat, args):
     return content
 
 
+# ---------------------------------------------------------------- boards
+
+BOARD_TOOLS = ["search_screens", "search_flows", "get_app", "search_designs", "similar_designs"]
+MAX_BOARD_IMAGES = 200
+
+BOARD_CSS = """
+:root{--b-bg:#fff;--b-fg:#111;--b-muted:#6b6b6b;--b-border:#e3e3e3;--b-card:#f6f6f6;--b-accent:#2f6fed}
+@media (prefers-color-scheme:dark){:root{--b-bg:#111;--b-fg:#eee;--b-muted:#9a9a9a;--b-border:#2c2c2c;--b-card:#1b1b1b;--b-accent:#6d9bff}}
+*{box-sizing:border-box}
+@media (min-width:900px){body{padding:24px 32px}}
+body{margin:0;background:var(--background,var(--b-bg));color:var(--foreground,var(--b-fg));font:14px/1.4 var(--font-sans,system-ui,-apple-system,sans-serif)}
+a{color:inherit}
+h1{margin:0;font-size:18px} h2{margin:0;font-size:15px}
+.sub,.meta,.credit,figcaption,footer{color:var(--muted-foreground,var(--b-muted))}
+.sub{margin:4px 0 18px;font-size:12px}
+.shot{border:1px solid var(--border,var(--b-border));border-radius:var(--radius,8px);overflow:hidden;background:var(--card,var(--b-card));display:flex;align-items:center;justify-content:center;position:relative}
+.shot img{max-width:100%;max-height:100%;display:block;cursor:zoom-in}
+.hit .shot{border-color:var(--primary,var(--b-accent));box-shadow:0 0 0 1px var(--primary,var(--b-accent))}
+.flow{margin:0 0 22px} .flow header{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin:0 0 8px}
+.flow header .meta{font-size:12px}
+.strip{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px}
+.step{margin:0;flex:0 0 140px} .web .step{flex-basis:270px}
+.step .shot{height:270px} .web .step .shot{height:170px}
+.step figcaption{font-size:11px;margin-top:5px} .step figcaption b{color:var(--foreground,var(--b-fg))}
+.grid{display:grid;gap:16px;grid-auto-flow:row dense;grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
+.grid.designs{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{margin:0;min-width:0} .card.web{grid-column:span 2}
+.card .shot{height:340px} .designs .card .shot,.card.design .shot{height:210px}
+.card figcaption{margin-top:6px;font-size:12px}
+.card .title{color:var(--foreground,var(--b-fg));font-weight:600;font-size:13px}
+.card p{margin:3px 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px}
+.chip{font-size:10.5px;padding:1px 6px;border-radius:999px;border:1px solid var(--border,var(--b-border))}
+.badge{position:absolute;top:6px;left:6px;font-size:11px;padding:1px 7px;border-radius:999px;background:rgba(0,0,0,.65);color:#fff}
+footer{margin-top:24px;font-size:11px}
+#zoom{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;cursor:zoom-out;padding:20px}
+#zoom img{max-width:100%;max-height:100%}
+"""
+
+BOARD_JS = """
+document.addEventListener('click',function(e){var z=document.getElementById('zoom');
+if(e.target.closest('#zoom')){z.style.display='none';return}
+if(e.target.matches('.shot img')){z.firstChild.src=e.target.src;z.style.display='flex'}});
+"""
+
+
+def boards_dir(cat):
+    return Path(os.environ.get("UI_CATALOGUE_BOARDS") or (cat.src.cache / "boards")).expanduser()
+
+
+def _esc(text):
+    return html.escape(str(text or ""), quote=True)
+
+
+def _safe_href(url):
+    return url if isinstance(url, str) and re.match(r"^(https?|file)://", url) else None
+
+
+def _media_href(cat, rel):
+    """A link to a media file: the local copy if there is one, else GitHub."""
+    local = cat.src.local_path(rel)
+    return Path(local).as_uri() if local else cat.src.url(rel)
+
+
+def _board_ref_item(cat, ref):
+    """A hand-picked screen path or design id/path -> a board item."""
+    label, rel = _resolve_ref(cat, ref)
+    s = cat.screen_by_file.get(rel)
+    if s:
+        return {"kind": "screen", "path": rel, "title": s["app"], "text": s.get("caption"), "platform": s["platform"],
+                "position": s["position"], "chips": s.get("types") or []}
+    d = cat.design_by_id.get(label.get("id") or "")
+    if not d:
+        raise ToolError(f"Not in the catalogue: {ref!r}")
+    creator = d.get("creator") or {}
+    return {"kind": "design", "path": rel, "ref": d["id"], "title": d.get("title"), "text": d.get("description"),
+            "chips": (d.get("tags") or [])[:4], "credit": creator.get("name"), "link": d.get("source_url") or creator.get("url"),
+            "video": d.get("type") == "video"}
+
+
+def _board_view(cat, args):
+    """Run the search (or resolve the picked items) into the gallery's item model."""
+    if ("tool" in args) == ("items" in args):
+        raise ToolError("Give either tool (plus its args) or items, not both.")
+    if "items" in args:
+        cat.designs, cat.apps
+        items, bad = [], []
+        for r in args["items"]:
+            try:
+                items.append(_board_ref_item(cat, r))
+            except ToolError:
+                bad.append(r)
+        if not items:
+            raise ToolError(f"None of the items are design ids or catalogue media paths: {bad[:5]}")
+        return {"view": "picked", "items": items, "notes": [f"Skipped unknown items: {bad[:10]}"] if bad else []}, "Picked references", None
+    name = args["tool"]
+    inner = validate(TOOLS_BY_NAME[name], args.get("args") or {})
+    result = HANDLERS[name](cat, inner)
+    if isinstance(result, tuple):
+        result = result[0]
+    view = ui_payload(cat, name, inner, result)
+    if view["view"] == "message":
+        raise ToolError(view.get("text") or f"{name} returned nothing to show.")
+    q = inner.get("query")
+    if name == "get_app":
+        title = view["title"]
+    elif name == "similar_designs":
+        title = f"Like “{(result.get('like') or {}).get('title')}”"
+    else:
+        title = q[:1].upper() + q[1:] if q else "Designs"
+    terms = (view.get("interpreted") or {}).get("terms")
+    sub = [name.replace("_", " ")]
+    if q:
+        sub.append(f"query “{q}”" + (f" read as {', '.join(terms)}" if terms and [t.lower() for t in terms] != [q.lower()] else ""))
+    return view, title, " · ".join(sub)
+
+
+def _render_board(cat, view, title, subtitle, images):
+    def img(path, alt):
+        src = images.get(path)
+        return f'<img src="{_esc(src)}" alt="{_esc(alt)}" loading="lazy">' if src else ""
+
+    def chips(cs):
+        return f'<div class="chips">{"".join(f"<span class=chip>{_esc(c)}</span>" for c in cs)}</div>' if cs else ""
+
+    def screen_card(it):
+        cls = f"card {it.get('platform') or ''}{' hit' if it.get('match') else ''}"
+        return (f'<figure class="{cls}"><div class="shot">{img(it["path"], it.get("text"))}</div><figcaption>'
+                f'<div class="title">{_esc(it.get("title"))}</div><div class="meta">{_esc(it.get("platform"))} · screen {_esc(it.get("position"))}</div>'
+                f'<p>{_esc(it.get("text"))}</p>{chips(it.get("chips"))}</figcaption></figure>')
+
+    def design_card(it):
+        d = cat.design_by_id.get(it.get("ref") or "")
+        link = _safe_href(it.get("link"))
+        credit = it.get("credit")
+        credit_html = (f'<a href="{_esc(link)}" target="_blank" rel="noopener">{_esc(credit or "source")}</a>' if link else _esc(credit)) if (credit or link) else ""
+        video = ""
+        if it.get("video") and d:
+            vurl = _safe_href(_media_href(cat, (d.get("media") or {}).get("file")))
+            video = f' · <a href="{_esc(vurl)}" target="_blank" rel="noopener">watch video</a>' if vurl else ""
+        badge = '<span class="badge">▶ video</span>' if it.get("video") else ""
+        return (f'<figure class="card design"><div class="shot">{badge}{img(it["path"], it.get("title"))}</div><figcaption>'
+                f'<div class="title">{_esc(it.get("title"))}</div><div class="credit">{"by " + credit_html if credit_html else ""}{video}</div>'
+                f'{chips(it.get("chips"))}</figcaption></figure>')
+
+    def card(it):
+        return design_card(it) if it.get("kind") == "design" else screen_card(it)
+
+    kind = view["view"]
+    if kind == "flows":
+        parts = []
+        for f in view["flows"]:
+            steps = "".join(
+                f'<figure class="step{" hit" if s.get("match") else ""}"><div class="shot">{img(s["path"], s.get("text"))}</div>'
+                f'<figcaption><b>{n}</b> {_esc(s.get("text"))}</figcaption></figure>'
+                for n, s in enumerate(f["items"], 1))
+            platform = f["items"][0].get("platform") if f["items"] else ""
+            parts.append(f'<section class="flow"><header><h2>{_esc(f["title"])}</h2><span class="meta">{_esc(f["subtitle"])}'
+                         f'{" · " + _esc(", ".join(f["chips"])) if f.get("chips") else ""}</span></header>'
+                         f'<div class="strip {_esc(platform)}">{steps}</div></section>')
+        body = "".join(parts)
+        if any(s.get("match") for f in view["flows"] for s in f["items"]):
+            body += '<p class="sub">Outlined steps matched the query.</p>'
+    else:
+        items = view["items"]
+        for it in items:
+            it.setdefault("kind", "design" if kind == "designs" else "screen")
+        grid_cls = "grid designs" if kind == "designs" else "grid"
+        body = f'<div class="{grid_cls}">{"".join(card(it) for it in items)}</div>'
+
+    apps = sorted({it.get("title") for it in (view.get("items") or []) if it.get("kind") == "screen"} |
+                  {f["title"].split(" · ")[0] for f in view.get("flows") or []})
+    owners = []
+    if apps:
+        owners.append(f"App screens belong to the companies that make {', '.join(apps)}.")
+    if kind in ("designs", "picked") and any(it.get("kind") == "design" for it in view.get("items") or []):
+        owners.append("Designs belong to the creators credited on each card.")
+    return f"""<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{_esc(title)}</title><style>{BOARD_CSS}</style></head><body>
+<h1>{_esc(title)}</h1><p class="sub">{_esc(subtitle or "")}</p>
+{body}
+<footer>{_esc(" ".join(owners))} Made with UI Catalogue.</footer>
+<div id="zoom"><img alt=""></div><script>{BOARD_JS}</script>
+</body></html>
+"""
+
+
+def tool_make_board(cat, args):
+    view, title, subtitle = _board_view(cat, args)
+    title = args.get("title") or title
+    paths = [s["path"] for f in view.get("flows") or [] for s in f["items"]] + [it["path"] for it in view.get("items") or []]
+    paths = [p for p in dict.fromkeys(paths) if p]
+    if not paths:
+        raise ToolError("Nothing to put on the board: the search returned no results.")
+    notes = list(view.get("notes") or []) if view["view"] == "picked" else []
+    if len(paths) > MAX_BOARD_IMAGES:
+        notes.append(f"Only the first {MAX_BOARD_IMAGES} of {len(paths)} images were embedded; ask for fewer results.")
+    futures = {p: IO_POOL.submit(load_image, cat, p) for p in paths[:MAX_BOARD_IMAGES]}
+    images, failed = {}, 0
+    for p, fut in futures.items():
+        try:
+            im = fut.result()
+            images[p] = f"data:{im['mimeType']};base64,{im['data']}"
+        except ToolError:
+            failed += 1
+    if failed:
+        notes.append(f"{failed} image(s) could not be loaded and are left blank.")
+    page = _render_board(cat, view, title, subtitle, images)
+    out_dir = boards_dir(cat)
+    slug = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:48] or "board"
+    stamp = time.strftime("%Y%m%d-%H%M%S")
+    try:
+        out_dir.mkdir(parents=True, exist_ok=True)
+        for n in range(1, 1000):
+            path = out_dir / f"{stamp}-{slug}{'' if n == 1 else f'-{n}'}.html"
+            try:
+                with open(path, "x", encoding="utf-8") as fh:  # never overwrite an earlier board
+                    fh.write(page)
+                break
+            except FileExistsError:
+                continue
+    except OSError as e:
+        raise ToolError(f"Could not write the board to {out_dir}: {e}")
+    count = sum(len(f["items"]) for f in view.get("flows") or []) or len(view.get("items") or [])
+    out = {
+        "path": str(path),
+        "url": path.as_uri(),
+        "title": title,
+        "items": count,
+        "flows": len(view["flows"]) if view.get("flows") else None,
+        "size_kb": round(len(page.encode("utf-8")) / 1024),
+        "show": "Give the user this file. If your app can render an HTML file in the chat, show it there; otherwise they can open it in any browser. It needs no network: images are embedded.",
+    }
+    if notes:
+        out["notes"] = notes
+    return {k: v for k, v in out.items() if v is not None}
+
+
 def _str(desc, **kw):
     return {"type": "string", "description": desc, **kw}
 
@@ -1380,6 +1631,21 @@ TOOLS = [
         },
     },
     {
+        "name": "make_board",
+        "title": "Make a board",
+        "description": "Lay out references as a self-contained HTML board the user can look at: flows as numbered strips with matching steps outlined, screens and designs as a grid with captions, screen types and credits. Images are embedded, so the file works offline. Either re-run a search (tool + the same args you used, so the board shows exactly those results) or pass items you picked across searches. Returns the file path: show it in chat if your app renders HTML files, otherwise give the user the path to open in a browser. Examples: tool='search_flows', args={'query': 'cancel subscription', 'limit': 3}; items=['media/apps/…/0012.webp', '01M8HBZ6…'], title='Paywall shortlist'.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "tool": _str("Search to lay out.", enum=BOARD_TOOLS),
+                "args": {"type": "object", "description": "Arguments for that tool, as you would pass them to it (query, app, platform, limit…)."},
+                "items": {"type": "array", "items": {"type": "string"}, "minItems": 1, "maxItems": 60, "description": "Instead of a search: design ids/slugs or 'media/...' paths, in the order to show them."},
+                "title": _str("Board title. Defaults to the query."),
+            },
+            "additionalProperties": False,
+        },
+    },
+    {
         "name": "list_filters",
         "title": "List filters",
         "description": "Sections and categories with counts, every design tag with its count (colors, theme, platform, layout, components, motion, industry), app platforms, and the screen types app screens are labelled with. Use it to pick exact filter values.",
@@ -1393,6 +1659,8 @@ TOOLS = [
 
 for t in TOOLS:
     t["annotations"] = {"readOnlyHint": True, "openWorldHint": False}
+# make_board writes a new file each call (never overwrites one)
+TOOLS[-2]["annotations"] = {"readOnlyHint": False, "destructiveHint": False, "idempotentHint": False, "openWorldHint": False}
 
 TOOLS_BY_NAME = {t["name"]: t for t in TOOLS}
 
@@ -1405,6 +1673,7 @@ HANDLERS = {
     "list_apps": tool_list_apps,
     "get_app": tool_get_app,
     "view_images": tool_view_images,
+    "make_board": tool_make_board,
     "list_filters": tool_list_filters,
 }
 
@@ -1449,7 +1718,7 @@ def ui_payload(cat, name, args, result):
     url = cat.src.url
 
     def screen_item(s, extra=None):
-        item = {"img": url(s["path"]), "ref": s["path"], "title": s.get("app"), "text": s.get("caption"),
+        item = {"img": url(s["path"]), "ref": s["path"], "path": s["path"], "title": s.get("app"), "text": s.get("caption"),
                 "platform": s.get("platform"), "position": s.get("position"), "chips": s.get("types") or []}
         if extra:
             item.update(extra)
@@ -1457,7 +1726,7 @@ def ui_payload(cat, name, args, result):
 
     def design_item(d):
         creator = d.get("creator") or {}
-        return {"img": url(d.get("preview")), "ref": d["id"], "title": d.get("title"), "text": d.get("description"),
+        return {"img": url(d.get("preview")), "ref": d["id"], "path": d.get("preview"), "kind": "design", "title": d.get("title"), "text": d.get("description"),
                 "chips": (d.get("tags") or [])[:4], "credit": creator.get("name"), "link": d.get("source_url") or creator.get("url"),
                 "video": d.get("type") == "video", "section": d.get("section")}
 
