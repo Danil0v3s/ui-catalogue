@@ -281,6 +281,7 @@ SYNONYMS = [
     ["dashboard", "analytics"],
     ["send money", "transfer money", "money transfer"],
     ["ad", "ads", "advert", "advertisement", "advertising"],
+    ["pick", "choose", "select", "selection", "picker", "chooser"],
 ]
 SYNONYM_WEIGHT = 0.85
 
@@ -1050,17 +1051,25 @@ def _continuity(a, b):
     return 0.5 * jt + 0.5 * jc
 
 
+# A matching success screen ("subscription canceled") ends a flow.
+FLOW_END_TYPES = {"Acknowledgement and Success"}
+
+
 def _grow_flow(screens, seed, lo, hi, rel):
     """Extend from the seed screen while the next screens continue it (similar
-    screen, or one that matches the query), bridging a single odd screen."""
+    screen, or one that matches the query). Skips a single odd screen only
+    when the one after it matches the query, and stops after a matching
+    success screen."""
     def joins(cur, nxt):
         return nxt in rel or _continuity(screens[cur], screens[nxt]) >= FLOW_CONTINUITY
 
     end = seed
     while end + 1 < hi and end - seed < FLOW_MAX - 1:
+        if end in rel and end + 1 not in rel and FLOW_END_TYPES.intersection(screens[end].get("types") or ()):
+            break
         if joins(end, end + 1):
             end += 1
-        elif end + 2 < hi and joins(end, end + 2) and end + 2 - seed < FLOW_MAX:
+        elif end + 2 < hi and end + 2 in rel and end + 2 - seed < FLOW_MAX:
             end += 2
         else:
             break

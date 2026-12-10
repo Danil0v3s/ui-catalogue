@@ -100,6 +100,8 @@ command = "python3"
 args = ["/absolute/path/to/server.py"]
 ```
 
+**T3 Code.** T3 has its own list of MCP servers, which it gives to every agent it runs, Claude or Codex. Ask any T3 agent: *"Add an MCP server named ui-catalogue that runs `python3 /absolute/path/to/server.py`."* T3 runs Claude Code and Codex underneath, so a server you set up for either of them above shows up there too. In a clone of this repo, Claude agents also load the repo's `.mcp.json`.
+
 **Windows.** Use `"command": "py"` and `"args": ["-3", "C:\\Users\\you\\AppData\\Local\\ui-catalogue-mcp\\server.py"]`, as `python3` usually isn't on the PATH there.
 
 ### 3. Check it's connected

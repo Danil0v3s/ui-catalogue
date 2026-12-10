@@ -52,7 +52,7 @@ Then ask things like:
 - *"Walk me through Airbnb's checkout flow."*
 - *"Find dark-mode fintech dashboards and show me the best three."*
 
-The agent searches in plain language across designs, app screens and whole flows, looks at the images, and credits each one. **[Setup for Claude Desktop, Cursor, VS Code, Windsurf, Codex and Windows →](mcp/README.md#install)** Inside a clone, `.mcp.json` already registers it for Claude Code.
+The agent searches in plain language across designs, app screens and whole flows, looks at the images, and credits each one. **[Setup for Claude Desktop, Cursor, VS Code, Windsurf, Codex, T3 Code and Windows →](mcp/README.md#install)** Inside a clone, `.mcp.json` already registers it for Claude Code.
 
 ## For AI agents
 
