@@ -14,1892 +14,3767 @@
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp8vat7wvbbxn4n78g-lg-2fe057e6.webp",
    "position": 1,
-   "caption": "Splash screen with the app logo centered on a white background."
+   "caption": "Splash screen with the app logo centered on a white background.",
+   "types": [],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppmwbjsf3dqxq1xe1y-lg-0c1d9227.webp",
    "position": 2,
-   "caption": "Terms and privacy agreement dialog appearing over an onboarding questionnaire."
+   "caption": "Terms and privacy agreement dialog appearing over an onboarding questionnaire.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppjt984v1q46c75f4s-lg-657a07fc.webp",
    "position": 3,
-   "caption": "Multiple-choice questionnaire asking what type of content to create."
+   "caption": "Multiple-choice questionnaire asking what type of content to create.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppet0fjjt11t1260n9-lg-ebb0cf8c.webp",
    "position": 4,
-   "caption": "Questionnaire step asking what the user will use the video editor for."
+   "caption": "Questionnaire step asking what the user will use the video editor for.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp82d86cwjwacq1v3n-lg-8a12a811.webp",
    "position": 5,
-   "caption": "Questionnaire step with video editing tools option selected and active confirmation button."
+   "caption": "Questionnaire step with video editing tools option selected and active confirmation button.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppy652n7fnzpkp7jtm-lg-fa44ca47.webp",
    "position": 6,
-   "caption": "Video editor home screen featuring quick actions, editing tools grid, and empty projects list."
+   "caption": "Video editor home screen featuring quick actions, editing tools grid, and empty projects list.",
+   "types": [
+    "Empty State",
+    "Home"
+   ],
+   "elements": [
+    "Button",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppznftvx05ckh93bwz-lg-92a550f4.webp",
    "position": 7,
-   "caption": "User profile screen with a prompt to sign in, a Pro subscription banner, and menu options."
+   "caption": "User profile screen with a prompt to sign in, a Pro subscription banner, and menu options.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppy7wxcty20brybf4y-lg-09737448.webp",
    "position": 8,
-   "caption": "Login screen displaying third-party and email sign-in options below the brand logo."
+   "caption": "Login screen displaying third-party and email sign-in options below the brand logo.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppb36d6bh5wdtdkgp4-lg-4726a374.webp",
    "position": 9,
-   "caption": "Sign-in form with email and password input fields and an on-screen keyboard."
+   "caption": "Sign-in form with email and password input fields and an on-screen keyboard.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppjy4j6b5gee39egyn-lg-55f054f7.webp",
    "position": 10,
-   "caption": "Email registration screen with an email text input and suggested domain chips."
+   "caption": "Email registration screen with an email text input and suggested domain chips.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pphbbg2sqat09gze6y-lg-d36a9932.webp",
    "position": 11,
-   "caption": "Email input screen filled with an address and an active continue button."
+   "caption": "Email input screen filled with an address and an active continue button.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppg63x8wt5frcwa2kh-lg-7e049dab.webp",
    "position": 12,
-   "caption": "Verification screen displaying six-digit code entry boxes and a numeric keypad."
+   "caption": "Verification screen displaying six-digit code entry boxes and a numeric keypad.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppfcp8xx2wwgmjpex6-lg-45da92fb.webp",
    "position": 13,
-   "caption": "Verification code screen showing an in-progress loading indicator overlay."
+   "caption": "Verification code screen showing an in-progress loading indicator overlay.",
+   "types": [
+    "Verification",
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppfnn014hh8jyz4qne-lg-e0c4e8ba.webp",
    "position": 14,
-   "caption": "Password setup screen with an input field and password criteria instructions."
+   "caption": "Password setup screen with an input field and password criteria instructions.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppcktqp64appc9319c-lg-8e6f00e5.webp",
    "position": 15,
-   "caption": "Password creation field with character requirements and a continue button."
+   "caption": "Password creation field with character requirements and a continue button.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp13jtrxw9qqqpnb7j-lg-bc1194f9.webp",
    "position": 16,
-   "caption": "Birthday entry form with month, day, and year wheel picker."
+   "caption": "Birthday entry form with month, day, and year wheel picker.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pptnmtsgb5jjfv8mqs-lg-6fc3db45.webp",
    "position": 17,
-   "caption": "Date of birth selection with date picker wheel active."
+   "caption": "Date of birth selection with date picker wheel active.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppb8p7m3xp5s18j61b-lg-720a396b.webp",
    "position": 18,
-   "caption": "Completed birthday inputs showing selected year and date."
+   "caption": "Completed birthday inputs showing selected year and date.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppf5ebv0xh67wcpyts-lg-a71dc1d7.webp",
    "position": 19,
-   "caption": "Empty nickname entry field with character counter and on-screen keyboard."
+   "caption": "Empty nickname entry field with character counter and on-screen keyboard.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppkbtrxr0t92my0628-lg-0ca93ff3.webp",
    "position": 20,
-   "caption": "Nickname input with entered text and an active confirmation button."
+   "caption": "Nickname input with entered text and an active confirmation button.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp7mvnnkep1ejqjtfw-sm-7d304353.webp",
    "position": 21,
-   "caption": "Prompt dialog offering to link a TikTok account displayed over user profile."
+   "caption": "Prompt dialog offering to link a TikTok account displayed over user profile.",
+   "types": [
+    "Action Option",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppqjw6d5mp2wm5mddr-sm-e0ad5472.webp",
    "position": 22,
-   "caption": "User profile screen with membership offer banner and menu options."
+   "caption": "User profile screen with membership offer banner and menu options.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pptyz4rqkdxfqr7bzy-sm-fa162bf3.webp",
    "position": 23,
-   "caption": "Home screen with promotional banner, main creation buttons, and a grid of video editing tools."
+   "caption": "Home screen with promotional banner, main creation buttons, and a grid of video editing tools.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp0n0083hc574mxv9a-sm-8214e4c2.webp",
    "position": 24,
-   "caption": "Home screen featuring recent project drafts along with quick video and photo creation shortcuts."
+   "caption": "Home screen featuring recent project drafts along with quick video and photo creation shortcuts.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp1hx373270fgjdpsf-sm-e375885d.webp",
    "position": 25,
-   "caption": "Comprehensive grid of editing features, AI generators, and marketing tools on the home tab."
+   "caption": "Comprehensive grid of editing features, AI generators, and marketing tools on the home tab.",
+   "types": [
+    "Action Option",
+    "Home"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppcc58ftzfa3w4e4mk-sm-1e4da07f.webp",
    "position": 26,
-   "caption": "Media selection grid showing video thumbnails with category tabs and an add button."
+   "caption": "Media selection grid showing video thumbnails with category tabs and an add button.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppxgzzmtkg0k2n5t3n-sm-1c543d18.webp",
    "position": 27,
-   "caption": "Video picker with a selected clip preview thumbnail and an active add button."
+   "caption": "Video picker with a selected clip preview thumbnail and an active add button.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppns2gt30e9p9khnq6-sm-a5aeefe3.webp",
    "position": 28,
-   "caption": "Video editor timeline with preview playback and a tooltip highlighting export quality settings."
+   "caption": "Video editor timeline with preview playback and a tooltip highlighting export quality settings.",
+   "types": [
+    "Guided Tour and Tutorial"
+   ],
+   "elements": [
+    "Tooltip",
+    "Coach Marks"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppqxt122jya1kex1nq-sm-a8da4de9.webp",
    "position": 29,
-   "caption": "Video editor interface featuring playback preview, timeline tracks, and a desktop app promo card."
+   "caption": "Video editor interface featuring playback preview, timeline tracks, and a desktop app promo card.",
+   "types": [
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp1y446exvax14baxs-sm-b6748549.webp",
    "position": 30,
-   "caption": "Video editor workspace showing video preview player, multi-track timeline, and bottom editing toolbar."
+   "caption": "Video editor workspace showing video preview player, multi-track timeline, and bottom editing toolbar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppfxsg19tqcak1mtvh-sm-5e86738c.webp",
    "position": 31,
-   "caption": "Video editor timeline with scrolled bottom toolbar displaying AI avatar, stickers, and aspect ratio tools."
+   "caption": "Video editor timeline with scrolled bottom toolbar displaying AI avatar, stickers, and aspect ratio tools.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppve0c22ycpb1v0r40-sm-5bf0efcb.webp",
    "position": 32,
-   "caption": "Media picker grid displaying photos from device recents with selection radio circles."
+   "caption": "Media picker grid displaying photos from device recents with selection radio circles.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppwrqhxxp8bf3vx0mn-sm-b9119a92.webp",
    "position": 33,
-   "caption": "Stock video library tab showing category filters and a video grid with Pro badges."
+   "caption": "Stock video library tab showing category filters and a video grid with Pro badges.",
+   "types": [
+    "Browse and Discover",
+    "Select"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp4kn48ymep41p4s32-sm-851c01c3.webp",
    "position": 34,
-   "caption": "Search interface with an active keyboard and trending search suggestion chips."
+   "caption": "Search interface with an active keyboard and trending search suggestion chips.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp20g6mmwxv4e9742e-sm-9610bf23.webp",
    "position": 35,
-   "caption": "Search query input with a vertical list of autocomplete suggestions."
+   "caption": "Search query input with a vertical list of autocomplete suggestions.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Divider",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp3ttzszqfx53sc74n-sm-1eb16d96.webp",
    "position": 36,
-   "caption": "Search results grid displaying stock videos with duration overlays and filter dropdowns."
+   "caption": "Search results grid displaying stock videos with duration overlays and filter dropdowns.",
+   "types": [
+    "Browse and Discover",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppnbcdae14fyycn1fb-sm-89ec71ca.webp",
    "position": 37,
-   "caption": "Video editing timeline interface with a preview player and editing tool shortcuts."
+   "caption": "Video editing timeline interface with a preview player and editing tool shortcuts.",
+   "types": [],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppx54mchynenp82b50-sm-a3005ca0.webp",
    "position": 38,
-   "caption": "Video export settings panel with sliders for resolution, frame rate, and code rate."
+   "caption": "Video export settings panel with sliders for resolution, frame rate, and code rate.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp3ysaytvr27mbhrs5-sm-1c223353.webp",
    "position": 39,
-   "caption": "Export settings panel showing 2K / 4K resolution selected along with frame rate and code rate sliders."
+   "caption": "Export settings panel showing 2K / 4K resolution selected along with frame rate and code rate sliders.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppb0b7zttgqw5qd6mc-sm-b796d790.webp",
    "position": 40,
-   "caption": "GIF export settings panel featuring resolution quality tiles and export options."
+   "caption": "GIF export settings panel featuring resolution quality tiles and export options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Tile",
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppr57w05xyd2rs2qe0-sm-bcf25498.webp",
    "position": 41,
-   "caption": "Video editing workspace with video preview, multitrack timeline, and editing tool shortcuts."
+   "caption": "Video editing workspace with video preview, multitrack timeline, and editing tool shortcuts.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppw48tmxnkchrqtd59-sm-8401ddd4.webp",
    "position": 42,
-   "caption": "Style selection screen for AI video clipping with duration options and a custom prompt input."
+   "caption": "Style selection screen for AI video clipping with duration options and a custom prompt input.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppn210v7vdv09hp1f8-sm-5e79f2de.webp",
    "position": 43,
-   "caption": "Style picker with Montage selected, showing style description and example prompt text field."
+   "caption": "Style picker with Montage selected, showing style description and example prompt text field.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppdyeyfp7s1b38gsr7-sm-85c0088e.webp",
    "position": 44,
-   "caption": "Progress screen showing percentage and real-time footage analysis while generating AI clips."
+   "caption": "Progress screen showing percentage and real-time footage analysis while generating AI clips.",
+   "types": [
+    "Loading",
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pppw7csy7xjm92af20-sm-5d7432b0.webp",
    "position": 45,
-   "caption": "Preview of AI-generated video segments with clip thumbnails and export actions."
+   "caption": "Preview of AI-generated video segments with clip thumbnails and export actions.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppadfars73ngs77svr-sm-1152ec99.webp",
    "position": 46,
-   "caption": "Expanded clip editor displaying timeline trimmer, segment thumbnails, and editing actions."
+   "caption": "Expanded clip editor displaying timeline trimmer, segment thumbnails, and editing actions.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pprr9w9s969y9kkthr-sm-9be1e300.webp",
    "position": 47,
-   "caption": "Cover editor with a text overlay preview and a font selection grid."
+   "caption": "Cover editor with a text overlay preview and a font selection grid.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppkbc4tk505xjjvaxe-sm-1b843a0c.webp",
    "position": 48,
-   "caption": "Text input bar with an active keyboard editing a video cover title."
+   "caption": "Text input bar with an active keyboard editing a video cover title.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppbmq917mf9y2b05yx-sm-edff2a4b.webp",
    "position": 49,
-   "caption": "Text style settings with stroke width slider and color options."
+   "caption": "Text style settings with stroke width slider and color options.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Color Picker",
+    "Tab",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp99ep4xmv2tje6raq-sm-fe114bd1.webp",
    "position": 50,
-   "caption": "Text effects menu displaying stylized typography presets."
+   "caption": "Text effects menu displaying stylized typography presets.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppkyc0bn9th176ht0s-sm-7ae47594.webp",
    "position": 51,
-   "caption": "Text bubble presets showing decorative paper and label backgrounds."
+   "caption": "Text bubble presets showing decorative paper and label backgrounds.",
+   "types": [],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pphzpsa2qpk54mykpf-sm-deda1f2b.webp",
    "position": 52,
-   "caption": "Video cover editor with timeline frame selector and text options."
+   "caption": "Video cover editor with timeline frame selector and text options.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Tab"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppwsg13jmzp6ryvkff-sm-bcfbe891.webp",
    "position": 53,
-   "caption": "Image cropping view with framing guide and confirm button."
+   "caption": "Image cropping view with framing guide and confirm button.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppe7aw2bnmdnmp9438-sm-cd5ee288.webp",
    "position": 54,
-   "caption": "Video cover preview with an imported album image and text overlay."
+   "caption": "Video cover preview with an imported album image and text overlay.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp28z25c8vry9q30mw-sm-55dd5d13.webp",
    "position": 55,
-   "caption": "Video editor project view with a video preview, playback timeline, and bottom editing toolbar."
+   "caption": "Video editor project view with a video preview, playback timeline, and bottom editing toolbar.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp4csr1aq70mhkkakj-sm-696edc16.webp",
    "position": 56,
-   "caption": "Video clip timeline editor showing action options like split, volume, animations, and speed."
+   "caption": "Video clip timeline editor showing action options like split, volume, animations, and speed.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppnf5yt7xfgsb72kc0-sm-2e674253.webp",
    "position": 57,
-   "caption": "Clip editing toolbar displaying crop, duplicate, replace, overlay, and beats settings."
+   "caption": "Clip editing toolbar displaying crop, duplicate, replace, overlay, and beats settings.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppsa3xzeptt056zp0e-sm-99ef49a2.webp",
    "position": 58,
-   "caption": "Clip editing menu showing adjustments, filters, retouch, video quality, and background removal."
+   "caption": "Clip editing menu showing adjustments, filters, retouch, video quality, and background removal.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppa3e58wa75drnfs00-sm-861f1d97.webp",
    "position": 59,
-   "caption": "AI video editing tools toolbar showing options for background change, AI expand, remix, and extend."
+   "caption": "AI video editing tools toolbar showing options for background change, AI expand, remix, and extend.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppx9gjnvtp3yjkr6e0-sm-5289f842.webp",
    "position": 60,
-   "caption": "Video editing toolbar highlighting transform, auto reframe, stabilize, and camera tracking features."
+   "caption": "Video editing toolbar highlighting transform, auto reframe, stabilize, and camera tracking features.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppy92n2527x7jta7gy-sm-9f08e3e8.webp",
    "position": 61,
-   "caption": "Clip editing tools menu showing freeze, reverse, mask, link, and video translator options."
+   "caption": "Clip editing tools menu showing freeze, reverse, mask, link, and video translator options.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppaw794t8md3wczwe3-sm-c01fb767.webp",
    "position": 62,
-   "caption": "Video timeline editor with playback controls and editing tools."
+   "caption": "Video timeline editor with playback controls and editing tools.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppk3w2d02dzb0mzkjx-sm-a59979a1.webp",
    "position": 63,
-   "caption": "Video editing timeline showing a selected split video segment."
+   "caption": "Video editing timeline showing a selected split video segment.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppe68twt5jmtf0y7qf-sm-50532269.webp",
    "position": 64,
-   "caption": "Animation selection panel with category tabs and a grid of animation presets."
+   "caption": "Animation selection panel with category tabs and a grid of animation presets.",
+   "types": [],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppcxy31m9hvtzc3dsd-sm-83af2c95.webp",
    "position": 65,
-   "caption": "Animation presets grid with a selected fade effect and a duration slider set to 0.5s."
+   "caption": "Animation presets grid with a selected fade effect and a duration slider set to 0.5s.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp2jk7mrs4xddtaw46-sm-de25e52a.webp",
    "position": 66,
-   "caption": "Animation duration slider adjusted to 1.8 seconds beneath the animation preset grid."
+   "caption": "Animation duration slider adjusted to 1.8 seconds beneath the animation preset grid.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppqqbe5adgvm62g6wy-sm-54a7dcfa.webp",
    "position": 67,
-   "caption": "Video editing timeline with an animated clip segment selected."
+   "caption": "Video editing timeline with an animated clip segment selected.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppjx2sr2h7efk7y8kp-sm-3db2490e.webp",
    "position": 68,
-   "caption": "Video editor timeline with speed mode options including normal, curve, and velocity effects."
+   "caption": "Video editor timeline with speed mode options including normal, curve, and velocity effects.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pphc8mxz1crmhhms4y-sm-47456404.webp",
    "position": 69,
-   "caption": "Video speed adjustment slider displaying playback rate and duration changes."
+   "caption": "Video speed adjustment slider displaying playback rate and duration changes.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppv92e0dcfbvc666yz-sm-b4be2c8b.webp",
    "position": 70,
-   "caption": "Speed curve presets selection showing curve shape thumbnails below the video player."
+   "caption": "Speed curve presets selection showing curve shape thumbnails below the video player.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppa8wseap4egzh57d7-sm-1ebf40a8.webp",
    "position": 71,
-   "caption": "Video player preview with the Hero speed curve preset selected in the presets list."
+   "caption": "Video player preview with the Hero speed curve preset selected in the presets list.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppgdtx4vyp8n75myv5-sm-5963268c.webp",
    "position": 72,
-   "caption": "Custom speed curve graph editor with keyframe nodes for adjusting velocity across time."
+   "caption": "Custom speed curve graph editor with keyframe nodes for adjusting velocity across time.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppevwn472qm6nt7c5a-sm-86c43099.webp",
    "position": 73,
-   "caption": "Speed curve editor showing an active keyframe point with its exact speed value readout."
+   "caption": "Speed curve editor showing an active keyframe point with its exact speed value readout.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppqfsss8dq9qef9ps4-sm-b3bd108c.webp",
    "position": 74,
-   "caption": "Speed curve editor with a menu open for choosing slow-motion interpolation processing."
+   "caption": "Speed curve editor with a menu open for choosing slow-motion interpolation processing.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp5p0w0c27zcq8wx0k-sm-29b38d3e.webp",
    "position": 75,
-   "caption": "Speed curve editor displaying an applied smooth slow-mo tag below the graph."
+   "caption": "Speed curve editor displaying an applied smooth slow-mo tag below the graph.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppgy96t3srbmkgnkga-sm-bb41d9a6.webp",
    "position": 76,
-   "caption": "Video editor timeline and player showing speed editing options for normal, curve, and velocity effects."
+   "caption": "Video editor timeline and player showing speed editing options for normal, curve, and velocity effects.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp8qy10h45w8n6e0gf-sm-b963297b.webp",
    "position": 77,
-   "caption": "Video editing workspace with selected video clip and bottom toolbar showing adjustment options."
+   "caption": "Video editing workspace with selected video clip and bottom toolbar showing adjustment options.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp7tspkf47dq92taa3-sm-be8362b0.webp",
    "position": 78,
-   "caption": "Video adjust menu with options for brightness, contrast, and color correction above a slider."
+   "caption": "Video adjust menu with options for brightness, contrast, and color correction above a slider.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppp9gj5p6c4v3dwn8r-sm-3a4764f1.webp",
    "position": 79,
-   "caption": "Adjust menu scrolled to reveal temperature, hue, fade, vignette, and grain adjustment tools."
+   "caption": "Adjust menu scrolled to reveal temperature, hue, fade, vignette, and grain adjustment tools.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp27nv5q63axxm39c6-sm-68820d27.webp",
    "position": 80,
-   "caption": "Temperature adjustment tool selected with a centered slider on a video editor screen."
+   "caption": "Temperature adjustment tool selected with a centered slider on a video editor screen.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp6g2bsxb40zxxy26s-sm-d6964b91.webp",
    "position": 81,
-   "caption": "Video preview with warmth increased after dragging the color temperature slider to the right."
+   "caption": "Video preview with warmth increased after dragging the color temperature slider to the right.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp9w39p5b57th53nxp-sm-a1509373.webp",
    "position": 82,
-   "caption": "Video editor timeline showing a separate adjustment layer track added below the main video clip."
+   "caption": "Video editor timeline showing a separate adjustment layer track added below the main video clip.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppkdk89q6aws06har1-sm-f4519266.webp",
    "position": 83,
-   "caption": "Video editor interface displaying a video timeline and toolbar with editing tools."
+   "caption": "Video editor interface displaying a video timeline and toolbar with editing tools.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppzzegqcrdry37g45z-sm-15111e33.webp",
    "position": 84,
-   "caption": "Video resize screen showing rotation slider, grid overlay, and aspect ratio options."
+   "caption": "Video resize screen showing rotation slider, grid overlay, and aspect ratio options.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp3erzmnwcyj1tkvyd-sm-f970a64e.webp",
    "position": 85,
-   "caption": "Aspect ratio selection screen with 16:9 widescreen format highlighted for the video."
+   "caption": "Aspect ratio selection screen with 16:9 widescreen format highlighted for the video.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp318x6hj1s92nnpr7-sm-9ed7be7b.webp",
    "position": 86,
-   "caption": "Video editor timeline displaying the cropped 16:9 video frame."
+   "caption": "Video editor timeline displaying the cropped 16:9 video frame.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp07tfrnz3ynagc88w-sm-31b851cd.webp",
    "position": 87,
-   "caption": "Video editor with filters panel open displaying category chips and a grid of filter options."
+   "caption": "Video editor with filters panel open displaying category chips and a grid of filter options.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppp6a944c4a8zq1zcv-sm-d7e361f5.webp",
    "position": 88,
-   "caption": "Filter adjustment screen with selected Vivid II filter and intensity slider."
+   "caption": "Filter adjustment screen with selected Vivid II filter and intensity slider.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppr5qvftmptdyy42dp-sm-04ed263b.webp",
    "position": 89,
-   "caption": "Video editing timeline showing an applied filter track layered above the video clip."
+   "caption": "Video editing timeline showing an applied filter track layered above the video clip.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppkdm70bhr0q55v3dy-sm-f07ebad7.webp",
    "position": 90,
-   "caption": "Video editor interface with video quality enhancement options displayed below the preview."
+   "caption": "Video editor interface with video quality enhancement options displayed below the preview.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppgw633tx487tmnn7x-sm-6babb3da.webp",
    "position": 91,
-   "caption": "Confirmation dialog asking for permission to upload media to server for processing."
+   "caption": "Confirmation dialog asking for permission to upload media to server for processing.",
+   "types": [
+    "Permission"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppakbn4k9ncmfa6av7-sm-5933f0b6.webp",
    "position": 92,
-   "caption": "Video editor screen showing adjusted image quality slider set to HD."
+   "caption": "Video editor screen showing adjusted image quality slider set to HD.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppdzy31e0hvmn21xha-sm-8e961e7d.webp",
    "position": 93,
-   "caption": "Main video editing timeline showing video track thumbnails, playhead, and editing controls."
+   "caption": "Main video editing timeline showing video track thumbnails, playhead, and editing controls.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppqa7d6dn559d339qk-sm-01c5f3e8.webp",
    "position": 94,
-   "caption": "Video editor timeline view displaying clip controls and editing tools."
+   "caption": "Video editor timeline view displaying clip controls and editing tools.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppkz3hwy3fwvsj1pqh-sm-ea8390c3.webp",
    "position": 95,
-   "caption": "Background removal selection menu featuring auto removal, custom removal, and chroma key."
+   "caption": "Background removal selection menu featuring auto removal, custom removal, and chroma key.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppa887hw4r3bk4e3n1-sm-bea85181.webp",
    "position": 96,
-   "caption": "Video preview showing auto background removal result with restore and stroke settings."
+   "caption": "Video preview showing auto background removal result with restore and stroke settings.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppz1qfctsx65tsk75f-sm-ce7e95c3.webp",
    "position": 97,
-   "caption": "Custom background removal options with brush and eraser controls above a brush size slider."
+   "caption": "Custom background removal options with brush and eraser controls above a brush size slider.",
+   "types": [
+    "Draw and Annotate"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp1cwycc8yda5samhh-sm-1892891c.webp",
    "position": 98,
-   "caption": "Custom brush masking in progress on a video frame with a magnified corner preview."
+   "caption": "Custom brush masking in progress on a video frame with a magnified corner preview.",
+   "types": [
+    "Draw and Annotate"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppnn9w9pypgg44zz6v-sm-559b5f69.webp",
    "position": 99,
-   "caption": "Video timeline preview displaying the isolated subject with background removed."
+   "caption": "Video timeline preview displaying the isolated subject with background removed.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp3wq4ns4vxphk7amy-sm-d9d6a4b4.webp",
    "position": 100,
-   "caption": "Video editor interface with video preview, timeline tracks, and tracking action options at the bottom."
+   "caption": "Video editor interface with video preview, timeline tracks, and tracking action options at the bottom.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp9dxbxs0ay2f7yy5m-sm-09e397fd.webp",
    "position": 101,
-   "caption": "Video editor with an AI movement preset selector displaying animated thumbnails at the bottom."
+   "caption": "Video editor with an AI movement preset selector displaying animated thumbnails at the bottom.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp25c8jad7z51hcx54-sm-266d653b.webp",
    "position": 102,
-   "caption": "Permission dialog asking to collect sound information to match camera movement with music."
+   "caption": "Permission dialog asking to collect sound information to match camera movement with music.",
+   "types": [
+    "Confirmation",
+    "Permission"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppv9v9wzp5rfq6308k-sm-e2c65d9b.webp",
    "position": 103,
-   "caption": "Modal showing a progress percentage for applying AI movement to the video clip."
+   "caption": "Modal showing a progress percentage for applying AI movement to the video clip.",
+   "types": [
+    "Loading",
+    "Progress"
+   ],
+   "elements": [
+    "Loading Indicator",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp6asjrkw53022s4vx-sm-8aa67bc7.webp",
    "position": 104,
-   "caption": "Video editor timeline displaying the applied AI movement keyframes on the video track."
+   "caption": "Video editor timeline displaying the applied AI movement keyframes on the video track.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppc0s07xsjz5tjw679-sm-0dea5994.webp",
    "position": 105,
-   "caption": "Video editor view showing audio editing options in a horizontal toolbar at the bottom."
+   "caption": "Video editor view showing audio editing options in a horizontal toolbar at the bottom.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pps3fc23d6qd9zjq4z-sm-8afbbfca.webp",
    "position": 106,
-   "caption": "Audio menu scrolled to show additional audio tools like copyright check and brand music."
+   "caption": "Audio menu scrolled to show additional audio tools like copyright check and brand music.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pper8dxjre6yawkqsd-sm-c3557521.webp",
    "position": 107,
-   "caption": "Video gallery picker for extracting and adding audio to a project."
+   "caption": "Video gallery picker for extracting and adding audio to a project.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp3nk07shyxhmj9m9a-sm-cfddec13.webp",
    "position": 108,
-   "caption": "Selected video thumbnail in a media picker with an Extract and add audio button."
+   "caption": "Selected video thumbnail in a media picker with an Extract and add audio button.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp2kmmz6eyh3r95s9v-sm-aecffd67.webp",
    "position": 109,
-   "caption": "Video editing timeline showing video clip preview and extracted audio waveform track."
+   "caption": "Video editing timeline showing video clip preview and extracted audio waveform track.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppbwx7jy04tc369vv4-sm-cf16e62f.webp",
    "position": 110,
-   "caption": "Music library showing category tiles, audio source tabs, and recommended tracks."
+   "caption": "Music library showing category tiles, audio source tabs, and recommended tracks.",
+   "types": [
+    "Browse and Discover",
+    "Select"
+   ],
+   "elements": [
+    "Tile",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppw0z4sp2eqnh4p7pp-sm-7c437ee4.webp",
    "position": 111,
-   "caption": "Recommended audio tracks list with search bar and category tabs."
+   "caption": "Recommended audio tracks list with search bar and category tabs.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover",
+    "Select"
+   ],
+   "elements": [
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppmd9023aa2bbdqcmq-sm-e11c6124.webp",
    "position": 112,
-   "caption": "Local audio source options with extraction and device import buttons."
+   "caption": "Local audio source options with extraction and device import buttons.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppzsdxda3kkh9raktd-sm-1cdbba55.webp",
    "position": 113,
-   "caption": "Extracted audio section showing imported sound file with add button."
+   "caption": "Extracted audio section showing imported sound file with add button.",
+   "types": [
+    "Browse and Discover",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppexp5zz5825k8786v-sm-2641d5e8.webp",
    "position": 114,
-   "caption": "TikTok sounds tab with prompt and button to link account."
+   "caption": "TikTok sounds tab with prompt and button to link account.",
+   "types": [
+    "Feature Info",
+    "Select"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppvrvmef3rb284z51x-sm-7b101321.webp",
    "position": 115,
-   "caption": "Empty state for favorites tab with no saved sounds."
+   "caption": "Empty state for favorites tab with no saved sounds.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp356wtptn2wfq02cx-sm-a2c17e46.webp",
    "position": 116,
-   "caption": "Favorites tab displaying saved music track with download and bookmark icons."
+   "caption": "Favorites tab displaying saved music track with download and bookmark icons.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppx1ha8vncfk6ws1rq-sm-30bb0cf5.webp",
    "position": 117,
-   "caption": "Active search input with on-screen keyboard for finding songs or artists."
+   "caption": "Active search input with on-screen keyboard for finding songs or artists.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppghmq48c2resaks0t-sm-e59bc88f.webp",
    "position": 118,
-   "caption": "Search interface with an active keyboard and search suggestions for sound clips."
+   "caption": "Search interface with an active keyboard and search suggestions for sound clips.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppk1vp6d6wz7ghyr5z-sm-dbbf1ec9.webp",
    "position": 119,
-   "caption": "Search results list showing audio tracks with album art, titles, and download buttons."
+   "caption": "Search results list showing audio tracks with album art, titles, and download buttons.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pppgf4xkwbghn3vwd2-sm-1259fa49.webp",
    "position": 120,
-   "caption": "Audio search results with an expanded preview player loading a selected sound track."
+   "caption": "Audio search results with an expanded preview player loading a selected sound track.",
+   "types": [
+    "Loading",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppg954n6bkefwhavcc-sm-a511d589.webp",
    "position": 121,
-   "caption": "Audio selection list displaying a waveform player and an add button for the active track."
+   "caption": "Audio selection list displaying a waveform player and an add button for the active track.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppgswdnn3xqmn3hg0w-sm-47dc32fa.webp",
    "position": 122,
-   "caption": "Video timeline editor displaying a preview player and added audio track track beneath."
+   "caption": "Video timeline editor displaying a preview player and added audio track track beneath.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppd34kzgry26gzmspf-sm-ff2176b6.webp",
    "position": 123,
-   "caption": "Audio list displaying an added to favorites confirmation toast overlay."
+   "caption": "Audio list displaying an added to favorites confirmation toast overlay.",
+   "types": [
+    "Acknowledgement and Success",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppbc3jsqj4wvmrzt5a-sm-5601020e.webp",
    "position": 124,
-   "caption": "Video editor timeline with a record button for capturing voiceover audio."
+   "caption": "Video editor timeline with a record button for capturing voiceover audio.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pppbt63w344fawpbcs-sm-a1d5e25e.webp",
    "position": 125,
-   "caption": "Active audio recording state with a progress timer in a video editing timeline."
+   "caption": "Active audio recording state with a progress timer in a video editing timeline.",
+   "types": [
+    "Timer and Clock"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp8c5mj1w6ysj92tpt-sm-8c4f128e.webp",
    "position": 126,
-   "caption": "Video editor screen showing the recorded voiceover track added onto the timeline."
+   "caption": "Video editor screen showing the recorded voiceover track added onto the timeline.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppc24msffsrepzzx9f-sm-0471784d.webp",
    "position": 127,
-   "caption": "Enhance voice settings panel with toggles and a noise cleanup slider."
+   "caption": "Enhance voice settings panel with toggles and a noise cleanup slider.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppey1xn05n3wv9pr8f-sm-29f758bb.webp",
    "position": 128,
-   "caption": "Voice characters selection grid featuring various voice effect presets."
+   "caption": "Voice characters selection grid featuring various voice effect presets.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp3b5ncnjmbf9pt50a-sm-6f1d5a07.webp",
    "position": 129,
-   "caption": "Video editor with a recording saved confirmation toast overlay."
+   "caption": "Video editor with a recording saved confirmation toast overlay.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pprrbq0cw24sfj0nk8-sm-ec8ab3b0.webp",
    "position": 130,
-   "caption": "Voiceover creation screen with a text entry field and voice options below."
+   "caption": "Voiceover creation screen with a text entry field and voice options below.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppkjdgtg1434y84bby-sm-610217d1.webp",
    "position": 131,
-   "caption": "Script prompt input field with an open virtual keyboard."
+   "caption": "Script prompt input field with an open virtual keyboard.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppk3x1qp0bekhk3ye5-sm-cca69d3e.webp",
    "position": 132,
-   "caption": "Entering a script topic in the prompt field with the keyboard visible."
+   "caption": "Entering a script topic in the prompt field with the keyboard visible.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppjrq1rpm0ydpkt8r6-sm-6254b3bf.webp",
    "position": 133,
-   "caption": "Consent dialog asking permission to collect inputs and generated scripts."
+   "caption": "Consent dialog asking permission to collect inputs and generated scripts.",
+   "types": [
+    "Confirmation",
+    "Permission"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppsam6tdahpjk7byg1-sm-1a034cd5.webp",
    "position": 134,
-   "caption": "Loading modal displaying script generation progress percentage."
+   "caption": "Loading modal displaying script generation progress percentage.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator",
+    "Animation and Video"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp7r53ygr007zk18ev-sm-6464fd58.webp",
    "position": 135,
-   "caption": "Generated script preview with pagination and an Add button."
+   "caption": "Generated script preview with pagination and an Add button.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppehqdt2ky2eyee2t2-sm-2b8bf3ce.webp",
    "position": 136,
-   "caption": "Full-text script editor with character count and a button to invoke the AI writer."
+   "caption": "Full-text script editor with character count and a button to invoke the AI writer.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppzskmphm51yhtc3dm-sm-e83d4810.webp",
    "position": 137,
-   "caption": "Text script with a bottom sheet displaying grid options for voice selection."
+   "caption": "Text script with a bottom sheet displaying grid options for voice selection.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp2eza456d79p8pv08-sm-545d9ea1.webp",
    "position": 138,
-   "caption": "Script text input with a bottom sheet displaying a grid of voice options for text-to-speech conversion."
+   "caption": "Script text input with a bottom sheet displaying a grid of voice options for text-to-speech conversion.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp3dyj3ptad4ajwvgp-sm-5de2c705.webp",
    "position": 139,
-   "caption": "Text entry screen showing selected voice options and voiceover creation methods in a lower sheet."
+   "caption": "Text entry screen showing selected voice options and voiceover creation methods in a lower sheet.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppfb9mr7fkbh5rfrkq-sm-d974126d.webp",
    "position": 140,
-   "caption": "Video editing timeline with subtitle overlays and audio tracks synchronized with video playback."
+   "caption": "Video editing timeline with subtitle overlays and audio tracks synchronized with video playback.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppp43rfkymj4qftfx0-sm-fb8ee741.webp",
    "position": 141,
-   "caption": "Video editor with a copyright check sheet assessing audio compliance for export and TikTok sharing."
+   "caption": "Video editor with a copyright check sheet assessing audio compliance for export and TikTok sharing.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppt2wjf5vbv9eramzt-sm-3a2e14dd.webp",
    "position": 142,
-   "caption": "Modal dialog prompting confirmation to perform a copyright check on video audio for TikTok."
+   "caption": "Modal dialog prompting confirmation to perform a copyright check on video audio for TikTok.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp0qn731japj2atag9-sm-f37aef85.webp",
    "position": 143,
-   "caption": "Video editing workspace displaying a toast notification about sound licensing for non-commercial TikTok use."
+   "caption": "Video editing workspace displaying a toast notification about sound licensing for non-commercial TikTok use.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppcpy4p4rhmvd9v45w-sm-9c24bd3b.webp",
    "position": 144,
-   "caption": "Video preview with an open bottom sheet browsing trending visual effects."
+   "caption": "Video preview with an open bottom sheet browsing trending visual effects.",
+   "types": [],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp5r7nbagtp0tjtr5r-sm-182af833.webp",
    "position": 145,
-   "caption": "Empty state within the video effects drawer prompting user to favorite effects."
+   "caption": "Empty state within the video effects drawer prompting user to favorite effects.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppypvb9k7gkbw88phz-sm-22915718.webp",
    "position": 146,
-   "caption": "Favorites section in effects panel displaying a saved flash film effect option."
+   "caption": "Favorites section in effects panel displaying a saved flash film effect option.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppxcy78hhtc1hhhhhq-sm-89ed2211.webp",
    "position": 147,
-   "caption": "Video preview with flash film effect selected and active in the effects drawer."
+   "caption": "Video preview with flash film effect selected and active in the effects drawer.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp61ajfg0tkfdggqcg-sm-e672b153.webp",
    "position": 148,
-   "caption": "Video timeline editor displaying an added flash film effect track and edit actions."
+   "caption": "Video timeline editor displaying an added flash film effect track and edit actions.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp4wj046e6a0z3r18d-sm-227d2007.webp",
    "position": 149,
-   "caption": "Video editor timeline view with a driving video preview and editing toolbar."
+   "caption": "Video editor timeline view with a driving video preview and editing toolbar.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppq70bzbybd81rb8vc-sm-4cf08ff8.webp",
    "position": 150,
-   "caption": "Stickers selection sheet over a video editor preview with animated sticker options."
+   "caption": "Stickers selection sheet over a video editor preview with animated sticker options.",
+   "types": [],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp9wx7sv9g8vmhyyx7-sm-5d60902b.webp",
    "position": 151,
-   "caption": "Smiley sun sticker placed on the video preview with selection controls and stickers grid."
+   "caption": "Smiley sun sticker placed on the video preview with selection controls and stickers grid.",
+   "types": [],
+   "elements": [
+    "Tab",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppa0wft5bgggj7wj1e-sm-6234c79d.webp",
    "position": 152,
-   "caption": "Video editor timeline showing the added sticker track and clip editing actions below."
+   "caption": "Video editor timeline showing the added sticker track and clip editing actions below.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppm60wrtzger77fs3a-sm-bcf670ce.webp",
    "position": 153,
-   "caption": "Video editor with a placed sticker over the preview, timeline track, and caption options."
+   "caption": "Video editor with a placed sticker over the preview, timeline track, and caption options.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Animation and Video"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppf5gvgwpm1079sqf4-sm-b82495fe.webp",
    "position": 154,
-   "caption": "AI video generation sheet with prompt field, model selection, and generate button over video editor."
+   "caption": "AI video generation sheet with prompt field, model selection, and generate button over video editor.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppt6c6223bpcfzgm3z-sm-5c6b637c.webp",
    "position": 155,
-   "caption": "AI video generation sheet with an uploaded image, text prompt, and active generate button."
+   "caption": "AI video generation sheet with an uploaded image, text prompt, and active generate button.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppm4q5hfxm69mftfp6-sm-be8e3251.webp",
    "position": 156,
-   "caption": "Confirmation dialog warning that AI generation will consume credits, with confirm and cancel buttons."
+   "caption": "Confirmation dialog warning that AI generation will consume credits, with confirm and cancel buttons.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp6cefzwn58jj8jn92-sm-1487f576.webp",
    "position": 157,
-   "caption": "Video editor timeline showing progress percentage while generating an AI video clip."
+   "caption": "Video editor timeline showing progress percentage while generating an AI video clip.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pppp13cd4ghc7ng0as-sm-14edf0cb.webp",
    "position": 158,
-   "caption": "Video editor timeline displaying ongoing AI video generation progress at 46 percent."
+   "caption": "Video editor timeline displaying ongoing AI video generation progress at 46 percent.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp31hqyzfzaqgx03mx-sm-174f1565.webp",
    "position": 159,
-   "caption": "Video editor with the generated AI video clip added to the timeline and editing toolbar visible."
+   "caption": "Video editor with the generated AI video clip added to the timeline and editing toolbar visible.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppvvntdvv761pw12b1-sm-1f3507e5.webp",
    "position": 160,
-   "caption": "Export progress screen showing a percentage indicator over a video preview."
+   "caption": "Export progress screen showing a percentage indicator over a video preview.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pphg8df7rz92xrk1ws-sm-1b237773.webp",
    "position": 161,
-   "caption": "Export completion screen with video player preview and social media sharing buttons."
+   "caption": "Export completion screen with video player preview and social media sharing buttons.",
+   "types": [
+    "Acknowledgement and Success",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp58mhs13sv4at1xve-sm-d5538611.webp",
    "position": 162,
-   "caption": "Media picker overlay showing recent photos beneath a photo editor introduction banner."
+   "caption": "Media picker overlay showing recent photos beneath a photo editor introduction banner.",
+   "types": [
+    "Feature Info",
+    "Select"
+   ],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppppjxd4ynj4r3bbra-sm-90cda382.webp",
    "position": 163,
-   "caption": "Photo editing workspace with toolbar options for enhancements, crop, adjustments, and AI tools."
+   "caption": "Photo editing workspace with toolbar options for enhancements, crop, adjustments, and AI tools.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppznswa42wpsj2p1z1-sm-f8335de5.webp",
    "position": 164,
-   "caption": "AI photo prompt input with suggested edit chips and voice input button."
+   "caption": "AI photo prompt input with suggested edit chips and voice input button.",
+   "types": [],
+   "elements": [
+    "Text Field",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppkgggsgs9y3qx51y7-sm-4ab6a3a3.webp",
    "position": 165,
-   "caption": "Permission dialog requesting photo upload consent for server-based AI processing."
+   "caption": "Permission dialog requesting photo upload consent for server-based AI processing.",
+   "types": [
+    "Confirmation",
+    "Permission"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppyjjzm4qp43kz0r8z-sm-2f7f6adb.webp",
    "position": 166,
-   "caption": "AI photo editor view with active prompt tag and undo, redo, and prompt entry controls."
+   "caption": "AI photo editor view with active prompt tag and undo, redo, and prompt entry controls.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppxxxepy4en1ngz7hb-sm-080814bd.webp",
    "position": 167,
-   "caption": "Confirmation screen showing saved edited photo with quick sharing options and suggested edits."
+   "caption": "Confirmation screen showing saved edited photo with quick sharing options and suggested edits.",
+   "types": [
+    "Acknowledgement and Success",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppq1g0adxcc6fgsmbj-sm-dab7d6d4.webp",
    "position": 168,
-   "caption": "Feedback survey bottom sheet asking about feature usage with single-select answer options."
+   "caption": "Feedback survey bottom sheet asking about feature usage with single-select answer options.",
+   "types": [
+    "Action Option",
+    "Feedback",
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppdnq2ekv0wmts6w3f-sm-d5d534f2.webp",
    "position": 169,
-   "caption": "Saved photo screen showing a toast notification acknowledging submitted survey feedback."
+   "caption": "Saved photo screen showing a toast notification acknowledging submitted survey feedback.",
+   "types": [
+    "Acknowledgement and Success",
+    "Feedback"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp7zhcgfmehmxvq78g-sm-2961f208.webp",
    "position": 170,
-   "caption": "Media picker screen with a smart pick suggestion bottom sheet overlay."
+   "caption": "Media picker screen with a smart pick suggestion bottom sheet overlay.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Select"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp39cd8b31n4bn3yne-sm-6ad53a77.webp",
    "position": 171,
-   "caption": "Media selection sheet confirming picked items with an action button to proceed to AutoCut."
+   "caption": "Media selection sheet confirming picked items with an action button to proceed to AutoCut.",
+   "types": [
+    "Confirmation",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp2zypgg8z12fpybd5-sm-b94d3ad5.webp",
    "position": 172,
-   "caption": "Media upload progress indicator screen with percentage counter."
+   "caption": "Media upload progress indicator screen with percentage counter.",
+   "types": [
+    "Loading",
+    "Progress"
+   ],
+   "elements": [
+    "Skeleton"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppg0cha4164ghzt0be-sm-45d7b9c8.webp",
    "position": 173,
-   "caption": "Template processing and audio syncing state overlay with percentage progress."
+   "caption": "Template processing and audio syncing state overlay with percentage progress.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pprecqfb2p9w0dsyfz-sm-999533d8.webp",
    "position": 174,
-   "caption": "Video preview player with template selection carousel and editing controls."
+   "caption": "Video preview player with template selection carousel and editing controls.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Tab"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp7pkp4bk4w5wcpezr-sm-e8a4a919.webp",
    "position": 175,
-   "caption": "Full photo preview with an Edit button at the bottom."
+   "caption": "Full photo preview with an Edit button at the bottom.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppkj6ksbpkrxzgv78d-sm-b8644a4c.webp",
    "position": 176,
-   "caption": "Photo editing view with tools for face, body, hair, filters, and adjustments."
+   "caption": "Photo editing view with tools for face, body, hair, filters, and adjustments.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppgzbdnjjqyvenxvzv-sm-f2d97690.webp",
    "position": 177,
-   "caption": "Permission dialog asking to recognize facial and body features for retouching."
+   "caption": "Permission dialog asking to recognize facial and body features for retouching.",
+   "types": [
+    "Permission"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppjfhzyetakgswwmnw-sm-2e28667d.webp",
    "position": 178,
-   "caption": "Photo editing view with portrait retouching tools like face, body, hair, and filters."
+   "caption": "Photo editing view with portrait retouching tools like face, body, hair, and filters.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppewbp9s5v3jgpe3xg-sm-aa1ebf62.webp",
    "position": 179,
-   "caption": "Home screen featuring a grid of creative tools, a new project button, and recent projects."
+   "caption": "Home screen featuring a grid of creative tools, a new project button, and recent projects.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Accordion",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp9ynargg6404agqmq-sm-f5413226.webp",
    "position": 180,
-   "caption": "Text-to-image prompt screen with an empty description box and an illustrative header."
+   "caption": "Text-to-image prompt screen with an empty description box and an illustrative header.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppzdwynw393frwkh6j-sm-bc063061.webp",
    "position": 181,
-   "caption": "Text prompt entry with an active keyboard for generating an AI image."
+   "caption": "Text prompt entry with an active keyboard for generating an AI image.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppym3a5dvvcvrez9ad-sm-2fe35e61.webp",
    "position": 182,
-   "caption": "AI image generation results displaying four futuristic city variations with regeneration options."
+   "caption": "AI image generation results displaying four futuristic city variations with regeneration options.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": [
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppe5tb44qzmbypkmrn-sm-42c5cae9.webp",
    "position": 183,
-   "caption": "Selected AI image with options to retouch, upscale, save, or refine at the bottom."
+   "caption": "Selected AI image with options to retouch, upscale, save, or refine at the bottom.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp3pkjd3xrx309ee5n-sm-3919e6fe.webp",
    "position": 184,
-   "caption": "Report image modal sheet with violation categories and reason chips."
+   "caption": "Report image modal sheet with violation categories and reason chips.",
+   "types": [
+    "Feedback",
+    "Flag and Report"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppk8kf56nn4cbfeezg-sm-c322a4d0.webp",
    "position": 185,
-   "caption": "Report image sheet scrolled down with reason tags, an optional text input, and a submit button."
+   "caption": "Report image sheet scrolled down with reason tags, an optional text input, and a submit button.",
+   "types": [
+    "Feedback",
+    "Flag and Report"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppjm0ajany603mn86c-sm-6cfd819b.webp",
    "position": 186,
-   "caption": "Report image sheet with a reason selected and an active submit button."
+   "caption": "Report image sheet with a reason selected and an active submit button.",
+   "types": [
+    "Feedback",
+    "Flag and Report"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp5w3ax9es5a51g8mj-sm-22a293c1.webp",
    "position": 187,
-   "caption": "Image generation history screen showing a Submitted confirmation toast over generated results."
+   "caption": "Image generation history screen showing a Submitted confirmation toast over generated results.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppx1kpwnx1yk9xpzsq-sm-d7c1361a.webp",
    "position": 188,
-   "caption": "Showcase feed displaying AI-generated images with prompts and buttons to reuse them."
+   "caption": "Showcase feed displaying AI-generated images with prompts and buttons to reuse them.",
+   "types": [
+    "Browse and Discover",
+    "Social Feed"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppj2sbdk3dq5j1je93-sm-bdfe33aa.webp",
    "position": 189,
-   "caption": "Image showcase detail screen showing prompt details and a Use prompt button."
+   "caption": "Image showcase detail screen showing prompt details and a Use prompt button.",
+   "types": [],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppgaam6rsp0n3p32pf-sm-813abdac.webp",
    "position": 190,
-   "caption": "Menu listing photo tools such as collage, smart lighting, and AI photo editor."
+   "caption": "Menu listing photo tools such as collage, smart lighting, and AI photo editor.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppba54195kdmgwb2tr-sm-9a5e6c69.webp",
    "position": 191,
-   "caption": "Photo and video gallery picker grid with category tabs."
+   "caption": "Photo and video gallery picker grid with category tabs.",
+   "types": [
+    "Browse and Discover",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppsr8n33kme40xg2ka-sm-efa269d8.webp",
    "position": 192,
-   "caption": "Photo picker grid with six selected images and preview thumbnails at the bottom."
+   "caption": "Photo picker grid with six selected images and preview thumbnails at the bottom.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pppswe69dwfqthf9a4-sm-87d10e69.webp",
    "position": 193,
-   "caption": "Collage editor showing six photos arranged in a grid with layout options at the bottom."
+   "caption": "Collage editor showing six photos arranged in a grid with layout options at the bottom.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppf212cr95qb2r6vbb-sm-da1b91d7.webp",
    "position": 194,
-   "caption": "Collage preview with a vertical strip layout selected from the bottom toolbar."
+   "caption": "Collage preview with a vertical strip layout selected from the bottom toolbar.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppawwvdafmpj5abbs4-sm-a71a4fdd.webp",
    "position": 195,
-   "caption": "Collage editor showing bottom tools for layout, aspect ratio, and advanced edits."
+   "caption": "Collage editor showing bottom tools for layout, aspect ratio, and advanced edits.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp7rhv9trxsjwpv38f-sm-843efdfe.webp",
    "position": 196,
-   "caption": "Collage aspect ratio selector showing options like 9:16, 1:1, and 16:9."
+   "caption": "Collage aspect ratio selector showing options like 9:16, 1:1, and 16:9.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pph5p2pr07nqkqp41z-sm-993b473e.webp",
    "position": 197,
-   "caption": "Collage aspect ratio menu with the 9:16 TikTok format selected."
+   "caption": "Collage aspect ratio menu with the 9:16 TikTok format selected.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp2t9dqh35bdq3b5re-sm-c9b5864c.webp",
    "position": 198,
-   "caption": "Photo collage editor previewing multiple images with layout options and an export button."
+   "caption": "Photo collage editor previewing multiple images with layout options and an export button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppj5rxac332nc0cy1p-sm-2dd9fe50.webp",
    "position": 199,
-   "caption": "Camera recording interface with video duration toggles, effects button, and camera controls."
+   "caption": "Camera recording interface with video duration toggles, effects button, and camera controls.",
+   "types": [],
+   "elements": [
+    "Tab",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppbqnranvs1d8zyn7t-sm-b4c20bcc.webp",
    "position": 200,
-   "caption": "Active video recording view with a timer indicator and stop recording button."
+   "caption": "Active video recording view with a timer indicator and stop recording button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppydjcqnkxyphk79mw-sm-e9d4c885.webp",
    "position": 201,
-   "caption": "Paused video recording screen displaying recorded duration and camera settings tools."
+   "caption": "Paused video recording screen displaying recorded duration and camera settings tools.",
+   "types": [
+    "Timer and Clock"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppfem09jqtm08kvf1g-sm-7a7c06e3.webp",
    "position": 202,
-   "caption": "Camera viewfinder ready to record with duration selector and side tool icons."
+   "caption": "Camera viewfinder ready to record with duration selector and side tool icons.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppffq9f06fdgzkwjwe-sm-cc14d769.webp",
    "position": 203,
-   "caption": "AR video effects picker with category tabs and a grid of face filter thumbnails."
+   "caption": "AR video effects picker with category tabs and a grid of face filter thumbnails.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppzm23yt7g5fgn72q8-sm-66389f85.webp",
    "position": 204,
-   "caption": "AR filter library with the Laser Eyes effect selected and active in the camera view."
+   "caption": "AR filter library with the Laser Eyes effect selected and active in the camera view.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppy0mskd5xvjww806c-sm-e80d1abd.webp",
    "position": 205,
-   "caption": "Camera recording interface with a floating teleprompter script window and capture controls."
+   "caption": "Camera recording interface with a floating teleprompter script window and capture controls.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppa6jb65gv2wgarxwt-sm-7ad736e3.webp",
    "position": 206,
-   "caption": "Text editing screen with an open on-screen keyboard to edit the teleprompter script."
+   "caption": "Text editing screen with an open on-screen keyboard to edit the teleprompter script.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppjgd3zw844wypzp6p-sm-9cd05a4d.webp",
    "position": 207,
-   "caption": "Teleprompter settings bottom sheet with sliders for scroll speed, font size, and color swatches."
+   "caption": "Teleprompter settings bottom sheet with sliders for scroll speed, font size, and color swatches.",
+   "types": [
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppvn1edkhwncpet8bb-sm-f8fd9f93.webp",
    "position": 208,
-   "caption": "Teleprompter settings panel adjusting font size to an enlarged value using a slider."
+   "caption": "Teleprompter settings panel adjusting font size to an enlarged value using a slider.",
+   "types": [
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp6ce4ft5r898w61cv-sm-c5dd2308.webp",
    "position": 209,
-   "caption": "Teleprompter customization panel with updated colored text and settings controls."
+   "caption": "Teleprompter customization panel with updated colored text and settings controls.",
+   "types": [
+    "Edit",
+    "Set"
+   ],
+   "elements": [
+    "Color Picker"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppjdywft7rc4z8b35r-sm-c81f95aa.webp",
    "position": 210,
-   "caption": "Media picker grid displaying video thumbnails with duration stamps and selection circles."
+   "caption": "Media picker grid displaying video thumbnails with duration stamps and selection circles.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pphhdmy9g4hw9ckk4t-sm-008fb99b.webp",
    "position": 211,
-   "caption": "Media picker with one video selected, showing a thumbnail preview and an add button."
+   "caption": "Media picker with one video selected, showing a thumbnail preview and an add button.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppha5g9m8p0cd9bxqf-sm-005ceb3f.webp",
    "position": 212,
-   "caption": "Auto captions setup bottom sheet over a video preview with language and template options."
+   "caption": "Auto captions setup bottom sheet over a video preview with language and template options.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp272tbsfajc8vv38k-sm-891e925d.webp",
    "position": 213,
-   "caption": "Modal dialog showing progress percentage while generating captions for a video."
+   "caption": "Modal dialog showing progress percentage while generating captions for a video.",
+   "types": [
+    "Loading",
+    "Progress"
+   ],
+   "elements": [
+    "Loading Indicator",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp20yarq2twbx2zb1f-sm-d19d42f9.webp",
    "position": 214,
-   "caption": "Video editor timeline displaying auto-generated caption blocks and text overlays."
+   "caption": "Video editor timeline displaying auto-generated caption blocks and text overlays.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppz782y71zp27r0qv7-sm-5e8bea2f.webp",
    "position": 215,
-   "caption": "AI background editor displaying product photo preview and a selection of studio backdrops."
+   "caption": "AI background editor displaying product photo preview and a selection of studio backdrops.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppkesg6283njvfd0mp-sm-c6c58ecc.webp",
    "position": 216,
-   "caption": "Product photo editor with the countertop category selected, displaying backdrop templates."
+   "caption": "Product photo editor with the countertop category selected, displaying backdrop templates.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppjpgkck4gjqz8x9dt-sm-acaaea12.webp",
    "position": 217,
-   "caption": "Product photo preview with an AI-generated white marble background applied."
+   "caption": "Product photo preview with an AI-generated white marble background applied.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Tab"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppqcqz7qxg8gdgwszd-sm-cec6581d.webp",
    "position": 218,
-   "caption": "Poster creation setup with poster style carousel, prompt text box, and settings."
+   "caption": "Poster creation setup with poster style carousel, prompt text box, and settings.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp7wrqwyxfbt51bbmc-sm-21a127fe.webp",
    "position": 219,
-   "caption": "Poster creation prompt filled with food promotional text and settings."
+   "caption": "Poster creation prompt filled with food promotional text and settings.",
+   "types": [],
+   "elements": [
+    "Tab",
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppr8hkpr8528kq7gsd-sm-ab067fe3.webp",
    "position": 220,
-   "caption": "Full photo preview of a cupcake on a cake stand with an Add button."
+   "caption": "Full photo preview of a cupcake on a cake stand with an Add button.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppqjzc1e00gq8c0qsp-sm-c16833b1.webp",
    "position": 221,
-   "caption": "Poster creation prompt with an attached photo thumbnail and Generate button."
+   "caption": "Poster creation prompt with an attached photo thumbnail and Generate button.",
+   "types": [],
+   "elements": [
+    "Tab",
+    "Text Field",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pptj3k01ta2b9vx32p-sm-2a6ecd59.webp",
    "position": 222,
-   "caption": "Grid of generated AI poster layouts with a Show options action sheet button."
+   "caption": "Grid of generated AI poster layouts with a Show options action sheet button.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppz89ptyxaf8czpmsj-sm-4b152129.webp",
    "position": 223,
-   "caption": "Preview of the selected poster design with Edit and Export options."
+   "caption": "Preview of the selected poster design with Edit and Export options.",
+   "types": [],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppr5cd17j069h5hwf8-sm-de8f449f.webp",
    "position": 224,
-   "caption": "Onboarding sheet explaining how to use the AI model feature with numbered steps and a Try Now button."
+   "caption": "Onboarding sheet explaining how to use the AI model feature with numbered steps and a Try Now button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp96evd6x92bfbzrwz-sm-bd2031b1.webp",
    "position": 225,
-   "caption": "Avatar model selection sheet displaying a grid of male and female fashion models."
+   "caption": "Avatar model selection sheet displaying a grid of male and female fashion models.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppx5fjxw0fph05zg79-sm-1b4c9235.webp",
    "position": 226,
-   "caption": "Product upload screen with an add button and a prompt dialog offering sample products."
+   "caption": "Product upload screen with an add button and a prompt dialog offering sample products.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppd2reaggnvfwn7cnc-sm-d1e4e530.webp",
    "position": 227,
-   "caption": "Products selection tab showing chosen dress items with checkmarks and category filter chips."
+   "caption": "Products selection tab showing chosen dress items with checkmarks and category filter chips.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppj9dhsxxhv3dq5n5z-sm-850bbc97.webp",
    "position": 228,
-   "caption": "Poses tab displaying selectable model poses in a grid layout to generate photos."
+   "caption": "Poses tab displaying selectable model poses in a grid layout to generate photos.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Checkbox",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pprpqhdg7xqhhgj83a-sm-76d5628f.webp",
    "position": 229,
-   "caption": "Generated AI try-on image results in a grid with selection checks and an Export button."
+   "caption": "Generated AI try-on image results in a grid with selection checks and an Export button.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppc5869gfba2ds0e59-sm-f7ff6ca4.webp",
    "position": 230,
-   "caption": "Video translator interface with empty upload area, language pickers, and translate button."
+   "caption": "Video translator interface with empty upload area, language pickers, and translate button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp7ehqj7nxms6erst2-sm-3a8ef8ea.webp",
    "position": 231,
-   "caption": "Video translator screen displaying an uploaded video preview and English detected as source language."
+   "caption": "Video translator screen displaying an uploaded video preview and English detected as source language.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppzhm2kzygrqjytmhp-sm-20cebe36.webp",
    "position": 232,
-   "caption": "Language selection dropdown open displaying target language options over the video translator."
+   "caption": "Language selection dropdown open displaying target language options over the video translator.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppv2cby3r9y7myygvq-sm-90a17ddd.webp",
    "position": 233,
-   "caption": "Configured video translation ready with selected target language and enabled Translate button."
+   "caption": "Configured video translation ready with selected target language and enabled Translate button.",
+   "types": [
+    "Confirmation",
+    "Wallet and Balance",
+    "Other Action"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppvfn8g30x7gb8fsj7-sm-3eb7cdc1.webp",
    "position": 234,
-   "caption": "Confirmation dialog asking to consume credits for applying an AI voice character."
+   "caption": "Confirmation dialog asking to consume credits for applying an AI voice character.",
+   "types": [
+    "Action Option",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppwczmnsgsz66n0fmt-sm-d8b49441.webp",
    "position": 235,
-   "caption": "Notice bottom sheet presenting disclaimer terms and an agreement checkbox."
+   "caption": "Notice bottom sheet presenting disclaimer terms and an agreement checkbox.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppkvsfr1w6b3mtfzs3-sm-0c85b4d9.webp",
    "position": 236,
-   "caption": "Progress screen showing video translation processing status at 30% with multi-step checklist."
+   "caption": "Progress screen showing video translation processing status at 30% with multi-step checklist.",
+   "types": [
+    "Loading",
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp6kz13yr8fsv7frww-sm-4438b6e7.webp",
    "position": 237,
-   "caption": "Recent tasks list displaying an in-progress video translation item."
+   "caption": "Recent tasks list displaying an in-progress video translation item.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppc9j4rh6jwtc6xzk4-sm-2cd9bf4d.webp",
    "position": 238,
-   "caption": "Video preview player with options to edit and export the translated clip."
+   "caption": "Video preview player with options to edit and export the translated clip.",
+   "types": [],
+   "elements": [
+    "Animation and Video"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppf9n675fgxe63g862-sm-c74df792.webp",
    "position": 239,
-   "caption": "Credit balance screen displaying credit packages available for purchase."
+   "caption": "Credit balance screen displaying credit packages available for purchase.",
+   "types": [
+    "Pricing",
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppc5ahby8y1gwkhf3b-sm-7cad0d87.webp",
    "position": 240,
-   "caption": "Credit package selection screen with the 439 credits option chosen."
+   "caption": "Credit package selection screen with the 439 credits option chosen.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall",
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppjhkwww5phbc9bx1e-sm-0ce66b03.webp",
    "position": 241,
-   "caption": "App Store in-app purchase confirmation sheet for purchasing credits."
+   "caption": "App Store in-app purchase confirmation sheet for purchasing credits.",
+   "types": [
+    "Checkout",
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp1wvkxk4f86gtyg6a-sm-24816ab1.webp",
    "position": 242,
-   "caption": "Success dialog confirming the credit purchase was completed."
+   "caption": "Success dialog confirming the credit purchase was completed.",
+   "types": [
+    "Acknowledgement and Success",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pprgexnhv399h58qqy-sm-6f9893de.webp",
    "position": 243,
-   "caption": "Video editor home screen with quick-action shortcuts, new project button, and pro upgrade banner."
+   "caption": "Video editor home screen with quick-action shortcuts, new project button, and pro upgrade banner.",
+   "types": [
+    "Subscription and Paywall",
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppxw8x2p3rkzw6jgtj-sm-52bc579b.webp",
    "position": 244,
-   "caption": "Pro subscription paywall displaying feature video preview, plan cards, and purchase button."
+   "caption": "Pro subscription paywall displaying feature video preview, plan cards, and purchase button.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Button",
+    "Tab",
+    "Tile",
+    "Full-Screen Overlay",
+    "Animation and Video"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppxnavxv57empkq29g-sm-501c474c.webp",
    "position": 245,
-   "caption": "Pro subscription paywall with monthly and yearly plans alongside benefit categories."
+   "caption": "Pro subscription paywall with monthly and yearly plans alongside benefit categories.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pptg7b84t9069xq2rc-sm-ce12e329.webp",
    "position": 246,
-   "caption": "Paywall detail view showing galleries of effects, filters, and advanced editing tools."
+   "caption": "Paywall detail view showing galleries of effects, filters, and advanced editing tools.",
+   "types": [
+    "Feature Info",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp0vmvh6yaffjzhw7z-sm-e7538816.webp",
    "position": 247,
-   "caption": "Subscription details screen listing storage allocation, template access, and legal terms."
+   "caption": "Subscription details screen listing storage allocation, template access, and legal terms.",
+   "types": [
+    "Feature Info",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppaen0phdrq4034skr-sm-8b00ec73.webp",
    "position": 248,
-   "caption": "Cloud space subscription screen with storage tiers and monthly or yearly radio selection."
+   "caption": "Cloud space subscription screen with storage tiers and monthly or yearly radio selection.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Radio Button",
+    "Tile",
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pprd8ax10ayban8tc6-sm-9f1970ab.webp",
    "position": 249,
-   "caption": "Cloud storage upgrade with 1000GB selected, showing monthly and yearly plan options."
+   "caption": "Cloud storage upgrade with 1000GB selected, showing monthly and yearly plan options.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppywawn0s4dqa4zr8r-sm-98541eba.webp",
    "position": 250,
-   "caption": "App Store in-app purchase confirmation sheet with side-button double-click prompt."
+   "caption": "App Store in-app purchase confirmation sheet with side-button double-click prompt.",
+   "types": [
+    "Checkout",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp91jmh8ztnktwxd8w-sm-5e78e6ba.webp",
    "position": 251,
-   "caption": "Video templates browse feed with search bar, categories, and layout switch tooltip."
+   "caption": "Video templates browse feed with search bar, categories, and layout switch tooltip.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Tooltip",
+    "Coach Marks"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp60tmne6m3zjdpcxw-sm-cb74392a.webp",
    "position": 252,
-   "caption": "Grid of trending video templates with filter tabs and search bar."
+   "caption": "Grid of trending video templates with filter tabs and search bar.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Badge",
+    "Card",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppbk7nzz643axxe030-sm-6a85c6c9.webp",
    "position": 253,
-   "caption": "Video template feed under the AI effects tab with a two-column card layout."
+   "caption": "Video template feed under the AI effects tab with a two-column card layout.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppbtf8n45pcpafast1-sm-8b566ea1.webp",
    "position": 254,
-   "caption": "Switcher view comparing full screen and grid view modes for templates feed."
+   "caption": "Switcher view comparing full screen and grid view modes for templates feed.",
+   "types": [
+    "Action Option",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp07mccdqaj3q30rba-sm-e5a022cd.webp",
    "position": 255,
-   "caption": "Full-screen video template player with creator details, engagement stats, and use template button."
+   "caption": "Full-screen video template player with creator details, engagement stats, and use template button.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppk1mzsmwyr258ykx2-sm-a8af57dd.webp",
    "position": 256,
-   "caption": "Feed of video templates with a search bar and category tabs."
+   "caption": "Feed of video templates with a search bar and category tabs.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppp6qz0zgd3h4zhyg4-sm-ebec1845.webp",
    "position": 257,
-   "caption": "Video template preview with interaction buttons and a Use template CTA."
+   "caption": "Video template preview with interaction buttons and a Use template CTA.",
+   "types": [],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppwe1q3j0f899tz726-sm-37545373.webp",
    "position": 258,
-   "caption": "Media picker showing video clips and empty duration slots at the bottom."
+   "caption": "Media picker showing video clips and empty duration slots at the bottom.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppyx01merca69n6dnd-sm-4dce51b4.webp",
    "position": 259,
-   "caption": "Media picker with selected clips filling the bottom template slots."
+   "caption": "Media picker with selected clips filling the bottom template slots.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppt20yx4kh9v79myxz-sm-88327f36.webp",
    "position": 260,
-   "caption": "Template preview editor with video playback and clip slots in a carousel."
+   "caption": "Template preview editor with video playback and clip slots in a carousel.",
+   "types": [
+    "Timer and Clock"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp7fptc5tenzejv4zb-sm-781756c3.webp",
    "position": 261,
-   "caption": "Template text editor displaying editable text blocks below video preview."
+   "caption": "Template text editor displaying editable text blocks below video preview.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppzaj8r3hy6f06g4ck-sm-ad8b754b.webp",
    "position": 262,
-   "caption": "Template preview screen with a highlighted red heart like icon."
+   "caption": "Template preview screen with a highlighted red heart like icon.",
+   "types": [
+    "Like and Upvote"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppx3x5rr6p0rwg7791-sm-2f87044a.webp",
    "position": 263,
-   "caption": "Comments sheet over a video template with a list of user comments and an input field."
+   "caption": "Comments sheet over a video template with a list of user comments and an input field.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": [
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pprzqtcr6wjgh1badk-sm-fc3983f7.webp",
    "position": 264,
-   "caption": "Comment entry field with an active keyboard open above the comments list."
+   "caption": "Comment entry field with an active keyboard open above the comments list.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppgyxnsbka3hyhrmz3-sm-825fa470.webp",
    "position": 265,
-   "caption": "Comments sheet showing a newly posted comment at the top of the thread."
+   "caption": "Comments sheet showing a newly posted comment at the top of the thread.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pprygrzkg9fhb6t2e3-sm-159ad1fa.webp",
    "position": 266,
-   "caption": "Action menu overlay over a comment with options to copy or delete."
+   "caption": "Action menu overlay over a comment with options to copy or delete.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppvmr8bpp52r0g1dhb-sm-a40e9a82.webp",
    "position": 267,
-   "caption": "Comments sheet displaying a toast confirmation indicating a comment was deleted."
+   "caption": "Comments sheet displaying a toast confirmation indicating a comment was deleted.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppdvm9q3zqa1x212cb-sm-d4d98074.webp",
    "position": 268,
-   "caption": "Video template preview with an 'Added to Favorites' confirmation banner at the bottom."
+   "caption": "Video template preview with an 'Added to Favorites' confirmation banner at the bottom.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp6eneahcfnq3g2vsd-sm-1c07af60.webp",
    "position": 269,
-   "caption": "Share sheet overlay with social app icons and action options like copy link."
+   "caption": "Share sheet overlay with social app icons and action options like copy link.",
+   "types": [
+    "Action Option",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pptdbybv69zrfvxg89-sm-b08fa8c4.webp",
    "position": 270,
-   "caption": "Video template view showing a centered 'Copied' confirmation toast."
+   "caption": "Video template view showing a centered 'Copied' confirmation toast.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp6eneahcfnq3g2vsd-sm-1c07af60.webp",
    "position": 271,
-   "caption": "Share modal over a video template with options to share to social apps or save the video."
+   "caption": "Share modal over a video template with options to share to social apps or save the video.",
+   "types": [
+    "Action Option",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppd8ck2hc167wvjbnq-sm-1d9f6ad2.webp",
    "position": 272,
-   "caption": "Download progress popup showing percentage completion over a video and share sheet."
+   "caption": "Download progress popup showing percentage completion over a video and share sheet.",
+   "types": [
+    "Progress"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppc5n1jaynxc2xsbay-sm-2545359b.webp",
    "position": 273,
-   "caption": "Save video confirmation toast displayed over a video and the share sheet."
+   "caption": "Save video confirmation toast displayed over a video and the share sheet.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp6eneahcfnq3g2vsd-sm-1c07af60.webp",
    "position": 274,
-   "caption": "Share modal over a video template with options to copy link, save, report, or share to apps."
+   "caption": "Share modal over a video template with options to copy link, save, report, or share to apps.",
+   "types": [
+    "Action Option",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp0rqf6stm3rbx0t20-sm-6a053311.webp",
    "position": 275,
-   "caption": "List of report categories and community guideline violation reasons to select from."
+   "caption": "List of report categories and community guideline violation reasons to select from.",
+   "types": [
+    "Select",
+    "Flag and Report"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppbvs94d23y5f94x16-sm-3e1576c1.webp",
    "position": 276,
-   "caption": "Confirmation screen thanking the user for submitting a report with a Done button."
+   "caption": "Confirmation screen thanking the user for submitting a report with a Done button.",
+   "types": [
+    "Acknowledgement and Success",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp6eneahcfnq3g2vsd-sm-1c07af60.webp",
    "position": 277,
-   "caption": "Video template preview with an open share menu and feedback options."
+   "caption": "Video template preview with an open share menu and feedback options.",
+   "types": [
+    "Action Option",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp3b0t23pkxnrvmk08-sm-f211a136.webp",
    "position": 278,
-   "caption": "Bottom sheet asking for reasons why the user does not like a template."
+   "caption": "Bottom sheet asking for reasons why the user does not like a template.",
+   "types": [
+    "Action Option",
+    "Feedback"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppksmenhktjrvgpze0-sm-f5fd5c02.webp",
    "position": 279,
-   "caption": "Video template feed with a confirmation toast saying content will be optimized."
+   "caption": "Video template feed with a confirmation toast saying content will be optimized.",
+   "types": [
+    "Acknowledgement and Success",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppv7k1g72aa5g6abbr-sm-3e63419f.webp",
    "position": 280,
-   "caption": "Creator profile screen showing stats, bio, a follow button, and uploaded video templates."
+   "caption": "Creator profile screen showing stats, bio, a follow button, and uploaded video templates.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pph7gatpyp5yfqxpv6-sm-e79ba63a.webp",
    "position": 281,
-   "caption": "Creator profile screen with an updated following button and template gallery."
+   "caption": "Creator profile screen with an updated following button and template gallery.",
+   "types": [
+    "User / Group Profile",
+    "Follow and Subscribe"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppty0dn674g4rn5psf-sm-18ffd395.webp",
    "position": 282,
-   "caption": "AI Lab homepage showing a tooltip popup about free credits over video creation tools."
+   "caption": "AI Lab homepage showing a tooltip popup about free credits over video creation tools.",
+   "types": [
+    "Feature Info",
+    "Home"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppxzqkx8cxvwd1gt3c-sm-0de559b7.webp",
    "position": 283,
-   "caption": "AI creation dashboard with prompt options, tool shortcuts, and a prompt input field."
+   "caption": "AI creation dashboard with prompt options, tool shortcuts, and a prompt input field.",
+   "types": [
+    "Empty State",
+    "Suggestions and Similar Items",
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Banner",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pptgqy95ec0yk0d3t0-sm-6127a77b.webp",
    "position": 284,
-   "caption": "AI prompt input card with suggested prompts and an open software keyboard."
+   "caption": "AI prompt input card with suggested prompts and an open software keyboard.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp91qt6yngsjc00bpv-sm-ca4d4610.webp",
    "position": 285,
-   "caption": "Prompt input field with typed instructions for a vlog video and an open keyboard."
+   "caption": "Prompt input field with typed instructions for a vlog video and an open keyboard.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppz2ydd2aadd3kzcy8-sm-154e9d44.webp",
    "position": 286,
-   "caption": "Text input area with attached video thumbnail, typed prompt, and keyboard visible."
+   "caption": "Text input area with attached video thumbnail, typed prompt, and keyboard visible.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppwgq4kfef5pm3fjn0-sm-d54b23f1.webp",
    "position": 287,
-   "caption": "AI conversation thread showing an uploaded video prompt and an uploading status indicator."
+   "caption": "AI conversation thread showing an uploaded video prompt and an uploading status indicator.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppfmr79vhjmed9z99p-sm-dfa29324.webp",
    "position": 288,
-   "caption": "AI video generation chat showing progress percentage and assistant response."
+   "caption": "AI video generation chat showing progress percentage and assistant response.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppk7463h8trqrhk0gs-sm-886389f1.webp",
    "position": 289,
-   "caption": "Chat feed displaying the generated AI video player, feedback buttons, and suggested actions."
+   "caption": "Chat feed displaying the generated AI video player, feedback buttons, and suggested actions.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp5dqdx5pvtd8n87dz-sm-4853f5fc.webp",
    "position": 290,
-   "caption": "Bottom sheet settings panel for choosing an AI model, duration, and aspect ratio."
+   "caption": "Bottom sheet settings panel for choosing an AI model, duration, and aspect ratio.",
+   "types": [
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pprb2dkn5dvz1rnkdr-sm-4e820d95.webp",
    "position": 291,
-   "caption": "Bottom sheet panel with an alternative AI model selected along with duration controls."
+   "caption": "Bottom sheet panel with an alternative AI model selected along with duration controls.",
+   "types": [
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppt7kw214v8vk40z7j-sm-da296cc5.webp",
    "position": 292,
-   "caption": "AI quick actions sheet with template cards, video ideas, and a text prompt input bar at the bottom."
+   "caption": "AI quick actions sheet with template cards, video ideas, and a text prompt input bar at the bottom.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pppdwq48p8jdzbmtce-sm-eda1f065.webp",
    "position": 293,
-   "caption": "Empty projects tab with tabs for local, spaces, media, and trash, plus a create project button."
+   "caption": "Empty projects tab with tabs for local, spaces, media, and trash, plus a create project button.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppk2rnnj2a4xn5g6ej-sm-039ac8db.webp",
    "position": 294,
-   "caption": "List of local video projects with thumbnails, titles, timestamps, and a floating create button."
+   "caption": "List of local video projects with thumbnails, titles, timestamps, and a floating create button.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppqqbm62f33gt55wxs-sm-273d1426.webp",
    "position": 295,
-   "caption": "Spaces tab showing personal cloud space and a card to create a team space."
+   "caption": "Spaces tab showing personal cloud space and a card to create a team space.",
+   "types": [
+    "Invite Teammates"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp0bsgs33jzmkjkw04-sm-e6b2a288.webp",
    "position": 296,
-   "caption": "Media tab showing a grid gallery of saved media items and screenshots."
+   "caption": "Media tab showing a grid gallery of saved media items and screenshots.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppqpdgek3ymnzkz8jd-sm-458e5ad8.webp",
    "position": 297,
-   "caption": "Empty trash screen indicating that deleted items will appear there."
+   "caption": "Empty trash screen indicating that deleted items will appear there.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppext36xzs48j8bqzz-sm-fb772e83.webp",
    "position": 298,
-   "caption": "Recently deleted trash list showing a deleted file scheduled for permanent removal."
+   "caption": "Recently deleted trash list showing a deleted file scheduled for permanent removal.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp33v920tv2kndpf82-sm-c7111963.webp",
    "position": 299,
-   "caption": "Bottom sheet menu with project actions over the projects list."
+   "caption": "Bottom sheet menu with project actions over the projects list.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppae671dya6vtf14dd-sm-8736c1f0.webp",
    "position": 300,
-   "caption": "Projects list with a confirmation toast indicating an item was added to favorites."
+   "caption": "Projects list with a confirmation toast indicating an item was added to favorites.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp111gmtkf2694z46f-sm-5aa4ac76.webp",
    "position": 301,
-   "caption": "Rename dialog with an active text field and keyboard."
+   "caption": "Rename dialog with an active text field and keyboard.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp7dpp1vcy1vztrdg7-sm-cbdbe3d7.webp",
    "position": 302,
-   "caption": "Rename dialog with an updated project title and keyboard."
+   "caption": "Rename dialog with an updated project title and keyboard.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp24dvmb6eh1yfqs8d-sm-a4fc1220.webp",
    "position": 303,
-   "caption": "Projects list showing a temporary HUD confirmation reading Renamed."
+   "caption": "Projects list showing a temporary HUD confirmation reading Renamed.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp6hbaj8z9rh53c78g-sm-2c79055d.webp",
    "position": 304,
-   "caption": "Confirmation dialog asking to move an item to trash."
+   "caption": "Confirmation dialog asking to move an item to trash.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppq10bytc3jx8nfsyc-sm-412afbb2.webp",
    "position": 305,
-   "caption": "Projects list with a confirmation banner stating an item was moved to trash."
+   "caption": "Projects list with a confirmation banner stating an item was moved to trash.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp6489vqe9jhd8xmbq-sm-0ba27699.webp",
    "position": 306,
-   "caption": "Cloud space detail screen with an empty state prompting to buy storage."
+   "caption": "Cloud space detail screen with an empty state prompting to buy storage.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppfb7swz9nq4rj8awg-sm-a08938ad.webp",
    "position": 307,
-   "caption": "Account menu with subscription offer card and links to events, favorites, and settings."
+   "caption": "Account menu with subscription offer card and links to events, favorites, and settings.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppxr3a3xkz0535ttgr-sm-2cf23a25.webp",
    "position": 308,
-   "caption": "User profile with follower counts, edit options, trending creators carousel, and saved content tabs."
+   "caption": "User profile with follower counts, edit options, trending creators carousel, and saved content tabs.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pppb3tyx2pwrjmf1kd-sm-69e56292.webp",
    "position": 309,
-   "caption": "User profile screen displaying follower counts, edit options, view history, and remakes grid."
+   "caption": "User profile screen displaying follower counts, edit options, view history, and remakes grid.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppm8pvy1tfbnwe9v7g-sm-b435370a.webp",
    "position": 310,
-   "caption": "Empty followers list under a segmented tab navigation."
+   "caption": "Empty followers list under a segmented tab navigation.",
+   "types": [
+    "Empty State",
+    "Followers and Following"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppdbebxdsdqntpey4w-sm-9d0b2705.webp",
    "position": 311,
-   "caption": "Followers list showing a single follower item with an action button."
+   "caption": "Followers list showing a single follower item with an action button.",
+   "types": [
+    "Followers and Following"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppn5n3jmzyfyp5ywqy-sm-22746cd6.webp",
    "position": 312,
-   "caption": "Profile editing screen with options to change photo, nickname, ID, gender, bio, and linked accounts."
+   "caption": "Profile editing screen with options to change photo, nickname, ID, gender, bio, and linked accounts.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppwrtnh4xnv7h2ap0z-sm-291ff802.webp",
    "position": 313,
-   "caption": "Photo selection grid showing recent photos from the device library."
+   "caption": "Photo selection grid showing recent photos from the device library.",
+   "types": [
+    "Browse and Discover",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp09fwh6brk0cpcns9-sm-8ee2b42e.webp",
    "position": 314,
-   "caption": "Photo cropping screen with a circular profile overlay and a confirm button."
+   "caption": "Photo cropping screen with a circular profile overlay and a confirm button.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppqe8thjkk42wfnrey-sm-d5cfeba2.webp",
    "position": 315,
-   "caption": "Profile editing screen displaying the updated profile picture and account fields."
+   "caption": "Profile editing screen displaying the updated profile picture and account fields.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppkfxr7qqekamma4p5-sm-da009bbe.webp",
    "position": 316,
-   "caption": "Profile editing screen with an open keyboard and nickname input field."
+   "caption": "Profile editing screen with an open keyboard and nickname input field.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppc8a2g7b43vqrr4hc-sm-bb6dd5ed.webp",
    "position": 317,
-   "caption": "Editing profile nickname with active keyboard, character counter, and clear button."
+   "caption": "Editing profile nickname with active keyboard, character counter, and clear button.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp25v7stf88d49534m-sm-13169475.webp",
    "position": 318,
-   "caption": "Profile editing overview screen showing updated avatar and account details."
+   "caption": "Profile editing overview screen showing updated avatar and account details.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppxemeda85kt6bxxjn-sm-76946653.webp",
    "position": 319,
-   "caption": "Username editing screen with input field, character counter, guidelines, and keyboard."
+   "caption": "Username editing screen with input field, character counter, guidelines, and keyboard.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp9e03f1sj8a9zgvnw-sm-3d45fdc0.webp",
    "position": 320,
-   "caption": "Username editing screen with a character counter, guidelines note, and open software keyboard."
+   "caption": "Username editing screen with a character counter, guidelines note, and open software keyboard.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp1zfxtj4mwmrf9v8j-sm-85c8b37b.webp",
    "position": 321,
-   "caption": "Edit profile menu with profile picture, nickname, CapCut ID, gender, bio, and linked accounts."
+   "caption": "Edit profile menu with profile picture, nickname, CapCut ID, gender, bio, and linked accounts.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pph0m01v55r8q9d5w6-sm-658b2e41.webp",
    "position": 322,
-   "caption": "Gender selection action sheet overlaid on the edit profile screen with Male, Female, and Don't display."
+   "caption": "Gender selection action sheet overlaid on the edit profile screen with Male, Female, and Don't display.",
+   "types": [
+    "Action Option",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppjt81dtkykwghwevj-sm-326061de.webp",
    "position": 323,
-   "caption": "Edit profile screen showing updated gender as Female and bio text filled in."
+   "caption": "Edit profile screen showing updated gender as Female and bio text filled in.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pppdc8s9yrbakt4a6z-sm-4e68f7c3.webp",
    "position": 324,
-   "caption": "User profile screen with follower stats, bio, edit profile button, and a remakes video tab."
+   "caption": "User profile screen with follower stats, bio, edit profile button, and a remakes video tab.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppn85ydzzpvp5j1n04-sm-f38df916.webp",
    "position": 325,
-   "caption": "User profile with a horizontal carousel of trending creators to follow."
+   "caption": "User profile with a horizontal carousel of trending creators to follow.",
+   "types": [
+    "My Account and Profile",
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Badge",
+    "Card",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp9xcxv529zse1q3x1-sm-41f4421f.webp",
    "position": 326,
-   "caption": "Suggested creators page showing a grid of creator cards with follow buttons."
+   "caption": "Suggested creators page showing a grid of creator cards with follow buttons.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Followers and Following"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp0qhxk6rjd8n7t8v1-sm-fc7ae905.webp",
    "position": 327,
-   "caption": "Profile page with an open share modal containing an account link and copy button."
+   "caption": "Profile page with an open share modal containing an account link and copy button.",
+   "types": [
+    "My Account and Profile",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pppt092f5q4afhbch6-sm-d6870d1e.webp",
    "position": 328,
-   "caption": "Profile page displaying a confirmation toast after copying the profile link."
+   "caption": "Profile page displaying a confirmation toast after copying the profile link.",
+   "types": [
+    "My Account and Profile",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp97ptnz0h934kbcec-sm-672f3139.webp",
    "position": 329,
-   "caption": "Grid view of recently watched video templates in watch history."
+   "caption": "Grid view of recently watched video templates in watch history.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp2ab0xnfg0cjd3rp0-sm-cb28fce0.webp",
    "position": 330,
-   "caption": "Scrolled grid view of previously viewed templates in history."
+   "caption": "Scrolled grid view of previously viewed templates in history.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pphcr89njgfbwypq8x-sm-ef993865.webp",
    "position": 331,
-   "caption": "Side navigation drawer open on profile page showing account options and scan QR option."
+   "caption": "Side navigation drawer open on profile page showing account options and scan QR option.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppr1gn9gfnv62gcqeq-sm-4dda24f7.webp",
    "position": 332,
-   "caption": "Camera scanner viewfinder for scanning a QR code to sign in."
+   "caption": "Camera scanner viewfinder for scanning a QR code to sign in.",
+   "types": [
+    "Login"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pppf2km1sx1gbjtcy7-sm-7394d461.webp",
    "position": 333,
-   "caption": "Video editor home screen with tool shortcuts, a new project banner, and recent project drafts."
+   "caption": "Video editor home screen with tool shortcuts, a new project banner, and recent project drafts.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Accordion",
+    "Stacked List",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppfbvsedkbkd835s9g-sm-630017e6.webp",
    "position": 334,
-   "caption": "Empty notifications inbox with interaction category filter chips and a placeholder graphic."
+   "caption": "Empty notifications inbox with interaction category filter chips and a placeholder graphic.",
+   "types": [
+    "Empty State",
+    "Notifications"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp9nx1h68ecbpzw5fh-sm-a37a80ee.webp",
    "position": 335,
-   "caption": "Interactions inbox showing a new follower notification card with a follow back button."
+   "caption": "Interactions inbox showing a new follower notification card with a follow back button.",
+   "types": [
+    "Notifications",
+    "Social Feed"
+   ],
+   "elements": [
+    "Chip",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pph0q7bpdg2nqfpkjv-sm-7ce3f78b.webp",
    "position": 336,
-   "caption": "Interactions inbox with horizontally scrolled category chips and a follower notification."
+   "caption": "Interactions inbox with horizontally scrolled category chips and a follower notification.",
+   "types": [
+    "Notifications"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppemkwezzmqbqftwmg-sm-99991333.webp",
    "position": 337,
-   "caption": "Official announcements tab featuring a system notification card about credits."
+   "caption": "Official announcements tab featuring a system notification card about credits.",
+   "types": [
+    "Notifications"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppqfkbgxjzkkgrq9d1-sm-d5127057.webp",
    "position": 338,
-   "caption": "Settings menu with sections for account management, preferences, and feedback."
+   "caption": "Settings menu with sections for account management, preferences, and feedback.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppds2xmnshfs2vtm4w-sm-b6cacdc1.webp",
    "position": 339,
-   "caption": "Bottom section of settings with cache clearance, version number, switch account, and sign out buttons."
+   "caption": "Bottom section of settings with cache clearance, version number, switch account, and sign out buttons.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppktyyx0nk4mas3nvc-sm-6a34d6f5.webp",
    "position": 340,
-   "caption": "Manage accounts settings displaying linked email, connected social accounts, and account deletion option."
+   "caption": "Manage accounts settings displaying linked email, connected social accounts, and account deletion option.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp28rz0t9530w4g3qj-sm-eabcea09.webp",
    "position": 341,
-   "caption": "Bottom sheet modal prompting email verification before changing the linked email address."
+   "caption": "Bottom sheet modal prompting email verification before changing the linked email address.",
+   "types": [
+    "Verification",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppz4p882qftdh0qscx-sm-dfcb4492.webp",
    "position": 342,
-   "caption": "Verification step prompting for account password entry with a continue button."
+   "caption": "Verification step prompting for account password entry with a continue button.",
+   "types": [
+    "Verification",
+    "Delete and Deactivate Account"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp6degdertbc17zgmk-sm-1df2f3ce.webp",
    "position": 343,
-   "caption": "Password verification form with masked password entered and active continue button."
+   "caption": "Password verification form with masked password entered and active continue button.",
+   "types": [
+    "Verification",
+    "Delete and Deactivate Account"
+   ],
+   "elements": [
+    "Button",
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppj20rfa0cjsrez8f4-sm-27097ca6.webp",
    "position": 344,
-   "caption": "Account deletion warning page listing consequences and deactivation terms with a proceed button."
+   "caption": "Account deletion warning page listing consequences and deactivation terms with a proceed button.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppgnw2dn0gr4e6nzkg-sm-f5dde367.webp",
    "position": 345,
-   "caption": "Final confirmation dialog overlay asking to confirm account deletion with cancel and delete buttons."
+   "caption": "Final confirmation dialog overlay asking to confirm account deletion with cancel and delete buttons.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppdnsgm0y0hvq6t8r5-sm-cbdcf63c.webp",
    "position": 346,
-   "caption": "Sign in screen showing app logo and multiple third-party social login options."
+   "caption": "Sign in screen showing app logo and multiple third-party social login options.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Button",
+    "Full-Screen Overlay",
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppq1tqj8zk8j0xg05x-sm-5a44a40f.webp",
    "position": 347,
-   "caption": "Blocked users list showing profile avatars, usernames, and unblock buttons for each account."
+   "caption": "Blocked users list showing profile avatars, usernames, and unblock buttons for each account.",
+   "types": [
+    "Settings and Preferences",
+    "Ban and Block"
+   ],
+   "elements": [
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppexawakqmfhjqm2be-sm-c151fb99.webp",
    "position": 348,
-   "caption": "App settings menu showing language, auto upload, and cache options."
+   "caption": "App settings menu showing language, auto upload, and cache options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppzdpsnkrq6cvd4knx-sm-ba2626e3.webp",
    "position": 349,
-   "caption": "List of available app languages with English checked."
+   "caption": "List of available app languages with English checked.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppjbavc9djc5jgdaqq-sm-e6811321.webp",
    "position": 350,
-   "caption": "List of app languages with Spanish selected."
+   "caption": "List of app languages with Spanish selected.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppm0nbmmz81t3gk2m3-sm-41b3c5ca.webp",
    "position": 351,
-   "caption": "App settings menu updated and displayed in Spanish."
+   "caption": "App settings menu updated and displayed in Spanish.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppexawakqmfhjqm2be-sm-c151fb99.webp",
    "position": 352,
-   "caption": "Settings menu with options for language, default ending, auto upload, and widgets."
+   "caption": "Settings menu with options for language, default ending, auto upload, and widgets.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pppbkcf8h8p7ky5765-sm-8c76de65.webp",
    "position": 353,
-   "caption": "Auto upload settings screen with an off toggle for projects."
+   "caption": "Auto upload settings screen with an off toggle for projects.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppwqtxbv33bdejq95y-sm-ca1cd85c.webp",
    "position": 354,
-   "caption": "Space selection bottom sheet displayed over auto upload preferences."
+   "caption": "Space selection bottom sheet displayed over auto upload preferences.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp5a1df0qb3wct0pjd-sm-fb5523bc.webp",
    "position": 355,
-   "caption": "Auto upload settings page showing upload destination, network, and file size limits."
+   "caption": "Auto upload settings page showing upload destination, network, and file size limits.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppqpxq6j0gep72y5m8-sm-27a57cf0.webp",
    "position": 356,
-   "caption": "Size limit selection sheet with radio options displayed over settings."
+   "caption": "Size limit selection sheet with radio options displayed over settings.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppexawakqmfhjqm2be-sm-c151fb99.webp",
    "position": 357,
-   "caption": "Settings list view with general preferences, storage cache, and version info."
+   "caption": "Settings list view with general preferences, storage cache, and version info.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppsxm0j27rppbhkde9-sm-486942cc.webp",
    "position": 358,
-   "caption": "Step-by-step instructions and graphic for adding widgets to the home screen."
+   "caption": "Step-by-step instructions and graphic for adding widgets to the home screen.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppbejhmfmdqb557afa-sm-c30eec76.webp",
    "position": 359,
-   "caption": "Lock screen widget tutorial with step-by-step instructions and preview graphic."
+   "caption": "Lock screen widget tutorial with step-by-step instructions and preview graphic.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppexawakqmfhjqm2be-sm-c151fb99.webp",
    "position": 360,
-   "caption": "Settings menu with language options, cache management, and app policies."
+   "caption": "Settings menu with language options, cache management, and app policies.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp476pcyyw4h6nc336-sm-b5638ac4.webp",
    "position": 361,
-   "caption": "List of common troubleshooting categories and a button to submit feedback."
+   "caption": "List of common troubleshooting categories and a button to submit feedback.",
+   "types": [
+    "Feedback",
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pprqw52cwzfxk5bwq8-sm-0174a904.webp",
    "position": 362,
-   "caption": "Extended list of feedback topics covering editing features and rewards."
+   "caption": "Extended list of feedback topics covering editing features and rewards.",
+   "types": [
+    "Feedback",
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pppjrrs73nb11t78c2-sm-82b5b2c4.webp",
    "position": 363,
-   "caption": "Feedback form with empty text area and upload slots for photos and videos."
+   "caption": "Feedback form with empty text area and upload slots for photos and videos.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppcpdweh0xxvxbgqcr-sm-42a6c26c.webp",
    "position": 364,
-   "caption": "Feedback form with entered issue description text and media upload options."
+   "caption": "Feedback form with entered issue description text and media upload options.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp136gj0spb99f78ya-sm-9ab7eea9.webp",
    "position": 365,
-   "caption": "Feedback form with detailed issue text and an attached screenshot thumbnail."
+   "caption": "Feedback form with detailed issue text and an attached screenshot thumbnail.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pph25574wwsbann4qj-sm-2de8acb9.webp",
    "position": 366,
-   "caption": "Email address field and Send button at the bottom of the feedback form."
+   "caption": "Email address field and Send button at the bottom of the feedback form.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppjdxz10g8n02kp8se-sm-8d3ba474.webp",
    "position": 367,
-   "caption": "Modal dialog confirming that user feedback has been sent successfully."
+   "caption": "Modal dialog confirming that user feedback has been sent successfully.",
+   "types": [
+    "Acknowledgement and Success",
+    "Feedback"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppexawakqmfhjqm2be-sm-c151fb99.webp",
    "position": 368,
-   "caption": "App settings menu with language preferences, toggles, and clear cache options."
+   "caption": "App settings menu with language preferences, toggles, and clear cache options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppfjv87at494kvfwy3-sm-a035d09a.webp",
    "position": 369,
-   "caption": "Confirmation dialog prompting to clear cache over the settings page."
+   "caption": "Confirmation dialog prompting to clear cache over the settings page.",
+   "types": [
+    "Settings and Preferences",
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppw018zhxd6yvsksz3-sm-a10fa1b0.webp",
    "position": 370,
-   "caption": "Logged-out profile screen prompting user to sign in to sync projects."
+   "caption": "Logged-out profile screen prompting user to sign in to sync projects.",
+   "types": [
+    "My Account and Profile",
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppy7wxcty20brybf4y-lg-09737448.webp",
    "position": 371,
-   "caption": "CapCut sign-in page with social login buttons and email sign-in options."
+   "caption": "CapCut sign-in page with social login buttons and email sign-in options.",
+   "types": [
+    "Login"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp22m43rrta14sf1ez-sm-0dcba600.webp",
    "position": 372,
-   "caption": "Email login form with an entered email, password field, and visible keyboard."
+   "caption": "Email login form with an entered email, password field, and visible keyboard.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppk7363628f40ayfa9-sm-41892225.webp",
    "position": 373,
-   "caption": "Sign-in screen with masked password input and a cyan Continue button."
+   "caption": "Sign-in screen with masked password input and a cyan Continue button.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppz3gkw7y3drq95gj1-sm-0cc7a0ad.webp",
    "position": 374,
-   "caption": "Sign-in successful toast message displayed over a loading profile skeleton."
+   "caption": "Sign-in successful toast message displayed over a loading profile skeleton.",
+   "types": [
+    "Acknowledgement and Success",
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppdq2q88m3wha0wy58-sm-d0eadb23.webp",
    "position": 375,
-   "caption": "User profile dashboard showing subscription promo banner and settings links."
+   "caption": "User profile dashboard showing subscription promo banner and settings links.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/ppbh0r2bwznhywb2bs-sm-76f120b4.webp",
    "position": 376,
-   "caption": "Home screen widgets displaying trending templates in medium and small formats."
+   "caption": "Home screen widgets displaying trending templates in medium and small formats.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pp4k75afp576vcjfk7-sm-25b85feb.webp",
    "position": 377,
-   "caption": "Home screen widgets featuring shortcuts to create a project and recent drafts."
+   "caption": "Home screen widgets featuring shortcuts to create a project and recent drafts.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87T3N3ARV0F4J9QC3MEQ33Y/pphmk0cx9wkn111ddk-sm-74564064.webp",
    "position": 378,
-   "caption": "Compact home screen shortcut widgets for remove background and retouch tools."
+   "caption": "Compact home screen shortcut widgets for remove background and retouch tools.",
+   "types": [],
+   "elements": []
   }
  ]
 }

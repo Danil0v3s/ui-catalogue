@@ -14,1462 +14,2942 @@
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppfjrdvksfphzfg5sy-lg-3784c688.webp",
    "position": 1,
-   "caption": "App logo and wordmark centered on a black background."
+   "caption": "App logo and wordmark centered on a black background.",
+   "types": [],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppnvx2xeyfe4eet2b2-lg-c3dfe6b8.webp",
    "position": 2,
-   "caption": "Welcome screen with festive confetti background and a button to get started."
+   "caption": "Welcome screen with festive confetti background and a button to get started.",
+   "types": [],
+   "elements": [
+    "Button",
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppqzkkzth45yk4e3hg-lg-d36ac641.webp",
    "position": 3,
-   "caption": "Phone number entry form with country selector and terms agreement checkbox."
+   "caption": "Phone number entry form with country selector and terms agreement checkbox.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppw6w3g16j87qwdrze-lg-3ca7cdf0.webp",
    "position": 4,
-   "caption": "Phone number entered in input field with unchecked terms agreement box."
+   "caption": "Phone number entered in input field with unchecked terms agreement box.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppe879kecvww1qjv41-lg-7f4450a1.webp",
    "position": 5,
-   "caption": "Phone number entered with checked terms agreement box and active send code button."
+   "caption": "Phone number entered with checked terms agreement box and active send code button.",
+   "types": [
+    "Signup",
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppmcvze53wygvym67p-lg-7a67a237.webp",
    "position": 6,
-   "caption": "Phone registration screen displaying a loading indicator on the submit button."
+   "caption": "Phone registration screen displaying a loading indicator on the submit button.",
+   "types": [
+    "Signup",
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppgqv7yb093xmahpwq-lg-fe470395.webp",
    "position": 7,
-   "caption": "SMS verification code input field with resend countdown timer."
+   "caption": "SMS verification code input field with resend countdown timer.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp12h6fqdxa43ker5q-lg-631fcd58.webp",
    "position": 8,
-   "caption": "Six-digit verification code entered in text field with loading state on Next button."
+   "caption": "Six-digit verification code entered in text field with loading state on Next button.",
+   "types": [
+    "Verification",
+    "Loading"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppb55cqhwws4x6c5fv-lg-202a736e.webp",
    "position": 9,
-   "caption": "Name entry screen with first and last name input fields and a disabled Next button."
+   "caption": "Name entry screen with first and last name input fields and a disabled Next button.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppwgk4de0eb21dncef-lg-f2b3a23c.webp",
    "position": 10,
-   "caption": "Name entry form with filled text fields and an active Next button."
+   "caption": "Name entry form with filled text fields and an active Next button.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppxxn4tcdqb069d9ek-lg-3c79380c.webp",
    "position": 11,
-   "caption": "Profile picture prompt showing an empty avatar placeholder and helpful tips."
+   "caption": "Profile picture prompt showing an empty avatar placeholder and helpful tips.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp2qhk2620pznw7vfr-lg-a267d468.webp",
    "position": 12,
-   "caption": "Profile photo setup screen displaying an uploaded user photo with an active Next button."
+   "caption": "Profile photo setup screen displaying an uploaded user photo with an active Next button.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppvwqewdp68x3vmqb9-lg-9c200a16.webp",
    "position": 13,
-   "caption": "Contact sync permission request with an illustration of a phone and floating user avatars."
+   "caption": "Contact sync permission request with an illustration of a phone and floating user avatars.",
+   "types": [
+    "Permission",
+    "Invite and Refer Friends"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppz8ep4dvsj7z8k6dz-lg-038d5d7b.webp",
    "position": 14,
-   "caption": "Birthday selection screen with an open date wheel picker."
+   "caption": "Birthday selection screen with an open date wheel picker.",
+   "types": [
+    "Account Setup",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppjqhe3mvhz17gg88s-lg-b3237c0b.webp",
    "position": 15,
-   "caption": "Date wheel picker configured with a selected birth date and a Done action button."
+   "caption": "Date wheel picker configured with a selected birth date and a Done action button.",
+   "types": [
+    "Account Setup",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppzqdbmt40qvynqv2k-lg-6b1199ee.webp",
    "position": 16,
-   "caption": "Welcome screen showcasing event invitation card graphics and a Get started button."
+   "caption": "Welcome screen showcasing event invitation card graphics and a Get started button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppveb0h134evs4zz6r-lg-46b1d4e0.webp",
    "position": 17,
-   "caption": "Feature intro prompting users to send digital greeting cards, featuring graphic cards and action buttons."
+   "caption": "Feature intro prompting users to send digital greeting cards, featuring graphic cards and action buttons.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppsc42w1hdn8s3gvsa-lg-778b6dd2.webp",
    "position": 18,
-   "caption": "Home feed featuring trending local events, quick access to calendar and explore, and a create event button."
+   "caption": "Home feed featuring trending local events, quick access to calendar and explore, and a create event button.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppd46qd4gfdzf0adgs-lg-9e02a444.webp",
    "position": 19,
-   "caption": "Creation bottom sheet with options to create a new event or send a card."
+   "caption": "Creation bottom sheet with options to create a new event or send a card.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppz380e4n6ng3gx30f-lg-019a285e.webp",
    "position": 20,
-   "caption": "Event creation page with typography style chips and a default cover image."
+   "caption": "Event creation page with typography style chips and a default cover image.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppp475hbtrydt6k5f1-sm-9015744d.webp",
    "position": 21,
-   "caption": "Event editor with updated event title and typography options."
+   "caption": "Event editor with updated event title and typography options.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppaazt1c57wymtamd8-sm-1093e25a.webp",
    "position": 22,
-   "caption": "Selecting typography font chips for the event header."
+   "caption": "Selecting typography font chips for the event header.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppv98qygkknzb3f90x-sm-9e497bf5.webp",
    "position": 23,
-   "caption": "Event setup with a digital pixel font applied to the title."
+   "caption": "Event setup with a digital pixel font applied to the title.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppt8djsxyd29cvrk6s-sm-18cda887.webp",
    "position": 24,
-   "caption": "Event creator showing an updated custom cover graphic."
+   "caption": "Event creator showing an updated custom cover graphic.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp1s8c1phr6nhj347n-sm-c941719d.webp",
    "position": 25,
-   "caption": "Form for event details including date, host, location, and RSVP options."
+   "caption": "Form for event details including date, host, location, and RSVP options.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppdysybhcn1nvde0wd-sm-0d69654a.webp",
    "position": 26,
-   "caption": "Bottom sheet calendar and time selector for scheduling an event."
+   "caption": "Bottom sheet calendar and time selector for scheduling an event.",
+   "types": [
+    "Calendar",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pphpjsctv1h3r4a4zf-sm-12c25b60.webp",
    "position": 27,
-   "caption": "Date and time selection sheet with a calendar view and time scroll picker."
+   "caption": "Date and time selection sheet with a calendar view and time scroll picker.",
+   "types": [
+    "Calendar",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppaxjtqc13ae4gw258-sm-e1ff3e4a.webp",
    "position": 28,
-   "caption": "Calendar bottom sheet with August 30 selected and 8:00 pm highlighted."
+   "caption": "Calendar bottom sheet with August 30 selected and 8:00 pm highlighted.",
+   "types": [
+    "Calendar",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppzgj79y7q05mjh4kq-sm-3ac29a1a.webp",
    "position": 29,
-   "caption": "Date and time picker bottom sheet adjusted to 6:00 am on Sunday, August 30."
+   "caption": "Date and time picker bottom sheet adjusted to 6:00 am on Sunday, August 30.",
+   "types": [
+    "Calendar",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppsnwa7e81k6dpa2y2-sm-33c880b1.webp",
    "position": 30,
-   "caption": "Event creation form with date, host info, and optional settings."
+   "caption": "Event creation form with date, host info, and optional settings.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp702mbfxy1b5zjy8x-sm-be9b7719.webp",
    "position": 31,
-   "caption": "Event setup form with location, spots limit, waitlist switch, and RSVP deadline filled in."
+   "caption": "Event setup form with location, spots limit, waitlist switch, and RSVP deadline filled in.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppm31gxjb7133ys8b8-sm-adf576e5.webp",
    "position": 32,
-   "caption": "Event creator with dress code added alongside location and guest capacity details."
+   "caption": "Event creator with dress code added alongside location and guest capacity details.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp97sdze1pjyaeac0f-sm-666734d1.webp",
    "position": 33,
-   "caption": "Event creation options showing RSVP emoji reactions and host quick actions."
+   "caption": "Event creation options showing RSVP emoji reactions and host quick actions.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppcyb36s45mqy0ecsb-sm-23547462.webp",
    "position": 34,
-   "caption": "Event setup with custom description text entered above RSVP settings."
+   "caption": "Event setup with custom description text entered above RSVP settings.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppy4cv9yhjk71pc64q-sm-e448febf.webp",
    "position": 35,
-   "caption": "Event creation editor with RSVP options, custom sections, and host quick action buttons."
+   "caption": "Event creation editor with RSVP options, custom sections, and host quick action buttons.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp9ymw24y3f4dq0pyy-sm-e60d1464.webp",
    "position": 36,
-   "caption": "Event overview page displaying event poster, date, time, and host action controls."
+   "caption": "Event overview page displaying event poster, date, time, and host action controls.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp903v28b68bpbh8tj-sm-81805d30.webp",
    "position": 37,
-   "caption": "Event styling view with an open theme selection bottom sheet over the event flyer."
+   "caption": "Event styling view with an open theme selection bottom sheet over the event flyer.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp6s99atdt1bsn0mcb-sm-4fe0ee87.webp",
    "position": 38,
-   "caption": "Theme selector bottom sheet with texture options and background preview on an event."
+   "caption": "Theme selector bottom sheet with texture options and background preview on an event.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp0h79w5ye92v587bg-sm-bf9b5261.webp",
    "position": 39,
-   "caption": "Event editor showing bottom navigation bar for theme, effect, and settings customization."
+   "caption": "Event editor showing bottom navigation bar for theme, effect, and settings customization.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp9wptb6cpgbsgkfdq-sm-f07f07e1.webp",
    "position": 40,
-   "caption": "Effect selection bottom sheet displaying animated pattern options for an event flyer."
+   "caption": "Effect selection bottom sheet displaying animated pattern options for an event flyer.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppy0bjsp72bx8wjjg8-sm-ea1c37db.webp",
    "position": 41,
-   "caption": "Effect picker sheet with a floral effect selected for the event flyer."
+   "caption": "Effect picker sheet with a floral effect selected for the event flyer.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp0h79w5ye92v587bg-sm-bf9b5261.webp",
    "position": 42,
-   "caption": "Event creator overview with an effect applied and bottom styling controls visible."
+   "caption": "Event creator overview with an effect applied and bottom styling controls visible.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp9cqgftjzmt17tphr-sm-f5ad7653.webp",
    "position": 43,
-   "caption": "Event settings menu with options for hosts, RSVP preferences, cost, audience privacy, and help links."
+   "caption": "Event settings menu with options for hosts, RSVP preferences, cost, audience privacy, and help links.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppj08x0gd4htdpn5ct-sm-74263fa2.webp",
    "position": 44,
-   "caption": "Host management screen showing the event creator, a cohost link option, and an add cohost button."
+   "caption": "Host management screen showing the event creator, a cohost link option, and an add cohost button.",
+   "types": [
+    "Settings and Preferences",
+    "Invite Teammates"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppaghp719zb05wzwya-sm-7e401f1d.webp",
    "position": 45,
-   "caption": "Host management view with current host profile, cohost via link status, and an add cohost button."
+   "caption": "Host management view with current host profile, cohost via link status, and an add cohost button.",
+   "types": [
+    "Settings and Preferences",
+    "Invite Teammates"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pptcnsvkgpzcfgp00z-sm-a9e60949.webp",
    "position": 46,
-   "caption": "Cohost link settings displaying an Add Cohost Via Link toggle in the off position."
+   "caption": "Cohost link settings displaying an Add Cohost Via Link toggle in the off position.",
+   "types": [
+    "Settings and Preferences",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppqn5xpa3ee8w99e5p-sm-33428d8e.webp",
    "position": 47,
-   "caption": "Cohost link settings with toggle enabled, displaying a shareable URL field and a copy link button."
+   "caption": "Cohost link settings with toggle enabled, displaying a shareable URL field and a copy link button.",
+   "types": [
+    "Settings and Preferences",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppckfbhsbmcf9ps0mb-sm-b8b85de5.webp",
    "position": 48,
-   "caption": "Cohost link settings showing a copied confirmation state on the copy button."
+   "caption": "Cohost link settings showing a copied confirmation state on the copy button.",
+   "types": [
+    "Acknowledgement and Success",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp6kw133mr1kahpjmm-sm-717bbdbf.webp",
    "position": 49,
-   "caption": "RSVP options menu with switches and settings for guest approval, max capacity, and button styles."
+   "caption": "RSVP options menu with switches and settings for guest approval, max capacity, and button styles.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppj8njy70r35r91t3k-sm-e9655283.webp",
    "position": 50,
-   "caption": "Accept RSVPs settings screen with an active toggle switch and an RSVP deadline row."
+   "caption": "Accept RSVPs settings screen with an active toggle switch and an RSVP deadline row.",
+   "types": [
+    "Settings and Preferences",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppmr2a2etz07680b11-sm-48979e66.webp",
    "position": 51,
-   "caption": "Confirmation alert asking if the user is sure about turning off RSVP acceptance."
+   "caption": "Confirmation alert asking if the user is sure about turning off RSVP acceptance.",
+   "types": [
+    "Settings and Preferences",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp01tewp33b0fb8mww-sm-ba56aa12.webp",
    "position": 52,
-   "caption": "RSVP settings page with the accept RSVPs toggle turned off."
+   "caption": "RSVP settings page with the accept RSVPs toggle turned off.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp3t1bc9vdyhzhfv13-sm-ab4a0afb.webp",
    "position": 53,
-   "caption": "Bottom sheet calendar and time selector for choosing an RSVP deadline."
+   "caption": "Bottom sheet calendar and time selector for choosing an RSVP deadline.",
+   "types": [
+    "Settings and Preferences",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppvsgj18899pcpxyp2-sm-4e52fea2.webp",
    "position": 54,
-   "caption": "Calendar view inside a bottom sheet showing an updated date selection."
+   "caption": "Calendar view inside a bottom sheet showing an updated date selection.",
+   "types": [
+    "Settings and Preferences",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp43prj871cmr4k759-sm-c728c340.webp",
    "position": 55,
-   "caption": "RSVP options screen displaying the updated RSVP deadline date and time."
+   "caption": "RSVP options screen displaying the updated RSVP deadline date and time.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppbb47shngwr7enpgy-sm-f2386549.webp",
    "position": 56,
-   "caption": "Event settings for plus ones with guest limit selector and a toggle to require names."
+   "caption": "Event settings for plus ones with guest limit selector and a toggle to require names.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp6bcyt5181gf8agt8-sm-506c9434.webp",
    "position": 57,
-   "caption": "Bottom sheet modal menu for selecting the allowed number of plus ones per event guest."
+   "caption": "Bottom sheet modal menu for selecting the allowed number of plus ones per event guest.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppn93j0m6akw8epevb-sm-d1d0b529.webp",
    "position": 58,
-   "caption": "Event plus ones setting set to none with disabled guest name requirement toggle."
+   "caption": "Event plus ones setting set to none with disabled guest name requirement toggle.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp42ehj6gxdvf2fcpc-sm-8fae87e0.webp",
    "position": 59,
-   "caption": "List of RSVP configuration options including capacity, approvals, and button styling."
+   "caption": "List of RSVP configuration options including capacity, approvals, and button styling.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppvct71kr2btxsva2h-sm-57945936.webp",
    "position": 60,
-   "caption": "Event capacity setting screen showing an empty guest limit field and inactive waitlist toggle."
+   "caption": "Event capacity setting screen showing an empty guest limit field and inactive waitlist toggle.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppe09d0mbaavjbkzy2-sm-1cdd2c98.webp",
    "position": 61,
-   "caption": "Maximum capacity form with fifteen guests specified and the waitlist toggle enabled."
+   "caption": "Maximum capacity form with fifteen guests specified and the waitlist toggle enabled.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp56fvebc0w2bhfk69-sm-baf4208e.webp",
    "position": 62,
-   "caption": "RSVP options menu displaying updated maximum guest capacity and active waitlist."
+   "caption": "RSVP options menu displaying updated maximum guest capacity and active waitlist.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppkcr0sjy743qweh11-sm-ade6dfa3.webp",
    "position": 63,
-   "caption": "Event audience settings screen configured to private with an explanatory card."
+   "caption": "Event audience settings screen configured to private with an explanatory card.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppz6zxt0rtyxkf4pnw-sm-c0e03e0b.webp",
    "position": 64,
-   "caption": "Bottom sheet selector open to choose between private and public event audience options."
+   "caption": "Bottom sheet selector open to choose between private and public event audience options.",
+   "types": [
+    "Settings and Preferences",
+    "Action Option",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppd24bjsdcwf70r9c0-sm-438cc6f4.webp",
    "position": 65,
-   "caption": "Public audience settings showing event perks, a toggle to submit to Explore, and preview card."
+   "caption": "Public audience settings showing event perks, a toggle to submit to Explore, and preview card.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppgge77qhngms99nfp-sm-e9982ada.webp",
    "position": 66,
-   "caption": "Scrolled public audience settings displaying an event preview card for Explore."
+   "caption": "Scrolled public audience settings displaying an event preview card for Explore.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp868t0fnqj1yz1198-sm-0dcda19e.webp",
    "position": 67,
-   "caption": "Display and privacy menu with switches for timestamps, guest list visibility, and crushes."
+   "caption": "Display and privacy menu with switches for timestamps, guest list visibility, and crushes.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppqn117kw0era6gwbp-sm-9d8a072d.webp",
    "position": 68,
-   "caption": "Bottom sheet text input overlay with an on-screen keyboard for setting an event password."
+   "caption": "Bottom sheet text input overlay with an on-screen keyboard for setting an event password.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppd7p72xpxtqcc6xbm-sm-8f016813.webp",
    "position": 69,
-   "caption": "Password input modal sheet containing typed text and a clear button."
+   "caption": "Password input modal sheet containing typed text and a clear button.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppa61hfyvfy9pkr0vv-sm-87f09409.webp",
    "position": 70,
-   "caption": "Display and privacy settings list displaying an active event password and privacy toggles."
+   "caption": "Display and privacy settings list displaying an active event password and privacy toggles.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppb5jk6zt695cxpqqg-sm-0107a63f.webp",
    "position": 71,
-   "caption": "Event photo album settings with a guest upload toggle and album action buttons."
+   "caption": "Event photo album settings with a guest upload toggle and album action buttons.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pptj3rrjytkbw3fw33-sm-47ea1709.webp",
    "position": 72,
-   "caption": "Auto-reminders settings with an enable toggle and scheduled notification details."
+   "caption": "Auto-reminders settings with an enable toggle and scheduled notification details.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Divider",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp5xmtbcapgb4v2h8x-sm-6fb27007.webp",
    "position": 73,
-   "caption": "Bottom sheet showing a poster gallery and search bar to select an event image."
+   "caption": "Bottom sheet showing a poster gallery and search bar to select an event image.",
+   "types": [
+    "Browse and Discover",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp95r0cax8f853th1j-sm-aae4720f.webp",
    "position": 74,
-   "caption": "Search results for run club themed posters in an image selection bottom sheet."
+   "caption": "Search results for run club themed posters in an image selection bottom sheet.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppwxyw52hp5mm7c3yp-sm-babe930e.webp",
    "position": 75,
-   "caption": "Event creation screen displaying an uploaded cupcake photo and style options."
+   "caption": "Event creation screen displaying an uploaded cupcake photo and style options.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppsybvnprqb6xpm881-sm-639d1821.webp",
    "position": 76,
-   "caption": "Time zone picker bottom sheet with a search bar and a list of cities and offsets."
+   "caption": "Time zone picker bottom sheet with a search bar and a list of cities and offsets.",
+   "types": [
+    "Select",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp0smz32pa6jtkjws9-sm-85bfc2a1.webp",
    "position": 77,
-   "caption": "Poll setup sheet with option fields to configure multiple dates or times for an event."
+   "caption": "Poll setup sheet with option fields to configure multiple dates or times for an event.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppt3yxxq6rse6fk518-sm-9090f7d5.webp",
    "position": 78,
-   "caption": "Poll configuration sheet displaying selected date options for Saturday and Sunday."
+   "caption": "Poll configuration sheet displaying selected date options for Saturday and Sunday.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp5j1y1sjma6s06bwb-sm-ec3d2e10.webp",
    "position": 79,
-   "caption": "Preview screen demonstrating how guests will see and vote on date options using emoji reactions."
+   "caption": "Preview screen demonstrating how guests will see and vote on date options using emoji reactions.",
+   "types": [
+    "Confirmation",
+    "Quiz"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp3rkqsmfgq3nzrmcp-sm-c424c2fc.webp",
    "position": 80,
-   "caption": "Interactive preview of poll responses showing selected options with labels like Will Go and Maybe."
+   "caption": "Interactive preview of poll responses showing selected options with labels like Will Go and Maybe.",
+   "types": [
+    "Confirmation",
+    "Quiz"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppx456ypbwed5wc2xy-sm-e1430880.webp",
    "position": 81,
-   "caption": "Event creation page with poll options attached under the title and details for host and location."
+   "caption": "Event creation page with poll options attached under the title and details for host and location.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppcbc3br3bn5cwsvmw-sm-cdd08717.webp",
    "position": 82,
-   "caption": "Informational sheet explaining how guest date polling works with descriptive steps and icons."
+   "caption": "Informational sheet explaining how guest date polling works with descriptive steps and icons.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp91crp5dd3q9sf3s0-sm-a373fd62.webp",
    "position": 83,
-   "caption": "Cohost selection list with a search bar, contacts, and unselected checkboxes."
+   "caption": "Cohost selection list with a search bar, contacts, and unselected checkboxes.",
+   "types": [
+    "Invite and Refer Friends",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppztm8wttkdvtwd3t8-sm-25688324.webp",
    "position": 84,
-   "caption": "Cohost selection screen with one contact selected and an active confirm button."
+   "caption": "Cohost selection screen with one contact selected and an active confirm button.",
+   "types": [
+    "Invite Teammates",
+    "Invite and Refer Friends",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp3qcwetzpk9wzgb9p-sm-ddc8a2f9.webp",
    "position": 85,
-   "caption": "Manage hosts screen showing event creator, added cohosts, and options to add more."
+   "caption": "Manage hosts screen showing event creator, added cohosts, and options to add more.",
+   "types": [
+    "Settings and Preferences",
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppmxhyds9gpznfwvnd-sm-ca4f945d.webp",
    "position": 86,
-   "caption": "Location search overlay with a search input field."
+   "caption": "Location search overlay with a search input field.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppv95yc6vr8bjxjpz8-sm-9c991e85.webp",
    "position": 87,
-   "caption": "Location search sheet displaying address query results with map pin icons."
+   "caption": "Location search sheet displaying address query results with map pin icons.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp0seygsphg5vtpaqn-sm-b6768926.webp",
    "position": 88,
-   "caption": "Location details sheet with display name and unit number input fields."
+   "caption": "Location details sheet with display name and unit number input fields.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppnvm3z4b53g5qjk8j-sm-26bbb862.webp",
    "position": 89,
-   "caption": "Location configuration sheet with selected full address and editable display fields."
+   "caption": "Location configuration sheet with selected full address and editable display fields.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp7nnsfcq9pwsetp75-sm-abbec402.webp",
    "position": 90,
-   "caption": "Event creation editor with date, host info, venue, and action chips."
+   "caption": "Event creation editor with date, host info, venue, and action chips.",
+   "types": [],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppfw54ggsc0yjpk9kg-sm-b4a7022b.webp",
    "position": 91,
-   "caption": "Event creation form with a numeric keypad entering total attendee spots."
+   "caption": "Event creation form with a numeric keypad entering total attendee spots.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppxmt9vvbetk0jfcqy-sm-7cde1671.webp",
    "position": 92,
-   "caption": "Event creation editor displaying event details and spots capacity set."
+   "caption": "Event creation editor displaying event details and spots capacity set.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pph02ce5q1abpgrdde-sm-bd92f2c3.webp",
    "position": 93,
-   "caption": "Event planning screen showing location, host info, and options for tickets and cost per person."
+   "caption": "Event planning screen showing location, host info, and options for tickets and cost per person.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppt6x1e0p7gbh2dpxv-sm-3bfc1adb.webp",
    "position": 94,
-   "caption": "Notice indicating event ineligibility to sell tickets due to guest approval settings."
+   "caption": "Notice indicating event ineligibility to sell tickets due to guest approval settings.",
+   "types": [
+    "Action Option",
+    "Error"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppas1mqfqpw4j5j0mh-sm-d752f184.webp",
    "position": 95,
-   "caption": "Ticket sales onboarding screen with an illustration and a button to get started."
+   "caption": "Ticket sales onboarding screen with an illustration and a button to get started.",
+   "types": [
+    "Feature Info",
+    "Pricing"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp14m1cves6hnemyjs-sm-b00d1861.webp",
    "position": 96,
-   "caption": "Split costs settings screen showing chip in toggle turned off with a payment note."
+   "caption": "Split costs settings screen showing chip in toggle turned off with a payment note.",
+   "types": [
+    "Pricing",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp2g196scftek6yd46-sm-0cad3dd0.webp",
    "position": 97,
-   "caption": "Cost per person configuration form with amount input and payment method usernames."
+   "caption": "Cost per person configuration form with amount input and payment method usernames.",
+   "types": [
+    "Payment Method",
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp54c9e1gx5z24jkhe-sm-fc517bed.webp",
    "position": 98,
-   "caption": "Completed cost per person form specifying an amount and a Venmo username."
+   "caption": "Completed cost per person form specifying an amount and a Venmo username.",
+   "types": [
+    "Payment Method",
+    "Set"
+   ],
+   "elements": [
+    "Text Field",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp307rc9ecfjbxt4re-sm-87af95b6.webp",
    "position": 99,
-   "caption": "Event ticketing setup form with event date, location, and email input fields."
+   "caption": "Event ticketing setup form with event date, location, and email input fields.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppp3yq3p83eyc9ayq8-sm-41db27ca.webp",
    "position": 100,
-   "caption": "Stripe account verification status screen with a ticket illustration and external link button."
+   "caption": "Stripe account verification status screen with a ticket illustration and external link button.",
+   "types": [
+    "Verification",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp727yd8ep4q9bvd0v-sm-ed62914e.webp",
    "position": 101,
-   "caption": "Cost per person and payment handles entry screen with a saved confirmation toast."
+   "caption": "Cost per person and payment handles entry screen with a saved confirmation toast.",
+   "types": [
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pphkfx2gymjry05w0b-sm-30e2e5c9.webp",
    "position": 102,
-   "caption": "Event draft summary displaying host profile, address, spots left, cost, and option chips."
+   "caption": "Event draft summary displaying host profile, address, spots left, cost, and option chips.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppjw6tpg8sbm5q8z25-sm-057ec54c.webp",
    "position": 103,
-   "caption": "RSVP deadline modal sheet with a calendar month picker and time setting option."
+   "caption": "RSVP deadline modal sheet with a calendar month picker and time setting option.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppk35apcjfwbkx966y-sm-d1532ee4.webp",
    "position": 104,
-   "caption": "Calendar bottom sheet with selected date of August 28 and time set to 9:59am."
+   "caption": "Calendar bottom sheet with selected date of August 28 and time set to 9:59am.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp9eysz65vqt59239d-sm-3da7916b.webp",
    "position": 105,
-   "caption": "Custom field bottom sheet with text input, icon picker, and link field."
+   "caption": "Custom field bottom sheet with text input, icon picker, and link field.",
+   "types": [
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppacsk0889znzjghj3-sm-6f04d79a.webp",
    "position": 106,
-   "caption": "Custom field sheet with 'Black and White' entered and a t-shirt icon selected."
+   "caption": "Custom field sheet with 'Black and White' entered and a t-shirt icon selected.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppy9mtn698pphd1dyz-sm-2b2b47fc.webp",
    "position": 107,
-   "caption": "Sheet to add a new custom section to an event page with title and details fields."
+   "caption": "Sheet to add a new custom section to an event page with title and details fields.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pppt3k8xhmwn1sfa1k-sm-e5cb2158.webp",
    "position": 108,
-   "caption": "Completed custom section form with an emoji icon, title, and hydration instructions."
+   "caption": "Completed custom section form with an emoji icon, title, and hydration instructions.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp15766m35qgs9n0km-sm-d213329a.webp",
    "position": 109,
-   "caption": "Event creation editor displaying the added section, RSVP options, and host actions."
+   "caption": "Event creation editor displaying the added section, RSVP options, and host actions.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppxjfsmkkr1fy4qjgg-sm-c76c415d.webp",
    "position": 110,
-   "caption": "Bottom sheet list of emoji styles and icon themes for customizing RSVP responses."
+   "caption": "Bottom sheet list of emoji styles and icon themes for customizing RSVP responses.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pph92rebptcgqtmgvd-sm-b4d18e3b.webp",
    "position": 111,
-   "caption": "Event questionnaire setup screen with an input field to add RSVP questions."
+   "caption": "Event questionnaire setup screen with an input field to add RSVP questions.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp3smr1wxt75s576sz-sm-38235ab5.webp",
    "position": 112,
-   "caption": "Event questionnaire builder configuring a dropdown question and options."
+   "caption": "Event questionnaire builder configuring a dropdown question and options.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pphqr4qz54cw0jkmf6-sm-0d76fdef.webp",
    "position": 113,
-   "caption": "Event questionnaire builder with question text entered for a dropdown question."
+   "caption": "Event questionnaire builder with question text entered for a dropdown question.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pppzk4nxpcjv25wrb2-sm-5bd5b6e9.webp",
    "position": 114,
-   "caption": "Event questionnaire builder with question text and an answer option entered."
+   "caption": "Event questionnaire builder with question text and an answer option entered.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppbyqpwbq7bn3phxe8-sm-481989f8.webp",
    "position": 115,
-   "caption": "Event questionnaire builder showing multiple RSVP questions and options added."
+   "caption": "Event questionnaire builder showing multiple RSVP questions and options added.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp1encn0wrmgj1wwc9-sm-9452a647.webp",
    "position": 116,
-   "caption": "Event questionnaire builder showing RSVP questions with a saved confirmation button."
+   "caption": "Event questionnaire builder showing RSVP questions with a saved confirmation button.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppqr9dj4zs80mmnank-sm-adebbacb.webp",
    "position": 117,
-   "caption": "Event questionnaire builder displaying configured questions ready to save."
+   "caption": "Event questionnaire builder displaying configured questions ready to save.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppzn4z7tc4ymsgw2mt-sm-f23a7c04.webp",
    "position": 118,
-   "caption": "RSVP questionnaire screen with an open bottom sheet to select the question answer type."
+   "caption": "RSVP questionnaire screen with an open bottom sheet to select the question answer type.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppzwn47xz4kzr7jbrx-sm-32f66e3e.webp",
    "position": 119,
-   "caption": "Questionnaire editor screen with a dropdown question type selected and an option field."
+   "caption": "Questionnaire editor screen with a dropdown question type selected and an option field.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp8fzbw3ggeb7cwvhx-sm-e774cc7d.webp",
    "position": 120,
-   "caption": "Card creation screen showing an illustrated card inside an envelope with customization controls."
+   "caption": "Card creation screen showing an illustrated card inside an envelope with customization controls.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppwy86xqhhe9w7s8nf-sm-c742bd12.webp",
    "position": 121,
-   "caption": "Card creation screen displaying an updated retro boombox card illustration with editing tools."
+   "caption": "Card creation screen displaying an updated retro boombox card illustration with editing tools.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppxebwrp83w7z8mfhh-sm-09054148.webp",
    "position": 122,
-   "caption": "Card editor with a retro illustration, customized birthday title, message, and pool theme."
+   "caption": "Card editor with a retro illustration, customized birthday title, message, and pool theme.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppha49ky1y86rhafv6-sm-3bf84784.webp",
    "position": 123,
-   "caption": "Digital card view displaying a completed birthday card with a share button and bottom navigation."
+   "caption": "Digital card view displaying a completed birthday card with a share button and bottom navigation.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp99g9z3w526s1dy7d-sm-4cefef46.webp",
    "position": 124,
-   "caption": "Welcome to Cards modal sheet introducing digital greeting cards with a preview and CTA button."
+   "caption": "Welcome to Cards modal sheet introducing digital greeting cards with a preview and CTA button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppejdr5a9cmcstfwpc-sm-6a7efc79.webp",
    "position": 125,
-   "caption": "Event discovery home feed with quick action tiles, upcoming party cards, and local trending events."
+   "caption": "Event discovery home feed with quick action tiles, upcoming party cards, and local trending events.",
+   "types": [
+    "Browse and Discover",
+    "Home",
+    "Date and Time"
+   ],
+   "elements": [
+    "Badge",
+    "Card",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp661bcfvby02yfchy-sm-fbdd401b.webp",
    "position": 126,
-   "caption": "Home feed showing hosted events with guest count, curated events with RSVP, and a promo banner."
+   "caption": "Home feed showing hosted events with guest count, curated events with RSVP, and a promo banner.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppr1gy73f496s30wyw-sm-eb5a81f7.webp",
    "position": 127,
-   "caption": "Home screen showing recently viewed event cards, active hosting status, and a ticket promo banner."
+   "caption": "Home screen showing recently viewed event cards, active hosting status, and a ticket promo banner.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Banner",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp38cqxw5xxnh04gvk-sm-74718fd5.webp",
    "position": 128,
-   "caption": "Home feed featuring a calendar promo banner, trending theme inspiration card, and create event CTA."
+   "caption": "Home feed featuring a calendar promo banner, trending theme inspiration card, and create event CTA.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppkvb70k586mvmgymg-sm-1d22b4c2.webp",
    "position": 129,
-   "caption": "Bottom of the home feed showing trending theme ideas and presets to start hosting a new party."
+   "caption": "Bottom of the home feed showing trending theme ideas and presets to start hosting a new party.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppasdnt94wg41k8r8r-sm-f9fdd3bc.webp",
    "position": 130,
-   "caption": "Event details view showing the event cover graphic, title, date, time, and host action controls."
+   "caption": "Event details view showing the event cover graphic, title, date, time, and host action controls.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppjxp94jz8c6qwzpsy-sm-846fdfd5.webp",
    "position": 131,
-   "caption": "Event details showing host name, venue location, dress code notes, and guest list section."
+   "caption": "Event details showing host name, venue location, dress code notes, and guest list section.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp1r995yjbzeefy1bd-sm-34d0b956.webp",
    "position": 132,
-   "caption": "Event detail view showing expanded notes, photo album options, and an RSVP call-to-action button."
+   "caption": "Event detail view showing expanded notes, photo album options, and an RSVP call-to-action button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppam292np1frcdwgka-sm-153c70d6.webp",
    "position": 133,
-   "caption": "Event page displaying guest list preview and uploaded event photo gallery."
+   "caption": "Event page displaying guest list preview and uploaded event photo gallery.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp98qf0fje6v5fe3wr-sm-aed53582.webp",
    "position": 134,
-   "caption": "Event activity feed showing recent guest list additions, uploaded photos, and comments."
+   "caption": "Event activity feed showing recent guest list additions, uploaded photos, and comments.",
+   "types": [
+    "Social Feed"
+   ],
+   "elements": [
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppwgm121yzeekehf7m-sm-bb21ba17.webp",
    "position": 135,
-   "caption": "Empty guest management screen with a search bar and RSVP status filter chips."
+   "caption": "Empty guest management screen with a search bar and RSVP status filter chips.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp53fefg6jw3ggk45h-sm-798cffa5.webp",
    "position": 136,
-   "caption": "Guest management list displaying attendees with status dropdowns to approve or change RSVP status."
+   "caption": "Guest management list displaying attendees with status dropdowns to approve or change RSVP status.",
+   "types": [],
+   "elements": [
+    "Divider"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppy0pxp2q2a8xm6ng1-sm-26cbc904.webp",
    "position": 137,
-   "caption": "Guest management view with an open bottom sheet displaying bulk actions for approvals and check-ins."
+   "caption": "Guest management view with an open bottom sheet displaying bulk actions for approvals and check-ins.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppeq72dj64qdt0x15t-sm-22137d4a.webp",
    "position": 138,
-   "caption": "Check-in guest list with search bar and action buttons next to each approved attendee."
+   "caption": "Check-in guest list with search bar and action buttons next to each approved attendee.",
+   "types": [
+    "Other Action"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppnn1qgv0cwrc1jz3q-sm-4d5cbb48.webp",
    "position": 139,
-   "caption": "Check-in list showing a checked-off guest and another with an active check-in button."
+   "caption": "Check-in list showing a checked-off guest and another with an active check-in button.",
+   "types": [
+    "Other Action"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppwf32jkn1dsta13xj-sm-70bea7b8.webp",
    "position": 140,
-   "caption": "Bottom sheet overlay presenting sorting options by name, date, and status for guest list."
+   "caption": "Bottom sheet overlay presenting sorting options by name, date, and status for guest list.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppdwcbxycbbabt49s2-sm-b8800cc9.webp",
    "position": 141,
-   "caption": "Manage guests page displaying status chips, search input, and an approved attendee entry."
+   "caption": "Manage guests page displaying status chips, search input, and an approved attendee entry.",
+   "types": [
+    "Other Action"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppnbjndyw5k73rfy3b-sm-aada880c.webp",
    "position": 142,
-   "caption": "Confirmation bottom sheet prompting to approve all pending guests with an action button."
+   "caption": "Confirmation bottom sheet prompting to approve all pending guests with an action button.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp0bk5pcw6ewh9wadx-sm-fbe2a886.webp",
    "position": 143,
-   "caption": "Guest list showing updated approved status counts and attendees marked as approved."
+   "caption": "Guest list showing updated approved status counts and attendees marked as approved.",
+   "types": [
+    "Other Action"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppj0277w94k1p8gn9j-sm-a112a84c.webp",
    "position": 144,
-   "caption": "Event invitation options with a button to add contacts and quick sharing actions."
+   "caption": "Event invitation options with a button to add contacts and quick sharing actions.",
+   "types": [
+    "Invite and Refer Friends",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp09rq53r8mmwdmc4e-sm-f8cd3126.webp",
    "position": 145,
-   "caption": "Contact selection list for event invites with a search bar and event filter chip."
+   "caption": "Contact selection list for event invites with a search bar and event filter chip.",
+   "types": [
+    "Invite and Refer Friends",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pprmvr63gyew1nnh40-sm-77aa525f.webp",
    "position": 146,
-   "caption": "Contact list with an item selected and a banner prompting phone contact access."
+   "caption": "Contact list with an item selected and a banner prompting phone contact access.",
+   "types": [
+    "Invite and Refer Friends",
+    "Select"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppg4fbywpj228tewrc-sm-e4f85e27.webp",
    "position": 147,
-   "caption": "Message composition form with a placeholder field to add a custom note to invitees."
+   "caption": "Message composition form with a placeholder field to add a custom note to invitees.",
+   "types": [
+    "Invite and Refer Friends"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppb3yjgc53x0dfre1f-sm-379a0315.webp",
    "position": 148,
-   "caption": "Custom invite note entered into the text field with character count and send button."
+   "caption": "Custom invite note entered into the text field with character count and send button.",
+   "types": [
+    "Invite and Refer Friends"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppa1kh9j60xkma3kvv-sm-cd11f8fa.webp",
    "position": 149,
-   "caption": "Event detail view showing a confirmation toast notification that the invite was sent."
+   "caption": "Event detail view showing a confirmation toast notification that the invite was sent.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppwsn347etyq908j7x-sm-896e58f1.webp",
    "position": 150,
-   "caption": "Event management page displaying event artwork, time, and host action toolbar."
+   "caption": "Event management page displaying event artwork, time, and host action toolbar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp369kmq37jd70v0p4-sm-7827d525.webp",
    "position": 151,
-   "caption": "Bottom sheet menu with options for event settings, questionnaire, cloning, making flyers, and canceling."
+   "caption": "Bottom sheet menu with options for event settings, questionnaire, cloning, making flyers, and canceling.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppxa66e551r3f5drxw-sm-716083e6.webp",
    "position": 152,
-   "caption": "Questionnaire response screen displaying an empty state message with no guest responses yet."
+   "caption": "Questionnaire response screen displaying an empty state message with no guest responses yet.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp3e16q1m469c3b35n-sm-02f46332.webp",
    "position": 153,
-   "caption": "Questionnaire responses displayed in a table layout under question columns."
+   "caption": "Questionnaire responses displayed in a table layout under question columns.",
+   "types": [],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppm3fys2zsyb255qcc-sm-02fb9232.webp",
    "position": 154,
-   "caption": "Bottom sheet modal for exporting guest list with status checkboxes and CSV download button."
+   "caption": "Bottom sheet modal for exporting guest list with status checkboxes and CSV download button.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp37xp1fsgtex4bag1-sm-13345324.webp",
    "position": 155,
-   "caption": "Bottom sheet prompt asking whether to re-invite previous attendees to a cloned event."
+   "caption": "Bottom sheet prompt asking whether to re-invite previous attendees to a cloned event.",
+   "types": [
+    "Confirmation",
+    "Invite and Refer Friends"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppdkdpxer0n18jg2v9-sm-e7cfab4d.webp",
    "position": 156,
-   "caption": "Full-screen modal displaying a generated event flyer with a share action button."
+   "caption": "Full-screen modal displaying a generated event flyer with a share action button.",
+   "types": [
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppjqpp0j9jz1hch70v-sm-cd608ba2.webp",
    "position": 157,
-   "caption": "Event cancellation sheet with notification options and custom note field."
+   "caption": "Event cancellation sheet with notification options and custom note field.",
+   "types": [
+    "Confirmation",
+    "Cancel"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp1px3q07jfd55cr17-sm-896d21a1.webp",
    "position": 158,
-   "caption": "Cancellation sheet with a custom note typed in before notifying guests."
+   "caption": "Cancellation sheet with a custom note typed in before notifying guests.",
+   "types": [
+    "Confirmation",
+    "Cancel"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppy9csgk0wky3sade3-sm-c0a20d4e.webp",
    "position": 159,
-   "caption": "Event detail page marked with canceled status banner and toast."
+   "caption": "Event detail page marked with canceled status banner and toast.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pptxhrevasrgxxx5ps-sm-2fed9594.webp",
    "position": 160,
-   "caption": "Confirmation sheet to mute event activity notifications."
+   "caption": "Confirmation sheet to mute event activity notifications.",
+   "types": [
+    "Action Option",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppvq5v9jdqf861kwyf-sm-4be950c2.webp",
    "position": 161,
-   "caption": "Event overview page showing muted bell icon and event details."
+   "caption": "Event overview page showing muted bell icon and event details.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppdh2n55d9xe3w7daz-sm-59f8bbde.webp",
    "position": 162,
-   "caption": "Bottom sheet to select and upload photos from device library to an event album."
+   "caption": "Bottom sheet to select and upload photos from device library to an event album.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppga7em0vhbjnh2myz-sm-53d97af0.webp",
    "position": 163,
-   "caption": "Bottom sheet showing a selected photo with an unselect button and next step option."
+   "caption": "Bottom sheet showing a selected photo with an unselect button and next step option.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp4673c3g4x0xm1v7g-sm-d2900591.webp",
    "position": 164,
-   "caption": "Comment overlay sheet with a keyboard open over an event details screen."
+   "caption": "Comment overlay sheet with a keyboard open over an event details screen.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppcvtspcv1z2ymqegq-sm-339fa1ce.webp",
    "position": 165,
-   "caption": "Comment input overlay with typed text and active post button above keyboard."
+   "caption": "Comment input overlay with typed text and active post button above keyboard.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp9tw7mph45mecmrj1-sm-04cf86a3.webp",
    "position": 166,
-   "caption": "Event detail screen displaying an uploaded banner notification and photo album thumbnail."
+   "caption": "Event detail screen displaying an uploaded banner notification and photo album thumbnail.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppkr6ebjzt2418e6vn-sm-11b9400a.webp",
    "position": 167,
-   "caption": "Photo album grid screen showing uploaded event photos and an upload button."
+   "caption": "Photo album grid screen showing uploaded event photos and an upload button.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppytex0x48s1q49khp-sm-5dc4c871.webp",
    "position": 168,
-   "caption": "Full-screen photo view with reaction emoji bar, comment button, and author details."
+   "caption": "Full-screen photo view with reaction emoji bar, comment button, and author details.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppf2w7kpy1kt2az3jm-sm-b6576ae2.webp",
    "position": 169,
-   "caption": "Full-screen photo view showing a selected heart emoji reaction counter."
+   "caption": "Full-screen photo view showing a selected heart emoji reaction counter.",
+   "types": [
+    "Like and Upvote"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp555db6cgvcbwbpfc-sm-339e0403.webp",
    "position": 170,
-   "caption": "Activity feed with an emoji picker sheet open to select a reaction."
+   "caption": "Activity feed with an emoji picker sheet open to select a reaction.",
+   "types": [
+    "Like and Upvote",
+    "Social Feed"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppcs6ds9xzkt20egmc-sm-21ea105a.webp",
    "position": 171,
-   "caption": "Event activity feed displaying updates, photo posts, and a heart reaction."
+   "caption": "Event activity feed displaying updates, photo posts, and a heart reaction.",
+   "types": [
+    "Like and Upvote",
+    "Social Feed"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppwyy3astb6j172w1n-sm-ea944774.webp",
    "position": 172,
-   "caption": "Replies modal showing a photo post and an empty text reply bar."
+   "caption": "Replies modal showing a photo post and an empty text reply bar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp4atv5mewbmbfpcxy-sm-ca2a5e4f.webp",
    "position": 173,
-   "caption": "Replies sheet with an attached image preview ready to post."
+   "caption": "Replies sheet with an attached image preview ready to post.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppchd3xtk4htd2jsee-sm-53f9cc90.webp",
    "position": 174,
-   "caption": "Replies sheet with text entered and an image attached ready to send."
+   "caption": "Replies sheet with text entered and an image attached ready to send.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppxqyqeet6vgxshrts-sm-b98d785c.webp",
    "position": 175,
-   "caption": "Replies thread showing the original photo post and a posted reply with an image."
+   "caption": "Replies thread showing the original photo post and a posted reply with an image.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppp17jvs02tm6zj3vf-sm-d05a1e9a.webp",
    "position": 176,
-   "caption": "Event activity feed showing the threaded photo reply inline."
+   "caption": "Event activity feed showing the threaded photo reply inline.",
+   "types": [
+    "Social Feed"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp7bx30szkm6jgbfbs-sm-ee52edb1.webp",
    "position": 177,
-   "caption": "Bottom sheet previewing an event share link card with options to copy link or send via messages."
+   "caption": "Bottom sheet previewing an event share link card with options to copy link or send via messages.",
+   "types": [
+    "Action Option",
+    "Share"
+   ],
+   "elements": [
+    "Button",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppf4vy9h59scypxz7k-sm-8f1f97d6.webp",
    "position": 178,
-   "caption": "Bottom sheet displaying an event RSVP QR code with save and messaging share buttons."
+   "caption": "Bottom sheet displaying an event RSVP QR code with save and messaging share buttons.",
+   "types": [
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pptnp9qmam539v7h1t-sm-c397f6f4.webp",
    "position": 179,
-   "caption": "Bottom sheet offering custom flyer designs with a request button."
+   "caption": "Bottom sheet offering custom flyer designs with a request button.",
+   "types": [
+    "Action Option",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp7ytaxeyf0kwxtcsr-sm-d5dfb9fd.webp",
    "position": 180,
-   "caption": "Action menu bottom sheet with options to sync to calendar, mute event, or report event."
+   "caption": "Action menu bottom sheet with options to sync to calendar, mute event, or report event.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp6p075x3fhcqktd5t-sm-0090a7d3.webp",
    "position": 181,
-   "caption": "Bottom sheet to sync events to Google Calendar or Apple iCal, or add only this event."
+   "caption": "Bottom sheet to sync events to Google Calendar or Apple iCal, or add only this event.",
+   "types": [
+    "Settings and Preferences",
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppwj2srrseyhgyr4hq-sm-7b512e57.webp",
    "position": 182,
-   "caption": "Bottom sheet listing calendar options to export a single event."
+   "caption": "Bottom sheet listing calendar options to export a single event.",
+   "types": [
+    "Action Option",
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppnyhwb3pbbqc30egz-sm-2c4708d1.webp",
    "position": 183,
-   "caption": "Settings bottom sheet with toggles to manage which event types sync to the calendar."
+   "caption": "Settings bottom sheet with toggles to manage which event types sync to the calendar.",
+   "types": [
+    "Settings and Preferences",
+    "Calendar"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppymr6905x0y46tg42-sm-2fb2222a.webp",
    "position": 184,
-   "caption": "Event feed with upcoming plans, invites, and trending events nearby."
+   "caption": "Event feed with upcoming plans, invites, and trending events nearby.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppky71m8y13r6a3aqv-sm-c99322f8.webp",
    "position": 185,
-   "caption": "Direct message inbox with sections for boops and recent messages."
+   "caption": "Direct message inbox with sections for boops and recent messages.",
+   "types": [
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppgtbebwqttx41hhqr-sm-3141f30b.webp",
    "position": 186,
-   "caption": "Empty state overlay for starting a new message with a search input."
+   "caption": "Empty state overlay for starting a new message with a search input.",
+   "types": [
+    "Empty State",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppdv6bg39eb25vx5pj-sm-719f1119.webp",
    "position": 187,
-   "caption": "Contact selection list for starting a new message with mutual event connections."
+   "caption": "Contact selection list for starting a new message with mutual event connections.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pptct0zejfysgzqqtp-sm-3fca94dd.webp",
    "position": 188,
-   "caption": "Chat thread showing a sent invite message and options to view profile or send a boop."
+   "caption": "Chat thread showing a sent invite message and options to view profile or send a boop.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppm6y7qk2bfn3tf31j-sm-ef052ab8.webp",
    "position": 189,
-   "caption": "Bottom sheet confirming a boop was sent with an option to send a message."
+   "caption": "Bottom sheet confirming a boop was sent with an option to send a message.",
+   "types": [
+    "Acknowledgement and Success",
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp47tb4ehfk4a0xmdd-sm-a03a6321.webp",
    "position": 190,
-   "caption": "Message entry screen with an empty text input to send a single chat invitation."
+   "caption": "Message entry screen with an empty text input to send a single chat invitation.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppyqgfd81vbhpwky4d-sm-f69bcdaa.webp",
    "position": 191,
-   "caption": "Message composition with typed greeting ready to send."
+   "caption": "Message composition with typed greeting ready to send.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppcte4r1p9c736cgms-sm-0d21553d.webp",
    "position": 192,
-   "caption": "User profile with avatar, name, action buttons, birthday tag, join date, and party attendance badges."
+   "caption": "User profile with avatar, name, action buttons, birthday tag, join date, and party attendance badges.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pphcrrx2j5jsb8sqzm-sm-801ac8e9.webp",
    "position": 193,
-   "caption": "Bottom sheet over a user profile offering emoji options to send a boop."
+   "caption": "Bottom sheet over a user profile offering emoji options to send a boop.",
+   "types": [
+    "Action Option",
+    "Other Action"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppc4yefep0er44pe35-sm-e35a3005.webp",
    "position": 194,
-   "caption": "Bottom sheet options menu displaying actions to opt out of invites, block, or report a user."
+   "caption": "Bottom sheet options menu displaying actions to opt out of invites, block, or report a user.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppypwca8c8t5kwdfpx-sm-e8445ccd.webp",
    "position": 195,
-   "caption": "Confirmation sheet explaining the effects of opting out of invites from a user."
+   "caption": "Confirmation sheet explaining the effects of opting out of invites from a user.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppevnfxzyx3ywg8m1y-sm-9845a021.webp",
    "position": 196,
-   "caption": "Completion sheet confirming opt-out status with a toast notification banner at the top."
+   "caption": "Completion sheet confirming opt-out status with a toast notification banner at the top.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppp867x51n68y22rzx-sm-6f35abdd.webp",
    "position": 197,
-   "caption": "User profile with a toast notification confirming successful opt out of invites."
+   "caption": "User profile with a toast notification confirming successful opt out of invites.",
+   "types": [
+    "Acknowledgement and Success",
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pppjdb6akh6vr3r1sg-sm-a60a82a8.webp",
    "position": 198,
-   "caption": "Modal bottom sheet confirming blocking a user, explaining restricted invites and messages."
+   "caption": "Modal bottom sheet confirming blocking a user, explaining restricted invites and messages.",
+   "types": [
+    "Confirmation",
+    "Ban and Block"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp2by0hwc6wx6q836p-sm-6b17d88c.webp",
    "position": 199,
-   "caption": "Bottom sheet confirming a user has been blocked with a Done button."
+   "caption": "Bottom sheet confirming a user has been blocked with a Done button.",
+   "types": [
+    "Acknowledgement and Success",
+    "Ban and Block"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppk0rmqpd8zc1rdtk2-sm-1b4088d0.webp",
    "position": 200,
-   "caption": "User profile screen displaying attendance badges and a notification that the user is blocked."
+   "caption": "User profile screen displaying attendance badges and a notification that the user is blocked.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pperh03rcrg18gw32d-sm-b782b517.webp",
    "position": 201,
-   "caption": "Notifications screen showing an all notifications tab with an event invite card."
+   "caption": "Notifications screen showing an all notifications tab with an event invite card.",
+   "types": [
+    "Notifications"
+   ],
+   "elements": [
+    "Tab"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppt2zh2sncahd82qss-sm-619997bf.webp",
    "position": 202,
-   "caption": "Notifications screen filtered to the invites tab displaying an event card."
+   "caption": "Notifications screen filtered to the invites tab displaying an event card.",
+   "types": [
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp81n9740506tawjn0-sm-4e94d5fa.webp",
    "position": 203,
-   "caption": "Password entry screen for a private event with a locked preview card."
+   "caption": "Password entry screen for a private event with a locked preview card.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp8ay1dzcmfqsbxh1j-sm-d49a34ea.webp",
    "position": 204,
-   "caption": "Locked event preview screen with an empty password input box."
+   "caption": "Locked event preview screen with an empty password input box.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppe1x1vzv98z44p38s-sm-7e37c400.webp",
    "position": 205,
-   "caption": "Event detail page displaying date, host information, and a button to get on the list."
+   "caption": "Event detail page displaying date, host information, and a button to get on the list.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppfjwms8ehnb122bfc-sm-73b4fda8.webp",
    "position": 206,
-   "caption": "RSVP form with profile selector, guest count restriction, and an empty comment box."
+   "caption": "RSVP form with profile selector, guest count restriction, and an empty comment box.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppqp1fn4a4q6dy2vmt-sm-0800d717.webp",
    "position": 207,
-   "caption": "RSVP form with a completed comment and an active continue button."
+   "caption": "RSVP form with a completed comment and an active continue button.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppqsaewq7kjgyvh9ea-sm-80eaff67.webp",
    "position": 208,
-   "caption": "Host questionnaire form with an unanswered dropdown and empty age input field."
+   "caption": "Host questionnaire form with an unanswered dropdown and empty age input field.",
+   "types": [
+    "Action Option",
+    "Quiz"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppvdn8g717071y3bj6-sm-734cac28.webp",
    "position": 209,
-   "caption": "Host questionnaire form filled with answers and an enabled continue button."
+   "caption": "Host questionnaire form filled with answers and an enabled continue button.",
+   "types": [
+    "Action Option",
+    "Quiz"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppe83sah5n5cka7d1n-sm-93d2c894.webp",
    "position": 210,
-   "caption": "Confirmation screen showing pending RSVP status on a gradient background."
+   "caption": "Confirmation screen showing pending RSVP status on a gradient background.",
+   "types": [
+    "Acknowledgement and Success",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppcjq11vxp8a29h262-sm-35a9472f.webp",
    "position": 211,
-   "caption": "Event search screen with an active search bar, filter chips for invites and hosting, and upcoming events."
+   "caption": "Event search screen with an active search bar, filter chips for invites and hosting, and upcoming events.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Card",
+    "Chip",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppdah345vkrq94w4z2-sm-58775bbd.webp",
    "position": 212,
-   "caption": "Event search results showing a matched upcoming event based on a keyword query."
+   "caption": "Event search results showing a matched upcoming event based on a keyword query.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp6yrp0gcc3g9c457x-sm-6d37a82b.webp",
    "position": 213,
-   "caption": "Monthly calendar view with a selected date showing no scheduled events and a prompt to make plans."
+   "caption": "Monthly calendar view with a selected date showing no scheduled events and a prompt to make plans.",
+   "types": [
+    "Empty State",
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppe9zch72kjmkdbzdx-sm-027cda01.webp",
    "position": 214,
-   "caption": "Monthly calendar with August 25th selected, revealing a list of events happening on that day below."
+   "caption": "Monthly calendar with August 25th selected, revealing a list of events happening on that day below.",
+   "types": [
+    "Browse and Discover",
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppw6zy67aevrxgtq81-sm-5a91d2de.webp",
    "position": 215,
-   "caption": "Collapsed weekly calendar row displaying events for the day and a button to create a new event."
+   "caption": "Collapsed weekly calendar row displaying events for the day and a button to create a new event.",
+   "types": [
+    "Browse and Discover",
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppnw3724wwa32qk08d-sm-18c64b53.webp",
    "position": 216,
-   "caption": "Week calendar view on a chosen date showing hosted events and discoverable community events."
+   "caption": "Week calendar view on a chosen date showing hosted events and discoverable community events.",
+   "types": [
+    "Browse and Discover",
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp1rn86tvr42yeewcm-sm-4402e962.webp",
    "position": 217,
-   "caption": "List of events on a selected Saturday within the calendar section, showing time and venue info."
+   "caption": "List of events on a selected Saturday within the calendar section, showing time and venue info.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover",
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pptxtnnmz488ky7rwe-sm-304e2b4f.webp",
    "position": 218,
-   "caption": "Empty calendar view displaying a jar graphic, no events message, and a filter adjustment button."
+   "caption": "Empty calendar view displaying a jar graphic, no events message, and a filter adjustment button.",
+   "types": [
+    "Empty State",
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp8mz06rrav0jmw93s-sm-ef80f328.webp",
    "position": 219,
-   "caption": "List of upcoming social events organized chronologically by date with cover images and RSVP status."
+   "caption": "List of upcoming social events organized chronologically by date with cover images and RSVP status.",
+   "types": [
+    "Calendar",
+    "Date and Time"
+   ],
+   "elements": [
+    "Badge",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pprb5qvf2pq90qy1e3-sm-96911ec4.webp",
    "position": 220,
-   "caption": "Event details page with cover photo, event title, host invite banner, and RSVP button."
+   "caption": "Event details page with cover photo, event title, host invite banner, and RSVP button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp5900jv8jtqv38sj5-sm-3eb81441.webp",
    "position": 221,
-   "caption": "Event details page for a ticketed event with poster artwork and a bottom ticket pricing bar."
+   "caption": "Event details page for a ticketed event with poster artwork and a bottom ticket pricing bar.",
+   "types": [],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppvjc15qzwjpvqhys4-sm-7885dc99.webp",
    "position": 222,
-   "caption": "Event detail screen featuring an RSVP status indicator bar with edit and message options."
+   "caption": "Event detail screen featuring an RSVP status indicator bar with edit and message options.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp38ry0zp69jm17h9t-sm-f682af35.webp",
    "position": 223,
-   "caption": "Event details page showing date, time, timezone chips, host details, and venue address."
+   "caption": "Event details page showing date, time, timezone chips, host details, and venue address.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp5d69cktx7tbqs255-sm-24bc3bde.webp",
    "position": 224,
-   "caption": "Event details screen displaying description copy and a guest list summary with member avatars."
+   "caption": "Event details screen displaying description copy and a guest list summary with member avatars.",
+   "types": [
+    "Followers and Following"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppssnbjzbpnkd4ygg4-sm-9360ed3e.webp",
    "position": 225,
-   "caption": "Event page showing guest list and an explore more section displaying related event recommendation cards."
+   "caption": "Event page showing guest list and an explore more section displaying related event recommendation cards.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppw8x538c7se8kca1z-sm-29ad6951.webp",
    "position": 226,
-   "caption": "Event detail section with photo album options and an activity feed showing RSVP changes."
+   "caption": "Event detail section with photo album options and an activity feed showing RSVP changes.",
+   "types": [
+    "Social Feed"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppxt4w9spgn5xh0kh7-sm-8b8989b2.webp",
    "position": 227,
-   "caption": "Scrolled event activity timeline displaying attendee RSVP updates and a load more button."
+   "caption": "Scrolled event activity timeline displaying attendee RSVP updates and a load more button.",
+   "types": [
+    "Social Feed"
+   ],
+   "elements": [
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppx11efrjs1awm74dr-sm-0b9ba283.webp",
    "position": 228,
-   "caption": "RSVP form with response options, attendee count, comment field, and a continue button."
+   "caption": "RSVP form with response options, attendee count, comment field, and a continue button.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp4gr1d0s4acyjxy1c-sm-7b2f13c2.webp",
    "position": 229,
-   "caption": "Success confirmation message reading see you maybe on a blue-purple gradient background."
+   "caption": "Success confirmation message reading see you maybe on a blue-purple gradient background.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pphbx1jsxd1apn79et-sm-83f147f2.webp",
    "position": 230,
-   "caption": "Event details page with a cover photo, title, date, and floating RSVP action bar."
+   "caption": "Event details page with a cover photo, title, date, and floating RSVP action bar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppg5t0m9fp05qt5bxm-sm-9d53298f.webp",
    "position": 231,
-   "caption": "Event details with a notification banner confirming a reminder has been set."
+   "caption": "Event details with a notification banner confirming a reminder has been set.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppqpy5fy4ga252reyj-sm-6225e500.webp",
    "position": 232,
-   "caption": "Host profile displaying club description, follow and message buttons, and upcoming events."
+   "caption": "Host profile displaying club description, follow and message buttons, and upcoming events.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppzbgt504h7atd6mmh-sm-a6dfb7b6.webp",
    "position": 233,
-   "caption": "Host profile page listing upcoming and past walk club events."
+   "caption": "Host profile page listing upcoming and past walk club events.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp3r4sn38y5nyqzw77-sm-569af4b0.webp",
    "position": 234,
-   "caption": "Modal prompt blocking guest list access until RSVP status is confirmed."
+   "caption": "Modal prompt blocking guest list access until RSVP status is confirmed.",
+   "types": [
+    "Confirmation",
+    "Permission"
+   ],
+   "elements": [
+    "Banner",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppxyabxyys3bhsb9vp-sm-8be75f72.webp",
    "position": 235,
-   "caption": "List of confirmed guests for an event with interactive Boop buttons."
+   "caption": "List of confirmed guests for an event with interactive Boop buttons.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Card",
+    "Stacked List",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pphrn341442r53hdpw-sm-8a38d94b.webp",
    "position": 236,
-   "caption": "Guest list showing attendee plus-ones linked below their names."
+   "caption": "Guest list showing attendee plus-ones linked below their names.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppd5wegthzgfj7mh86-sm-5b41945c.webp",
    "position": 237,
-   "caption": "Pop-up introducing a secret crush matchmaking feature for the party."
+   "caption": "Pop-up introducing a secret crush matchmaking feature for the party.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppv56wwh8mhwxfexqr-sm-bb815ffc.webp",
    "position": 238,
-   "caption": "Selectable list of party guests to choose a secret crush from."
+   "caption": "Selectable list of party guests to choose a secret crush from.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppzq79d26fchsjdkg0-sm-073953ed.webp",
    "position": 239,
-   "caption": "Selected guest with flame icon active, ready to confirm crush pick."
+   "caption": "Selected guest with flame icon active, ready to confirm crush pick.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp17s27pb29m3fajsk-sm-b8b4c732.webp",
    "position": 240,
-   "caption": "Confirmation screen verifying that the secret crush selection was saved."
+   "caption": "Confirmation screen verifying that the secret crush selection was saved.",
+   "types": [
+    "Acknowledgement and Success",
+    "Confirmation"
+   ],
+   "elements": [
+    "Button",
+    "Full-Screen Overlay",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp2hgg0z0f6tmcrmr9-sm-23f8a2cb.webp",
    "position": 241,
-   "caption": "Event filter options in a bottom sheet over a monthly calendar view."
+   "caption": "Event filter options in a bottom sheet over a monthly calendar view.",
+   "types": [
+    "Filter and Sort",
+    "Calendar"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppq2va0cdwvg1xx5bh-sm-1c23184e.webp",
    "position": 242,
-   "caption": "Bottom sheet showing event status filter options with all checkboxes selected."
+   "caption": "Bottom sheet showing event status filter options with all checkboxes selected.",
+   "types": [
+    "Filter and Sort",
+    "Calendar"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pperkdc9239b90kjnq-sm-ddb154c6.webp",
    "position": 243,
-   "caption": "Monthly calendar with toast notification showing filters updated and empty daily agenda."
+   "caption": "Monthly calendar with toast notification showing filters updated and empty daily agenda.",
+   "types": [
+    "Acknowledgement and Success",
+    "Empty State",
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp06q6kevjn4gwqqy5-sm-c683666b.webp",
    "position": 244,
-   "caption": "Explore events screen with curated categories, cards, and location header."
+   "caption": "Explore events screen with curated categories, cards, and location header.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppsank0wjc32w4e4et-sm-4f94c3e0.webp",
    "position": 245,
-   "caption": "Scrollable feed of local event listings with interest counts and share buttons."
+   "caption": "Scrollable feed of local event listings with interest counts and share buttons.",
+   "types": [
+    "Browse and Discover",
+    "Social Feed"
+   ],
+   "elements": [
+    "Card",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppsdg72bqk08qbsw2b-sm-2c7e4fd2.webp",
    "position": 246,
-   "caption": "Location picker screen with a search bar and on-screen keyboard."
+   "caption": "Location picker screen with a search bar and on-screen keyboard.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp8fyqqwyb8d4hsgbc-sm-426cb199.webp",
    "position": 247,
-   "caption": "Location search screen with a query entered and autocomplete results displayed."
+   "caption": "Location search screen with a query entered and autocomplete results displayed.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppt9yykerm5778syp9-sm-dc9fc6e6.webp",
    "position": 248,
-   "caption": "Explore feed featuring thematic sections with event cards and a location selector at top."
+   "caption": "Explore feed featuring thematic sections with event cards and a location selector at top.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppgvkjt2dc1srvm8rk-sm-bf466b4e.webp",
    "position": 249,
-   "caption": "User profile with empty mutuals, card creation prompt, and profile action buttons."
+   "caption": "User profile with empty mutuals, card creation prompt, and profile action buttons.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppaj4vapgt4anc5wnx-sm-1b349c94.webp",
    "position": 250,
-   "caption": "Profile page displaying user bio, mutual friends list, and created cards."
+   "caption": "Profile page displaying user bio, mutual friends list, and created cards.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pph3ppg3jx7vj57jh3-sm-c81f75f3.webp",
    "position": 251,
-   "caption": "Profile view showing user details and a created birthday card thumbnail."
+   "caption": "Profile view showing user details and a created birthday card thumbnail.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pphn98h24nth1j1p1v-sm-3bb1fbea.webp",
    "position": 252,
-   "caption": "Edit profile screen with name, empty bio field, birthday, and social link options."
+   "caption": "Edit profile screen with name, empty bio field, birthday, and social link options.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppxavmzb0x10p3g8qt-sm-39c6a380.webp",
    "position": 253,
-   "caption": "Edit profile screen with filled bio and social media integration buttons."
+   "caption": "Edit profile screen with filled bio and social media integration buttons.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppbqtdajxrvfrrd48m-sm-e0847053.webp",
    "position": 254,
-   "caption": "Bottom sheet date picker for setting the user's birthday."
+   "caption": "Bottom sheet date picker for setting the user's birthday.",
+   "types": [
+    "Edit",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp6m59k1p81zb5fhsf-sm-ef168356.webp",
    "position": 255,
-   "caption": "Edit profile screen showing updated birthdate and social links."
+   "caption": "Edit profile screen showing updated birthdate and social links.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppcs9arzn7es2pwzc0-sm-446be8e8.webp",
    "position": 256,
-   "caption": "Edit profile screen with connected social buttons."
+   "caption": "Edit profile screen with connected social buttons.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp9x767mrjy0t2zf39-sm-aa6714d2.webp",
    "position": 257,
-   "caption": "Input fields for linking Instagram, X, and Snapchat handles to a profile."
+   "caption": "Input fields for linking Instagram, X, and Snapchat handles to a profile.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppahr9cya02psgvsm4-sm-e7175c55.webp",
    "position": 258,
-   "caption": "Social media handle entry form with an active text field for an X username."
+   "caption": "Social media handle entry form with an active text field for an X username.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp81nzq9f99pn991bz-sm-3979a1bb.webp",
    "position": 259,
-   "caption": "User profile with a bottom sheet menu offering an option to create an organization profile."
+   "caption": "User profile with a bottom sheet menu offering an option to create an organization profile.",
+   "types": [
+    "My Account and Profile",
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pphg3mmgrbg2byyj0z-sm-214003c9.webp",
    "position": 260,
-   "caption": "Informational sheet explaining organization profile features and benefits."
+   "caption": "Informational sheet explaining organization profile features and benefits.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp8j7a3zas81dj3xe2-sm-ff72f098.webp",
    "position": 261,
-   "caption": "Empty creation form for a new organization profile with photo and bio inputs."
+   "caption": "Empty creation form for a new organization profile with photo and bio inputs.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp13pgz08xrxsxkkdr-sm-3f548e27.webp",
    "position": 262,
-   "caption": "New organization profile form with an uploaded gradient avatar image."
+   "caption": "New organization profile form with an uploaded gradient avatar image.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp8yck49yqfdd0nfgf-sm-d44d83be.webp",
    "position": 263,
-   "caption": "Organization profile creation form filled with club name and bio details."
+   "caption": "Organization profile creation form filled with club name and bio details.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppy21dqcx70avb9jyr-sm-e3b8c506.webp",
    "position": 264,
-   "caption": "Organization profile view featuring an empty events state and account switch notification."
+   "caption": "Organization profile view featuring an empty events state and account switch notification.",
+   "types": [
+    "My Account and Profile",
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp6x0xcg0a368zvj25-sm-f0f31e2f.webp",
    "position": 265,
-   "caption": "Profile settings menu displaying options for account, notifications, preferences, and app support."
+   "caption": "Profile settings menu displaying options for account, notifications, preferences, and app support.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pppxv6qmw4sm1hkgh9-sm-ea2dc5e0.webp",
    "position": 266,
-   "caption": "Scrolled profile settings menu showing a log out option at the bottom of the list."
+   "caption": "Scrolled profile settings menu showing a log out option at the bottom of the list.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppmzy65xszzcm79ztm-sm-eb672b07.webp",
    "position": 267,
-   "caption": "Account settings page with options to sync contacts, change phone number, and delete account."
+   "caption": "Account settings page with options to sync contacts, change phone number, and delete account.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppfywqyy2g437s6fzr-sm-98ed1cbc.webp",
    "position": 268,
-   "caption": "Delete account confirmation modal requesting the user to type DELETE to proceed."
+   "caption": "Delete account confirmation modal requesting the user to type DELETE to proceed.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pphxfwevr1psk25rf5-sm-3d42945e.webp",
    "position": 269,
-   "caption": "Delete account modal with keyboard active and confirmation text filled into the input field."
+   "caption": "Delete account modal with keyboard active and confirmation text filled into the input field.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppm0ajfw2qvtnyybfe-sm-66693974.webp",
    "position": 270,
-   "caption": "Delete account confirmation modal displaying an in-progress loading indicator on the action button."
+   "caption": "Delete account confirmation modal displaying an in-progress loading indicator on the action button.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp1qhcqwaknqswmazv-sm-e22b3484.webp",
    "position": 271,
-   "caption": "Notification settings page with event preference dropdowns and toggles."
+   "caption": "Notification settings page with event preference dropdowns and toggles.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppjxzdnca3rj5x480s-sm-deba0e0a.webp",
    "position": 272,
-   "caption": "Bottom sheet modal for selecting notification frequency options."
+   "caption": "Bottom sheet modal for selecting notification frequency options.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppcqstj57s7fhg9zc1-sm-e675ade1.webp",
    "position": 273,
-   "caption": "Notification preferences with RSVP updates set to off."
+   "caption": "Notification preferences with RSVP updates set to off.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppkbx1847sy1xfh1vc-sm-42b118d6.webp",
    "position": 274,
-   "caption": "Notifications settings list showing additional toggles for recommendations and perks."
+   "caption": "Notifications settings list showing additional toggles for recommendations and perks.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp66xxa79vzscx3901-sm-faa4f52c.webp",
    "position": 275,
-   "caption": "Accessibility settings screen with a toggle for reduce motion."
+   "caption": "Accessibility settings screen with a toggle for reduce motion.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppx3b53d66zv9pf4mt-sm-7c4fa689.webp",
    "position": 276,
-   "caption": "Accessibility settings screen showing reduce motion enabled."
+   "caption": "Accessibility settings screen showing reduce motion enabled.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppxe3b8rqnf86e84n0-sm-c1274134.webp",
    "position": 277,
-   "caption": "Language selection list with English selected."
+   "caption": "Language selection list with English selected.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppv68wpsxv2qk9pyrv-sm-1512999f.webp",
    "position": 278,
-   "caption": "Language selection list with Spanish selected."
+   "caption": "Language selection list with Spanish selected.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppxjk16yr4nr4ph8e6-sm-a65fb04c.webp",
    "position": 279,
-   "caption": "Profile settings list showing options translated into Spanish."
+   "caption": "Profile settings list showing options translated into Spanish.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppvaeqkv4gh4b52g01-sm-bc8add62.webp",
    "position": 280,
-   "caption": "Home feed displaying upcoming social events and trending cards."
+   "caption": "Home feed displaying upcoming social events and trending cards.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppqc1yyz4r9c8v4mc1-sm-20d2ad64.webp",
    "position": 281,
-   "caption": "Bottom sheet overlay with options to create an event or send a card."
+   "caption": "Bottom sheet overlay with options to create an event or send a card.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp6pmp9f3dd7be65e2-sm-aa5c8fc0.webp",
    "position": 282,
-   "caption": "Monthly calendar view with selected day and day event details below."
+   "caption": "Monthly calendar view with selected day and day event details below.",
+   "types": [
+    "Calendar",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppg5zmycf149mr619d-sm-1e72d9ee.webp",
    "position": 283,
-   "caption": "Discover page displaying cards for social events by categories."
+   "caption": "Discover page displaying cards for social events by categories.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp9k67cxnqecfn8qmc-sm-52d419bd.webp",
    "position": 284,
-   "caption": "App icon preference screen displaying available icon variants."
+   "caption": "App icon preference screen displaying available icon variants.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppjm563cvdnkrkb6an-sm-4bd60629.webp",
    "position": 285,
-   "caption": "Empty block list stating no users have been blocked yet."
+   "caption": "Empty block list stating no users have been blocked yet.",
+   "types": [
+    "Empty State",
+    "Ban and Block"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppdx0t39zpsdccyggm-sm-00697581.webp",
    "position": 286,
-   "caption": "Block list showing a blocked user with an unblock button."
+   "caption": "Block list showing a blocked user with an unblock button.",
+   "types": [
+    "Settings and Preferences",
+    "Ban and Block"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppamqn087scm9j0zbr-sm-722cba37.webp",
    "position": 287,
-   "caption": "Confirmation bottom sheet to unblock a user."
+   "caption": "Confirmation bottom sheet to unblock a user.",
+   "types": [
+    "Confirmation",
+    "Ban and Block"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppkk5n45d85wg0e5wz-sm-b1fb556a.webp",
    "position": 288,
-   "caption": "Confirmation state showing unblock action completed."
+   "caption": "Confirmation state showing unblock action completed.",
+   "types": [
+    "Acknowledgement and Success",
+    "Ban and Block"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppcyvx8c72mqhtmnes-sm-2ab8a2a3.webp",
    "position": 289,
-   "caption": "About section with links to newsletters, social accounts, and legal policies."
+   "caption": "About section with links to newsletters, social accounts, and legal policies.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppmxh31f2y2ncnav19-sm-d865ba6b.webp",
    "position": 290,
-   "caption": "Bottom sheet modal with an empty email input field to sign up for the newsletter."
+   "caption": "Bottom sheet modal with an empty email input field to sign up for the newsletter.",
+   "types": [
+    "Action Option",
+    "Follow and Subscribe"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/pp7yj5yfb1480w1x1v-sm-1d0e2e05.webp",
    "position": 291,
-   "caption": "Bottom sheet modal with an email address entered to join the newsletter."
+   "caption": "Bottom sheet modal with an email address entered to join the newsletter.",
+   "types": [
+    "Follow and Subscribe"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M892J7WW9XABA754X5HBR6CT/ppd52j7r4nda8sxzy6-sm-789d4200.webp",
    "position": 292,
-   "caption": "About section with links after closing the newsletter subscription sheet."
+   "caption": "About section with links after closing the newsletter subscription sheet.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   }
  ]
 }

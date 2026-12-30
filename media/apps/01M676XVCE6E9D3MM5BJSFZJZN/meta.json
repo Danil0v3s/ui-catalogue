@@ -14,662 +14,1425 @@
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp55zncmj0k8w6czpw-lg-e3bbe386.webp",
    "position": 1,
-   "caption": "Orange gradient welcome page with brand logo, tagline and Search nearby and Sign in buttons."
+   "caption": "Orange gradient welcome page with brand logo, tagline and Search nearby and Sign in buttons.",
+   "types": [],
+   "elements": [
+    "Button",
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp86b7hamm6dexc2eh-lg-45e10f71.webp",
    "position": 2,
-   "caption": "Sign in or sign up options with Google, Amazon, Apple and Facebook buttons and an empty email field."
+   "caption": "Sign in or sign up options with Google, Amazon, Apple and Facebook buttons and an empty email field.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppm33wpzpvacpg5gj3-lg-f622810e.webp",
    "position": 3,
-   "caption": "Sign in or create account form with a filled email field, active Continue button and social login options."
+   "caption": "Sign in or create account form with a filled email field, active Continue button and social login options.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppts3evsfwzwkaq3np-lg-fa88e2f9.webp",
    "position": 4,
-   "caption": "Password creation form with a list of password requirements and a scooter illustration below."
+   "caption": "Password creation form with a list of password requirements and a scooter illustration below.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp2s9ahf0x69zq2h14-lg-bdd59d4f.webp",
    "position": 5,
-   "caption": "Password entry with a Show toggle, Create your account button and social sign-up icons over a city illustration."
+   "caption": "Password entry with a Show toggle, Create your account button and social sign-up icons over a city illustration.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppvfe4x2y6qf2p7nkb-lg-9cf2569e.webp",
    "position": 6,
-   "caption": "Location permission dialog with a map preview over an address step and a save password prompt."
+   "caption": "Location permission dialog with a map preview over an address step and a save password prompt.",
+   "types": [
+    "Permission"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp0spvw11xvd3c7hp8-lg-53501d11.webp",
    "position": 7,
-   "caption": "Confirm address step with an address search field, current location loading row and keyboard."
+   "caption": "Confirm address step with an address search field, current location loading row and keyboard.",
+   "types": [
+    "Account Setup",
+    "Loading"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp5brv8z8ar56rdz1a-lg-420ec4a0.webp",
    "position": 8,
-   "caption": "Address search with typed query, location suggestions list and a failed current location retry link."
+   "caption": "Address search with typed query, location suggestions list and a failed current location retry link.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp1z7k6xage6hnfkbc-lg-e7981181.webp",
    "position": 9,
-   "caption": "Push notification permission dialog with an orange phone illustration over the home feed."
+   "caption": "Push notification permission dialog with an orange phone illustration over the home feed.",
+   "types": [
+    "Permission",
+    "Notifications"
+   ],
+   "elements": [
+    "Dialog",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp5p4q3ypj1pj5f4rd-lg-0f1d3b3d.webp",
    "position": 10,
-   "caption": "Food delivery home with search, filter chips, category icons, a promo banner and restaurant cards."
+   "caption": "Food delivery home with search, filter chips, category icons, a promo banner and restaurant cards.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Banner",
+    "Chip",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppdb1hbaczgmg8e2bx-lg-4c3fb47f.webp",
    "position": 11,
-   "caption": "Delivery home with categories, a restaurant row, a fee savings tooltip and a delivered order status bar."
+   "caption": "Delivery home with categories, a restaurant row, a fee savings tooltip and a delivered order status bar.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp4sefs6f02th5cdfj-lg-0aa872ed.webp",
    "position": 12,
-   "caption": "Restaurant sections with horizontally scrolling food photo cards, offer tags and favorite hearts."
+   "caption": "Restaurant sections with horizontally scrolling food photo cards, offer tags and favorite hearts.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Badge",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppwnn01qjhej88bhdk-lg-5d833e89.webp",
    "position": 13,
-   "caption": "Restaurant row carousel above an all stores list of large food photo cards with offer tags."
+   "caption": "Restaurant row carousel above an all stores list of large food photo cards with offer tags.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppav1twtv2yx36yagv-lg-b0be7f57.webp",
    "position": 14,
-   "caption": "Vertical feed of restaurant cards with food photos, discount tags, ratings, distance and hearts."
+   "caption": "Vertical feed of restaurant cards with food photos, discount tags, ratings, distance and hearts.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Card",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp30c1wpxvp3ysbxqz-lg-ba82d7d6.webp",
    "position": 15,
-   "caption": "Pickup map with rated restaurant pins, filter chips and a swipeable store card at the bottom."
+   "caption": "Pickup map with rated restaurant pins, filter chips and a swipeable store card at the bottom.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card",
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppsvy7atmtexe1nyzr-lg-000f9b7b.webp",
    "position": 16,
-   "caption": "Pickup map with a selected store pin highlighted and its card with a discount tag below."
+   "caption": "Pickup map with a selected store pin highlighted and its card with a discount tag below.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp7mmxkjtnnwq5anrx-lg-8acc1c3e.webp",
    "position": 17,
-   "caption": "Membership offer sheet listing perks like free delivery, a crossed-out monthly price and a 30-day free trial button."
+   "caption": "Membership offer sheet listing perks like free delivery, a crossed-out monthly price and a 30-day free trial button.",
+   "types": [
+    "Promotions and Rewards",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp74q7p7r8m5ta8m85-lg-6c5a697c.webp",
    "position": 18,
-   "caption": "Action sheet asking to pick a payment type, credit card or PayPal, over a membership offer."
+   "caption": "Action sheet asking to pick a payment type, credit card or PayPal, over a membership offer.",
+   "types": [
+    "Payment Method",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp23p2m6vj44e9gkym-lg-4d077860.webp",
    "position": 19,
-   "caption": "Payment selection page with no saved payments and an add new payment row."
+   "caption": "Payment selection page with no saved payments and an add new payment row.",
+   "types": [
+    "Empty State",
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppmhr5en23w5j83fp9-lg-050142d5.webp",
    "position": 20,
-   "caption": "Credit card form with card number, expiry, CVC and postal code fields above a number pad."
+   "caption": "Credit card form with card number, expiry, CVC and postal code fields above a number pad.",
+   "types": [
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppmnj59mexckp3e992-sm-c98efb01.webp",
    "position": 21,
-   "caption": "Filled credit card form with hidden card details and an active Done button above the keyboard."
+   "caption": "Filled credit card form with hidden card details and an active Done button above the keyboard.",
+   "types": [
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp77fesyp502fj6ee4-sm-96e29d7a.webp",
    "position": 22,
-   "caption": "Blurred card form behind a gray popup with a spinner saying the credit card is being added."
+   "caption": "Blurred card form behind a gray popup with a spinner saying the credit card is being added.",
+   "types": [
+    "Loading",
+    "Payment Method"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppqyan2886j9dv8c7a-sm-6b280ff1.webp",
    "position": 23,
-   "caption": "Apple Pay sheet showing a card, change payment option and a $9.99 charge to confirm with the side button."
+   "caption": "Apple Pay sheet showing a card, change payment option and a $9.99 charge to confirm with the side button.",
+   "types": [
+    "Checkout",
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppckc871a4btndxxqm-sm-38876753.webp",
    "position": 24,
-   "caption": "Welcome dialog confirming the new membership with confetti-like plus icons over the home feed."
+   "caption": "Welcome dialog confirming the new membership with confetti-like plus icons over the home feed.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp1f14y8f0jy1pg0at-sm-6b640b1b.webp",
    "position": 25,
-   "caption": "Bottom sheet listing membership benefits as cards with gold 3D icons and a yellow Got it button."
+   "caption": "Bottom sheet listing membership benefits as cards with gold 3D icons and a yellow Got it button.",
+   "types": [
+    "Feature Info",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp4vsdhjk3t96sz34e-sm-706052fd.webp",
    "position": 26,
-   "caption": "Food delivery home with address, delivery toggle, search, filter chips, category icons and promo banner."
+   "caption": "Food delivery home with address, delivery toggle, search, filter chips, category icons and promo banner.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppg2a7ae10ajh6q5hv-sm-a1c9c488.webp",
    "position": 27,
-   "caption": "Restaurant page with food hero photo, rating, delivery and pickup toggle, offers and menu search."
+   "caption": "Restaurant page with food hero photo, rating, delivery and pickup toggle, offers and menu search.",
+   "types": [
+    "Promotions and Rewards",
+    "Shop and Storefront"
+   ],
+   "elements": [
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppvb7s87k4dy7tn5ra-sm-551e0cf5.webp",
    "position": 28,
-   "caption": "Restaurant menu with category tabs, popular item cards and a list of bowls with photos and add buttons."
+   "caption": "Restaurant menu with category tabs, popular item cards and a list of bowls with photos and add buttons.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Shop and Storefront"
+   ],
+   "elements": [
+    "Tab",
+    "Card",
+    "Divider"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppbmphhnsh5k7bwy5s-sm-bcd14eb1.webp",
    "position": 29,
-   "caption": "Menu section of signature bowls with descriptions, prices, food photos and plus buttons."
+   "caption": "Menu section of signature bowls with descriptions, prices, food photos and plus buttons.",
+   "types": [
+    "Shop and Storefront"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp96hcbm7yce637akq-sm-efa9f941.webp",
    "position": 30,
-   "caption": "Menu section for build-your-own bowls with best seller tags, prices and food photos."
+   "caption": "Menu section for build-your-own bowls with best seller tags, prices and food photos.",
+   "types": [
+    "Shop and Storefront"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppwnj59d5t3zppds9r-sm-646f594f.webp",
    "position": 31,
-   "caption": "Poke bowl item page with a large food photo, price, quantity stepper and collapsed option sections."
+   "caption": "Poke bowl item page with a large food photo, price, quantity stepper and collapsed option sections.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppj7bq7wzp05vqrrd0-sm-ecebcaa3.webp",
    "position": 32,
-   "caption": "Poke bowl item page with the protein option section expanded showing a paid torch add-on."
+   "caption": "Poke bowl item page with the protein option section expanded showing a paid torch add-on.",
+   "types": [
+    "Pricing",
+    "Select"
+   ],
+   "elements": [
+    "Accordion",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pptvzzfgd961jykc7y-sm-d43d2382.webp",
    "position": 33,
-   "caption": "Scrolled item options with a required utensils choice, a frequently bought item and a special instructions field."
+   "caption": "Scrolled item options with a required utensils choice, a frequently bought item and a special instructions field.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp00t4gvswkrn6j16h-sm-71bf4c2f.webp",
    "position": 34,
-   "caption": "Required utensils section expanded with three unchecked checkbox options and special instructions below."
+   "caption": "Required utensils section expanded with three unchecked checkbox options and special instructions below.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppra8b1nrdxkdxdd49-sm-50d04eea.webp",
    "position": 35,
-   "caption": "Utensils option checked with chopsticks selected and an active green add to bag button."
+   "caption": "Utensils option checked with chopsticks selected and an active green add to bag button.",
+   "types": [
+    "Select",
+    "Cart and Bag"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp7ev776gckejw6w0p-sm-a3f7fa43.webp",
    "position": 36,
-   "caption": "Restaurant menu with category tabs, poke bowl list with photos and a view order bar showing one item."
+   "caption": "Restaurant menu with category tabs, poke bowl list with photos and a view order bar showing one item.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp1ft0mqqc2kp2dcdv-sm-3276ca89.webp",
    "position": 37,
-   "caption": "Order bag with one item, utensils option, nearby restaurant suggestions, member savings and driver tip choices."
+   "caption": "Order bag with one item, utensils option, nearby restaurant suggestions, member savings and driver tip choices.",
+   "types": [
+    "Cart and Bag"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppte6grsh8eak6mwyv-sm-7e671228.webp",
    "position": 38,
-   "caption": "Order bag with the include utensils box checked, tip percentage options and continue to checkout button."
+   "caption": "Order bag with the include utensils box checked, tip percentage options and continue to checkout button.",
+   "types": [
+    "Cart and Bag"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp2rg7zm9avjhkx6yq-sm-22011e01.webp",
    "position": 39,
-   "caption": "Blurred background with a gray loading popup reading \"Finalizing cart...\" and a spinner."
+   "caption": "Blurred background with a gray loading popup reading \"Finalizing cart...\" and a spinner.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppd496fw1pne2ywvs9-sm-c8eb3c38.webp",
    "position": 40,
-   "caption": "Delivery order review with contact info, address, delivery speed choices and an Apple Pay checkout button."
+   "caption": "Delivery order review with contact info, address, delivery speed choices and an Apple Pay checkout button.",
+   "types": [
+    "Checkout",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button",
+    "Tile",
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppxc00pvdh3m59vstk-sm-a52023a8.webp",
    "position": 41,
-   "caption": "Scrolled order review with delivery notes, payment method, gift card, donation toggle and promo code rows."
+   "caption": "Scrolled order review with delivery notes, payment method, gift card, donation toggle and promo code rows.",
+   "types": [
+    "Checkout",
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppty84vm2v9qda285m-sm-4e7ebe53.webp",
    "position": 42,
-   "caption": "Order summary with item, subtotal, member savings, fees, tax, driver tip and total above an Apple Pay button."
+   "caption": "Order summary with item, subtotal, member savings, fees, tax, driver tip and total above an Apple Pay button.",
+   "types": [
+    "Checkout",
+    "Pricing"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp8yeg4zxsz2n2ydvb-sm-3a5b8473.webp",
    "position": 43,
-   "caption": "Apple Pay sheet over the order review showing the card, total amount and side button confirmation prompt."
+   "caption": "Apple Pay sheet over the order review showing the card, total amount and side button confirmation prompt.",
+   "types": [
+    "Checkout",
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppk4tjaekpzvamgf5e-sm-7b907d24.webp",
    "position": 44,
-   "caption": "Blurred background with a gray loading popup reading \"Submitting your order\" and a spinner."
+   "caption": "Blurred background with a gray loading popup reading \"Submitting your order\" and a spinner.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppsaa9ht3hmnktkrp0-sm-e21fad48.webp",
    "position": 45,
-   "caption": "Order tracking map with restaurant and home pins, store suggestions, delivery time progress and a card promo."
+   "caption": "Order tracking map with restaurant and home pins, store suggestions, delivery time progress and a card promo.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Progress",
+    "Date and Time"
+   ],
+   "elements": [
+    "Button",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppjkse985r6mpnh8k7-sm-c00c2daf.webp",
    "position": 46,
-   "caption": "Zoomed-out delivery tracking map with order time, progress bar, delivery details and view order details button."
+   "caption": "Zoomed-out delivery tracking map with order time, progress bar, delivery details and view order details button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp40bhfadm62rpxx0e-sm-c07c3c7e.webp",
    "position": 47,
-   "caption": "Delivery tracking map with order ETA, progress bar, delivery code and address details in a sheet."
+   "caption": "Delivery tracking map with order ETA, progress bar, delivery code and address details in a sheet.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp69p5w6rydmvz29tn-sm-29920a7b.webp",
    "position": 48,
-   "caption": "Map showing a courier car arriving soon near the delivery address, with out-for-delivery progress below."
+   "caption": "Map showing a courier car arriving soon near the delivery address, with out-for-delivery progress below.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppsnr33v66g4meygbw-sm-5cd2c3fa.webp",
    "position": 49,
-   "caption": "Map with a delivered marker and order status sheet showing the order as delivered."
+   "caption": "Map with a delivered marker and order status sheet showing the order as delivered.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp5gfr1t9974czp462-sm-9ebc1321.webp",
    "position": 50,
-   "caption": "Order tracking with courier arriving soon, chat and call buttons, delivery details and order button."
+   "caption": "Order tracking with courier arriving soon, chat and call buttons, delivery details and order button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppsd2qbykrrm03h5h1-sm-e3f35d57.webp",
    "position": 51,
-   "caption": "Delivered order status with courier contact options, delivery details and an add extra tip button."
+   "caption": "Delivered order status with courier contact options, delivery details and an add extra tip button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppmc7q7rzq16jwn70b-sm-98f02d9d.webp",
    "position": 52,
-   "caption": "Sheet explaining add-on orders: items from another merchant, no delivery fee and no delay."
+   "caption": "Sheet explaining add-on orders: items from another merchant, no delivery fee and no delay.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppv0tyt0v691td39w8-sm-d973aac5.webp",
    "position": 53,
-   "caption": "Sheet showing a two-digit delivery code and an explanation of why the courier may ask for it."
+   "caption": "Sheet showing a two-digit delivery code and an explanation of why the courier may ask for it.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppeg14r9e477q2hxep-sm-7b3c6386.webp",
    "position": 54,
-   "caption": "Restaurant page with food photo header, ratings, delivery or pickup toggle and a Saved to Home toast."
+   "caption": "Restaurant page with food photo header, ratings, delivery or pickup toggle and a Saved to Home toast.",
+   "types": [
+    "Acknowledgement and Success",
+    "Shop and Storefront"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pppja6436nm4jyh1vr-sm-1fbfd07d.webp",
    "position": 55,
-   "caption": "Store info bottom sheet with a map pin, address, directions link, phone and delivery and pickup hours."
+   "caption": "Store info bottom sheet with a map pin, address, directions link, phone and delivery and pickup hours.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppzeybg50r6dwpabmd-sm-68c5751b.webp",
    "position": 56,
-   "caption": "Restaurant ratings summary with star score, percentage bars for taste and timing, and customer reviews."
+   "caption": "Restaurant ratings summary with star score, percentage bars for taste and timing, and customer reviews.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": [
+    "Divider",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppq48s1hg3n6w9v2j3-sm-aee4f4b6.webp",
    "position": 57,
-   "caption": "Scrolled list of customer reviews with star ratings, dates, comments and ordered item chips."
+   "caption": "Scrolled list of customer reviews with star ratings, dates, comments and ordered item chips.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp78q3gk5ex7ndheta-sm-d0f6ba28.webp",
    "position": 58,
-   "caption": "Menu search field with a keyboard open and a list of menu categories below."
+   "caption": "Menu search field with a keyboard open and a list of menu categories below.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppr92xe3awed4xgrxs-sm-6a516ea8.webp",
    "position": 59,
-   "caption": "Menu search results for salad showing dishes with prices, photos and add buttons."
+   "caption": "Menu search results for salad showing dishes with prices, photos and add buttons.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppw8fwtc0b3b1896ve-sm-5f900199.webp",
    "position": 60,
-   "caption": "Poke bowl item detail with a large photo, quantity stepper, option groups and an add button."
+   "caption": "Poke bowl item detail with a large photo, quantity stepper, option groups and an add button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppy1t3r2030q8fx53p-sm-d3343009.webp",
    "position": 61,
-   "caption": "Filter and sort panel with a Delivery/Pickup toggle, schedule button, sort options list and filter checkboxes."
+   "caption": "Filter and sort panel with a Delivery/Pickup toggle, schedule button, sort options list and filter checkboxes.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppqge4p3nafzm6v3da-sm-e3da432f.webp",
    "position": 62,
-   "caption": "Scrolled filter panel showing sort options and checkboxes for open now, 4 stars and up and 30 minutes."
+   "caption": "Scrolled filter panel showing sort options and checkboxes for open now, 4 stars and up and 30 minutes.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppghchysxnmq1ckhp1-sm-e8a4de22.webp",
    "position": 63,
-   "caption": "Filter panel with price low to high sort selected and the Open Now checkbox ticked."
+   "caption": "Filter panel with price low to high sort selected and the Open Now checkbox ticked.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppqpwj8by8rwwyez4t-sm-f9fdc921.webp",
    "position": 64,
-   "caption": "Food delivery home with address picker, search bar, filter chips, cuisine icons and restaurant cards."
+   "caption": "Food delivery home with address picker, search bar, filter chips, cuisine icons and restaurant cards.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppcev0kntfwx7q8jb9-sm-591d0421.webp",
    "position": 65,
-   "caption": "Food search page with a search bar and a two-column grid of cuisine category tiles with food photos."
+   "caption": "Food search page with a search bar and a two-column grid of cuisine category tiles with food photos.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp58ex94gsdgt2m9yx-sm-5ef01acb.webp",
    "position": 66,
-   "caption": "Search page showing a recent search entry above a grid of top food category tiles."
+   "caption": "Search page showing a recent search entry above a grid of top food category tiles.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Tile",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pppgxsc5d70hx8z66v-sm-9f63a140.webp",
    "position": 67,
-   "caption": "Scrolled grid of food category tiles like bakery, sandwiches and shakes under a pinned search bar."
+   "caption": "Scrolled grid of food category tiles like bakery, sandwiches and shakes under a pinned search bar.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp5s5t451r11tcwxcm-sm-1e1ce951.webp",
    "position": 68,
-   "caption": "Focused search field with keyboard open over a grid of food category tiles."
+   "caption": "Focused search field with keyboard open over a grid of food category tiles.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppdmwygpkkc4a4feca-sm-4ba102e0.webp",
    "position": 69,
-   "caption": "Search autocomplete for \"coffee\" listing suggested queries and restaurants with star ratings."
+   "caption": "Search autocomplete for \"coffee\" listing suggested queries and restaurants with star ratings.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppxhzea1hf9vt5vvbs-sm-213f6ec1.webp",
    "position": 70,
-   "caption": "Search results for coffee with category tabs, delivery toggle, filter chips and restaurant cards."
+   "caption": "Search results for coffee with category tabs, delivery toggle, filter chips and restaurant cards.",
+   "types": [
+    "Filter and Sort",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Card",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp7w0x4ecczx0zn9q7-sm-00d05b4a.webp",
    "position": 71,
-   "caption": "Offers page with a membership banner, restaurant reward progress, curated offer tiles and filter dropdowns."
+   "caption": "Offers page with a membership banner, restaurant reward progress, curated offer tiles and filter dropdowns.",
+   "types": [
+    "Promotions and Rewards",
+    "Goal and Task",
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppy9fc1nxpxdxmszg6-sm-b3129994.webp",
    "position": 72,
-   "caption": "Offers list of restaurant cards with food photos, ratings, delivery times and discount badges."
+   "caption": "Offers list of restaurant cards with food photos, ratings, delivery times and discount badges.",
+   "types": [
+    "Promotions and Rewards",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppwrw916tbc0j3rbcx-sm-441f3fc8.webp",
    "position": 73,
-   "caption": "Referral bottom sheet with a milkshake illustration offering $10, plus Share link and Copy link buttons."
+   "caption": "Referral bottom sheet with a milkshake illustration offering $10, plus Share link and Copy link buttons.",
+   "types": [
+    "Promotions and Rewards",
+    "Invite and Refer Friends"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppasa39v5j6637dkcw-sm-c216f237.webp",
    "position": 74,
-   "caption": "Referral bottom sheet with a milkshake illustration, showing a Copied confirmation on the copy link button."
+   "caption": "Referral bottom sheet with a milkshake illustration, showing a Copied confirmation on the copy link button.",
+   "types": [
+    "Acknowledgement and Success",
+    "Invite and Refer Friends",
+    "Share"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp10pbczn7mbhkzp0t-sm-8a63d029.webp",
    "position": 75,
-   "caption": "Big savings list of restaurant cards with food photos, ratings, delivery times and discount tags."
+   "caption": "Big savings list of restaurant cards with food photos, ratings, delivery times and discount tags.",
+   "types": [
+    "Promotions and Rewards",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp4pvgawxrdp3bfhfj-sm-664e1dc6.webp",
    "position": 76,
-   "caption": "Empty orders page with an open takeout box illustration, a search bar and a bottom tab bar."
+   "caption": "Empty orders page with an open takeout box illustration, a search bar and a bottom tab bar.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppkg8h7ebsxawhwj7h-sm-72b3063a.webp",
    "position": 77,
-   "caption": "Orders list showing one active delivery card with restaurant logo, ETA and a Track button."
+   "caption": "Orders list showing one active delivery card with restaurant logo, ETA and a Track button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppe86yg6kp011w9ehb-sm-3baa0660.webp",
    "position": 78,
-   "caption": "Orders list with a delivered order card and a status bar above the tabs reading Delivered."
+   "caption": "Orders list with a delivered order card and a status bar above the tabs reading Delivered.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppfy225h1qv6qv3r5e-sm-33aad210.webp",
    "position": 79,
-   "caption": "Order review with star ratings for the driver and store over a food photo header with stars."
+   "caption": "Order review with star ratings for the driver and store over a food photo header with stars.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppa77xy81dv7b2hsj9-sm-3fb90639.webp",
    "position": 80,
-   "caption": "Completed order review with five stars for driver and store, written comment field and submit button."
+   "caption": "Completed order review with five stars for driver and store, written comment field and submit button.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppgp8w7hfgq1507e5d-sm-30024fa3.webp",
    "position": 81,
-   "caption": "System dialog asking to rate the app on the App Store with stars over a thank-you page."
+   "caption": "System dialog asking to rate the app on the App Store with stars over a thank-you page.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppr10f7z13ejm8t67g-sm-6b6d019d.webp",
    "position": 82,
-   "caption": "Thank-you page after rating a restaurant with refer and share buttons and a list of orders to rate."
+   "caption": "Thank-you page after rating a restaurant with refer and share buttons and a list of orders to rate.",
+   "types": [
+    "Acknowledgement and Success",
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp7wc0gm8vk2t8j3wc-sm-c3e06143.webp",
    "position": 83,
-   "caption": "Past food order details with restaurant, delivery address, ordered item and delivery instructions."
+   "caption": "Past food order details with restaurant, delivery address, ordered item and delivery instructions.",
+   "types": [],
+   "elements": [
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pppapns7h92pwhk4f8-sm-d4dc86ad.webp",
    "position": 84,
-   "caption": "Receipt bottom sheet with order item, subtotal, fees, tax, tip, total and Apple Pay payment."
+   "caption": "Receipt bottom sheet with order item, subtotal, fees, tax, tip, total and Apple Pay payment.",
+   "types": [
+    "Billing"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppvp9gvxe64qyhcj11-sm-efa5ba56.webp",
    "position": 85,
-   "caption": "Lowest price guarantee intro with three numbered steps, an email note and a Get started button."
+   "caption": "Lowest price guarantee intro with three numbered steps, an email note and a Get started button.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info",
+    "Promotions and Rewards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppv9pdvjw4v19t03cq-sm-fe560959.webp",
    "position": 86,
-   "caption": "Guarantee options to claim a lower price match or late delivery perk, under a red high wait time banner."
+   "caption": "Guarantee options to claim a lower price match or late delivery perk, under a red high wait time banner.",
+   "types": [
+    "Help and Support",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppfsk4pgacfjxc9pbh-sm-e7e3a79c.webp",
    "position": 87,
-   "caption": "Question asking where a lower price was found, with radio options for competitor apps and step 1 of 3."
+   "caption": "Question asking where a lower price was found, with radio options for competitor apps and step 1 of 3.",
+   "types": [
+    "Help and Support",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppsfntpcjw66tf1sph-sm-60fa2e78.webp",
    "position": 88,
-   "caption": "Form to enter a competitor order total, discounts and comments next to the original order total."
+   "caption": "Form to enter a competitor order total, discounts and comments next to the original order total.",
+   "types": [
+    "Help and Support",
+    "Set"
+   ],
+   "elements": [
+    "Text Field",
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp86z2sn3kb3rp4yf0-sm-ef99090c.webp",
    "position": 89,
-   "caption": "Scrolled price form with competitor total, discount and comment fields, step 2 of 3 and a Next button."
+   "caption": "Scrolled price form with competitor total, discount and comment fields, step 2 of 3 and a Next button.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppad9kyqkar47rw8tq-sm-e5d182b5.webp",
    "position": 90,
-   "caption": "Upload step asking for a screenshot of a competitor cart, with an add image box and a disabled Submit."
+   "caption": "Upload step asking for a screenshot of a competitor cart, with an add image box and a disabled Submit.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp302vv83ywkt92dy3-sm-b071c24f.webp",
    "position": 91,
-   "caption": "Success message for a submitted price match claim with a price difference summary and a Done button."
+   "caption": "Success message for a submitted price match claim with a price difference summary and a Done button.",
+   "types": [
+    "Acknowledgement and Success",
+    "Promotions and Rewards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppa5145cw1868tzyjv-sm-2de2af1f.webp",
    "position": 92,
-   "caption": "Account menu with a free trial membership banner, a list of profile settings rows and snowflake decorations."
+   "caption": "Account menu with a free trial membership banner, a list of profile settings rows and snowflake decorations.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppwd5pcft2tn2f4a88-sm-851f3799.webp",
    "position": 93,
-   "caption": "Account page with a floral yellow header, membership manage plan button, settings list and order status bar."
+   "caption": "Account page with a floral yellow header, membership manage plan button, settings list and order status bar.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp1za87ktxqdz7dgcd-sm-4c1152a7.webp",
    "position": 94,
-   "caption": "Bottom of account menu with social account linking icons, support links and a sign out button."
+   "caption": "Bottom of account menu with social account linking icons, support links and a sign out button.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppdqvzfr285ncxdcd8-sm-46e69279.webp",
    "position": 95,
-   "caption": "Membership page with a member since badge and cards listing benefits like free delivery and lower fees."
+   "caption": "Membership page with a member since badge and cards listing benefits like free delivery and lower fees.",
+   "types": [
+    "Feature Info",
+    "Billing",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppbbyxv8s0kpvnmb7k-sm-60aaee02.webp",
    "position": 96,
-   "caption": "Membership benefits list ending with a savings illustration, start order and manage membership buttons."
+   "caption": "Membership benefits list ending with a savings illustration, start order and manage membership buttons.",
+   "types": [
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp613mqmf2e2ed9dhn-sm-9459e81f.webp",
    "position": 97,
-   "caption": "Membership management bottom sheet with member-since badge, edit payment method and cancel trial options."
+   "caption": "Membership management bottom sheet with member-since badge, edit payment method and cancel trial options.",
+   "types": [
+    "Action Option",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp9dq2q2m0fahrj051-sm-0539b976.webp",
    "position": 98,
-   "caption": "Cancellation survey sheet asking why the user is canceling, with reason options and a disabled submit."
+   "caption": "Cancellation survey sheet asking why the user is canceling, with reason options and a disabled submit.",
+   "types": [
+    "Feedback",
+    "Cancel"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppf7bfp0g486a7km2j-sm-0e2ee6a3.webp",
    "position": 99,
-   "caption": "Cancellation survey sheet with \"Cost of membership\" selected and the submit button enabled."
+   "caption": "Cancellation survey sheet with \"Cost of membership\" selected and the submit button enabled.",
+   "types": [
+    "Feedback",
+    "Cancel"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppby20n7fnrf58qv68-sm-30d887aa.webp",
    "position": 100,
-   "caption": "Retention offer sheet giving a free month of membership, with a struck-through price and cancel option."
+   "caption": "Retention offer sheet giving a free month of membership, with a struck-through price and cancel option.",
+   "types": [
+    "Promotions and Rewards",
+    "Cancel"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp48xvxvb8t41456he-sm-5da9826d.webp",
    "position": 101,
-   "caption": "Sheet reminding the user of membership benefits before cancelling, with keep or cancel anyway buttons."
+   "caption": "Sheet reminding the user of membership benefits before cancelling, with keep or cancel anyway buttons.",
+   "types": [
+    "Confirmation",
+    "Cancel"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppvq2xvaxehr7gpwj2-sm-41f8df12.webp",
    "position": 102,
-   "caption": "Contact information form with empty first and last name fields, a Done button and the keyboard open."
+   "caption": "Contact information form with empty first and last name fields, a Done button and the keyboard open.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp8ttwgyemrf478gss-sm-ed7514a8.webp",
    "position": 103,
-   "caption": "Contact information form with first and last name filled in, a Done button and the keyboard open."
+   "caption": "Contact information form with first and last name filled in, a Done button and the keyboard open.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppszb0x661hhy3mqta-sm-0a79eedb.webp",
    "position": 104,
-   "caption": "Account page greeting the user with a membership trial banner and a list of account settings."
+   "caption": "Account page greeting the user with a membership trial banner and a list of account settings.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp46qzxfdt77j09cgw-sm-f546f8e6.webp",
    "position": 105,
-   "caption": "Change password form with current and new password fields, show password toggle and a requirements checklist."
+   "caption": "Change password form with current and new password fields, show password toggle and a requirements checklist.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppyfvj6fq6jwmgae08-sm-b0bd57a7.webp",
    "position": 106,
-   "caption": "Change password form with empty current and new password fields, show password toggle and active Save button."
+   "caption": "Change password form with empty current and new password fields, show password toggle and active Save button.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp5ejwvbf6xctk4j7p-sm-1ea95f79.webp",
    "position": 107,
-   "caption": "Change password form with the new password field focused and outlined in green above a Save button."
+   "caption": "Change password form with the new password field focused and outlined in green above a Save button.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp5zq3f8tfrya6v5pg-sm-7b90c028.webp",
    "position": 108,
-   "caption": "Donate the change intro with gold coin stacks, round-up explanation, donate button and charity details."
+   "caption": "Donate the change intro with gold coin stacks, round-up explanation, donate button and charity details.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp228mn6krv4w5n04a-sm-28a7c435.webp",
    "position": 109,
-   "caption": "Account menu with settings rows, a Grubhub+ trial banner and a thank you for donating toast."
+   "caption": "Account menu with settings rows, a Grubhub+ trial banner and a thank you for donating toast.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppz2082c81wkjqsqa4-sm-b1a4f4d4.webp",
    "position": 110,
-   "caption": "Student program intro with a large campus building photo, short explanation and a Find your campus button."
+   "caption": "Student program intro with a large campus building photo, short explanation and a Find your campus button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pptja3kcwbvpvma3tf-sm-199a8079.webp",
    "position": 111,
-   "caption": "Campus selection form with an empty campus field and a disabled Add affiliation button."
+   "caption": "Campus selection form with an empty campus field and a disabled Add affiliation button.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp117rb9jt43y12gv6-sm-2d3e7a63.webp",
    "position": 112,
-   "caption": "Campus search field with typed query, matching university suggestions and an open keyboard."
+   "caption": "Campus search field with typed query, matching university suggestions and an open keyboard.",
+   "types": [
+    "Account Setup",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppc810napw4efvr9ve-sm-44a4d58c.webp",
    "position": 113,
-   "caption": "Campus form filled with University of California, Berkeley and an active Add affiliation button."
+   "caption": "Campus form filled with University of California, Berkeley and an active Add affiliation button.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppwszpqyek5w4zscvj-sm-9ce58df1.webp",
    "position": 114,
-   "caption": "Affiliation list with class years, grad student, faculty and guest options and a disabled Next button."
+   "caption": "Affiliation list with class years, grad student, faculty and guest options and a disabled Next button.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppy6fp8ch54fecd0de-sm-9973dc1e.webp",
    "position": 115,
-   "caption": "Affiliation list with Class of 2024 selected and an active Next button."
+   "caption": "Affiliation list with Class of 2024 selected and an active Next button.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppak8jryagnbpfrgxd-sm-9b3712ca.webp",
    "position": 116,
-   "caption": "Campus welcome with patterned blue header, free student membership checkbox and an Add card button."
+   "caption": "Campus welcome with patterned blue header, free student membership checkbox and an Add card button.",
+   "types": [
+    "Acknowledgement and Success",
+    "Promotions and Rewards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp3eb9mjaqxhw09fjr-sm-193e6fc4.webp",
    "position": 117,
-   "caption": "Campus dining home with tabs, location dropdown, search bar, sort button and restaurant cards."
+   "caption": "Campus dining home with tabs, location dropdown, search bar, sort button and restaurant cards.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppw6dqq1ff7xgz6jdm-sm-6587da69.webp",
    "position": 118,
-   "caption": "Campus dining list of Berkeley eateries as cards with food photos, logos and open or closed status."
+   "caption": "Campus dining list of Berkeley eateries as cards with food photos, logos and open or closed status.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp85ddzkar3t3cqj91-sm-1ef116a2.webp",
    "position": 119,
-   "caption": "Saved addresses page with no addresses yet, a short prompt and an add new address link."
+   "caption": "Saved addresses page with no addresses yet, a short prompt and an add new address link.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppzb6cq81cvz0py6t0-sm-625cff58.webp",
    "position": 120,
-   "caption": "Empty add address form with fields for street, apartment, city, state dropdown, postal code and phone."
+   "caption": "Empty add address form with fields for street, apartment, city, state dropdown, postal code and phone.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppgkf6jw49vdq9vrbc-sm-3369ad43.webp",
    "position": 121,
-   "caption": "Add address form filled with a street address, city, state, postal code and a blurred phone number."
+   "caption": "Add address form filled with a street address, city, state, postal code and a blurred phone number.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp7bpt50485drd90c1-sm-2613669e.webp",
    "position": 122,
-   "caption": "Lower part of the address form with delivery instructions, Home, Work or Custom label choices and Save."
+   "caption": "Lower part of the address form with delivery instructions, Home, Work or Custom label choices and Save.",
+   "types": [],
+   "elements": [
+    "Text Field",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp3250vh3jwcz89bdd-sm-c6ca6a68.webp",
    "position": 123,
-   "caption": "Saved addresses list showing a newly added Home address and a link to add another address."
+   "caption": "Saved addresses list showing a newly added Home address and a link to add another address.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppe3ppqbefthmd3cnw-sm-1a879569.webp",
    "position": 124,
-   "caption": "Push notification settings with toggles for order status updates on and offers off."
+   "caption": "Push notification settings with toggles for order status updates on and offers off.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppn5nd2rnxnxb3jtk7-sm-f502faa3.webp",
    "position": 125,
-   "caption": "Push notification settings with both order status and offers toggles switched on."
+   "caption": "Push notification settings with both order status and offers toggles switched on.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pptnrky2k5z2h9zkhp-sm-ca7d1955.webp",
    "position": 126,
-   "caption": "Blurred blank page with a gray spinner box in the center while signing out."
+   "caption": "Blurred blank page with a gray spinner box in the center while signing out.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppskyrcpwbr3e87etn-sm-47e4942c.webp",
    "position": 127,
-   "caption": "Signed-out account tab with a welcome heading, sign in button and support links list."
+   "caption": "Signed-out account tab with a welcome heading, sign in button and support links list.",
+   "types": [
+    "Login",
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pp901npwh7b5f6dt6m-sm-b8ea84e0.webp",
    "position": 128,
-   "caption": "Sign in or sign up page with Google, Amazon, Apple and Facebook buttons and an empty email field."
+   "caption": "Sign in or sign up page with Google, Amazon, Apple and Facebook buttons and an empty email field.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/pprtxxv3kmzp2x4csm-sm-2e63c7b8.webp",
    "position": 129,
-   "caption": "Sign in page with social login buttons and a filled email field with the continue button enabled."
+   "caption": "Sign in page with social login buttons and a filled email field with the continue button enabled.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppb72fhh4x3kpnz04b-sm-c2c32731.webp",
    "position": 130,
-   "caption": "Welcome back password entry with a disabled sign in button and a scooter delivery illustration."
+   "caption": "Welcome back password entry with a disabled sign in button and a scooter delivery illustration.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppppjgy262ckmxc1fb-sm-c84bbc3d.webp",
    "position": 131,
-   "caption": "Password entry with a masked field, show toggle, active sign in button and scooter illustration."
+   "caption": "Password entry with a masked field, show toggle, active sign in button and scooter illustration.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M676XVCE6E9D3MM5BJSFZJZN/ppszb0x661hhy3mqta-sm-0a79eedb.webp",
    "position": 132,
-   "caption": "Account page greeting the user with a membership trial banner and a list of profile settings."
+   "caption": "Account page greeting the user with a membership trial banner and a list of profile settings.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   }
  ]
 }

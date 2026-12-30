@@ -14,967 +14,1912 @@
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppjyd9s5gfkebh4331-lg-c028d9fc.webp",
    "position": 1,
-   "caption": "App splash screen showing a colorful 3D logo centered on a vibrant blue background."
+   "caption": "App splash screen showing a colorful 3D logo centered on a vibrant blue background.",
+   "types": [],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppjpmmh1dh1fvdf1s1-lg-204e72dd.webp",
    "position": 2,
-   "caption": "Introductory screen featuring the app logo over vibrant layered graphics and photos of friends."
+   "caption": "Introductory screen featuring the app logo over vibrant layered graphics and photos of friends.",
+   "types": [],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppmepneaqmj08wvqtz-lg-0cf896ce.webp",
    "position": 3,
-   "caption": "Welcome screen displaying an interactive map preview with friend avatars and a get started button."
+   "caption": "Welcome screen displaying an interactive map preview with friend avatars and a get started button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppyy27htm2tspp7srj-lg-2c6d417a.webp",
    "position": 4,
-   "caption": "Name entry step prompting for first and last name with an open keyboard."
+   "caption": "Name entry step prompting for first and last name with an open keyboard.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp0qtx4ys51gr3qazs-lg-5ecafa7e.webp",
    "position": 5,
-   "caption": "Name entry field populated with user name and active software keyboard."
+   "caption": "Name entry field populated with user name and active software keyboard.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppvc3djqy7s690ahm3-lg-3622df24.webp",
    "position": 6,
-   "caption": "Phone number input screen with a numeric keypad for account registration."
+   "caption": "Phone number input screen with a numeric keypad for account registration.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp1b12n09ycc5deszv-lg-3824d7f0.webp",
    "position": 7,
-   "caption": "Phone number entry step with populated number and an active Continue button."
+   "caption": "Phone number entry step with populated number and an active Continue button.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppsahstavw7c46bqxz-lg-e1f05acf.webp",
    "position": 8,
-   "caption": "Verification loading screen with a 3D thumbs-up illustration confirming identity."
+   "caption": "Verification loading screen with a 3D thumbs-up illustration confirming identity.",
+   "types": [
+    "Verification",
+    "Acknowledgement and Success",
+    "Loading"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pptj3nj7mja08fzdfa-lg-25ef90ea.webp",
    "position": 9,
-   "caption": "Empty four-digit verification code input fields above a numeric keypad."
+   "caption": "Empty four-digit verification code input fields above a numeric keypad.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppt3c6z8bp4g2rmkkd-lg-7d4fe0f5.webp",
    "position": 10,
-   "caption": "Verification code input in progress with three entered blue digit cards and an active cursor."
+   "caption": "Verification code input in progress with three entered blue digit cards and an active cursor.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp19s1xd64hybhqww2-lg-8d84b65a.webp",
    "position": 11,
-   "caption": "Completed four-digit verification code displayed in rounded blue blocks."
+   "caption": "Completed four-digit verification code displayed in rounded blue blocks.",
+   "types": [
+    "Verification",
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp3wev0mmef2ss5hw0-lg-08c291e1.webp",
    "position": 12,
-   "caption": "Minimalist transition screen displaying a text headline about using the app with friends."
+   "caption": "Minimalist transition screen displaying a text headline about using the app with friends.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppd41jm9kakxbt72ar-lg-92dc1602.webp",
    "position": 13,
-   "caption": "System share sheet overlay prompting to invite a favorite group chat."
+   "caption": "System share sheet overlay prompting to invite a favorite group chat.",
+   "types": [
+    "Invite and Refer Friends",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppqgb9p1t8gd9z6s2b-lg-6f7f0f46.webp",
    "position": 14,
-   "caption": "Alphabetical country code picker list with a search bar."
+   "caption": "Alphabetical country code picker list with a search bar.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppaczf6rg59xvf2p4a-lg-aa7fef5a.webp",
    "position": 15,
-   "caption": "Prompt to copy an invite link with a link button and continue button."
+   "caption": "Prompt to copy an invite link with a link button and continue button.",
+   "types": [
+    "Invite and Refer Friends",
+    "Share"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp6bqd29swyf8p8bdy-lg-19ee0ed1.webp",
    "position": 16,
-   "caption": "Share sheet displayed after copying the profile invite link."
+   "caption": "Share sheet displayed after copying the profile invite link.",
+   "types": [
+    "Invite and Refer Friends",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp0hm1q2d899kpqv9x-lg-b520cd39.webp",
    "position": 17,
-   "caption": "Prompt to copy an invite link with a link button and continue button."
+   "caption": "Prompt to copy an invite link with a link button and continue button.",
+   "types": [
+    "Invite and Refer Friends",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pphzt26688q6ktcap2-lg-e686564a.webp",
    "position": 18,
-   "caption": "Contacts permission screen featuring a toggle switch to enable access."
+   "caption": "Contacts permission screen featuring a toggle switch to enable access.",
+   "types": [
+    "Account Setup",
+    "Permission"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pps8a6y8ft5ngq6f0k-lg-850db984.webp",
    "position": 19,
-   "caption": "System alert requesting contacts access with drawn arrows pointing to continue."
+   "caption": "System alert requesting contacts access with drawn arrows pointing to continue.",
+   "types": [
+    "Confirmation",
+    "Permission"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp249r1w9cbz5vvk0h-lg-958758bb.webp",
    "position": 20,
-   "caption": "Contacts permission screen showing an error state prompting to fix access."
+   "caption": "Contacts permission screen showing an error state prompting to fix access.",
+   "types": [
+    "Error",
+    "Permission"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppsakzg3fkevgdeyn1-sm-c81b5dc4.webp",
    "position": 21,
-   "caption": "Permission request screen with toggle switches for contacts and notifications access."
+   "caption": "Permission request screen with toggle switches for contacts and notifications access.",
+   "types": [
+    "Acknowledgement and Success",
+    "Permission"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppdz7345fdqb87583t-sm-33b6ca79.webp",
    "position": 22,
-   "caption": "Permission settings list with enabled toggles for contacts, notifications, and location access."
+   "caption": "Permission settings list with enabled toggles for contacts, notifications, and location access.",
+   "types": [
+    "Permission"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp8spf355ccbw4aemq-sm-dfeb39d6.webp",
    "position": 23,
-   "caption": "List of recommended friends to invite with profile avatars and invite buttons."
+   "caption": "List of recommended friends to invite with profile avatars and invite buttons.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Invite and Refer Friends"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppnbxtef5vyvy977hm-sm-e1e14f1a.webp",
    "position": 24,
-   "caption": "Suggested friends list with invite buttons and a search field."
+   "caption": "Suggested friends list with invite buttons and a search field.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Invite and Refer Friends"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp4pz3wnvzm4kgrc66-sm-51f6b9dd.webp",
    "position": 25,
-   "caption": "Search input for finding friends with an active on-screen keyboard."
+   "caption": "Search input for finding friends with an active on-screen keyboard.",
+   "types": [
+    "Loading",
+    "Invite and Refer Friends",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Skeleton"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppav8fw1czr9wshg07-sm-c68a759c.webp",
    "position": 26,
-   "caption": "Search results list showing matching users with add buttons."
+   "caption": "Search results list showing matching users with add buttons.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pps6e7wpfjqt7facnx-sm-fc804e6e.webp",
    "position": 27,
-   "caption": "Friend search results with a sent request status and a continue button."
+   "caption": "Friend search results with a sent request status and a continue button.",
+   "types": [
+    "Invite and Refer Friends",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp41mtmqa2tnqc9mt1-sm-690570f4.webp",
    "position": 28,
-   "caption": "Grid of social sharing icons to invite friends from other platforms."
+   "caption": "Grid of social sharing icons to invite friends from other platforms.",
+   "types": [
+    "Invite and Refer Friends",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppk97k1jk2hv7qyq68-sm-00aa8778.webp",
    "position": 29,
-   "caption": "List of existing friends with toggle switches to add them."
+   "caption": "List of existing friends with toggle switches to add them.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Invite and Refer Friends",
+    "Follow and Subscribe"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppjcspqhpb7497ndx0-sm-0e34f885.webp",
    "position": 30,
-   "caption": "Suggested connections screen partially obscured by a 3D character graphic."
+   "caption": "Suggested connections screen partially obscured by a 3D character graphic.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Invite and Refer Friends"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp4reaqftm4pa0gdm3-sm-c1c29878.webp",
    "position": 31,
-   "caption": "Scrollable list of suggested people to add as friends."
+   "caption": "Scrollable list of suggested people to add as friends.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Invite and Refer Friends"
+   ],
+   "elements": [
+    "Button",
+    "Badge",
+    "Stacked List",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppxbytre01dj4yq5jn-sm-a61c2dd3.webp",
    "position": 32,
-   "caption": "Grid map with a central location indicator and shortcuts to friends, chats, and places."
+   "caption": "Grid map with a central location indicator and shortcuts to friends, chats, and places.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppwqv05rp4wg9p0wn4-sm-cd32b17e.webp",
    "position": 33,
-   "caption": "Street map showing user location, nearby points of interest, notifications, and navigation items."
+   "caption": "Street map showing user location, nearby points of interest, notifications, and navigation items.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppeq46wdsw4kd49e09-sm-fafd9853.webp",
    "position": 34,
-   "caption": "Full-screen social map showing saved places, view counts, and navigation shortcuts."
+   "caption": "Full-screen social map showing saved places, view counts, and navigation shortcuts.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppeayfdeyzkwkw8gcs-sm-5c0c04f8.webp",
    "position": 35,
-   "caption": "City map view of Paris with friend avatars clustered across the area."
+   "caption": "City map view of Paris with friend avatars clustered across the area.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp6ndm5f4fq2ybtwt5-sm-a87be8d5.webp",
    "position": 36,
-   "caption": "Interactive map showing friend icons with active speed indicators and nearby locations."
+   "caption": "Interactive map showing friend icons with active speed indicators and nearby locations.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Top Navigation Bar",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppmtpfyf0shcyrjtma-sm-f25a3d43.webp",
    "position": 37,
-   "caption": "Group gathering view on map highlighting friends gathered together at amo HQ with a message button."
+   "caption": "Group gathering view on map highlighting friends gathered together at amo HQ with a message button.",
+   "types": [
+    "User / Group Profile",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp5b6yvbvavytcfwxy-sm-645e74d8.webp",
    "position": 38,
-   "caption": "Map view focused on a friend's profile with battery level, distance, and quick reaction stickers."
+   "caption": "Map view focused on a friend's profile with battery level, distance, and quick reaction stickers.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppeb8ha19p1f1v9hpq-sm-666a4075.webp",
    "position": 39,
-   "caption": "Focused friend location with reaction stickers and distance display."
+   "caption": "Focused friend location with reaction stickers and distance display.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppfa036149fj09k34c-sm-c5b9890a.webp",
    "position": 40,
-   "caption": "Map screen centered on saved locations with bottom navigation controls and notification bell."
+   "caption": "Map screen centered on saved locations with bottom navigation controls and notification bell.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppjdy66djvmdgayend-sm-e543dc2e.webp",
    "position": 41,
-   "caption": "Zoomed-out regional map of Europe with friend location clusters and bottom navigation."
+   "caption": "Zoomed-out regional map of Europe with friend location clusters and bottom navigation.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pprrxz0k3zpf5x6n39-sm-cb1f6af7.webp",
    "position": 42,
-   "caption": "Search overlay over a map displaying suggested contacts and an active keyboard."
+   "caption": "Search overlay over a map displaying suggested contacts and an active keyboard.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp1fmnrrsdcvw6y741-sm-119882b4.webp",
    "position": 43,
-   "caption": "Search results for people and places over a map with keyboard visible."
+   "caption": "Search results for people and places over a map with keyboard visible.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp4b9btxhfqff43bdr-sm-380eeda5.webp",
    "position": 44,
-   "caption": "Profile sheet over a map showing user details, badges, and an add friend button."
+   "caption": "Profile sheet over a map showing user details, badges, and an add friend button.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppfbw1e2n1z4q0y7nz-sm-ae847fef.webp",
    "position": 45,
-   "caption": "Live map screen with friend profile pin, quick reaction emojis, and a message button."
+   "caption": "Live map screen with friend profile pin, quick reaction emojis, and a message button.",
+   "types": [
+    "Like and Upvote"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppcfw233vaarw8km19-sm-aa3405d7.webp",
    "position": 46,
-   "caption": "Map screen showing reaction emoji stickers with an add button to customize reactions."
+   "caption": "Map screen showing reaction emoji stickers with an add button to customize reactions.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp92drm70y5fwawcyc-sm-e574c65c.webp",
    "position": 47,
-   "caption": "Sticker picker bottom sheet over a map showing trending 3D sticker options."
+   "caption": "Sticker picker bottom sheet over a map showing trending 3D sticker options.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppat18wpsanwhqb6e6-sm-1d70f464.webp",
    "position": 48,
-   "caption": "Expanded sticker selection sheet over a map displaying a grid of trending stickers."
+   "caption": "Expanded sticker selection sheet over a map displaying a grid of trending stickers.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppr88z7e1ex5vxm6ky-sm-df595092.webp",
    "position": 49,
-   "caption": "Map screen showing updated reaction emoji stickers including a newly added sticker."
+   "caption": "Map screen showing updated reaction emoji stickers including a newly added sticker.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppeggs0qp9v5gpr1sn-sm-714c2e1a.webp",
    "position": 50,
-   "caption": "Supersends sticker picker with 3D emoji reactions listed vertically."
+   "caption": "Supersends sticker picker with 3D emoji reactions listed vertically.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp17cwgetr1cqd6bnt-sm-9f2e31dd.webp",
    "position": 51,
-   "caption": "3D globe map showing distance trajectory from user's location to Paris."
+   "caption": "3D globe map showing distance trajectory from user's location to Paris.",
+   "types": [],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppdzdmbpbggpaqj3kd-sm-f98b9458.webp",
    "position": 52,
-   "caption": "User profile sheet showing profile card, places visited, best friends, and friend suggestions."
+   "caption": "User profile sheet showing profile card, places visited, best friends, and friend suggestions.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp9ypzbdf21f0ggdja-sm-a068c3ab.webp",
    "position": 53,
-   "caption": "User profile sheet with glowing indicator above avatar, cards, and friend recommendations."
+   "caption": "User profile sheet with glowing indicator above avatar, cards, and friend recommendations.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pppj5hkkybrwyazjrx-sm-11f4f789.webp",
    "position": 54,
-   "caption": "Magnifying glass overlay zooming into user's profile card details."
+   "caption": "Magnifying glass overlay zooming into user's profile card details.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppqye0kyr15gv6b4ef-sm-03805bdc.webp",
    "position": 55,
-   "caption": "List of mutual friends and intros for recommending friends."
+   "caption": "List of mutual friends and intros for recommending friends.",
+   "types": [
+    "User / Group Profile",
+    "Followers and Following"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppfcq5syckdwr4dvhc-sm-a32b5a8c.webp",
    "position": 56,
-   "caption": "Scratch map showing explored areas and place icons around Paris."
+   "caption": "Scratch map showing explored areas and place icons around Paris.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp8h8qyajhtda1kfb4-sm-dcb6b93e.webp",
    "position": 57,
-   "caption": "Sheet listing logged places with search bar, recent filter, and visit counts."
+   "caption": "Sheet listing logged places with search bar, recent filter, and visit counts.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp721p1rgvwbjs9s0b-sm-385b6658.webp",
    "position": 58,
-   "caption": "Shareable Best Friends card displaying a friend's photo with save and social sharing buttons."
+   "caption": "Shareable Best Friends card displaying a friend's photo with save and social sharing buttons.",
+   "types": [
+    "Achievements and Awards",
+    "Share"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppn4j05gkvwdcn9jqm-sm-1a979147.webp",
    "position": 59,
-   "caption": "Action sheet menu with options to share, change access level, report, block, or remove friend."
+   "caption": "Action sheet menu with options to share, change access level, report, block, or remove friend.",
+   "types": [
+    "Action Option",
+    "Flag and Report"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp5zc6akcnmkw23deb-sm-0a395f6f.webp",
    "position": 60,
-   "caption": "Report reason category selection with options for name and friend invitation spam."
+   "caption": "Report reason category selection with options for name and friend invitation spam.",
+   "types": [
+    "Select",
+    "Flag and Report"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppdcnn2nm53c973dbf-sm-cb5e153f.webp",
    "position": 61,
-   "caption": "List of report reasons including spam, hate speech, bullying, and graphic content."
+   "caption": "List of report reasons including spam, hate speech, bullying, and graphic content.",
+   "types": [
+    "Select",
+    "Flag and Report"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppejkdzd64qttczx1p-sm-814bc5cd.webp",
    "position": 62,
-   "caption": "Continued list of report reasons covering nudity, self-harm, illegal content, and other."
+   "caption": "Continued list of report reasons covering nudity, self-harm, illegal content, and other.",
+   "types": [
+    "Select",
+    "Flag and Report"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp7jqdk4wyc4rj8258-sm-06a564f3.webp",
    "position": 63,
-   "caption": "Report details form with a text area to explain what happened and a submit button."
+   "caption": "Report details form with a text area to explain what happened and a submit button.",
+   "types": [
+    "Feedback",
+    "Flag and Report"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp9tdh3v2b6pj303mb-sm-afad8c49.webp",
    "position": 64,
-   "caption": "Report input screen with on-screen keyboard open and entered text in the details field."
+   "caption": "Report input screen with on-screen keyboard open and entered text in the details field.",
+   "types": [
+    "Feedback",
+    "Flag and Report"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppjvxfxb3pzbktg914-sm-f09c048b.webp",
    "position": 65,
-   "caption": "Confirmation dialog prompting to block the reported user with action buttons."
+   "caption": "Confirmation dialog prompting to block the reported user with action buttons.",
+   "types": [
+    "Confirmation",
+    "Ban and Block"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp2jkjrdshp5q5tj30-sm-6bf79281.webp",
    "position": 66,
-   "caption": "User profile page displaying a confirmation banner thanking the user for submitting a report."
+   "caption": "User profile page displaying a confirmation banner thanking the user for submitting a report.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp95369pseavh2e7d6-sm-eeeb5612.webp",
    "position": 67,
-   "caption": "Confirmation dialog over a user profile sheet asking to confirm blocking the person."
+   "caption": "Confirmation dialog over a user profile sheet asking to confirm blocking the person.",
+   "types": [
+    "Confirmation",
+    "Ban and Block"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppzj9yttaxh3j10pkn-sm-462b2ec0.webp",
    "position": 68,
-   "caption": "User profile bottom sheet indicating that the user has been blocked, with an unblock button."
+   "caption": "User profile bottom sheet indicating that the user has been blocked, with an unblock button.",
+   "types": [
+    "Acknowledgement and Success",
+    "Ban and Block"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppkky0bw9mhka7g1vx-sm-bc7a264f.webp",
    "position": 69,
-   "caption": "Bottom sheet on a map view displaying a toggle to control location access for a friend."
+   "caption": "Bottom sheet on a map view displaying a toggle to control location access for a friend.",
+   "types": [
+    "Settings and Preferences",
+    "Permission"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp76j391y16rbv23qx-sm-1176dd42.webp",
    "position": 70,
-   "caption": "Bottom sheet on a map showing location access disabled for a friend via an inactive toggle."
+   "caption": "Bottom sheet on a map showing location access disabled for a friend via an inactive toggle.",
+   "types": [
+    "Settings and Preferences",
+    "Permission"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pptscztpey6raepe55-sm-0aec4f33.webp",
    "position": 71,
-   "caption": "Bottom sheet prompting to add friends to unlock map location view stats."
+   "caption": "Bottom sheet prompting to add friends to unlock map location view stats.",
+   "types": [
+    "Feature Info",
+    "Promotions and Rewards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppg8m1zpzj5bh3mjbk-sm-efe30ccc.webp",
    "position": 72,
-   "caption": "Interactive map showing the user location and a badge displaying the number of views today."
+   "caption": "Interactive map showing the user location and a badge displaying the number of views today.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppfjjght2118pqp5er-sm-d6de1351.webp",
    "position": 73,
-   "caption": "Blue overlay card displaying the total count of map views received today from a friend."
+   "caption": "Blue overlay card displaying the total count of map views received today from a friend.",
+   "types": [
+    "Dashboard",
+    "Achievements and Awards"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppnvgc4xcnqgmnj7d1-sm-1fc44552.webp",
    "position": 74,
-   "caption": "Empty notifications state with a 3D bell illustration above suggested friends."
+   "caption": "Empty notifications state with a 3D bell illustration above suggested friends.",
+   "types": [
+    "Empty State",
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppexww20m3m69xzh2s-sm-ded189ad.webp",
    "position": 75,
-   "caption": "Notification feed showing cards of friends who recently joined."
+   "caption": "Notification feed showing cards of friends who recently joined.",
+   "types": [
+    "Notifications",
+    "Date and Time"
+   ],
+   "elements": [
+    "Card",
+    "Full-Screen Overlay",
+    "Avatar",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pppwd17c04pt1kh5we-sm-857f9ac4.webp",
    "position": 76,
-   "caption": "Suggested friends list with mutual connections above past notification cards."
+   "caption": "Suggested friends list with mutual connections above past notification cards.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppnjtf92k8dzvnrhwb-sm-327fc4c3.webp",
    "position": 77,
-   "caption": "Friend request profile card with mutual friend counts and an accept button."
+   "caption": "Friend request profile card with mutual friend counts and an accept button.",
+   "types": [
+    "Action Option",
+    "Followers and Following"
+   ],
+   "elements": [
+    "Button",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppw2bm7mpzmmhf9mmc-sm-23c546be.webp",
    "position": 78,
-   "caption": "List of mutual contact recommendations with add buttons following an accepted request."
+   "caption": "List of mutual contact recommendations with add buttons following an accepted request.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Followers and Following"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp3gf1avpnr2a6jyc9-sm-88bb90e3.webp",
    "position": 79,
-   "caption": "Interactive map showing current user location and bottom navigation icons."
+   "caption": "Interactive map showing current user location and bottom navigation icons.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pphcs4e5c7b1sxfdqn-sm-a034a3f5.webp",
    "position": 80,
-   "caption": "Map view displaying an incoming cascade of 3D heart stickers from a friend."
+   "caption": "Map view displaying an incoming cascade of 3D heart stickers from a friend.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppdj2p9y0w5szb7hk2-sm-63ca03af.webp",
    "position": 81,
-   "caption": "Graphic overlay displaying a connection bump between two users with avatars and vivid radial gradient shapes."
+   "caption": "Graphic overlay displaying a connection bump between two users with avatars and vivid radial gradient shapes.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp2z7mrqx96gww5217-sm-92f65143.webp",
    "position": 82,
-   "caption": "Map interface displaying location pinpoint with avatars, nearby places, and bottom navigation controls."
+   "caption": "Map interface displaying location pinpoint with avatars, nearby places, and bottom navigation controls.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp9hp1crmbkhkr1481-sm-a3dd0c4b.webp",
    "position": 83,
-   "caption": "Feature intro screen showing a map uncovering trail with a directional navigation marker."
+   "caption": "Feature intro screen showing a map uncovering trail with a directional navigation marker.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp1fjkfz6e8nt5mnne-sm-6299de66.webp",
    "position": 84,
-   "caption": "Promotional screen highlighting an exploration leaderboard with rankings and progress percentages."
+   "caption": "Promotional screen highlighting an exploration leaderboard with rankings and progress percentages.",
+   "types": [
+    "Feature Info",
+    "Leaderboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp097v76wtk4h7pjxf-sm-e1dd1092.webp",
    "position": 85,
-   "caption": "Intro splash screen for the scratch map feature displaying a 3D globe with highlighted exploration paths."
+   "caption": "Intro splash screen for the scratch map feature displaying a 3D globe with highlighted exploration paths.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppjxtwkqb3c22ajm12-sm-a2f3d48a.webp",
    "position": 86,
-   "caption": "Countdown timer screen showing time remaining to unlock the scratch map feature."
+   "caption": "Countdown timer screen showing time remaining to unlock the scratch map feature.",
+   "types": [
+    "Feature Info",
+    "Timer and Clock"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppk9tfmt1zpre5e7dw-sm-220745e5.webp",
    "position": 87,
-   "caption": "Main map view showing the user's location pin with bottom navigation tabs and locked feature indicators."
+   "caption": "Main map view showing the user's location pin with bottom navigation tabs and locked feature indicators.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp3b939jajhqvg1j79-sm-9099a438.webp",
    "position": 88,
-   "caption": "Map view showing a traced exploration route with a dismiss button."
+   "caption": "Map view showing a traced exploration route with a dismiss button.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppg992m55e3k0es2w9-sm-ffa8a5eb.webp",
    "position": 89,
-   "caption": "Map highlighting an unlocked hexagonal zone around a user location."
+   "caption": "Map highlighting an unlocked hexagonal zone around a user location.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppcyd15kjhce3b9bv9-sm-5ddfb3e6.webp",
    "position": 90,
-   "caption": "Map view displaying a locked purple territory with a lock indicator button."
+   "caption": "Map view displaying a locked purple territory with a lock indicator button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp3bfyypsscrdaazk6-sm-720e76ce.webp",
    "position": 91,
-   "caption": "Regional map displaying explored countries with a bottom stats pill."
+   "caption": "Regional map displaying explored countries with a bottom stats pill.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppxr4nmvp2ndy35a5p-sm-ff0ba2d4.webp",
    "position": 92,
-   "caption": "Map showing an explored percentage overlay for a neighborhood with user avatar."
+   "caption": "Map showing an explored percentage overlay for a neighborhood with user avatar.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppbxq5wwenkt4c7k6v-sm-fd3fa551.webp",
    "position": 93,
-   "caption": "Dialog alert explaining that an area must be visited to unlock its leaderboard."
+   "caption": "Dialog alert explaining that an area must be visited to unlock its leaderboard.",
+   "types": [
+    "Error",
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppca9h3e8fyabcmf3n-sm-1e3dd5a6.webp",
    "position": 94,
-   "caption": "Countries visited leaderboard list showing ranked friends with count of countries."
+   "caption": "Countries visited leaderboard list showing ranked friends with count of countries.",
+   "types": [
+    "Leaderboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp82cqyxh3chen73j1-sm-642af47c.webp",
    "position": 95,
-   "caption": "Area leaderboard sheet displaying friend rankings and percentage explored."
+   "caption": "Area leaderboard sheet displaying friend rankings and percentage explored.",
+   "types": [
+    "Leaderboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppq7vq3vchtmq6b5ey-sm-8d5a9e81.webp",
    "position": 96,
-   "caption": "Explanation of the scratch map feature with visibility settings and offline tracking tips."
+   "caption": "Explanation of the scratch map feature with visibility settings and offline tracking tips.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pptgbtegerw3pcjc1t-sm-f5557054.webp",
    "position": 97,
-   "caption": "Map display showing an uncovered area in Jakarta from a non-friend's perspective."
+   "caption": "Map display showing an uncovered area in Jakarta from a non-friend's perspective.",
+   "types": [],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp6k7nb574s621ga73-sm-b0de82eb.webp",
    "position": 98,
-   "caption": "Draggable sheet displaying friend contacts to start or continue chat conversations."
+   "caption": "Draggable sheet displaying friend contacts to start or continue chat conversations.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppk52v0vktz1vn7b24-sm-c0a13606.webp",
    "position": 99,
-   "caption": "Chat list showing an ongoing chat notification with friends over a map background."
+   "caption": "Chat list showing an ongoing chat notification with friends over a map background.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp883anfvdvx9x3d1v-sm-a8218ed1.webp",
    "position": 100,
-   "caption": "Search bottom sheet showing contacts matching a query with keyboard displayed over a map."
+   "caption": "Search bottom sheet showing contacts matching a query with keyboard displayed over a map.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppm6a8dqk7ywzzp9eb-sm-a164747a.webp",
    "position": 101,
-   "caption": "Chat view with an empty message field, keyboard visible, and creative font options."
+   "caption": "Chat view with an empty message field, keyboard visible, and creative font options.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp5s2hq5rqq4557mjq-sm-b411a684.webp",
    "position": 102,
-   "caption": "Chat screen with a drafted message in the input bar and an active send button."
+   "caption": "Chat screen with a drafted message in the input bar and an active send button.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp8y9545yfj3486my0-sm-0f567660.webp",
    "position": 103,
-   "caption": "Chat thread showing a sent message bubble and an active message field with keyboard."
+   "caption": "Chat thread showing a sent message bubble and an active message field with keyboard.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppd7ar94g7qjd6jh21-sm-42783780.webp",
    "position": 104,
-   "caption": "Chat screen showing sent message and a user avatar badge sliding into view."
+   "caption": "Chat screen showing sent message and a user avatar badge sliding into view.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppdzj4ffwaynreezt1-sm-e9735813.webp",
    "position": 105,
-   "caption": "Conversation screen displaying exchanged text messages with pen and sticker shortcuts."
+   "caption": "Conversation screen displaying exchanged text messages with pen and sticker shortcuts.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppe2vdk5ynv90ytc0x-sm-8d45c310.webp",
    "position": 106,
-   "caption": "Drawing canvas mode within a chat showing a selected marker tool and action controls."
+   "caption": "Drawing canvas mode within a chat showing a selected marker tool and action controls.",
+   "types": [
+    "Draw and Annotate"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pprja5zjmd7x5fbza8-sm-ca68ed1c.webp",
    "position": 107,
-   "caption": "Drawing mode displaying a sketched smiley face with undo, redo, and confirm buttons."
+   "caption": "Drawing mode displaying a sketched smiley face with undo, redo, and confirm buttons.",
+   "types": [
+    "Draw and Annotate"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppgj4nykd7hrcy0fqs-sm-2086441e.webp",
    "position": 108,
-   "caption": "Direct message thread with customized text bubbles, a doodle on canvas, and a message bar."
+   "caption": "Direct message thread with customized text bubbles, a doodle on canvas, and a message bar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppj2fr38x33w23red4-sm-797b8439.webp",
    "position": 109,
-   "caption": "Sticker and GIF picker sheet open over a chat conversation."
+   "caption": "Sticker and GIF picker sheet open over a chat conversation.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppk32n4v3m5c3jhgqq-sm-f23fecfe.webp",
    "position": 110,
-   "caption": "Expanded bottom sheet showing a grid of trending 3D stickers and memes."
+   "caption": "Expanded bottom sheet showing a grid of trending 3D stickers and memes.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp0ymwjn1w5cecjewv-sm-9f407aa9.webp",
    "position": 111,
-   "caption": "Chat view showing a selected 3D sticker placed on the canvas above the sticker sheet."
+   "caption": "Chat view showing a selected 3D sticker placed on the canvas above the sticker sheet.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pps9xpve1k1981ddba-sm-a9ddaa86.webp",
    "position": 112,
-   "caption": "Chat conversation displaying sent messages, drawn doodle, and a 3D sticker."
+   "caption": "Chat conversation displaying sent messages, drawn doodle, and a 3D sticker.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": [
+    "Button",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp78sq7qq6y0451b2m-sm-73a1ddb1.webp",
    "position": 113,
-   "caption": "Direct message chat with a custom yellow text input field, stickers, and keyboard open."
+   "caption": "Direct message chat with a custom yellow text input field, stickers, and keyboard open.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppv6bkbpcbgsenkx6q-sm-338b42bb.webp",
    "position": 114,
-   "caption": "Selection grid of colorful, styled chat bubbles and message box designs."
+   "caption": "Selection grid of colorful, styled chat bubbles and message box designs.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp32xrep94v7ptqqsp-sm-a4630502.webp",
    "position": 115,
-   "caption": "Grid of custom message bubble styles with a segmented bar at the bottom."
+   "caption": "Grid of custom message bubble styles with a segmented bar at the bottom.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppwdyd4v04a97a2mxn-sm-28591738.webp",
    "position": 116,
-   "caption": "Chat view featuring an updated cyan checkered text field and an active keyboard."
+   "caption": "Chat view featuring an updated cyan checkered text field and an active keyboard.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pptvx4d9we4bssa436-sm-6e71ab77.webp",
    "position": 117,
-   "caption": "Chat conversation displaying a sent message in a custom cyan checkered bubble."
+   "caption": "Chat conversation displaying a sent message in a custom cyan checkered bubble.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppts6gr7458d64htzz-sm-e85f337e.webp",
    "position": 118,
-   "caption": "Bottom sheet showing a contact search bar and selectable user list with checkboxes."
+   "caption": "Bottom sheet showing a contact search bar and selectable user list with checkboxes.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppsqf81vat3q9txvw0-sm-cb312cc0.webp",
    "position": 119,
-   "caption": "Member selection sheet with checked contacts and a blue button to message the group."
+   "caption": "Member selection sheet with checked contacts and a blue button to message the group.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppbjcaxd3ddn1m8wkb-sm-ae8ac71b.webp",
    "position": 120,
-   "caption": "Newly created group chat with member avatars set against clouds and a text input field."
+   "caption": "Newly created group chat with member avatars set against clouds and a text input field.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppynacgvrj31mncje1-sm-7c2ca4dc.webp",
    "position": 121,
-   "caption": "Prompt on a map background indicating a detected visited place."
+   "caption": "Prompt on a map background indicating a detected visited place.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppqkj2yvw040y3pb47-sm-a1b72e0b.webp",
    "position": 122,
-   "caption": "Call to action prompt over a map with floating food and activity icons to add a detected place."
+   "caption": "Call to action prompt over a map with floating food and activity icons to add a detected place.",
+   "types": [
+    "Action Option",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp7bn8aea8t36tfhjp-sm-8e87d28e.webp",
    "position": 123,
-   "caption": "Map view with a bottom sheet showing nearby place suggestions and an Add to my map button."
+   "caption": "Map view with a bottom sheet showing nearby place suggestions and an Add to my map button.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp62404bmj10yn4pm4-sm-c492b339.webp",
    "position": 124,
-   "caption": "Map view showing a confirmed saved location notification with an Add to my map button."
+   "caption": "Map view showing a confirmed saved location notification with an Add to my map button.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppe8hcw5gh21f84rf2-sm-5e15c0a1.webp",
    "position": 125,
-   "caption": "Celebratory overlay showing total places saved with confetti animation."
+   "caption": "Celebratory overlay showing total places saved with confetti animation.",
+   "types": [
+    "Acknowledgement and Success",
+    "Achievements and Awards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppdgqpx5scnsrv3djc-sm-0461cab9.webp",
    "position": 126,
-   "caption": "Social map overview with friend avatars, saved pins, and a list of recent places."
+   "caption": "Social map overview with friend avatars, saved pins, and a list of recent places.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppddmjm5hc6qe0k5ef-sm-d8499637.webp",
    "position": 127,
-   "caption": "Map view with a bottom sheet showing suggested places to save and an onboarding prompt."
+   "caption": "Map view with a bottom sheet showing suggested places to save and an onboarding prompt.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp6ck8yttt7hf6y01z-sm-19cf9af8.webp",
    "position": 128,
-   "caption": "Map screen with friend avatars and a bottom sheet prompting to save one more place."
+   "caption": "Map screen with friend avatars and a bottom sheet prompting to save one more place.",
+   "types": [
+    "Browse and Discover",
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp8rm2r7w28vm6w12b-sm-f1592642.webp",
    "position": 129,
-   "caption": "Expanded places bottom sheet with a list of suggested locations and a floating search bar."
+   "caption": "Expanded places bottom sheet with a list of suggested locations and a floating search bar.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppmjaw3c3qwreh3vf6-sm-68189d4d.webp",
    "position": 130,
-   "caption": "Map screen with an empty state on the recent tab of the places bottom sheet."
+   "caption": "Map screen with an empty state on the recent tab of the places bottom sheet.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pphmephmf09r7gcc9q-sm-7f2d2565.webp",
    "position": 131,
-   "caption": "List of recent saved places in a sheet with visit counts and search input at the bottom."
+   "caption": "List of recent saved places in a sheet with visit counts and search input at the bottom.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pprjmkkxzajf2yb74n-sm-cfd64706.webp",
    "position": 132,
-   "caption": "School community page overlaid on a 3D map with locked sections and a Join school button."
+   "caption": "School community page overlaid on a 3D map with locked sections and a Join school button.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp6e96vex55nx0tsmc-sm-c62220c7.webp",
    "position": 133,
-   "caption": "Unlocked university community profile displaying trending stickers, songs, and member list."
+   "caption": "Unlocked university community profile displaying trending stickers, songs, and member list.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppndtkvxn4y0pstqkp-sm-9b7a69bb.webp",
    "position": 134,
-   "caption": "Scrollable school community page featuring member list with Add buttons and trending sections."
+   "caption": "Scrollable school community page featuring member list with Add buttons and trending sections.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp140pxg7z76rfydpv-sm-fa1e52fa.webp",
    "position": 135,
-   "caption": "Full-screen list of school students with initials and Add buttons."
+   "caption": "Full-screen list of school students with initials and Add buttons.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Followers and Following"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppz9f92qef4k74vs0f-sm-f7df5cb2.webp",
    "position": 136,
-   "caption": "Trending songs bottom sheet with ranked track rows and Spotify playback controls."
+   "caption": "Trending songs bottom sheet with ranked track rows and Spotify playback controls.",
+   "types": [
+    "Browse and Discover",
+    "Leaderboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppjv7kgjs5z5qpqdbw-sm-a83779a8.webp",
    "position": 137,
-   "caption": "User profile with a bio, an interactive map of visited spots, and a bottom sheet of places."
+   "caption": "User profile with a bio, an interactive map of visited spots, and a bottom sheet of places.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppx53txk0dqe328xcv-sm-a9b7670b.webp",
    "position": 138,
-   "caption": "Expanded bottom sheet listing visited cafes and bars with heart save icons and a search bar."
+   "caption": "Expanded bottom sheet listing visited cafes and bars with heart save icons and a search bar.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppxc7d8ggmd5vcrb9k-sm-ea0b4fb4.webp",
    "position": 139,
-   "caption": "List of places with several items favorited with filled pink hearts in a bottom sheet."
+   "caption": "List of places with several items favorited with filled pink hearts in a bottom sheet.",
+   "types": [],
+   "elements": [
+    "Tab"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppde9bgefs9mrk1w64-sm-7e4473e7.webp",
    "position": 140,
-   "caption": "Place details sheet over a map with address, description, distance badge, and top visitors leaderboard."
+   "caption": "Place details sheet over a map with address, description, distance badge, and top visitors leaderboard.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppnk9pvg8c5t6c4exg-sm-00d20bc6.webp",
    "position": 141,
-   "caption": "Restaurant details card over a map view with distance callout, call button, and top visitors."
+   "caption": "Restaurant details card over a map view with distance callout, call button, and top visitors.",
+   "types": [],
+   "elements": [
+    "Button",
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppwp2dnxc8cvdvxxbs-sm-af0a0a06.webp",
    "position": 142,
-   "caption": "Coffee shop detail sheet overlaid on a map showing distance, hours, and saved place badge."
+   "caption": "Coffee shop detail sheet overlaid on a map showing distance, hours, and saved place badge.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp7s6qrd4712df16h0-sm-6a2a6383.webp",
    "position": 143,
-   "caption": "Leaderboard list of top visitors for a place with ranking numbers, avatars, and visit counts."
+   "caption": "Leaderboard list of top visitors for a place with ranking numbers, avatars, and visit counts.",
+   "types": [
+    "Leaderboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppjzwjwbxrkttjca21-sm-ef74e10d.webp",
    "position": 144,
-   "caption": "Action sheet prompting to remove a location from saved places over place details."
+   "caption": "Action sheet prompting to remove a location from saved places over place details.",
+   "types": [
+    "Action Option",
+    "Delete"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp76hag8yr7a2y7nwa-sm-a3bf0334.webp",
    "position": 145,
-   "caption": "Confirmation alert modal asking to remove a place from the user's map."
+   "caption": "Confirmation alert modal asking to remove a place from the user's map.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppqmnvtyznf3az7jrc-sm-0aea021c.webp",
    "position": 146,
-   "caption": "Place details panel showing an unsaved location with an empty bookmark icon."
+   "caption": "Place details panel showing an unsaved location with an empty bookmark icon.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pprh44htkjghs7cq1q-sm-e40b16b4.webp",
    "position": 147,
-   "caption": "Route view on a map showing travel distance, estimated driving time, and navigation app options."
+   "caption": "Route view on a map showing travel distance, estimated driving time, and navigation app options.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppez2wwzhzr7kype9f-sm-529ec927.webp",
    "position": 148,
-   "caption": "Place details sheet over a map featuring an open business hours popup."
+   "caption": "Place details sheet over a map featuring an open business hours popup.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppt3c2nnr49mecxtnm-sm-44b6e96f.webp",
    "position": 149,
-   "caption": "Profile bottom sheet showing views, profile photo placeholder, widgets, and suggested friends."
+   "caption": "Profile bottom sheet showing views, profile photo placeholder, widgets, and suggested friends.",
+   "types": [
+    "My Account and Profile",
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp336zh2xca5jdnh7c-sm-ea97ab2b.webp",
    "position": 150,
-   "caption": "Suggested friends list with add buttons and an add your first friends prompt banner."
+   "caption": "Suggested friends list with add buttons and an add your first friends prompt banner.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Followers and Following"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp960hypq1cvg2c7be-sm-c545fa60.webp",
    "position": 151,
-   "caption": "User profile screen showing profile avatar, view counts, linked music accounts, and friends list."
+   "caption": "User profile screen showing profile avatar, view counts, linked music accounts, and friends list.",
+   "types": [
+    "My Account and Profile",
+    "Followers and Following"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppdhdfz58q49y66mtf-sm-0f79cff3.webp",
    "position": 152,
-   "caption": "User profile with avatar, visited places widget, best friends card, and friends list."
+   "caption": "User profile with avatar, visited places widget, best friends card, and friends list.",
+   "types": [
+    "My Account and Profile",
+    "Followers and Following"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppet17py8ctgzkxjcx-sm-35c464e0.webp",
    "position": 153,
-   "caption": "Friends list on profile sheet with intro counts, mutuals, and an add more friends button."
+   "caption": "Friends list on profile sheet with intro counts, mutuals, and an add more friends button.",
+   "types": [
+    "My Account and Profile",
+    "Followers and Following"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppz1f9qrm33ej83s4p-sm-77fecab4.webp",
    "position": 154,
-   "caption": "QR code bottom sheet with actions to scan, upload, save, and share personal profile link."
+   "caption": "QR code bottom sheet with actions to scan, upload, save, and share personal profile link.",
+   "types": [
+    "Invite and Refer Friends",
+    "Share"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp1hh9535ns1spteae-sm-cdfe2722.webp",
    "position": 155,
-   "caption": "Sheet offering options to record a face video or choose from photo library over user profile."
+   "caption": "Sheet offering options to record a face video or choose from photo library over user profile.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "My Account and Profile",
+    "Action Option"
+   ],
+   "elements": [
+    "Button",
+    "Banner",
+    "Coach Marks"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp009cr3x28pba62dd-sm-3a9a25c9.webp",
    "position": 156,
-   "caption": "Illustration of a checkered hand holding a phone displaying an avatar during face recording setup."
+   "caption": "Illustration of a checkered hand holding a phone displaying an avatar during face recording setup.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp4jv6xb39m987pz92-sm-40d986d2.webp",
    "position": 157,
-   "caption": "Face alignment prompt with a 3D avatar head winking against a neutral background."
+   "caption": "Face alignment prompt with a 3D avatar head winking against a neutral background.",
+   "types": [
+    "Guided Tour and Tutorial"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppc1qtnqsdhbz5yeg6-sm-1f6c88dc.webp",
    "position": 158,
-   "caption": "Confirmation screen reading Great with an avatar head over a vibrant green gradient background."
+   "caption": "Confirmation screen reading Great with an avatar head over a vibrant green gradient background.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppaeq2cekckbzwnqwk-sm-780153e8.webp",
    "position": 159,
-   "caption": "Countdown screen displaying number 2 beneath an animated 3D avatar head before recording."
+   "caption": "Countdown screen displaying number 2 beneath an animated 3D avatar head before recording.",
+   "types": [
+    "Timer and Clock"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp368z0xp93cynd9b2-sm-66da7851.webp",
    "position": 160,
-   "caption": "Circular recording progress timer showing elapsed time during profile video capture."
+   "caption": "Circular recording progress timer showing elapsed time during profile video capture.",
+   "types": [
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppnqs5d0eb21ze1ent-sm-eacfbc3c.webp",
    "position": 161,
-   "caption": "User profile screen displaying animated profile photo, views count, linked accounts, and friends list."
+   "caption": "User profile screen displaying animated profile photo, views count, linked accounts, and friends list.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppfwa6z8hzy7ehg3qw-sm-550451fc.webp",
    "position": 162,
-   "caption": "Bottom sheet options to select a cutout face with or without background for the profile photo."
+   "caption": "Bottom sheet options to select a cutout face with or without background for the profile photo.",
+   "types": [
+    "My Account and Profile",
+    "Edit",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp4q9c3m8gqfr2v9s2-sm-e49c3910.webp",
    "position": 163,
-   "caption": "User profile screen showing avatar, stats, music integration cards, and friends list."
+   "caption": "User profile screen showing avatar, stats, music integration cards, and friends list.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppda9570n56frsphrw-sm-101c81b8.webp",
    "position": 164,
-   "caption": "Bottom sheet prompt requiring two friend invites to unlock profile views."
+   "caption": "Bottom sheet prompt requiring two friend invites to unlock profile views.",
+   "types": [
+    "Feature Info",
+    "Invite and Refer Friends"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppvszymbashp6f3x4g-sm-4daf6f97.webp",
    "position": 165,
-   "caption": "List of recent profile visitors with mutual stats and friend add buttons."
+   "caption": "List of recent profile visitors with mutual stats and friend add buttons.",
+   "types": [
+    "Followers and Following"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppffzeg7jya616ac4d-sm-e46a1086.webp",
    "position": 166,
-   "caption": "Scrolled list of profile visitors displaying intro badges and add buttons."
+   "caption": "Scrolled list of profile visitors displaying intro badges and add buttons.",
+   "types": [
+    "Followers and Following"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pphvsf6c1wcczdqv7m-sm-66f03ab6.webp",
    "position": 167,
-   "caption": "Celebration modal sheet showing intro milestone and a shareable referral link."
+   "caption": "Celebration modal sheet showing intro milestone and a shareable referral link.",
+   "types": [
+    "Achievements and Awards",
+    "Share"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppzjawsgkedze23mk4-sm-abaa21e5.webp",
    "position": 168,
-   "caption": "Modal prompt introducing Now Playing with buttons to connect Apple Music or Spotify."
+   "caption": "Modal prompt introducing Now Playing with buttons to connect Apple Music or Spotify.",
+   "types": [
+    "Action Option",
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppc33tmjdtvywth54d-sm-1140b5d7.webp",
    "position": 169,
-   "caption": "Profile sheet with confetti animation and a toast banner confirming Spotify is connected."
+   "caption": "Profile sheet with confetti animation and a toast banner confirming Spotify is connected.",
+   "types": [
+    "My Account and Profile",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppt0ccqq7spx0770nn-sm-0abd543d.webp",
    "position": 170,
-   "caption": "User profile bottom sheet showing views, connected vinyl record card, and a list of friends."
+   "caption": "User profile bottom sheet showing views, connected vinyl record card, and a list of friends.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp4kte8xzwahq09e2n-sm-4a2f78d2.webp",
    "position": 171,
-   "caption": "Music player dialog featuring a vinyl record visualizer, playback controls, and track details."
+   "caption": "Music player dialog featuring a vinyl record visualizer, playback controls, and track details.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp14z8xnak9aq02c5e-sm-77a23acb.webp",
    "position": 172,
-   "caption": "Settings drawer showing menu options for personalization, privacy, and selectable app icons."
+   "caption": "Settings drawer showing menu options for personalization, privacy, and selectable app icons.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppb7qfrjjegyamg1pp-sm-5885f68d.webp",
    "position": 173,
-   "caption": "App settings menu sheet displaying an add friends banner, navigation links, and locked app icons."
+   "caption": "App settings menu sheet displaying an add friends banner, navigation links, and locked app icons.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppga6e2hcq02bd68gz-sm-b3f34c5e.webp",
    "position": 174,
-   "caption": "Scrolled settings sheet showing locked app icon options, daily streak status, and social link."
+   "caption": "Scrolled settings sheet showing locked app icon options, daily streak status, and social link.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppwjj56h79xzcb7jc1-sm-d35d17c8.webp",
    "position": 175,
-   "caption": "Friends invitation overlay with sharing links, quick reminders, and a suggested contacts list."
+   "caption": "Friends invitation overlay with sharing links, quick reminders, and a suggested contacts list.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Invite and Refer Friends"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppe7qfr9hxmny6x21h-sm-1e04c9e3.webp",
    "position": 176,
-   "caption": "Scrollable list of suggested friends with mutual counts and add buttons over a search bar."
+   "caption": "Scrollable list of suggested friends with mutual counts and add buttons over a search bar.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Invite and Refer Friends"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp1g8dtm494xs9zkag-sm-ee873f3e.webp",
    "position": 177,
-   "caption": "Personalization settings sheet with map style preview, connected accounts, and feature toggles."
+   "caption": "Personalization settings sheet with map style preview, connected accounts, and feature toggles.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pprd0yxzjv9eddqt7g-sm-4f22cb83.webp",
    "position": 178,
-   "caption": "Map preferences sheet showing toggles for ski mode and unit options selector."
+   "caption": "Map preferences sheet showing toggles for ski mode and unit options selector.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppjbc83nr8njyfgeh5-sm-2ef3560d.webp",
    "position": 179,
-   "caption": "Personalization settings sheet displaying a satellite view map preview."
+   "caption": "Personalization settings sheet displaying a satellite view map preview.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppb0sr6jfwt36nd42v-sm-0c79f70d.webp",
    "position": 180,
-   "caption": "Personalization sheet with ski mode enabled showing mountain terrain on the map preview."
+   "caption": "Personalization sheet with ski mode enabled showing mountain terrain on the map preview.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppp9ywqsmd2829jrfv-sm-4976b587.webp",
    "position": 181,
-   "caption": "Personalization menu with an active ski mode switch and ski slopes preview."
+   "caption": "Personalization menu with an active ski mode switch and ski slopes preview.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppcv8hjvhwrbc2jpqs-sm-3fdae32a.webp",
    "position": 182,
-   "caption": "Privacy and terms settings menu in an overlay sheet with user details and account options."
+   "caption": "Privacy and terms settings menu in an overlay sheet with user details and account options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppzpaehh20a8dmwe8y-sm-51f5437c.webp",
    "position": 183,
-   "caption": "Friending settings sheet with toggle switches for private mode and phone number visibility."
+   "caption": "Friending settings sheet with toggle switches for private mode and phone number visibility.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp3hrr0127yeqyce4g-sm-eb85f709.webp",
    "position": 184,
-   "caption": "Empty state of blocked users sheet showing a message that no users have been blocked."
+   "caption": "Empty state of blocked users sheet showing a message that no users have been blocked.",
+   "types": [
+    "Empty State",
+    "Ban and Block"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppawmy2cb2xc9m2kkp-sm-23e552c2.webp",
    "position": 185,
-   "caption": "Blocked users list displaying a blocked profile with an unblock action button."
+   "caption": "Blocked users list displaying a blocked profile with an unblock action button.",
+   "types": [
+    "Settings and Preferences",
+    "Ban and Block"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppfkf0f94t45kkv8ft-sm-cd27850b.webp",
    "position": 186,
-   "caption": "Account deactivation confirmation screen explaining data deletion with action buttons."
+   "caption": "Account deactivation confirmation screen explaining data deletion with action buttons.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp7s721pk0pbedd7m9-sm-2c30232f.webp",
    "position": 187,
-   "caption": "Alert dialog confirming that the app icon has been successfully changed."
+   "caption": "Alert dialog confirming that the app icon has been successfully changed.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp6hncb485y9fz2g92-sm-6ced514d.webp",
    "position": 188,
-   "caption": "Personalization settings sheet with a grid of custom app icons to select."
+   "caption": "Personalization settings sheet with a grid of custom app icons to select.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp361277brcrt2tns3-sm-10f494f1.webp",
    "position": 189,
-   "caption": "Lock screen live activity showing an incoming friend request with an avatar and respond button."
+   "caption": "Lock screen live activity showing an incoming friend request with an avatar and respond button.",
+   "types": [
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppnc46ghwzqvrnyeyk-sm-9cc4b769.webp",
    "position": 190,
-   "caption": "Lock screen live activity banner notifying that the scratch map is ready."
+   "caption": "Lock screen live activity banner notifying that the scratch map is ready.",
+   "types": [
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/pp7dqwv2c0m6xp2j6h-sm-a42a5048.webp",
    "position": 191,
-   "caption": "Compact Dynamic Island pill showing the app icon and a user avatar initials."
+   "caption": "Compact Dynamic Island pill showing the app icon and a user avatar initials.",
+   "types": [
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppd9pqc8j4jjp305sm-sm-1d85319e.webp",
    "position": 192,
-   "caption": "Expanded Dynamic Island banner displaying an incoming friend request with a respond button."
+   "caption": "Expanded Dynamic Island banner displaying an incoming friend request with a respond button.",
+   "types": [
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M677A1B0S1SBCK1T08061FYT/ppfw2qsmqfprx2t9hp-sm-8c17c3f1.webp",
    "position": 193,
-   "caption": "Home screen map widget displaying location info and friend activity."
+   "caption": "Home screen map widget displaying location info and friend activity.",
+   "types": [],
+   "elements": []
   }
  ]
 }

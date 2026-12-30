@@ -14,1277 +14,2552 @@
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppe5gj0exn6azapv4d-lg-b915d250.webp",
    "position": 1,
-   "caption": "Dark splash screen displaying the brand name logo centered in white."
+   "caption": "Dark splash screen displaying the brand name logo centered in white.",
+   "types": [],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pphk83bz9kpmg8242g-lg-eb8d3e65.webp",
    "position": 2,
-   "caption": "Welcome screen featuring line art illustration with options to log in or create an account."
+   "caption": "Welcome screen featuring line art illustration with options to log in or create an account.",
+   "types": [],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppqvjjkgxchtqbhxy8-lg-ab00fbe5.webp",
    "position": 3,
-   "caption": "Account registration options listing multiple single sign-on buttons and an email option."
+   "caption": "Account registration options listing multiple single sign-on buttons and an email option.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp4x1k723sx0gq8sn0-lg-42aec428.webp",
    "position": 4,
-   "caption": "Email registration form with empty input fields for full name and email address."
+   "caption": "Email registration form with empty input fields for full name and email address.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppgaj6rnbmt6wxjaqd-lg-ca0d7f22.webp",
    "position": 5,
-   "caption": "Completed email signup form with entered name and email details ready for submission."
+   "caption": "Completed email signup form with entered name and email details ready for submission.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppr7wckqzxaz0sm4hv-lg-414e9d01.webp",
    "position": 6,
-   "caption": "Six-digit verification code entry screen with an on-screen numeric keypad."
+   "caption": "Six-digit verification code entry screen with an on-screen numeric keypad.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppjameqznkwqeqm5fd-lg-e5a6fd84.webp",
    "position": 7,
-   "caption": "Verification code screen populated with a six-digit code and a validate button."
+   "caption": "Verification code screen populated with a six-digit code and a validate button.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppwaftqwqbdd0c48j7-lg-10a8e838.webp",
    "position": 8,
-   "caption": "Onboarding intro screen prompting the user to discover people to follow, with circular creator avatars."
+   "caption": "Onboarding intro screen prompting the user to discover people to follow, with circular creator avatars.",
+   "types": [
+    "Account Setup",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppmz3prdz457th2dwa-lg-b26821e0.webp",
    "position": 9,
-   "caption": "Topic selection screen with categorized interest tags and a disabled continue button."
+   "caption": "Topic selection screen with categorized interest tags and a disabled continue button.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp0jgrhk9g2j987r82-lg-efb82f92.webp",
    "position": 10,
-   "caption": "Topic selection screen showing multiple selected interest tags and an active continue button."
+   "caption": "Topic selection screen showing multiple selected interest tags and an active continue button.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppx7fg6kxmyc4vyerb-lg-6d2b2105.webp",
    "position": 11,
-   "caption": "Recommendation screen with topic starter packs to follow writers and publications."
+   "caption": "Recommendation screen with topic starter packs to follow writers and publications.",
+   "types": [
+    "Account Setup",
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Card",
+    "Stacked List",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppep8fe1tpq4ba1ywj-lg-5008f58d.webp",
    "position": 12,
-   "caption": "Notification permission prompt with an explanation and enable notifications button."
+   "caption": "Notification permission prompt with an explanation and enable notifications button.",
+   "types": [
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp3gzjvnt8x9aar11t-lg-ac79719f.webp",
    "position": 13,
-   "caption": "Subscription paywall with monthly or annual billing selector and membership pricing details."
+   "caption": "Subscription paywall with monthly or annual billing selector and membership pricing details.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp293ysj2n0wfghp9x-lg-c261ab3c.webp",
    "position": 14,
-   "caption": "Home feed showing curated articles, a promotional banner, tabs, and bottom navigation."
+   "caption": "Home feed showing curated articles, a promotional banner, tabs, and bottom navigation.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp5s6tfs2evadxk064-lg-7040b44f.webp",
    "position": 15,
-   "caption": "Dialog modal explaining swipe gestures to follow or skip topics during onboarding."
+   "caption": "Dialog modal explaining swipe gestures to follow or skip topics during onboarding.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog",
+    "Coach Marks"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppt4gcj22qpj3jmrf7-lg-6146d0bb.webp",
    "position": 16,
-   "caption": "Swipable card displaying a publication profile and its popular stories to follow."
+   "caption": "Swipable card displaying a publication profile and its popular stories to follow.",
+   "types": [
+    "Account Setup",
+    "Suggestions and Similar Items",
+    "Follow and Subscribe"
+   ],
+   "elements": [
+    "Button",
+    "Card",
+    "Divider",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppdqbm700fddw29btw-lg-9cbf69f0.webp",
    "position": 17,
-   "caption": "Swiping a topic card to skip with a Not for me label visible."
+   "caption": "Swiping a topic card to skip with a Not for me label visible.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Follow and Subscribe"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp74r8nx45p7yffgk7-lg-ea61bc59.webp",
    "position": 18,
-   "caption": "Swipable card showing an individual writer profile with bio and featured stories."
+   "caption": "Swipable card showing an individual writer profile with bio and featured stories.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Follow and Subscribe"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp19sg4pazk42texpy-lg-d440878b.webp",
    "position": 19,
-   "caption": "Topic starter pack list with colorful category cards to customize feed content."
+   "caption": "Topic starter pack list with colorful category cards to customize feed content.",
+   "types": [
+    "Account Setup",
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppdd3ar54mc5ypym31-lg-db243af0.webp",
    "position": 20,
-   "caption": "Membership plan selection card with price discount, benefits list, and select button."
+   "caption": "Membership plan selection card with price discount, benefits list, and select button.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Button",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppjx23rty205g2j8dr-sm-012fe67c.webp",
    "position": 21,
-   "caption": "System modal alert confirming successful purchase over a dim membership screen."
+   "caption": "System modal alert confirming successful purchase over a dim membership screen.",
+   "types": [
+    "Acknowledgement and Success",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp48qcg5a0vcycffwp-sm-a0f51abf.webp",
    "position": 22,
-   "caption": "Membership confirmation screen thanking the user with a button to start exploring."
+   "caption": "Membership confirmation screen thanking the user with a button to start exploring.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppfx9sm7wqkx3fyb1m-sm-dfebceae.webp",
    "position": 23,
-   "caption": "Personalized home feed displaying recommended stories and a write floating action button."
+   "caption": "Personalized home feed displaying recommended stories and a write floating action button.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp0f2ntw9hpmxp1bns-sm-c797f51e.webp",
    "position": 24,
-   "caption": "Article feed under the For You tab with recommended stories and interaction counts."
+   "caption": "Article feed under the For You tab with recommended stories and interaction counts.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Home",
+    "Date and Time"
+   ],
+   "elements": [
+    "Card",
+    "Stacked List",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppgc7p6vxhd1gq7wc1-sm-bcc302aa.webp",
    "position": 25,
-   "caption": "Scrolled article feed showing story cards with claps, comments, and writer info."
+   "caption": "Scrolled article feed showing story cards with claps, comments, and writer info.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppae2cwb2hhnjezkff-sm-c84f19cb.webp",
    "position": 26,
-   "caption": "Empty state for featured stories with an upgrade banner and recommended publications link."
+   "caption": "Empty state for featured stories with an upgrade banner and recommended publications link.",
+   "types": [
+    "Empty State",
+    "Home"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp10wzgj0ejd9b5mfx-sm-c6ef4328.webp",
    "position": 27,
-   "caption": "Featured stories feed displaying article cards from followed publications."
+   "caption": "Featured stories feed displaying article cards from followed publications.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppnnsjxx1h8j8pwhvd-sm-c412efdd.webp",
    "position": 28,
-   "caption": "Blank story editor screen with an open on-screen keyboard and text formatting toolbar."
+   "caption": "Blank story editor screen with an open on-screen keyboard and text formatting toolbar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppxt8ew0djk367mtkx-sm-f94a4419.webp",
    "position": 29,
-   "caption": "Story editor screen with title and body paragraph entered above a virtual keyboard."
+   "caption": "Story editor screen with title and body paragraph entered above a virtual keyboard.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppv07ckrszwyf2zn93-sm-e735226f.webp",
    "position": 30,
-   "caption": "Story editor displaying an article draft with an inserted beach photo and formatting toolbar."
+   "caption": "Story editor displaying an article draft with an inserted beach photo and formatting toolbar.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp4v9ay21y368v3jf7-sm-c6709891.webp",
    "position": 31,
-   "caption": "Story preview screen showing a card snippet of the post, topic options, and a publish button."
+   "caption": "Story preview screen showing a card snippet of the post, topic options, and a publish button.",
+   "types": [
+    "Confirmation",
+    "Set"
+   ],
+   "elements": [
+    "Card",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp0dxs4x7w968p2e3x-sm-d1d3b52f.webp",
    "position": 32,
-   "caption": "Publish settings screen displaying selected topic chips, distribution switches, and a publish button."
+   "caption": "Publish settings screen displaying selected topic chips, distribution switches, and a publish button.",
+   "types": [
+    "Action Option",
+    "Set"
+   ],
+   "elements": [
+    "Switch",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppwsjj1vzbz061g4t1-sm-863bd4f2.webp",
    "position": 33,
-   "caption": "Home feed with article recommendations under For You tab and a floating compose button."
+   "caption": "Home feed with article recommendations under For You tab and a floating compose button.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp69nt5mzsm89ejnh5-sm-9629dec1.webp",
    "position": 34,
-   "caption": "User profile screen showing account stats buttons and a list of published articles."
+   "caption": "User profile screen showing account stats buttons and a list of published articles.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": [
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppv3kt9x03w77ec13t-sm-b9b203f2.webp",
    "position": 35,
-   "caption": "Story editor with selected body text and formatting options above the keyboard."
+   "caption": "Story editor with selected body text and formatting options above the keyboard.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp63190rr1y4fdcwy3-sm-29fbc336.webp",
    "position": 36,
-   "caption": "Story editor showing italicized selected body text with formatting toolbar."
+   "caption": "Story editor showing italicized selected body text with formatting toolbar.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppx9he93sdr58rsagk-sm-7ac2ccca.webp",
    "position": 37,
-   "caption": "Add a Link popup dialog with a URL text field over the story editor."
+   "caption": "Add a Link popup dialog with a URL text field over the story editor.",
+   "types": [
+    "Action Option",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppwp8sw5ddep61v5gs-sm-34fc215a.webp",
    "position": 38,
-   "caption": "Add a Link popup dialog containing entered text and a clear button."
+   "caption": "Add a Link popup dialog containing entered text and a clear button.",
+   "types": [
+    "Action Option",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppf55je4xpywjdr1mk-sm-d04ff21a.webp",
    "position": 39,
-   "caption": "Story editor showing underlined hyperlinked text and a rich text toolbar."
+   "caption": "Story editor showing underlined hyperlinked text and a rich text toolbar.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp4mtcwebcvxrt03ga-sm-997e9c20.webp",
    "position": 40,
-   "caption": "Story editor with bold paragraph text and text style toolbar options active."
+   "caption": "Story editor with bold paragraph text and text style toolbar options active.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp793msw82maehghpj-sm-c6c548e5.webp",
    "position": 41,
-   "caption": "Story editor with an active blockquote indicator and formatting toolbar."
+   "caption": "Story editor with an active blockquote indicator and formatting toolbar.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppngx45tvccsc1tp0x-sm-2296b43b.webp",
    "position": 42,
-   "caption": "Story editor displaying an italicized pull quote with a formatting toolbar."
+   "caption": "Story editor displaying an italicized pull quote with a formatting toolbar.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppvt031pmvp8g7a518-sm-d77ab7a4.webp",
    "position": 43,
-   "caption": "Story editor with a formatting toolbar displayed above the keyboard."
+   "caption": "Story editor with a formatting toolbar displayed above the keyboard.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppca8p5xbrjpm4q2eb-sm-75c6158c.webp",
    "position": 44,
-   "caption": "Story editor showing a bulleted list entry being typed."
+   "caption": "Story editor showing a bulleted list entry being typed.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pppc9hvb5bywj9scr8-sm-ead66abe.webp",
    "position": 45,
-   "caption": "Story editor displaying a three-dot section break divider."
+   "caption": "Story editor displaying a three-dot section break divider.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppqpkh5n479cv2d1hb-sm-a6956ce3.webp",
    "position": 46,
-   "caption": "Story editor showing a code snippet input block with a language selector."
+   "caption": "Story editor showing a code snippet input block with a language selector.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp6djksmqq29a2662f-sm-11831861.webp",
    "position": 47,
-   "caption": "Story editor displaying a formatted Python code block inside the article."
+   "caption": "Story editor displaying a formatted Python code block inside the article.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppmjp56d8gz4tp02ww-sm-9aa365bd.webp",
    "position": 48,
-   "caption": "Story editor with a popover menu of options for adding an image."
+   "caption": "Story editor with a popover menu of options for adding an image.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppm2aqmzsfkm22cxys-sm-790514cb.webp",
    "position": 49,
-   "caption": "Story editor showing an uploaded photo with a circular progress loading spinner."
+   "caption": "Story editor showing an uploaded photo with a circular progress loading spinner.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppwmj887p10zxs7fw0-sm-a24049fc.webp",
    "position": 50,
-   "caption": "Story editor showing a title, paragraph text, landscape photo, and bottom formatting toolbar."
+   "caption": "Story editor showing a title, paragraph text, landscape photo, and bottom formatting toolbar.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppb2qpdamk42trvaq8-sm-e8eedee1.webp",
    "position": 51,
-   "caption": "Story editor with an at symbol typed and a prompt above the keyboard to mention a user."
+   "caption": "Story editor with an at symbol typed and a prompt above the keyboard to mention a user.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pppz41rek8g29gnczb-sm-3b619f9f.webp",
    "position": 52,
-   "caption": "Story editor displaying autocomplete user mention suggestions above the keyboard."
+   "caption": "Story editor displaying autocomplete user mention suggestions above the keyboard.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp5j7v3vk9dwfgz0td-sm-0edf0564.webp",
    "position": 53,
-   "caption": "Story editor with a completed user mention tag inserted into the article text."
+   "caption": "Story editor with a completed user mention tag inserted into the article text.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppbw0hm1qbxdepzzpk-sm-f08211ba.webp",
    "position": 54,
-   "caption": "Story editor with an open options dropdown menu showing story settings and actions."
+   "caption": "Story editor with an open options dropdown menu showing story settings and actions.",
+   "types": [
+    "Action Option",
+    "Edit"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppyvsbbzdd0p9tg8qb-sm-34c93e5a.webp",
    "position": 55,
-   "caption": "Drafts screen showing a list with an existing unpublished story draft."
+   "caption": "Drafts screen showing a list with an existing unpublished story draft.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppmg5etbeccc3nxths-sm-513d7a97.webp",
    "position": 56,
-   "caption": "Story publishing preview with an article card, topic selector, and publish button."
+   "caption": "Story publishing preview with an article card, topic selector, and publish button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppzrmgqgnsxjjg6ejj-sm-0e73fdb9.webp",
    "position": 57,
-   "caption": "Topic selection screen with a search bar and a list of recommended topics."
+   "caption": "Topic selection screen with a search bar and a list of recommended topics.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pprna4qb7sshardb96-sm-29f7cf55.webp",
    "position": 58,
-   "caption": "Topic search query with a list of matching search results."
+   "caption": "Topic search query with a list of matching search results.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp2whrf1zabdvs5cta-sm-c65ce009.webp",
    "position": 59,
-   "caption": "Topic selection showing a selected topic chip and a checked search result."
+   "caption": "Topic selection showing a selected topic chip and a checked search result.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppx4qq02gn8yx99ejc-sm-529a3ecc.webp",
    "position": 60,
-   "caption": "Topic selector showing three selected tags as chips above the topics list."
+   "caption": "Topic selector showing three selected tags as chips above the topics list.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp8fed2nd3knfdqh8m-sm-21e909d8.webp",
    "position": 61,
-   "caption": "Story preview screen updated with three selected topic chips under the preview card."
+   "caption": "Story preview screen updated with three selected topic chips under the preview card.",
+   "types": [],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppefm6j8j0wp1d30sd-sm-0e8c2a71.webp",
    "position": 62,
-   "caption": "Publication selection list with radio buttons to submit a story."
+   "caption": "Publication selection list with radio buttons to submit a story.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp46nwr30eq6ew0b6z-sm-d146f50d.webp",
    "position": 63,
-   "caption": "Publication selection list with a specific publication selected."
+   "caption": "Publication selection list with a specific publication selected.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppk9570hs0xepvgrk5-sm-0d0c7fb2.webp",
    "position": 64,
-   "caption": "Story preview configuration showing topics, selected publication, and submission settings."
+   "caption": "Story preview configuration showing topics, selected publication, and submission settings.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppf266e1yxwym3fp14-sm-2bd559af.webp",
    "position": 65,
-   "caption": "Story submission requirements expanded with checklist items and toggle switches."
+   "caption": "Story submission requirements expanded with checklist items and toggle switches.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppvhs87q5hsf788za9-sm-b89cac8d.webp",
    "position": 66,
-   "caption": "Story preview settings with the notify subscribers toggle enabled."
+   "caption": "Story preview settings with the notify subscribers toggle enabled.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp3fzy66v97k8dbx7m-sm-6cfec4b1.webp",
    "position": 67,
-   "caption": "Home feed with a toast notification confirming the story was submitted for review."
+   "caption": "Home feed with a toast notification confirming the story was submitted for review.",
+   "types": [
+    "Acknowledgement and Success",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp8c54n9q2mxzv5tp1-sm-c3b2eb4b.webp",
    "position": 68,
-   "caption": "Home feed displaying recommended articles and floating write button."
+   "caption": "Home feed displaying recommended articles and floating write button.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppzdmjkvenfc7ef95q-sm-f18e111e.webp",
    "position": 69,
-   "caption": "Article screen with title, tags, and a tooltip pointing to the repost icon in the bottom toolbar."
+   "caption": "Article screen with title, tags, and a tooltip pointing to the repost icon in the bottom toolbar.",
+   "types": [
+    "Guided Tour and Tutorial"
+   ],
+   "elements": [
+    "Tooltip",
+    "Coach Marks"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppp6sbwya6ten53zwb-sm-8fbfb3c2.webp",
    "position": 70,
-   "caption": "Article header showing the title, tags, author profile, and cover photo."
+   "caption": "Article header showing the title, tags, author profile, and cover photo.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": [
+    "Button",
+    "Chip",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppb36b82ehkpea8qwt-sm-c4269d7e.webp",
    "position": 71,
-   "caption": "Article body text with an embedded photo and highlighted text."
+   "caption": "Article body text with an embedded photo and highlighted text.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp0ws7jvs251br1eyb-sm-05db04b1.webp",
    "position": 72,
-   "caption": "Article paragraphs showing quoted text with green highlights."
+   "caption": "Article paragraphs showing quoted text with green highlights.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppnkews44q9a30m8y6-sm-cdc2909f.webp",
    "position": 73,
-   "caption": "End of an article showing topic chips, repost prompt, and publication follow card."
+   "caption": "End of an article showing topic chips, repost prompt, and publication follow card.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppex6x436m7vf7wrtx-sm-1d82f232.webp",
    "position": 74,
-   "caption": "Author profile card with follow and Substack promotion buttons above user responses."
+   "caption": "Author profile card with follow and Substack promotion buttons above user responses.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppe1ewv3trv5bjc89s-sm-3c8a4dab.webp",
    "position": 75,
-   "caption": "Article responses section with a comment input and reader comments displaying highlighted quotes."
+   "caption": "Article responses section with a comment input and reader comments displaying highlighted quotes.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pph5a19b4znqs7ycad-sm-0e5ce834.webp",
    "position": 76,
-   "caption": "Expanded comment detail showing full response text, highlighted quote, and reply action."
+   "caption": "Expanded comment detail showing full response text, highlighted quote, and reply action.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppyrpc713gnykhnvnj-sm-8f460b56.webp",
    "position": 77,
-   "caption": "Article footer with featured response, 'See all responses' button, and recommended stories section."
+   "caption": "Article footer with featured response, 'See all responses' button, and recommended stories section.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppsd2ry8ceywr12ecj-sm-3ff880b8.webp",
    "position": 78,
-   "caption": "Recommended stories list at the bottom of an article, showing story previews with photos."
+   "caption": "Recommended stories list at the bottom of an article, showing story previews with photos.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp51vsmq82r3nteskm-sm-119af72e.webp",
    "position": 79,
-   "caption": "Story detail screen with article title, author metadata, header image, and clap button in toolbar."
+   "caption": "Story detail screen with article title, author metadata, header image, and clap button in toolbar.",
+   "types": [],
+   "elements": [
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppq7mwt4wzxvrsxaps-sm-2eab8d3e.webp",
    "position": 80,
-   "caption": "Story detail screen displaying an active clap counter animation bubble over the applause icon."
+   "caption": "Story detail screen displaying an active clap counter animation bubble over the applause icon.",
+   "types": [
+    "Like and Upvote"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp2dg85vj1fkzaf0hn-sm-c4848521.webp",
    "position": 81,
-   "caption": "Story detail screen with the applause icon filled to indicate completed clapping."
+   "caption": "Story detail screen with the applause icon filled to indicate completed clapping.",
+   "types": [
+    "Like and Upvote"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppts97cnkkpp6xxfs0-sm-77c76458.webp",
    "position": 82,
-   "caption": "Story responses list with sort dropdown, user comments, threaded replies, and a response input bar."
+   "caption": "Story responses list with sort dropdown, user comments, threaded replies, and a response input bar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp146zhzbtewjr9h0r-sm-bbc39678.webp",
    "position": 83,
-   "caption": "Scrolled story responses list showing comments, nested replies, clap counts, and a comment input bar."
+   "caption": "Scrolled story responses list showing comments, nested replies, clap counts, and a comment input bar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppwry4vzf6tpa4t2x5-sm-1bda5139.webp",
    "position": 84,
-   "caption": "Article comments section with a response input field open above the keyboard."
+   "caption": "Article comments section with a response input field open above the keyboard.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppnrb7pprm93es0sz4-sm-7f050338.webp",
    "position": 85,
-   "caption": "List of responses on an article showing a newly posted comment at the top."
+   "caption": "List of responses on an article showing a newly posted comment at the top.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pphea88454cs0rqxf2-sm-c96ca6cc.webp",
    "position": 86,
-   "caption": "Comments feed with an action popup displaying options to edit or delete a response."
+   "caption": "Comments feed with an action popup displaying options to edit or delete a response.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppzs1acpv82r3xw3tz-sm-97a8ea7d.webp",
    "position": 87,
-   "caption": "Response edit view with the original comment populated in an active input box."
+   "caption": "Response edit view with the original comment populated in an active input box.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppd5vxz4kxsty41qcc-sm-54d63c4f.webp",
    "position": 88,
-   "caption": "Editing a comment with appended heart emojis before updating."
+   "caption": "Editing a comment with appended heart emojis before updating.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppaphc860zg4p7mvf7-sm-5510d5ea.webp",
    "position": 89,
-   "caption": "Comments feed displaying the newly updated comment marked with an edited tag."
+   "caption": "Comments feed displaying the newly updated comment marked with an edited tag.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppjnf1zcjwnv19fdzm-sm-7168228f.webp",
    "position": 90,
-   "caption": "Comments list showing a banner notification confirming a response was successfully deleted."
+   "caption": "Comments list showing a banner notification confirming a response was successfully deleted.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pps25037fcgq5g32wn-sm-e8dac018.webp",
    "position": 91,
-   "caption": "Article responses feed displaying a sorting dropdown menu with Most Relevant and Most Recent options."
+   "caption": "Article responses feed displaying a sorting dropdown menu with Most Relevant and Most Recent options.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppvq6ws5awvhf7137n-sm-52d87b71.webp",
    "position": 92,
-   "caption": "Article comments list ordered by most recent, with user avatars, timestamps, and reply options."
+   "caption": "Article comments list ordered by most recent, with user avatars, timestamps, and reply options.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppw6b0pmnm98rtxzc9-sm-7f6f69f8.webp",
    "position": 93,
-   "caption": "Comments list with a focused bottom reply bar indicating replying to a specific user."
+   "caption": "Comments list with a focused bottom reply bar indicating replying to a specific user.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp0frhb1z90zrzcd9g-sm-7d8b7229.webp",
    "position": 94,
-   "caption": "Comment reply input field with active software keyboard and send button."
+   "caption": "Comment reply input field with active software keyboard and send button.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppxy8z3n0t2r1fa46k-sm-31301b52.webp",
    "position": 95,
-   "caption": "Comments stream showing newly posted reply inline under the parent comment."
+   "caption": "Comments stream showing newly posted reply inline under the parent comment.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppvc87h54y01j19zng-sm-8d605039.webp",
    "position": 96,
-   "caption": "Article screen detailing community rules and platform policy guidelines."
+   "caption": "Article screen detailing community rules and platform policy guidelines.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppjjrfrnzrvkc91qwz-sm-806fa90a.webp",
    "position": 97,
-   "caption": "Article detail page with an open bottom sheet displaying options to repost or repost with a note."
+   "caption": "Article detail page with an open bottom sheet displaying options to repost or repost with a note.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppc012f5hjc9s9sfr1-sm-c1967ac6.webp",
    "position": 98,
-   "caption": "Repost composition modal with a text input field, story preview card, and on-screen keyboard."
+   "caption": "Repost composition modal with a text input field, story preview card, and on-screen keyboard.",
+   "types": [
+    "Share"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp5b0bp0rkx350tpwn-sm-5c0c1536.webp",
    "position": 99,
-   "caption": "Repost screen with entered note text, character counter, active repost button, and keyboard."
+   "caption": "Repost screen with entered note text, character counter, active repost button, and keyboard.",
+   "types": [
+    "Progress",
+    "Share"
+   ],
+   "elements": [
+    "Text Field",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppmn58r3t0hcy9gayx-sm-b53e0daa.webp",
    "position": 100,
-   "caption": "Article screen showing a top confirmation toast stating that the story was reposted with a note."
+   "caption": "Article screen showing a top confirmation toast stating that the story was reposted with a note.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp128gtmebfnt0rgf2-sm-983eb44e.webp",
    "position": 101,
-   "caption": "Article detail view displaying story title, tags, author profile, and an active repost toolbar state."
+   "caption": "Article detail view displaying story title, tags, author profile, and an active repost toolbar state.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp3vxwxswwham15zzh-sm-c0490e59.webp",
    "position": 102,
-   "caption": "Article page with an open bottom sheet for choosing a list to save the story to."
+   "caption": "Article page with an open bottom sheet for choosing a list to save the story to.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppv8e88q2qwfd597q3-sm-b6ce575d.webp",
    "position": 103,
-   "caption": "Article reading view with the bookmark icon highlighted in the bottom toolbar."
+   "caption": "Article reading view with the bookmark icon highlighted in the bottom toolbar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp1v67sxmd9zv96x2m-sm-91491db6.webp",
    "position": 104,
-   "caption": "Story share preview card with options to copy link, share via apps, or save image."
+   "caption": "Story share preview card with options to copy link, share via apps, or save image.",
+   "types": [
+    "Action Option",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppv62t8tj4422hv7b5-sm-87145517.webp",
    "position": 105,
-   "caption": "Story share screen displaying a dark confirmation toast indicating the link was copied."
+   "caption": "Story share screen displaying a dark confirmation toast indicating the link was copied.",
+   "types": [
+    "Acknowledgement and Success",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppcvkgbna3xh7h5a40-sm-2b8235a4.webp",
    "position": 106,
-   "caption": "Story sharing screen with a preview card and buttons to share or save the image."
+   "caption": "Story sharing screen with a preview card and buttons to share or save the image.",
+   "types": [
+    "Action Option",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppn0xh8hxcywf19635-sm-4f3d30a7.webp",
    "position": 107,
-   "caption": "Story share screen with a confirmation toast notification that the image was saved."
+   "caption": "Story share screen with a confirmation toast notification that the image was saved.",
+   "types": [
+    "Acknowledgement and Success",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppxkgzmj2c5knravkt-sm-564465c1.webp",
    "position": 108,
-   "caption": "Article screen with an open bottom sheet explaining what member-only stories are."
+   "caption": "Article screen with an open bottom sheet explaining what member-only stories are.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp7wdbfxg3hsjyhwcs-sm-d727c1da.webp",
    "position": 109,
-   "caption": "Writer profile screen displaying follower stats, follow button, and a feed of stories."
+   "caption": "Writer profile screen displaying follower stats, follow button, and a feed of stories.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Tab"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pparq1z3396tx7aabh-sm-9a8ce573.webp",
    "position": 110,
-   "caption": "Author profile screen displaying a curated reading list with story thumbnails."
+   "caption": "Author profile screen displaying a curated reading list with story thumbnails.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp9e795evtxn3b7xnw-sm-c4b26731.webp",
    "position": 111,
-   "caption": "Author profile screen showing the writer's bio and membership information."
+   "caption": "Author profile screen showing the writer's bio and membership information.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppefkacnsm7vcyzg5d-sm-3a2d3800.webp",
    "position": 112,
-   "caption": "List of authors and publications followed by an account with follow buttons."
+   "caption": "List of authors and publications followed by an account with follow buttons.",
+   "types": [
+    "Followers and Following"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppn04ma0krgyjc95tt-sm-4169aa36.webp",
    "position": 113,
-   "caption": "Author profile showing a following success toast and a notification dropdown menu."
+   "caption": "Author profile showing a following success toast and a notification dropdown menu.",
+   "types": [
+    "Acknowledgement and Success",
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppxr2rfnfm6s3rd47b-sm-1346340c.webp",
    "position": 114,
-   "caption": "Author profile displaying a dropdown menu with email notification options."
+   "caption": "Author profile displaying a dropdown menu with email notification options.",
+   "types": [
+    "Action Option",
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppxkjqmfxewvyf37ed-sm-6719f62e.webp",
    "position": 115,
-   "caption": "Author profile page with follower stats, following button, and pinned stories."
+   "caption": "Author profile page with follower stats, following button, and pinned stories.",
+   "types": [
+    "User / Group Profile",
+    "Follow and Subscribe"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp9schqdf78wps1aza-sm-fa5efbf9.webp",
    "position": 116,
-   "caption": "Author profile showing a toast confirming the user unfollowed the author."
+   "caption": "Author profile showing a toast confirming the user unfollowed the author.",
+   "types": [
+    "Acknowledgement and Success",
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppp0ag0zgkmta9azbw-sm-c6f824e8.webp",
    "position": 117,
-   "caption": "Author profile with an action sheet open displaying share, mute, and block options."
+   "caption": "Author profile with an action sheet open displaying share, mute, and block options.",
+   "types": [
+    "Action Option",
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppn75hfwn9dg830cqa-sm-01f04587.webp",
    "position": 118,
-   "caption": "Author profile with a toast notification confirming the author has been muted."
+   "caption": "Author profile with a toast notification confirming the author has been muted.",
+   "types": [
+    "Acknowledgement and Success",
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pphdympmz7fby31fav-sm-72134401.webp",
    "position": 119,
-   "caption": "Author profile with a confirmation toast notification stating the author was blocked."
+   "caption": "Author profile with a confirmation toast notification stating the author was blocked.",
+   "types": [
+    "Acknowledgement and Success",
+    "Ban and Block"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppktm3s6433s2q52jw-sm-9914b14e.webp",
    "position": 120,
-   "caption": "Author profile page displaying bio, follower count, and list of published articles."
+   "caption": "Author profile page displaying bio, follower count, and list of published articles.",
+   "types": [
+    "User / Group Profile",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppwaw3e21efawjhwvr-sm-f067e7ef.webp",
    "position": 121,
-   "caption": "Report user sheet with radio options for spam, harassment, and an option to block."
+   "caption": "Report user sheet with radio options for spam, harassment, and an option to block.",
+   "types": [
+    "Flag and Report"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppvb0kspdjn51rn020-sm-e5f9c83d.webp",
    "position": 122,
-   "caption": "Report user sheet with Spam selected and an enabled Report button."
+   "caption": "Report user sheet with Spam selected and an enabled Report button.",
+   "types": [
+    "Flag and Report"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pppansmysv21v6qn0x-sm-57052a3b.webp",
    "position": 123,
-   "caption": "Author profile with a toast notification confirming the user was reported."
+   "caption": "Author profile with a toast notification confirming the user was reported.",
+   "types": [
+    "Acknowledgement and Success",
+    "Flag and Report"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp75a7xd2pfr4sepht-sm-b12e8758.webp",
    "position": 124,
-   "caption": "Article reading view displaying formatted text paragraphs with existing highlights."
+   "caption": "Article reading view displaying formatted text paragraphs with existing highlights.",
+   "types": [],
+   "elements": [
+    "Divider"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pperr82rjwrpp0vxpy-sm-63213f57.webp",
    "position": 125,
-   "caption": "Text selection menu with options to Highlight, Respond, and Share within an article."
+   "caption": "Text selection menu with options to Highlight, Respond, and Share within an article.",
+   "types": [
+    "Action Option",
+    "Draw and Annotate"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppqnf4xp1dqgxybn9v-sm-0dca817b.webp",
    "position": 126,
-   "caption": "Article reading view displaying newly highlighted text alongside previous highlights."
+   "caption": "Article reading view displaying newly highlighted text alongside previous highlights.",
+   "types": [
+    "Draw and Annotate"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppbg8ymn9sss2qtk8s-sm-a128a611.webp",
    "position": 127,
-   "caption": "Article response thread with an open text input and keyboard to reply to a highlighted phrase."
+   "caption": "Article response thread with an open text input and keyboard to reply to a highlighted phrase.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp0snzvewmz6bap2jz-sm-62965a68.webp",
    "position": 128,
-   "caption": "Article comments overlay with text typed into the response field ready to send."
+   "caption": "Article comments overlay with text typed into the response field ready to send.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp4snwy47gtbqcmyg9-sm-c7399e7d.webp",
    "position": 129,
-   "caption": "Article response thread displaying the newly published comment quoting highlighted text."
+   "caption": "Article response thread displaying the newly published comment quoting highlighted text.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pptd48pj2ewre1yg3w-sm-388dcf70.webp",
    "position": 130,
-   "caption": "Article detail screen showing a loading text-to-speech audio bar pinned at the bottom."
+   "caption": "Article detail screen showing a loading text-to-speech audio bar pinned at the bottom.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppa2t5c2sg28edhdn8-sm-c9ec29eb.webp",
    "position": 131,
-   "caption": "Article screen with an active mini audio player docked at the bottom."
+   "caption": "Article screen with an active mini audio player docked at the bottom.",
+   "types": [],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp4rzsy0t952vyaa5s-sm-5921abe1.webp",
    "position": 132,
-   "caption": "Expanded audio player modal showing story cover art, title, scrubber, and playback controls."
+   "caption": "Expanded audio player modal showing story cover art, title, scrubber, and playback controls.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppq69wcwwt4tqah2bb-sm-cba26a67.webp",
    "position": 133,
-   "caption": "Full audio player screen displaying active narration progress and playback options."
+   "caption": "Full audio player screen displaying active narration progress and playback options.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppy3jcxc3dt1g4nhvm-sm-4a9fb6c6.webp",
    "position": 134,
-   "caption": "Playback speed selector with a vertical slider and word-per-minute indicator."
+   "caption": "Playback speed selector with a vertical slider and word-per-minute indicator.",
+   "types": [
+    "Select",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp7505btgejkgtjvza-sm-2473c136.webp",
    "position": 135,
-   "caption": "Playback speed selector with the slider adjusted to 2.5x speed."
+   "caption": "Playback speed selector with the slider adjusted to 2.5x speed.",
+   "types": [
+    "Select",
+    "Set"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppzjv43g4v3x0159gm-sm-55c6de57.webp",
    "position": 136,
-   "caption": "Article audio player screen with artwork, scrubber, and playback controls."
+   "caption": "Article audio player screen with artwork, scrubber, and playback controls.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp8vedjgdrzqsfv7s3-sm-e78d59c0.webp",
    "position": 137,
-   "caption": "Audio player showing an open options dropdown menu for narration settings."
+   "caption": "Audio player showing an open options dropdown menu for narration settings.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp4rekcamhcdb83e4e-sm-35ddd9f1.webp",
    "position": 138,
-   "caption": "Voice selection sheet with a search bar and a list of text-to-speech voices."
+   "caption": "Voice selection sheet with a search bar and a list of text-to-speech voices.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppbnkx5b0vzn56m3n8-sm-cc96598b.webp",
    "position": 139,
-   "caption": "Voice selection list scrolled to German, Italian, Korean, and Portuguese options."
+   "caption": "Voice selection list scrolled to German, Italian, Korean, and Portuguese options.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp63ymnh85dmqmnb6n-sm-6ff346d1.webp",
    "position": 140,
-   "caption": "Voice selection list with a German narrator voice selected."
+   "caption": "Voice selection list with a German narrator voice selected.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppz9n92yvtgfgnwshx-sm-5ebb27f0.webp",
    "position": 141,
-   "caption": "Audio player screen showing progress while playing the story narration."
+   "caption": "Audio player screen showing progress while playing the story narration.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppry8k5mkec644qaty-sm-045d44c7.webp",
    "position": 142,
-   "caption": "Article page with an open context menu showing options like display settings, follow, and mute."
+   "caption": "Article page with an open context menu showing options like display settings, follow, and mute.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppet0e79b1jnegakpf-sm-2a0999bc.webp",
    "position": 143,
-   "caption": "Display settings popover over an article with font size controls, font family, appearance, and a toggle."
+   "caption": "Display settings popover over an article with font size controls, font family, appearance, and a toggle.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp7676v3erqz8b927a-sm-26bb09f3.webp",
    "position": 144,
-   "caption": "Display settings popover with text size increased to 120 percent over the resized article."
+   "caption": "Display settings popover with text size increased to 120 percent over the resized article.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pps2m5eteypev1w1k3-sm-fdc7b8c6.webp",
    "position": 145,
-   "caption": "Appearance selection menu open inside display settings with system default, light, and dark options."
+   "caption": "Appearance selection menu open inside display settings with system default, light, and dark options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppna1q5yd2x5z4zez7-sm-0983fdac.webp",
    "position": 146,
-   "caption": "Dark mode display settings popover over the updated dark theme article."
+   "caption": "Dark mode display settings popover over the updated dark theme article.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp3thy9qtk7rt7erac-sm-506c74d2.webp",
    "position": 147,
-   "caption": "Dark mode display settings popover with the highlights toggle turned off."
+   "caption": "Dark mode display settings popover with the highlights toggle turned off.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp78j5wstggmknp3m2-sm-cf2d3665.webp",
    "position": 148,
-   "caption": "Article header and cover illustration displayed in dark mode."
+   "caption": "Article header and cover illustration displayed in dark mode.",
+   "types": [
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppfczt25hesmh8q5a7-sm-08f484eb.webp",
    "position": 149,
-   "caption": "Article body text and embedded image card displayed in dark mode."
+   "caption": "Article body text and embedded image card displayed in dark mode.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppgdfyzj93h31xgkgp-sm-e2fdcfcb.webp",
    "position": 150,
-   "caption": "Bottom sheet confirmation offering options to mute author or report after hiding a story."
+   "caption": "Bottom sheet confirmation offering options to mute author or report after hiding a story.",
+   "types": [
+    "Confirmation",
+    "Feedback"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppmeeh5cg4ydh2kky7-sm-a99f8969.webp",
    "position": 151,
-   "caption": "Article feed showing recommended stories with engagement stats and feedback icons."
+   "caption": "Article feed showing recommended stories with engagement stats and feedback icons.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppvxrz0myvzfvnn7p2-sm-8ea2c360.webp",
    "position": 152,
-   "caption": "Empty notifications screen with filter pills and a message stating no notifications."
+   "caption": "Empty notifications screen with filter pills and a message stating no notifications.",
+   "types": [
+    "Empty State",
+    "Notifications"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp4db87ab897b33qav-sm-88f92e40.webp",
    "position": 153,
-   "caption": "Activity notifications list displaying updates about stories added to saved lists."
+   "caption": "Activity notifications list displaying updates about stories added to saved lists.",
+   "types": [
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppkb1787vvjqf9zdpm-sm-dd113d0d.webp",
    "position": 154,
-   "caption": "Notifications list displaying user comments and responses on published stories."
+   "caption": "Notifications list displaying user comments and responses on published stories.",
+   "types": [
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppctde77qcn8azdngb-sm-691585d7.webp",
    "position": 155,
-   "caption": "Coach mark popup highlighting the activity tab over a blurred profile layout."
+   "caption": "Coach mark popup highlighting the activity tab over a blurred profile layout.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp1eajjftj37v3rawb-sm-0bb9fd65.webp",
    "position": 156,
-   "caption": "Feed of followed writers and publications with an avatar carousel and article previews."
+   "caption": "Feed of followed writers and publications with an avatar carousel and article previews.",
+   "types": [
+    "Followers and Following",
+    "Social Feed"
+   ],
+   "elements": [
+    "Tab",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp1nxbcm0v40510a12-sm-de273672.webp",
    "position": 157,
-   "caption": "Following feed filtered by a selected publication from the horizontal stories bar."
+   "caption": "Following feed filtered by a selected publication from the horizontal stories bar.",
+   "types": [
+    "Social Feed"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp158t5649b0q2bbrk-sm-25c89648.webp",
    "position": 158,
-   "caption": "Following tab displaying topics with category filter chips and relevant articles."
+   "caption": "Following tab displaying topics with category filter chips and relevant articles.",
+   "types": [
+    "Browse and Discover",
+    "Social Feed"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp9wsqqs5kymqfkpjb-sm-2227024b.webp",
    "position": 159,
-   "caption": "Article list showing post previews with thumbnails, claps, and comment counts."
+   "caption": "Article list showing post previews with thumbnails, claps, and comment counts.",
+   "types": [
+    "Social Feed"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pppjc59vzjwqfb59x6-sm-2eac0cd9.webp",
    "position": 160,
-   "caption": "Article feed under the For You tab with recommended stories and floating action button."
+   "caption": "Article feed under the For You tab with recommended stories and floating action button.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp5x705vz6jk4d8gqj-sm-4da1687b.webp",
    "position": 161,
-   "caption": "Suggestions tab in recommendation settings listing topics to follow."
+   "caption": "Suggestions tab in recommendation settings listing topics to follow.",
+   "types": [
+    "Settings and Preferences",
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppk2m2grk51yhprrbm-sm-770eac96.webp",
    "position": 162,
-   "caption": "Empty state in recommendation settings showing that no accounts or topics are followed."
+   "caption": "Empty state in recommendation settings showing that no accounts or topics are followed.",
+   "types": [
+    "Empty State",
+    "Followers and Following"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppnyf7pa1p11em2hva-sm-9f30da6d.webp",
    "position": 163,
-   "caption": "List of followed writers and topics under the Following tab in recommendation settings."
+   "caption": "List of followed writers and topics under the Following tab in recommendation settings.",
+   "types": [
+    "Settings and Preferences",
+    "Followers and Following"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppts18gsve7j7rqzz6-sm-dcfc3a5c.webp",
    "position": 164,
-   "caption": "Reading history tab with an option to clear history and a list of read articles."
+   "caption": "Reading history tab with an option to clear history and a list of read articles.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp20n65gfkn0ysmv2c-sm-20e8affb.webp",
    "position": 165,
-   "caption": "Suggestions tab with a Find friends button and recommended writers to follow."
+   "caption": "Suggestions tab with a Find friends button and recommended writers to follow.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Followers and Following"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppb25sfpdy7vt0x17q-sm-e9d55eaa.webp",
    "position": 166,
-   "caption": "Loading state showing a syncing animation while searching for friends."
+   "caption": "Loading state showing a syncing animation while searching for friends.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp0dj04htrs23nfdfg-sm-88998231.webp",
    "position": 167,
-   "caption": "Empty state illustration indicating that no friends were found on the platform."
+   "caption": "Empty state illustration indicating that no friends were found on the platform.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppm0achjvas76mpkwz-sm-50f49221.webp",
    "position": 168,
-   "caption": "Recommendation suggestions with an open dropdown menu for filtering topics, writers, and publications."
+   "caption": "Recommendation suggestions with an open dropdown menu for filtering topics, writers, and publications.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppaxcmdmw4csrm59q4-sm-285c6c74.webp",
    "position": 169,
-   "caption": "List of recommended writers to follow with profile pictures and bios."
+   "caption": "List of recommended writers to follow with profile pictures and bios.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Followers and Following"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppxbf86x1dzjmrfn28-sm-2cbdfaf1.webp",
    "position": 170,
-   "caption": "Topic suggestions list displaying follower counts and follow status buttons."
+   "caption": "Topic suggestions list displaying follower counts and follow status buttons.",
+   "types": [
+    "Settings and Preferences",
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp2npjg77n4f7rfr69-sm-be0d8dea.webp",
    "position": 171,
-   "caption": "Article reading history list displaying previously read stories and trash removal options."
+   "caption": "Article reading history list displaying previously read stories and trash removal options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp797wq7rn69s8qg36-sm-d1a930bc.webp",
    "position": 172,
-   "caption": "Empty state for reading history with a prompt and an Explore button."
+   "caption": "Empty state for reading history with a prompt and an Explore button.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppyb9cwwtvwd26bgmd-sm-d6b77ecd.webp",
    "position": 173,
-   "caption": "Explore page featuring topic chips, a search bar, and a trending stories list."
+   "caption": "Explore page featuring topic chips, a search bar, and a trending stories list.",
+   "types": [
+    "Browse and Discover",
+    "Search",
+    "Date and Time"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppyg55sygekc1pkxyk-sm-5830b698.webp",
    "position": 174,
-   "caption": "Explore page displaying scrolled topic pills and trending stories."
+   "caption": "Explore page displaying scrolled topic pills and trending stories.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppvqa5qqxdk8zpz4v7-sm-3803115d.webp",
    "position": 175,
-   "caption": "Staff picks horizontal carousel followed by a recommended stories feed."
+   "caption": "Staff picks horizontal carousel followed by a recommended stories feed.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pppydh83ahqrd689gs-sm-730f11e9.webp",
    "position": 176,
-   "caption": "Explore feed showing suggested accounts to follow in a horizontal card layout."
+   "caption": "Explore feed showing suggested accounts to follow in a horizontal card layout.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp9yd5vrx74zba5aq5-sm-6c82c862.webp",
    "position": 177,
-   "caption": "Suggested creators cards showing account bios and follow buttons."
+   "caption": "Suggested creators cards showing account bios and follow buttons.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pps5h6ehmf6wvc1cc3-sm-7745caea.webp",
    "position": 178,
-   "caption": "Search screen with a search bar and an explore topics navigation list."
+   "caption": "Search screen with a search bar and an explore topics navigation list.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp6z65tp6q6qbzq39q-sm-fe3e05c6.webp",
    "position": 179,
-   "caption": "Search results screen with filter tabs and matching article listings."
+   "caption": "Search results screen with filter tabs and matching article listings.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp6ey7vk95p1vhf68z-sm-5c0315fb.webp",
    "position": 180,
-   "caption": "Topic detail page displaying stats, a follow button, topic tags, and recommended stories."
+   "caption": "Topic detail page displaying stats, a follow button, topic tags, and recommended stories.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp2csz3npc2zcchfvq-sm-e4061239.webp",
    "position": 181,
-   "caption": "Topic page displaying topic title, follower statistics, follow toggle, and recommended stories feed."
+   "caption": "Topic page displaying topic title, follower statistics, follow toggle, and recommended stories feed.",
+   "types": [
+    "Browse and Discover",
+    "Social Feed"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp8pn1n9bmsg5q1xat-sm-3a73f850.webp",
    "position": 182,
-   "caption": "Topic section featuring a curated reading list preview carousel with story cards."
+   "caption": "Topic section featuring a curated reading list preview carousel with story cards.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppgmzhgke5v3hjfr4f-sm-5eb74a1a.webp",
    "position": 183,
-   "caption": "Curated story list overview displaying metadata, curator details, and a feed of articles."
+   "caption": "Curated story list overview displaying metadata, curator details, and a feed of articles.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp0cnq8dvf4a1a4mcs-sm-aeba21cc.webp",
    "position": 184,
-   "caption": "Lower section of a curated story list showing article entries and an author follow card."
+   "caption": "Lower section of a curated story list showing article entries and an author follow card.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp998b5f03mjxepttr-sm-2f077754.webp",
    "position": 185,
-   "caption": "Library view with tabs, an empty reading list, and a prompt banner to start a list."
+   "caption": "Library view with tabs, an empty reading list, and a prompt banner to start a list.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppmczdrrr8gmwkadqp-sm-d0b53b19.webp",
    "position": 186,
-   "caption": "Library screen displaying a reading list collection card with story cover thumbnails."
+   "caption": "Library screen displaying a reading list collection card with story cover thumbnails.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppfr6jeywkes2xta1e-sm-c8965280.webp",
    "position": 187,
-   "caption": "Digest tab inside the library presenting daily highlights and article suggestions with a date dropdown."
+   "caption": "Digest tab inside the library presenting daily highlights and article suggestions with a date dropdown.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppssx799twerkm420z-sm-7e6970e5.webp",
    "position": 188,
-   "caption": "Highlighted tab displaying saved quotes and highlighted passages from reading history."
+   "caption": "Highlighted tab displaying saved quotes and highlighted passages from reading history.",
+   "types": [],
+   "elements": [
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp3f7kkwy9xqaq81ty-sm-4a014d95.webp",
    "position": 189,
-   "caption": "Creation form for a new list with title, description, and privacy toggle fields."
+   "caption": "Creation form for a new list with title, description, and privacy toggle fields.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppppds7be1b286cjvq-sm-81fc0941.webp",
    "position": 190,
-   "caption": "List creation form with a filled list name and active submit button."
+   "caption": "List creation form with a filled list name and active submit button.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppanwb6t7jjcckk559-sm-c8e7a012.webp",
    "position": 191,
-   "caption": "Library view displaying reading lists and saved collections in cards."
+   "caption": "Library view displaying reading lists and saved collections in cards.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp6th5jektdpn2fgy8-sm-2ca1ed50.webp",
    "position": 192,
-   "caption": "Empty state of a created list with an invitation to start browsing stories."
+   "caption": "Empty state of a created list with an invitation to start browsing stories.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp2yx8bemx1m1y3s4c-sm-85b1f1a9.webp",
    "position": 193,
-   "caption": "Curated list detail page with saved articles and option to add notes."
+   "caption": "Curated list detail page with saved articles and option to add notes.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp1jxhdmsttxrspx38-sm-a691e619.webp",
    "position": 194,
-   "caption": "List feed showing bookmarked articles with read times and publication details."
+   "caption": "List feed showing bookmarked articles with read times and publication details.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppk871np6vcr6wjvme-sm-1a57ce4f.webp",
    "position": 195,
-   "caption": "Reading list with an open popup menu showing options to add a note or remove an item."
+   "caption": "Reading list with an open popup menu showing options to add a note or remove an item.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppf2j2mrm6md152meq-sm-766f25e2.webp",
    "position": 196,
-   "caption": "Add note modal with an empty text field above a story preview card."
+   "caption": "Add note modal with an empty text field above a story preview card.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppetq53rfjzmms4w24-sm-84c3ac8a.webp",
    "position": 197,
-   "caption": "Add note modal with entered text and an active green Done button."
+   "caption": "Add note modal with entered text and an active green Done button.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppx0vd56ktd0rkaay0-sm-affce676.webp",
    "position": 198,
-   "caption": "Reading list showing a custom note displayed above a saved article."
+   "caption": "Reading list showing a custom note displayed above a saved article.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp1yr2kwzfcyg5ebzs-sm-d74626ea.webp",
    "position": 199,
-   "caption": "Reading list displaying a notification banner with an undo option after removing a story."
+   "caption": "Reading list displaying a notification banner with an undo option after removing a story.",
+   "types": [
+    "Acknowledgement and Success",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp5xea9wcx37ynm8zn-sm-4385ef04.webp",
    "position": 200,
-   "caption": "Reading list detail screen during offline download with a stop progress icon."
+   "caption": "Reading list detail screen during offline download with a stop progress icon.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp1n11rdz6tw5gdvd6-sm-7d2e4458.webp",
    "position": 201,
-   "caption": "Reading list detail screen with a completed download icon in the header."
+   "caption": "Reading list detail screen with a completed download icon in the header.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pprzrjdqcmjcrxeed9-sm-450470c4.webp",
    "position": 202,
-   "caption": "Reading list screen displaying an open options menu with list management choices."
+   "caption": "Reading list screen displaying an open options menu with list management choices.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp35g8tj21y569b8wn-sm-a46752d3.webp",
    "position": 203,
-   "caption": "Confirmation alert prompt asking to confirm making a reading list private."
+   "caption": "Confirmation alert prompt asking to confirm making a reading list private.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp2z42kttmt1htn85x-sm-9f2bb308.webp",
    "position": 204,
-   "caption": "Reading list page showing a dark toast notification indicating the list is now private."
+   "caption": "Reading list page showing a dark toast notification indicating the list is now private.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppwr5y7wzapgxszqx5-sm-41930bf3.webp",
    "position": 205,
-   "caption": "Reading list detail view showing saved articles with a lock icon indicating privacy."
+   "caption": "Reading list detail view showing saved articles with a lock icon indicating privacy.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppv7ar12tyc0e5w14s-sm-6738bd3b.webp",
    "position": 206,
-   "caption": "List editor screen showing story titles with drag handles for reordering."
+   "caption": "List editor screen showing story titles with drag handles for reordering.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp1pa0627dvp2cqfe3-sm-4fe5c6cf.webp",
    "position": 207,
-   "caption": "List editor screen with rearranged story order and a Done button."
+   "caption": "List editor screen with rearranged story order and a Done button.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp2bvw8j1pynjd8ej8-sm-b2188b86.webp",
    "position": 208,
-   "caption": "Reading list detail showing the updated order of saved articles."
+   "caption": "Reading list detail showing the updated order of saved articles.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp6js4vmvadd8jetyx-sm-6171ee04.webp",
    "position": 209,
-   "caption": "Confirmation sheet to delete a reading list, warning that it will be removed from the library."
+   "caption": "Confirmation sheet to delete a reading list, warning that it will be removed from the library.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp14cefz3t4tzx2acy-sm-2e11bc4f.webp",
    "position": 210,
-   "caption": "Library view displaying a confirmation toast notification after deleting a list."
+   "caption": "Library view displaying a confirmation toast notification after deleting a list.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppvsne5x94511bwh0q-sm-326b2875.webp",
    "position": 211,
-   "caption": "Digest history date selector with radio buttons listing recent daily digest dates."
+   "caption": "Digest history date selector with radio buttons listing recent daily digest dates.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp82e1wckqcrmwedy8-sm-d9c2923d.webp",
    "position": 212,
-   "caption": "Digest history date picker modal showing June 8 selected from recent dates."
+   "caption": "Digest history date picker modal showing June 8 selected from recent dates.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppe7x35qxen8x8sgbn-sm-9a01b069.webp",
    "position": 213,
-   "caption": "Library digest view displaying daily highlights and articles for a selected past date."
+   "caption": "Library digest view displaying daily highlights and articles for a selected past date.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp2hakj3x2b30398j9-sm-3dc35a9e.webp",
    "position": 214,
-   "caption": "Digest settings page with options for delivery frequency and push or email notifications."
+   "caption": "Digest settings page with options for delivery frequency and push or email notifications.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp6jnme23f3d5qs8ga-sm-8c187817.webp",
    "position": 215,
-   "caption": "Profile page on the Home tab showing an empty state with no published public stories yet."
+   "caption": "Profile page on the Home tab showing an empty state with no published public stories yet.",
+   "types": [
+    "My Account and Profile",
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppfx1xrnnhyxah0tej-sm-01869f77.webp",
    "position": 216,
-   "caption": "Profile page on the Home tab displaying a list of published stories with thumbnails."
+   "caption": "Profile page on the Home tab displaying a list of published stories with thumbnails.",
+   "types": [
+    "My Account and Profile",
+    "Social Feed"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pptnvsem8jswh16q5y-sm-c44fa8ae.webp",
    "position": 217,
-   "caption": "Profile page on the Reposts tab displaying reposted stories with preview cards."
+   "caption": "Profile page on the Reposts tab displaying reposted stories with preview cards.",
+   "types": [
+    "My Account and Profile",
+    "Social Feed"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pps2fgrbc4csdprtvc-sm-3847b298.webp",
    "position": 218,
-   "caption": "Profile page on the Activity tab listing user responses and comments on articles."
+   "caption": "Profile page on the Activity tab listing user responses and comments on articles.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp5ncs5ecz9wf7ym83-sm-0bbfcd00.webp",
    "position": 219,
-   "caption": "Profile page on the Lists tab showing created reading lists and story collections."
+   "caption": "Profile page on the Lists tab showing created reading lists and story collections.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp9m7t25v4qj9v5nk0-sm-f6d98049.webp",
    "position": 220,
-   "caption": "Profile page on the About tab displaying user bio and membership details."
+   "caption": "Profile page on the About tab displaying user bio and membership details.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppkj6d0b23k9karbq2-sm-fa28d973.webp",
    "position": 221,
-   "caption": "User profile screen with follower counts, stats and edit buttons, and an empty published stories section."
+   "caption": "User profile screen with follower counts, stats and edit buttons, and an empty published stories section.",
+   "types": [
+    "My Account and Profile",
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppdqwq94t31rmes8mr-sm-ede23852.webp",
    "position": 222,
-   "caption": "Story stats dashboard displaying monthly total views and reads alongside an interactive line chart."
+   "caption": "Story stats dashboard displaying monthly total views and reads alongside an interactive line chart.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pps6420ekrh6wzt2aj-sm-5033d3ab.webp",
    "position": 223,
-   "caption": "Story stats graph displaying specific view and read metrics for an inspected date point on the chart."
+   "caption": "Story stats graph displaying specific view and read metrics for an inspected date point on the chart.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppfzvg1zaz0jqxqxcn-sm-bf97bbef.webp",
    "position": 224,
-   "caption": "Story statistics page scrolled down to show lifetime metrics and individual story views and reads."
+   "caption": "Story statistics page scrolled down to show lifetime metrics and individual story views and reads.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppfyef8stnjv1bq68y-sm-428695f7.webp",
    "position": 225,
-   "caption": "Profile edit form with fields for photo, name, pronouns, and short bio."
+   "caption": "Profile edit form with fields for photo, name, pronouns, and short bio.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppbrb9vmrxgdg5q25e-sm-5592dcb8.webp",
    "position": 226,
-   "caption": "Action sheet overlay with options to take a photo or select from the photo library."
+   "caption": "Action sheet overlay with options to take a photo or select from the photo library.",
+   "types": [
+    "Action Option",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppmwmqxc7jf6pgkce3-sm-ea227ab3.webp",
    "position": 227,
-   "caption": "Profile editing form showing an updated avatar photo alongside text fields."
+   "caption": "Profile editing form showing an updated avatar photo alongside text fields.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppyr4g8kc293m5fz7d-sm-dc455d0e.webp",
    "position": 228,
-   "caption": "Profile editing form with filled name, pronoun tags, and short bio text."
+   "caption": "Profile editing form with filled name, pronoun tags, and short bio text.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppvprsm2a8ph0dhhtm-sm-e96153c5.webp",
    "position": 229,
-   "caption": "User profile screen showing follower stats, tabs, and published stories."
+   "caption": "User profile screen showing follower stats, tabs, and published stories.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp1vdec2s0aw7pa7y9-sm-eed14214.webp",
    "position": 230,
-   "caption": "User profile page on the About tab displaying bio and member join date."
+   "caption": "User profile page on the About tab displaying bio and member join date.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppqxj653gf1k43zqf2-sm-aa51088f.webp",
    "position": 231,
-   "caption": "Empty pronouns input field with counter and completion button."
+   "caption": "Empty pronouns input field with counter and completion button.",
+   "types": [
+    "Account Setup",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp97kdx4px3nrad8zd-sm-93071572.webp",
    "position": 232,
-   "caption": "Pronoun entry field displaying suggested pronoun options below."
+   "caption": "Pronoun entry field displaying suggested pronoun options below.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppenkfe20n18rksh8n-sm-0a5478bd.webp",
    "position": 233,
-   "caption": "Pronouns input field containing one selected tag and an entry prompt."
+   "caption": "Pronouns input field containing one selected tag and an entry prompt.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppqtja5pm5pwma4q6f-sm-61a34f47.webp",
    "position": 234,
-   "caption": "Pronouns input field with two selected pronoun tags and a counter."
+   "caption": "Pronouns input field with two selected pronoun tags and a counter.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp87gf8b71w9jatqdw-sm-73e448aa.webp",
    "position": 235,
-   "caption": "Edit profile screen with photo, name, pronoun tags, and bio fields."
+   "caption": "Edit profile screen with photo, name, pronoun tags, and bio fields.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp8mw5vpdd7d9za3c4-sm-6c1796ba.webp",
    "position": 236,
-   "caption": "User profile page displaying stats, profile actions, tabs, and published stories."
+   "caption": "User profile page displaying stats, profile actions, tabs, and published stories.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp0v5smftm3a4c83js-sm-73367847.webp",
    "position": 237,
-   "caption": "Settings menu with account, stats, configure Medium, and appearance toggles."
+   "caption": "Settings menu with account, stats, configure Medium, and appearance toggles.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppvc9s0hh4150zfbak-sm-6864c62d.webp",
    "position": 238,
-   "caption": "Lower section of settings showing social connections, legal links, and sign out."
+   "caption": "Lower section of settings showing social connections, legal links, and sign out.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppd3nnyr1ny4hyvknj-sm-eab77055.webp",
    "position": 239,
-   "caption": "Settings list with appearance options for system default, light, and dark modes."
+   "caption": "Settings list with appearance options for system default, light, and dark modes.",
+   "types": [
+    "Settings and Preferences",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp733err2gnsxdnt15-sm-f595949c.webp",
    "position": 240,
-   "caption": "Article feed showing curated reading recommendations with topic tabs and author details."
+   "caption": "Article feed showing curated reading recommendations with topic tabs and author details.",
+   "types": [
+    "Home",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp1ry3sgn9wnrc5wdt-sm-8683aa8f.webp",
    "position": 241,
-   "caption": "Explore screen with a search bar, topic filter chips, and trending stories list."
+   "caption": "Explore screen with a search bar, topic filter chips, and trending stories list.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppn29b6qztncf96j8h-sm-521ba46c.webp",
    "position": 242,
-   "caption": "User library showing saved reading lists with story counts and image previews."
+   "caption": "User library showing saved reading lists with story counts and image previews.",
+   "types": [
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp436raezzgg096yqf-sm-3a1efa06.webp",
    "position": 243,
-   "caption": "Saved highlights screen displaying highlighted quotes and source article links."
+   "caption": "Saved highlights screen displaying highlighted quotes and source article links.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pphnkstpdcpz2y9bkn-sm-9dab04d8.webp",
    "position": 244,
-   "caption": "Reading list detail view showing saved stories with notes and thumbnail images."
+   "caption": "Reading list detail view showing saved stories with notes and thumbnail images.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppbqhg3ep312625d3x-sm-85e0d8a5.webp",
    "position": 245,
-   "caption": "User profile screen showing bio details, follower counts, and published stories."
+   "caption": "User profile screen showing bio details, follower counts, and published stories.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppxmd3yb7mfteaytvp-sm-b82f0c60.webp",
    "position": 246,
-   "caption": "Push notification settings list with toggles and dropdown options."
+   "caption": "Push notification settings list with toggles and dropdown options.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppgtw0704w1q45ms2x-sm-6fc8af82.webp",
    "position": 247,
-   "caption": "Push notification settings list with some toggle switches turned off."
+   "caption": "Push notification settings list with some toggle switches turned off.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppqmfptthpfvmq0bk0-sm-0467666e.webp",
    "position": 248,
-   "caption": "Grid of custom app icon choices with an unlock banner at the bottom."
+   "caption": "Grid of custom app icon choices with an unlock banner at the bottom.",
+   "types": [
+    "Settings and Preferences",
+    "Edit",
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppm0hhpmfaj98vx5cx-sm-c2445d7a.webp",
    "position": 249,
-   "caption": "Settings menu with an open confirmation dialog to sign out."
+   "caption": "Settings menu with an open confirmation dialog to sign out.",
+   "types": [
+    "Settings and Preferences",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppgmesgxa12051kcmb-sm-d30b71c9.webp",
    "position": 250,
-   "caption": "Welcome and login screen featuring social signup options and sign in link."
+   "caption": "Welcome and login screen featuring social signup options and sign in link.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp0psekh0khhbwk7v9-sm-43cbd251.webp",
    "position": 251,
-   "caption": "Welcome screen with social sign-in options and an email login button."
+   "caption": "Welcome screen with social sign-in options and an email login button.",
+   "types": [
+    "Login"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp6zz7z6mfehrane12-sm-0951c274.webp",
    "position": 252,
-   "caption": "Email entry screen with an input field and a continue button."
+   "caption": "Email entry screen with an input field and a continue button.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppnzwvcygjk8bbaw9g-sm-ba5489f8.webp",
    "position": 253,
-   "caption": "Email entry screen with an input field and a continue button."
+   "caption": "Email entry screen with an input field and a continue button.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/pp7e7q59cgyc212ssp-sm-01d9dc8c.webp",
    "position": 254,
-   "caption": "Verification screen with six empty digit input boxes and a disabled validate button."
+   "caption": "Verification screen with six empty digit input boxes and a disabled validate button.",
+   "types": [
+    "Verification"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8997J2KDTTKYGET2YH2Y2P1/ppa95kd246bzgrs9yv-sm-dd16f849.webp",
    "position": 255,
-   "caption": "Verification screen with a six-digit code filled in and an active validate button."
+   "caption": "Verification screen with a six-digit code filled in and an active validate button.",
+   "types": [
+    "Verification"
+   ],
+   "elements": []
   }
  ]
 }

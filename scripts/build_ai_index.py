@@ -3,7 +3,8 @@
 Writes:
   data/designs.jsonl     one design per line, clean schema
   data/apps.jsonl        one app per line, with its screens
-  data/screens.jsonl     one app screen per line
+  data/screens.jsonl     one app screen per line, labelled with screen types and
+                         UI elements when data/screen_taxonomy.json names them
   data/taxonomy.json     sections -> categories -> counts
   data/tags.json         tag -> {count, ids}
   data/creators.json     creator -> {url, ids}
@@ -90,6 +91,17 @@ for r in csv.DictReader(open(P("output/apps.csv"))):
         "screen_topics": [t for t in topics if t],
         "pixlpin_url": r["url"], "screens": [],
     }
+# screen types and UI elements, from pixlpin's term ids (see build_screen_taxonomy.py)
+term_names = {}
+if os.path.exists(P("data/screen_taxonomy.json")):
+    tax = json.load(open(P("data/screen_taxonomy.json")))
+    term_names = {t["id"]: (group, t["name"]) for group in ("screens", "elements") for t in tax.get(group, [])}
+screen_terms = {}
+for name in os.listdir(P("output/app_screens")) if os.path.isdir(P("output/app_screens")) else []:
+    d = json.load(open(P("output/app_screens", name)))
+    for s in d["screens"]:
+        screen_terms[(d["slug"], s["position"])] = s.get("terms") or []
+
 screens = []
 for r in csv.DictReader(open(P("output/app_screens.csv"))):
     a, f = apps.get(r["app_url"]), local(r["image_url"])
@@ -97,6 +109,10 @@ for r in csv.DictReader(open(P("output/app_screens.csv"))):
         continue
     a["id"] = a["id"] or f.split("/")[2]
     s = {"file": f, "position": int(r["position"]), "caption": r["caption"]}
+    if term_names:
+        named = [term_names[t] for t in screen_terms.get((a["slug"], s["position"]), []) if t in term_names]
+        s["types"] = [n for g, n in named if g == "screens"]
+        s["elements"] = [n for g, n in named if g == "elements"]
     a["screens"].append(s)
     screens.append({"app_id": a["id"], "app": a["name"], **s})
 apps = sorted((a for a in apps.values() if a["screens"]), key=lambda a: a["name"].lower())

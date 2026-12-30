@@ -14,1237 +14,2603 @@
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp50pw1dsxw9fhshjv-lg-28ee32d0.webp",
    "position": 1,
-   "caption": "Landing screen with options to sign in or sign up via Google or email alongside feature previews."
+   "caption": "Landing screen with options to sign in or sign up via Google or email alongside feature previews.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppn4jjjk0rwjzcpgtb-lg-1b0c8482.webp",
    "position": 2,
-   "caption": "Email entry form to continue signing in or creating an account."
+   "caption": "Email entry form to continue signing in or creating an account.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pps5k0pzp48wfwaetw-lg-09372c46.webp",
    "position": 3,
-   "caption": "Email address filled in the authentication form ready for submission."
+   "caption": "Email address filled in the authentication form ready for submission.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppecf35034m3frv296-lg-42ba37ac.webp",
    "position": 4,
-   "caption": "Verification prompt stating a confirmation link has been emailed to the user."
+   "caption": "Verification prompt stating a confirmation link has been emailed to the user.",
+   "types": [
+    "Verification",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppas7vgv6xec6rr31j-lg-e1b99eaf.webp",
    "position": 5,
-   "caption": "Modal introducing Claude's interactive charts and diagrams feature."
+   "caption": "Modal introducing Claude's interactive charts and diagrams feature.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp3sx3pz3wx5h3fvpv-lg-6fd4ad23.webp",
    "position": 6,
-   "caption": "Chat view previewing an interactive compound interest calculator with a notification banner."
+   "caption": "Chat view previewing an interactive compound interest calculator with a notification banner.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Coach Marks"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppjv802xj5dpfre0w5-lg-f95ab169.webp",
    "position": 7,
-   "caption": "Chat conversation with an interactive compound interest line chart and parameter sliders."
+   "caption": "Chat conversation with an interactive compound interest line chart and parameter sliders.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppp7pt21261rx63gg7-lg-45b813e3.webp",
    "position": 8,
-   "caption": "Home screen greeting the user with a prompt box, topic suggestions, and a chat history sidebar."
+   "caption": "Home screen greeting the user with a prompt box, topic suggestions, and a chat history sidebar.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Text Field",
+    "Chip",
+    "Avatar",
+    "Logo",
+    "Side Navigation"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppg20ybcssmkyjkhg4-lg-7f28c259.webp",
    "position": 9,
-   "caption": "Plan comparison grid featuring Free, Pro, and Max tiers with annual billing selected."
+   "caption": "Plan comparison grid featuring Free, Pro, and Max tiers with annual billing selected.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp0v2ykbwjb2vw1bn2-lg-903a7835.webp",
    "position": 10,
-   "caption": "Plan comparison cards with monthly billing selected for the Pro tier."
+   "caption": "Plan comparison cards with monthly billing selected for the Pro tier.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Card",
+    "Divider"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppn2rktwm7w4strxzz-lg-f17d6209.webp",
    "position": 11,
-   "caption": "Pro plan checkout screen with billing interval selector, order summary, and customer details."
+   "caption": "Pro plan checkout screen with billing interval selector, order summary, and customer details.",
+   "types": [
+    "Checkout",
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Radio Button",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp2jzjr7cxtys36ey4-lg-a9dae4dc.webp",
    "position": 12,
-   "caption": "Payment checkout form with Stripe Link OTP prompt and credit card input fields."
+   "caption": "Payment checkout form with Stripe Link OTP prompt and credit card input fields.",
+   "types": [
+    "Checkout",
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppkmwrx64a2smttsdy-lg-c03989b0.webp",
    "position": 13,
-   "caption": "Payment form showing an address autocomplete dropdown menu."
+   "caption": "Payment form showing an address autocomplete dropdown menu.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppjd202393455anq8h-lg-7ec59093.webp",
    "position": 14,
-   "caption": "Payment form displaying populated address lines and a Link verification code section."
+   "caption": "Payment form displaying populated address lines and a Link verification code section.",
+   "types": [
+    "Checkout",
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppvc0fen2y8xbhvnw6-lg-ac9dece8.webp",
    "position": 15,
-   "caption": "Checkout form with email verification code inputs and a disabled Subscribe button."
+   "caption": "Checkout form with email verification code inputs and a disabled Subscribe button.",
+   "types": [
+    "Verification",
+    "Checkout"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp5rwagxkseyaebwkd-lg-ebb8a554.webp",
    "position": 16,
-   "caption": "Checkout form showing verified verification code and an active Subscribe button."
+   "caption": "Checkout form showing verified verification code and an active Subscribe button.",
+   "types": [
+    "Verification",
+    "Checkout",
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppxrcf0n973pghc2fm-lg-21190052.webp",
    "position": 17,
-   "caption": "Payment details form with an invalid card number error message."
+   "caption": "Payment details form with an invalid card number error message.",
+   "types": [
+    "Error",
+    "Checkout",
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppm07ekw2ths2964f1-lg-15bf85c7.webp",
    "position": 18,
-   "caption": "Payment checkout form with terms agreement checkbox checked."
+   "caption": "Payment checkout form with terms agreement checkbox checked.",
+   "types": [
+    "Error",
+    "Checkout",
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp8fn7zagnehhtf0mz-lg-6615a43e.webp",
    "position": 19,
-   "caption": "Checkout form showing a loading state while verifying card details."
+   "caption": "Checkout form showing a loading state while verifying card details.",
+   "types": [
+    "Loading",
+    "Checkout"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp2pn697gd1w783qgv-lg-baf9356a.webp",
    "position": 20,
-   "caption": "Welcome to Pro confirmation message overlaying billing settings."
+   "caption": "Welcome to Pro confirmation message overlaying billing settings.",
+   "types": [
+    "Acknowledgement and Success",
+    "Billing"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pppepg7ppy6bmzrpt7-sm-c2252280.webp",
    "position": 21,
-   "caption": "Feature announcement screen offering immediate access to Claude Code."
+   "caption": "Feature announcement screen offering immediate access to Claude Code.",
+   "types": [
+    "Feature Info",
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Button",
+    "Card",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp0mn8g20dtd8jmwmf-sm-a86bcc38.webp",
    "position": 22,
-   "caption": "Grid of testimonial tweet cards highlighting user builds and feedback."
+   "caption": "Grid of testimonial tweet cards highlighting user builds and feedback.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Badge",
+    "Card",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppm3g941eszctvq6zs-sm-31dff046.webp",
    "position": 23,
-   "caption": "Main AI chat interface with prompt input field, suggestion chips, and sidebar."
+   "caption": "Main AI chat interface with prompt input field, suggestion chips, and sidebar.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppmegpymtm1wxnynwr-sm-2edaa30c.webp",
    "position": 24,
-   "caption": "Home chat prompt entry with a welcome heading and model selection options."
+   "caption": "Home chat prompt entry with a welcome heading and model selection options.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppzdzf9eec4zacqe2t-sm-7b04ef36.webp",
    "position": 25,
-   "caption": "Chat input with an open attachment dropdown menu displaying file and tool options."
+   "caption": "Chat input with an open attachment dropdown menu displaying file and tool options.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp0v4mb6jgv12dgtmb-sm-aed0aad6.webp",
    "position": 26,
-   "caption": "Chat input box showing an attached thumbnail image alongside typed text."
+   "caption": "Chat input box showing an attached thumbnail image alongside typed text.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp1tnv65qjd2y2b31x-sm-c3006fb5.webp",
    "position": 27,
-   "caption": "Chat input displaying an open model selector menu with thinking toggles and options."
+   "caption": "Chat input displaying an open model selector menu with thinking toggles and options.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppv6akvs1jvgn1esyr-sm-b60e766b.webp",
    "position": 28,
-   "caption": "Prompt input ready to submit with an attached photo and selected Haiku model."
+   "caption": "Prompt input ready to submit with an attached photo and selected Haiku model.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp6kjpyamq0czzkxv3-sm-3670acd2.webp",
    "position": 29,
-   "caption": "Chat thread showing sent image prompt while generating an AI response."
+   "caption": "Chat thread showing sent image prompt while generating an AI response.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pppxxk7e4k5wnte7rt-sm-81b709fe.webp",
    "position": 30,
-   "caption": "Chat thread displaying an image analysis response with a markdown table and notification banner."
+   "caption": "Chat thread displaying an image analysis response with a markdown table and notification banner.",
+   "types": [],
+   "elements": [
+    "Banner",
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp05kvhwkzyfcw8vtc-sm-b0b62bb9.webp",
    "position": 31,
-   "caption": "Completed visual analysis response in a chat session with rating actions and follow-up input."
+   "caption": "Completed visual analysis response in a chat session with rating actions and follow-up input.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp6v1xrhhmqp33nka0-sm-00e351f6.webp",
    "position": 32,
-   "caption": "AI chat home screen with an expanded action menu showing an option to add to a project."
+   "caption": "AI chat home screen with an expanded action menu showing an option to add to a project.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppskqs2sg90t5n8z7k-sm-562bae92.webp",
    "position": 33,
-   "caption": "Modal dialog with empty text fields for naming and describing a new project."
+   "caption": "Modal dialog with empty text fields for naming and describing a new project.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pph0tm7zd7h0e3b0f0-sm-d2fd493e.webp",
    "position": 34,
-   "caption": "Create project dialog with filled-in project name and description fields."
+   "caption": "Create project dialog with filled-in project name and description fields.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp3fjcex2yzek2fgx8-sm-9ad42a17.webp",
    "position": 35,
-   "caption": "AI prompt input with a selected project badge inside the chat box."
+   "caption": "AI prompt input with a selected project badge inside the chat box.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp2v3b4bt0mfv1rabg-sm-50fdb4eb.webp",
    "position": 36,
-   "caption": "Modal directory of connectors and integrations displayed in cards with a search bar."
+   "caption": "Modal directory of connectors and integrations displayed in cards with a search bar.",
+   "types": [
+    "Settings and Preferences",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Search Bar",
+    "Card",
+    "Dialog",
+    "Avatar",
+    "Grid List"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pprbef53qy92bsq4bc-sm-2b76272c.webp",
    "position": 37,
-   "caption": "Search results in the connectors directory modal filtered for a Slack integration."
+   "caption": "Search results in the connectors directory modal filtered for a Slack integration.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp6mgcm8z05dm32358-sm-3c474abb.webp",
    "position": 38,
-   "caption": "Third-party authorization screen requesting permissions for Slack workspace access."
+   "caption": "Third-party authorization screen requesting permissions for Slack workspace access.",
+   "types": [
+    "Confirmation",
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pph99z9h9z1be1evf8-sm-7126b1ad.webp",
    "position": 39,
-   "caption": "Home screen with a chat input box and a toast banner confirming connection to Slack."
+   "caption": "Home screen with a chat input box and a toast banner confirming connection to Slack.",
+   "types": [
+    "Acknowledgement and Success",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppt9qbycs1pr4ch0tr-sm-ca999dd1.webp",
    "position": 40,
-   "caption": "Home screen showing a welcome greeting, an empty prompt input box, and side navigation."
+   "caption": "Home screen showing a welcome greeting, an empty prompt input box, and side navigation.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppp6naz47xtmmd6mzh-sm-cec0042e.webp",
    "position": 41,
-   "caption": "Connectors directory modal with an open filter menu showing connector types and categories."
+   "caption": "Connectors directory modal with an open filter menu showing connector types and categories.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dialog",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp0wgydpy0ecdsvgkt-sm-18002eae.webp",
    "position": 42,
-   "caption": "Connectors directory modal with the interactive filter option selected in a dropdown menu."
+   "caption": "Connectors directory modal with the interactive filter option selected in a dropdown menu.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dialog",
+    "Dropdown Menu",
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppy6tbhmyxhjd8p1m3-sm-025e05ff.webp",
    "position": 43,
-   "caption": "Connectors directory modal with an open sorting dropdown menu showing sorting options."
+   "caption": "Connectors directory modal with an open sorting dropdown menu showing sorting options.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dialog",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppcrjhynxzjdxk18tj-sm-467ddd2b.webp",
    "position": 44,
-   "caption": "Connectors directory modal displaying alphabetically sorted integration cards."
+   "caption": "Connectors directory modal displaying alphabetically sorted integration cards.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp15gg4s4w807qf31e-sm-63a6c258.webp",
    "position": 45,
-   "caption": "AI assistant home screen with a prompt input box for analyzing Slack chat."
+   "caption": "AI assistant home screen with a prompt input box for analyzing Slack chat.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp41cwjft4znsp86m7-sm-7d012ebf.webp",
    "position": 46,
-   "caption": "AI conversation displaying Slack connection details and an action options card."
+   "caption": "AI conversation displaying Slack connection details and an action options card.",
+   "types": [
+    "Action Option",
+    "Quiz"
+   ],
+   "elements": [
+    "Pagination"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppzwqz9g2ggjyvfcx8-sm-1e9fac62.webp",
    "position": 47,
-   "caption": "AI chat conversation showing Slack integration findings and troubleshooting tips."
+   "caption": "AI chat conversation showing Slack integration findings and troubleshooting tips.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppnfrc1f3j4vcrmp50-sm-c3b39863.webp",
    "position": 48,
-   "caption": "Chat prompt area on the home screen with an expanded menu showing style choices."
+   "caption": "Chat prompt area on the home screen with an expanded menu showing style choices.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppz124sm0c1ewwyrvj-sm-2f2073a3.webp",
    "position": 49,
-   "caption": "Modal dialog listing preset writing styles with a button to create a custom style."
+   "caption": "Modal dialog listing preset writing styles with a button to create a custom style.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Stacked List",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp3erxjkksahrfqz7y-sm-3c413f5b.webp",
    "position": 50,
-   "caption": "Modal dialog offering options to upload a writing sample or describe a style."
+   "caption": "Modal dialog offering options to upload a writing sample or describe a style.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pppep2fzzd7vqnqhwr-sm-80bf92b2.webp",
    "position": 51,
-   "caption": "Modal dialog with an open dropdown menu to upload from device or paste text."
+   "caption": "Modal dialog with an open dropdown menu to upload from device or paste text.",
+   "types": [],
+   "elements": [
+    "Dialog",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppnzs8g64qjxvzstnw-sm-341889ee.webp",
    "position": 52,
-   "caption": "Loading modal displaying an illustration and status indicating writing analysis."
+   "caption": "Loading modal displaying an illustration and status indicating writing analysis.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppb7j532yf9es0qwg3-sm-bda66c98.webp",
    "position": 53,
-   "caption": "Modal showing the generated custom style summary with options to edit or preview."
+   "caption": "Modal showing the generated custom style summary with options to edit or preview.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppfdvepxrwznjyn1sg-sm-f451df8a.webp",
    "position": 54,
-   "caption": "Modal to edit a custom style with prompt suggestions and an instructions input box."
+   "caption": "Modal to edit a custom style with prompt suggestions and an instructions input box.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pphvmryd75ngn1c52g-sm-7693fc85.webp",
    "position": 55,
-   "caption": "Modal for editing custom style with a refinement instruction entered in the input."
+   "caption": "Modal for editing custom style with a refinement instruction entered in the input.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppw5v1zf2czj3ytr7d-sm-89f5e928.webp",
    "position": 56,
-   "caption": "Modal dialog to edit and refine a custom response style with chat input and preview tags."
+   "caption": "Modal dialog to edit and refine a custom response style with chat input and preview tags.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppdpwp5mxvg6zj3576-sm-3ef51a01.webp",
    "position": 57,
-   "caption": "Modal dialog showing a summary of a custom response style with an option to preview examples."
+   "caption": "Modal dialog showing a summary of a custom response style with an option to preview examples.",
+   "types": [
+    "Settings and Preferences",
+    "Action Option"
+   ],
+   "elements": [
+    "Badge",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp0ed3ct1rd7vk9d5v-sm-ec8fc622.webp",
    "position": 58,
-   "caption": "Home chat view with a welcome greeting, prompt input box, and collapsible sidebar."
+   "caption": "Home chat view with a welcome greeting, prompt input box, and collapsible sidebar.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppx7xzn56b2ved23mz-sm-adb7d2db.webp",
    "position": 59,
-   "caption": "Modal dialog displaying preset response styles with drag handles and a button to create custom styles."
+   "caption": "Modal dialog displaying preset response styles with drag handles and a button to create custom styles.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppv6rsy84pc8a3fjb8-sm-ff95ed76.webp",
    "position": 60,
-   "caption": "Modal dialog showing reorderable style presets with grab handles on each item."
+   "caption": "Modal dialog showing reorderable style presets with grab handles on each item.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppffq32p4dm72yqv4f-sm-32154306.webp",
    "position": 61,
-   "caption": "Custom style detail modal with an open options menu showing rename, delete, and manual edit actions."
+   "caption": "Custom style detail modal with an open options menu showing rename, delete, and manual edit actions.",
+   "types": [
+    "Settings and Preferences",
+    "Action Option"
+   ],
+   "elements": [
+    "Dialog",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp9cg48300hvebyts5-sm-b0c32108.webp",
    "position": 62,
-   "caption": "Custom style modal with an editable title input field and a confirmation button."
+   "caption": "Custom style modal with an editable title input field and a confirmation button.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppmb7vhrvg1n3a8676-sm-a36c9a7f.webp",
    "position": 63,
-   "caption": "Style details dialog showing a newly entered style name in the editable text field."
+   "caption": "Style details dialog showing a newly entered style name in the editable text field.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pppj4zcb5t44ajryyr-sm-7b023684.webp",
    "position": 64,
-   "caption": "Style details dialog displaying style summary card, preview prompts, and action buttons."
+   "caption": "Style details dialog displaying style summary card, preview prompts, and action buttons.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pphez6jx2kw5tkerb6-sm-99714855.webp",
    "position": 65,
-   "caption": "Modal dialog listing preset writing styles with an option to create a custom style."
+   "caption": "Modal dialog listing preset writing styles with an option to create a custom style.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppj2w5dk1bbrx7q5b3-sm-81dd0bf6.webp",
    "position": 66,
-   "caption": "AI chat view showing analysis results, response controls, and a prompt reply input bar."
+   "caption": "AI chat view showing analysis results, response controls, and a prompt reply input bar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppcn00snv4peg7wmef-sm-0d15ae7e.webp",
    "position": 67,
-   "caption": "Feedback dialog over an AI chat response with an optional detail input field."
+   "caption": "Feedback dialog over an AI chat response with an optional detail input field.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppv4fsa7gt7xm1386d-sm-a5aeecd7.webp",
    "position": 68,
-   "caption": "Feedback dialog with text entered into the optional comment field."
+   "caption": "Feedback dialog with text entered into the optional comment field.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pphz104wswx671x047-sm-bc5d277c.webp",
    "position": 69,
-   "caption": "AI conversation thread showing formatted text analysis and a prompt input box."
+   "caption": "AI conversation thread showing formatted text analysis and a prompt input box.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppqdwhjh56vjmmw345-sm-d16f3589.webp",
    "position": 70,
-   "caption": "Share modal offering privacy options before generating a public link."
+   "caption": "Share modal offering privacy options before generating a public link.",
+   "types": [
+    "Share"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppv0g36zzp72y5r4az-sm-896f9472.webp",
    "position": 71,
-   "caption": "Share modal displaying the generated URL and a copy button."
+   "caption": "Share modal displaying the generated URL and a copy button.",
+   "types": [
+    "Share"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp1082b5kgrfprng0b-sm-2a09eafa.webp",
    "position": 72,
-   "caption": "Share modal with confirmation that the public link was copied to clipboard."
+   "caption": "Share modal with confirmation that the public link was copied to clipboard.",
+   "types": [
+    "Acknowledgement and Success",
+    "Share"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp5vwe00ddgdznwdfs-sm-cf3a6212.webp",
    "position": 73,
-   "caption": "Sidebar with an open context menu for an existing chat item."
+   "caption": "Sidebar with an open context menu for an existing chat item.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pper5zkvw2s0s0f8fv-sm-839b1a45.webp",
    "position": 74,
-   "caption": "Chat view showing a starred section in the left sidebar navigation."
+   "caption": "Chat view showing a starred section in the left sidebar navigation.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppey45q2b00bgy7hnn-sm-b2b57d93.webp",
    "position": 75,
-   "caption": "Floating search modal displaying recent chats and projects over the workspace view."
+   "caption": "Floating search modal displaying recent chats and projects over the workspace view.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppwab5jbnj9h9j579f-sm-6bcf2424.webp",
    "position": 76,
-   "caption": "Search modal showing filtered project results for the query \"image\"."
+   "caption": "Search modal showing filtered project results for the query \"image\".",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp6yhe3wbxyk7tpzsx-sm-4e975a55.webp",
    "position": 77,
-   "caption": "Project workspace view with a chat input prompt and side sections for instructions and files."
+   "caption": "Project workspace view with a chat input prompt and side sections for instructions and files.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppngs21rwxcgwjzz4j-sm-ee1d7123.webp",
    "position": 78,
-   "caption": "Customization landing screen with cards for connecting apps and creating skills."
+   "caption": "Customization landing screen with cards for connecting apps and creating skills.",
+   "types": [
+    "Settings and Preferences",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp10tq34631p7tpt2t-sm-aceae2e4.webp",
    "position": 79,
-   "caption": "Skills setup screen with an alert banner to enable code execution and file creation."
+   "caption": "Skills setup screen with an alert banner to enable code execution and file creation.",
+   "types": [
+    "Settings and Preferences",
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppj7fht0z8v6nhj2qj-sm-6aa55e4e.webp",
    "position": 80,
-   "caption": "Multi-pane skills manager showing a file tree directory and rendered markdown documentation."
+   "caption": "Multi-pane skills manager showing a file tree directory and rendered markdown documentation.",
+   "types": [
+    "Settings and Preferences",
+    "Multi-Column Layout"
+   ],
+   "elements": [
+    "Tab",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppp077kqtch5s0nx68-sm-ddac866a.webp",
    "position": 81,
-   "caption": "Connectors settings page detailing Figma integration and tool permission options."
+   "caption": "Connectors settings page detailing Figma integration and tool permission options.",
+   "types": [
+    "Settings and Preferences",
+    "Multi-Column Layout"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp3xsszmt6rw7x8239-sm-71405a3e.webp",
    "position": 82,
-   "caption": "Code view of a skill file with numbered source code and frontmatter metadata."
+   "caption": "Code view of a skill file with numbered source code and frontmatter metadata.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppmwghy4gje0cds187-sm-13385f77.webp",
    "position": 83,
-   "caption": "Custom skill details with file navigation tree, metadata, and an action menu."
+   "caption": "Custom skill details with file navigation tree, metadata, and an action menu.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppn43kerqh32jkdsc0-sm-94e908aa.webp",
    "position": 84,
-   "caption": "Confirmation dialog prompting to uninstall a custom skill from the personal list."
+   "caption": "Confirmation dialog prompting to uninstall a custom skill from the personal list.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pppf0ts6q80p7npz35-sm-33c378ef.webp",
    "position": 85,
-   "caption": "Skill detail view showing instructions and metadata for a personal skill."
+   "caption": "Skill detail view showing instructions and metadata for a personal skill.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp35q9pv93v9j7qaq7-sm-d7cea291.webp",
    "position": 86,
-   "caption": "Skills management screen with an open add menu showing options to browse or create."
+   "caption": "Skills management screen with an open add menu showing options to browse or create.",
+   "types": [
+    "Settings and Preferences",
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp03wz3xmg4ntxvk0v-sm-8b85232c.webp",
    "position": 87,
-   "caption": "Nested dropdown menu displaying methods to create a new skill."
+   "caption": "Nested dropdown menu displaying methods to create a new skill.",
+   "types": [
+    "Settings and Preferences",
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp49nfje94xr3n5kh8-sm-3fa8ab88.webp",
    "position": 88,
-   "caption": "Modal form to write skill instructions with inputs for name, description, and prompts."
+   "caption": "Modal form to write skill instructions with inputs for name, description, and prompts.",
+   "types": [],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp516na8jhc6s29e24-sm-7d2c4d0b.webp",
    "position": 89,
-   "caption": "Completed modal form with skill name, description, and detailed instruction text."
+   "caption": "Completed modal form with skill name, description, and detailed instruction text.",
+   "types": [],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp2ys3sjhzgay6cfxc-sm-e1b57e6f.webp",
    "position": 90,
-   "caption": "Skills dashboard showing a success toast notification after creating a new skill."
+   "caption": "Skills dashboard showing a success toast notification after creating a new skill.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppbqh52q83rn7rcf1b-sm-0ba30117.webp",
    "position": 91,
-   "caption": "Upload modal overlaying a skills customization workspace with drag and drop file upload."
+   "caption": "Upload modal overlaying a skills customization workspace with drag and drop file upload.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog",
+    "Link"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp85sb1nvvy6n4qpc9-sm-97300685.webp",
    "position": 92,
-   "caption": "Upload modal showing an error alert indicating the skill name is already in use."
+   "caption": "Upload modal showing an error alert indicating the skill name is already in use.",
+   "types": [
+    "Error"
+   ],
+   "elements": [
+    "Banner",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppxx9wvpy4q0mzqeax-sm-418a1080.webp",
    "position": 93,
-   "caption": "Confirmation dialog asking to disconnect Figma integration in connectors settings."
+   "caption": "Confirmation dialog asking to disconnect Figma integration in connectors settings.",
+   "types": [
+    "Settings and Preferences",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppnrfy4djkm15daysc-sm-45d00abd.webp",
    "position": 94,
-   "caption": "Empty state view for disconnected Figma connector with a connect button."
+   "caption": "Empty state view for disconnected Figma connector with a connect button.",
+   "types": [
+    "Settings and Preferences",
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppxd8kc1yynt0a19e7-sm-066f24b8.webp",
    "position": 95,
-   "caption": "List of recent chat conversations with a search bar and a new chat button."
+   "caption": "List of recent chat conversations with a search bar and a new chat button.",
+   "types": [
+    "Home",
+    "Date and Time"
+   ],
+   "elements": [
+    "Search Bar",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp7ct3hsemj0g8j2fh-sm-df09c7e1.webp",
    "position": 96,
-   "caption": "Chat list page with multi-select checkboxes, search bar, and sidebar navigation."
+   "caption": "Chat list page with multi-select checkboxes, search bar, and sidebar navigation.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppf0346zddxdeszewe-sm-9b04ae81.webp",
    "position": 97,
-   "caption": "Chat list with one conversation selected and bulk action icons visible."
+   "caption": "Chat list with one conversation selected and bulk action icons visible.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppbebewcee14rms5k2-sm-2211ea8f.webp",
    "position": 98,
-   "caption": "Modal dialog to select a project destination for moving the selected chat."
+   "caption": "Modal dialog to select a project destination for moving the selected chat.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp5nz78907ygzhgq1s-sm-0e6fa39b.webp",
    "position": 99,
-   "caption": "Chat list showing a confirmation toast after moving a chat to a project."
+   "caption": "Chat list showing a confirmation toast after moving a chat to a project.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppqj3d44pjg055wz23-sm-a33fe6dc.webp",
    "position": 100,
-   "caption": "Confirmation dialog asking to permanently delete a selected chat."
+   "caption": "Confirmation dialog asking to permanently delete a selected chat.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppv4hvjp5x4m6c10p7-sm-8f6d9ccd.webp",
    "position": 101,
-   "caption": "Chat list with a toast notification confirming a chat has been deleted."
+   "caption": "Chat list with a toast notification confirming a chat has been deleted.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppc0v19zss74bvst6m-sm-094fc7ca.webp",
    "position": 102,
-   "caption": "Projects dashboard displaying project cards, search, and sort options."
+   "caption": "Projects dashboard displaying project cards, search, and sort options.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppzqprs741xwybbm85-sm-133bae34.webp",
    "position": 103,
-   "caption": "Project creation form with input fields for project name and objective."
+   "caption": "Project creation form with input fields for project name and objective.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppryytdwjby7c1q261-sm-84ab128a.webp",
    "position": 104,
-   "caption": "Project creation form with the project name entered as Design."
+   "caption": "Project creation form with the project name entered as Design.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppaw9nb6wfksr2g0mv-sm-6da96e25.webp",
    "position": 105,
-   "caption": "Empty project workspace with an AI chat prompt box, instructions, and files panel."
+   "caption": "Empty project workspace with an AI chat prompt box, instructions, and files panel.",
+   "types": [
+    "Empty State",
+    "Dashboard",
+    "Multi-Column Layout"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp14k5f4an3v862xv2-sm-cb3d0de4.webp",
    "position": 106,
-   "caption": "Project workspace showing a conversation list and AI chat prompt."
+   "caption": "Project workspace showing a conversation list and AI chat prompt.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppb1v2wyvfwgn6m4z7-sm-46e9374a.webp",
    "position": 107,
-   "caption": "Project workspace with an open dropdown menu showing edit, archive, and delete options."
+   "caption": "Project workspace with an open dropdown menu showing edit, archive, and delete options.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppx1tjnk0mp0ydeyy1-sm-b8ca7662.webp",
    "position": 108,
-   "caption": "Archive confirmation dialog asking whether to archive the project."
+   "caption": "Archive confirmation dialog asking whether to archive the project.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pph4djjxv5xhbv00jm-sm-fa418eaf.webp",
    "position": 109,
-   "caption": "Project workspace view with instruction details and attached files."
+   "caption": "Project workspace view with instruction details and attached files.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp6w9ezawz09c9m8eg-sm-e5b0900e.webp",
    "position": 110,
-   "caption": "Project workspace with a starred indicator and the project added to Starred in the sidebar."
+   "caption": "Project workspace with a starred indicator and the project added to Starred in the sidebar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppf1cmwja1syq5ce8c-sm-d32fee4d.webp",
    "position": 111,
-   "caption": "Dialog overlay to set project instructions for custom AI chats."
+   "caption": "Dialog overlay to set project instructions for custom AI chats.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pptxdkt1r5n8n1x8zc-sm-8c8c26b3.webp",
    "position": 112,
-   "caption": "Text area dialog for entering customized project instructions."
+   "caption": "Text area dialog for entering customized project instructions.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp3830dxte7hmac57y-sm-46198306.webp",
    "position": 113,
-   "caption": "Project overview dashboard with saved instructions and file upload placeholder."
+   "caption": "Project overview dashboard with saved instructions and file upload placeholder.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppt3a4cbaeq9tpspcf-sm-1310a294.webp",
    "position": 114,
-   "caption": "Project view showing an open dropdown menu to upload files and media."
+   "caption": "Project view showing an open dropdown menu to upload files and media.",
+   "types": [
+    "Action Option",
+    "Dashboard"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp5zzww167b0s7y5dh-sm-739d969b.webp",
    "position": 115,
-   "caption": "Project overview displaying an uploaded image file card."
+   "caption": "Project overview displaying an uploaded image file card.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppgwtmdhv6khg5057e-sm-55560cdf.webp",
    "position": 116,
-   "caption": "Gallery grid of inspirational artifact templates and prototypes."
+   "caption": "Gallery grid of inspirational artifact templates and prototypes.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Tab",
+    "Card",
+    "Chip",
+    "Grid List"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppbyd9j7knm6wcpxqt-sm-1f59688b.webp",
    "position": 117,
-   "caption": "Artifacts inspiration directory filtered by category with sample preview cards."
+   "caption": "Artifacts inspiration directory filtered by category with sample preview cards.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppv60dth82xb7d9a68-sm-6779b44f.webp",
    "position": 118,
-   "caption": "Personal artifacts list showing saved interactive apps."
+   "caption": "Personal artifacts list showing saved interactive apps.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppw86a02j54y8pngan-sm-c12bddf7.webp",
    "position": 119,
-   "caption": "Artifact category selection grid with side navigation menu."
+   "caption": "Artifact category selection grid with side navigation menu.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppskngxcmkgskwbqs0-sm-0919ae23.webp",
    "position": 120,
-   "caption": "Chat interface with creative project questions and artifact options."
+   "caption": "Chat interface with creative project questions and artifact options.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppd1280kycbk52kk1j-sm-19679503.webp",
    "position": 121,
-   "caption": "Chat interface with answers filled into the prompt text field."
+   "caption": "Chat interface with answers filled into the prompt text field.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppznn9qkrmtzn1bwtv-sm-7a885b2b.webp",
    "position": 122,
-   "caption": "Split view with chat conversation on the left and interactive artifact preview on the right."
+   "caption": "Split view with chat conversation on the left and interactive artifact preview on the right.",
+   "types": [
+    "Multi-Column Layout"
+   ],
+   "elements": [
+    "Banner",
+    "Side Navigation",
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppe5d83y6zfvwk96qz-sm-a1620e24.webp",
    "position": 123,
-   "caption": "Interactive kana practice artifact preview with a drawn character on canvas."
+   "caption": "Interactive kana practice artifact preview with a drawn character on canvas.",
+   "types": [
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppkhenzg7tp1ywejcf-sm-2e7460c6.webp",
    "position": 124,
-   "caption": "Interactive kana practice artifact showing updated character and practice count."
+   "caption": "Interactive kana practice artifact showing updated character and practice count.",
+   "types": [
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp7dfdadygzqe9fy9z-sm-b6460927.webp",
    "position": 125,
-   "caption": "Split screen showing chat conversation and HTML source code for the generated artifact."
+   "caption": "Split screen showing chat conversation and HTML source code for the generated artifact.",
+   "types": [
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppd8yex9ez9pd7gczv-sm-017b5d59.webp",
    "position": 126,
-   "caption": "Modal dialog confirming publication of an interactive artifact with a preview thumbnail and policy note."
+   "caption": "Modal dialog confirming publication of an interactive artifact with a preview thumbnail and policy note.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp8mx9vvfys7e3gbfa-sm-5d1ec8f4.webp",
    "position": 127,
-   "caption": "Modal dialog showing published artifact details with a shareable URL, copy button, and embed option."
+   "caption": "Modal dialog showing published artifact details with a shareable URL, copy button, and embed option.",
+   "types": [
+    "Acknowledgement and Success",
+    "Share"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp9p5wfdvz3qz9e1kt-sm-64ed18c8.webp",
    "position": 128,
-   "caption": "Modal dialog displaying a copied link confirmation for a published artifact."
+   "caption": "Modal dialog displaying a copied link confirmation for a published artifact.",
+   "types": [
+    "Acknowledgement and Success",
+    "Share"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppggrzxfrxhkmbs3hk-sm-e6feeddc.webp",
    "position": 129,
-   "caption": "Artifact detail page displaying metadata, a live interactive card preview, and a customize button."
+   "caption": "Artifact detail page displaying metadata, a live interactive card preview, and a customize button.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppkrdgq2mzebqbhpdw-sm-45560992.webp",
    "position": 130,
-   "caption": "Split workspace with customization chat instructions on the left and a live flashcard widget on the right."
+   "caption": "Split workspace with customization chat instructions on the left and a live flashcard widget on the right.",
+   "types": [
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppe6qbx2ha2epywq9q-sm-22f62873.webp",
    "position": 131,
-   "caption": "Interactive flashcard generator artifact displaying a topic input form on a blue background."
+   "caption": "Interactive flashcard generator artifact displaying a topic input form on a blue background.",
+   "types": [],
+   "elements": [
+    "Text Field",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp2n0ahc2k83qtak14-sm-23573458.webp",
    "position": 132,
-   "caption": "Interactive flashcard generator with filled topic text ready to generate flashcards."
+   "caption": "Interactive flashcard generator with filled topic text ready to generate flashcards.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppy9ejgkq50fcb6zry-sm-6c597272.webp",
    "position": 133,
-   "caption": "Interactive flashcard widget with paste text mode active and copied link status in the top bar."
+   "caption": "Interactive flashcard widget with paste text mode active and copied link status in the top bar.",
+   "types": [
+    "Share"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp6ah3jr74mc8xxx8x-sm-7407d86e.webp",
    "position": 134,
-   "caption": "Modal dialog to report an artifact with a reason selector."
+   "caption": "Modal dialog to report an artifact with a reason selector.",
+   "types": [
+    "Flag and Report"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppqr0xj2c133t8wm0d-sm-a2d09d18.webp",
    "position": 135,
-   "caption": "Open dropdown menu displaying available reasons for reporting an artifact."
+   "caption": "Open dropdown menu displaying available reasons for reporting an artifact.",
+   "types": [
+    "Select",
+    "Flag and Report"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pppcyfye1ktgn9nsgz-sm-4a807074.webp",
    "position": 136,
-   "caption": "Report artifact dialog displaying optional fields for user name, email, and description."
+   "caption": "Report artifact dialog displaying optional fields for user name, email, and description.",
+   "types": [
+    "Flag and Report"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp2qmt0cdyrsjvjks2-sm-daa4090a.webp",
    "position": 137,
-   "caption": "Report artifact form with a name entered into the text field and submit button."
+   "caption": "Report artifact form with a name entered into the text field and submit button.",
+   "types": [
+    "Flag and Report"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppdbwmstqb3spdahyq-sm-af33867c.webp",
    "position": 138,
-   "caption": "Coding assistant view with project sidebar and a prompt input box for starting a session."
+   "caption": "Coding assistant view with project sidebar and a prompt input box for starting a session.",
+   "types": [],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp07hg4966krt1wfh5-sm-682aa6fc.webp",
    "position": 139,
-   "caption": "Coding chat conversation showing git status, terminal command results, and reply field."
+   "caption": "Coding chat conversation showing git status, terminal command results, and reply field.",
+   "types": [],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppejh5p0rsfgwn2h2w-sm-36a92021.webp",
    "position": 140,
-   "caption": "Three option cards presenting ways to use the coding agent across terminal, IDE, and web."
+   "caption": "Three option cards presenting ways to use the coding agent across terminal, IDE, and web.",
+   "types": [
+    "Feature Info",
+    "Select"
+   ],
+   "elements": [
+    "Badge",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppebqrsy4hx1myxw58-sm-7ff8da89.webp",
    "position": 141,
-   "caption": "Introduction to cloud-based coding with key benefits and a button to get started."
+   "caption": "Introduction to cloud-based coding with key benefits and a button to get started.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp6vb8bdh05y30r1x4-sm-73441000.webp",
    "position": 142,
-   "caption": "Instructions and terminal mockup illustrating how to run a setup command."
+   "caption": "Instructions and terminal mockup illustrating how to run a setup command.",
+   "types": [
+    "Account Setup",
+    "Guided Tour and Tutorial"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppnx6bgy037878bj6c-sm-d662b748.webp",
    "position": 143,
-   "caption": "Choice between connecting repositories via personal access token or GitHub sign in."
+   "caption": "Choice between connecting repositories via personal access token or GitHub sign in.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppqejtfqg82j0mtdtz-sm-24d7208e.webp",
    "position": 144,
-   "caption": "GitHub OAuth authorization page requesting permissions to verify identity and access resources."
+   "caption": "GitHub OAuth authorization page requesting permissions to verify identity and access resources.",
+   "types": [
+    "Verification",
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppm48jh1qejn7amc75-sm-42f4202a.webp",
    "position": 145,
-   "caption": "Main coding workspace with a prompt input, repository selector, and integration shortcuts."
+   "caption": "Main coding workspace with a prompt input, repository selector, and integration shortcuts.",
+   "types": [],
+   "elements": [
+    "Text Field",
+    "Side Navigation"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppkj7jtx1ev4gnc0pj-sm-480a318e.webp",
    "position": 146,
-   "caption": "Code assistant start screen with a prompt input box, repository picker, and integration tiles."
+   "caption": "Code assistant start screen with a prompt input box, repository picker, and integration tiles.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppap418nj2djpskaff-sm-81133c50.webp",
    "position": 147,
-   "caption": "Repository selection dropdown menu over an AI coding prompt workspace."
+   "caption": "Repository selection dropdown menu over an AI coding prompt workspace.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp8fwxqkfz3gdc2b7t-sm-9c5f4ee0.webp",
    "position": 148,
-   "caption": "AI prompt editor with a selected branch tag ready to generate code."
+   "caption": "AI prompt editor with a selected branch tag ready to generate code.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppmtezhe81nf0jgswj-sm-58bef165.webp",
    "position": 149,
-   "caption": "Active AI coding session showing a pondering status indicator and user message."
+   "caption": "Active AI coding session showing a pondering status indicator and user message.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp6bh4wv9pbsptr0f8-sm-2789df75.webp",
    "position": 150,
-   "caption": "Conversation log showing AI agent execution steps, commit results, and a reply box."
+   "caption": "Conversation log showing AI agent execution steps, commit results, and a reply box.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppfetkh5jbvx44ff5g-sm-95479853.webp",
    "position": 151,
-   "caption": "Generated software house landing page hero section with headline, code snippet card, and statistics."
+   "caption": "Generated software house landing page hero section with headline, code snippet card, and statistics.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppgw3eyervznngapka-sm-5120020d.webp",
    "position": 152,
-   "caption": "Services section of a software company website displaying feature cards in a grid."
+   "caption": "Services section of a software company website displaying feature cards in a grid.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppaqr8djy05326xg8a-sm-478a7eef.webp",
    "position": 153,
-   "caption": "Design workspace dashboard with a prototype creation panel and a tutorial prompt card."
+   "caption": "Design workspace dashboard with a prototype creation panel and a tutorial prompt card.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppm0e1msg2g32fnehm-sm-ae73bfbe.webp",
    "position": 154,
-   "caption": "Gallery of example design prototypes including a dynamic playing card and a calculator UI kit."
+   "caption": "Gallery of example design prototypes including a dynamic playing card and a calculator UI kit.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Button",
+    "Card",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppwrg3xjsvf5aj6ahs-sm-a168c74e.webp",
    "position": 155,
-   "caption": "Organization settings view for managing design systems and templates."
+   "caption": "Organization settings view for managing design systems and templates.",
+   "types": [
+    "Settings and Preferences",
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pprexe3e6hf9t3tw5v-sm-c13e0eb4.webp",
    "position": 156,
-   "caption": "List of created design systems showing publication status toggles and template management."
+   "caption": "List of created design systems showing publication status toggles and template management.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppbp4dpjkhxx84wv7g-sm-930c518e.webp",
    "position": 157,
-   "caption": "Creation dashboard for new design prototypes with fidelity options and template links."
+   "caption": "Creation dashboard for new design prototypes with fidelity options and template links.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp51wv82a41zrx80m4-sm-7737b354.webp",
    "position": 158,
-   "caption": "Two-column design workspace featuring an AI prompt chat on the left and an empty canvas on the right."
+   "caption": "Two-column design workspace featuring an AI prompt chat on the left and an empty canvas on the right.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppfmw1n77gta31r2ea-sm-23dbeafe.webp",
    "position": 159,
-   "caption": "Interactive canvas editor with a top drawing toolbar open alongside a context chat panel."
+   "caption": "Interactive canvas editor with a top drawing toolbar open alongside a context chat panel.",
+   "types": [
+    "Draw and Annotate"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppzrwmt13branga3x1-sm-4244dd03.webp",
    "position": 160,
-   "caption": "Freehand sketch of a pricing page layout drawn on a grid canvas with annotation labels."
+   "caption": "Freehand sketch of a pricing page layout drawn on a grid canvas with annotation labels.",
+   "types": [
+    "Draw and Annotate"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppawgympbthzm416ca-sm-5f22e888.webp",
    "position": 161,
-   "caption": "Canvas showing a wireframe sketch with an added sticky note and floating drawing controls."
+   "caption": "Canvas showing a wireframe sketch with an added sticky note and floating drawing controls.",
+   "types": [
+    "Draw and Annotate"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp91pkzcmrxc8wpmrz-sm-ee4d1271.webp",
    "position": 162,
-   "caption": "Canvas workspace displaying completed layout sketch and sticky note beside the assistant sidebar."
+   "caption": "Canvas workspace displaying completed layout sketch and sticky note beside the assistant sidebar.",
+   "types": [
+    "Draw and Annotate"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppe0qa8e845tzczmx7-sm-5c654386.webp",
    "position": 163,
-   "caption": "Requirements questionnaire presented with a text area and filterable choice chips next to the chat."
+   "caption": "Requirements questionnaire presented with a text area and filterable choice chips next to the chat.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pppdgk08arabj7st97-sm-ec311c25.webp",
    "position": 164,
-   "caption": "Filled requirements questionnaire with selected option chips and an active continue action button."
+   "caption": "Filled requirements questionnaire with selected option chips and an active continue action button.",
+   "types": [
+    "Quiz",
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp9dqgcsym3crqm5ze-sm-57975a6a.webp",
    "position": 165,
-   "caption": "Split view with an AI chat conversation on the left and a project file browser on the right."
+   "caption": "Split view with an AI chat conversation on the left and a project file browser on the right.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppa8whm6z8qsb6epxs-sm-44642cf9.webp",
    "position": 166,
-   "caption": "Project directory view showing generated component files alongside an AI assistant chat panel."
+   "caption": "Project directory view showing generated component files alongside an AI assistant chat panel.",
+   "types": [
+    "Browse and Discover",
+    "Multi-Column Layout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pprmzn686c8pbjpwfw-sm-baaf4855.webp",
    "position": 167,
-   "caption": "Interactive prototype preview of a landing page displayed beside an AI chat panel."
+   "caption": "Interactive prototype preview of a landing page displayed beside an AI chat panel.",
+   "types": [],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppvfdctqjkwv6ncj5q-sm-32a94eb8.webp",
    "position": 168,
-   "caption": "Drawing canvas displaying a wireframe sketch with a floating pen toolbar beside an AI chat sidebar."
+   "caption": "Drawing canvas displaying a wireframe sketch with a floating pen toolbar beside an AI chat sidebar.",
+   "types": [
+    "Draw and Annotate"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppws4fmk8qrf5w524h-sm-bdfe6e5f.webp",
    "position": 169,
-   "caption": "Canvas sketch view with the text insertion tool highlighted in the floating toolbar."
+   "caption": "Canvas sketch view with the text insertion tool highlighted in the floating toolbar.",
+   "types": [
+    "Draw and Annotate"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppvxhsnygvyqebwma1-sm-dd393467.webp",
    "position": 170,
-   "caption": "Canvas sketch editor showing text added to a wireframe box next to the chat sidebar."
+   "caption": "Canvas sketch editor showing text added to a wireframe box next to the chat sidebar.",
+   "types": [
+    "Draw and Annotate"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp3pa2ew4x2kdp9zxn-sm-e3233496.webp",
    "position": 171,
-   "caption": "Canvas editor with the rectangle shape tool selected in the floating drawing toolbar."
+   "caption": "Canvas editor with the rectangle shape tool selected in the floating drawing toolbar.",
+   "types": [
+    "Draw and Annotate"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp6g791vrdj9fwdqyq-sm-cd411da0.webp",
    "position": 172,
-   "caption": "Canvas editor displaying a drawn rectangle shape and an added yellow sticky note."
+   "caption": "Canvas editor displaying a drawn rectangle shape and an added yellow sticky note.",
+   "types": [
+    "Draw and Annotate"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppdmncfygkqdsavf7h-sm-2167cf48.webp",
    "position": 173,
-   "caption": "Prototype canvas preview alongside a comments sidebar and an interactive tweaks panel."
+   "caption": "Prototype canvas preview alongside a comments sidebar and an interactive tweaks panel.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppt0ytnr9an3528tgd-sm-394ec8fd.webp",
    "position": 174,
-   "caption": "Prototype review screen with feedback entered into the comment text field."
+   "caption": "Prototype review screen with feedback entered into the comment text field.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp3dr39mkgt38gee7g-sm-7174c307.webp",
    "position": 175,
-   "caption": "Sidebar showing posted design review comments alongside the webpage prototype preview."
+   "caption": "Sidebar showing posted design review comments alongside the webpage prototype preview.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppk9tayem9qkhvcwtw-sm-6dc49f63.webp",
    "position": 176,
-   "caption": "Design review screen with a selected comment and a prompt field to send changes to Claude."
+   "caption": "Design review screen with a selected comment and a prompt field to send changes to Claude.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp9msbhsnmd9ffw8m4-sm-1b323107.webp",
    "position": 177,
-   "caption": "Prompt field filled with instructions to update the prototype based on selected feedback."
+   "caption": "Prompt field filled with instructions to update the prototype based on selected feedback.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppmz8tjrraynkp09eh-sm-145072ac.webp",
    "position": 178,
-   "caption": "AI assistant chat panel detailing design updates next to the newly modified web prototype."
+   "caption": "AI assistant chat panel detailing design updates next to the newly modified web prototype.",
+   "types": [],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp0m3d6mpv98d8fzer-sm-0fce3309.webp",
    "position": 179,
-   "caption": "Prototype design workspace with AI chat history and an active prompt input bar."
+   "caption": "Prototype design workspace with AI chat history and an active prompt input bar.",
+   "types": [],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppfmxbs06pzfbajeq7-sm-6edd595b.webp",
    "position": 180,
-   "caption": "Canvas workspace displaying transcribed voice input in the prompt text field."
+   "caption": "Canvas workspace displaying transcribed voice input in the prompt text field.",
+   "types": [],
+   "elements": [
+    "Text Field",
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppdhqvp5yg9t1q6n1f-sm-3e618519.webp",
    "position": 181,
-   "caption": "AI chat assistant alongside an interactive prototype preview with a selected element."
+   "caption": "AI chat assistant alongside an interactive prototype preview with a selected element.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp78mfpa4y3dkdbyv6-sm-79c430a4.webp",
    "position": 182,
-   "caption": "Comment popover open on a selected headline within an interactive prototype preview."
+   "caption": "Comment popover open on a selected headline within an interactive prototype preview.",
+   "types": [],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppg8dv2ppv1ba96h9z-sm-7e0ccf80.webp",
    "position": 183,
-   "caption": "Comment popover with text input open on a prototype element next to the AI chat panel."
+   "caption": "Comment popover with text input open on a prototype element next to the AI chat panel.",
+   "types": [],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppqm6bxwznaw4vqet8-sm-1610c87d.webp",
    "position": 184,
-   "caption": "AI chat panel showing in-progress status while updating an interactive prototype preview."
+   "caption": "AI chat panel showing in-progress status while updating an interactive prototype preview.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppmy62e15wsn3zq2f2-sm-65c87ceb.webp",
    "position": 185,
-   "caption": "Prototype canvas and AI chat panel displaying completed modifications from user feedback."
+   "caption": "Prototype canvas and AI chat panel displaying completed modifications from user feedback.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppd5055mexp7jkc11d-sm-a1682f5e.webp",
    "position": 186,
-   "caption": "Visual prototype editor displaying a webpage canvas with a floating tweaks panel and a page styling sidebar."
+   "caption": "Visual prototype editor displaying a webpage canvas with a floating tweaks panel and a page styling sidebar.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppz4717jxyttrrfhpj-sm-2e1b133c.webp",
    "position": 187,
-   "caption": "Prototype design editor with a selected text element and typography and layout properties in the right sidebar."
+   "caption": "Prototype design editor with a selected text element and typography and layout properties in the right sidebar.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppa235t5vpmp54cn4g-sm-43755095.webp",
    "position": 188,
-   "caption": "Font selection dropdown menu open in the typography sidebar of a web design canvas."
+   "caption": "Font selection dropdown menu open in the typography sidebar of a web design canvas.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppy6spdw71rbfs1wah-sm-8713e80d.webp",
    "position": 189,
-   "caption": "Prototype editor showing updated typography and a bottom toast notification indicating queued AI changes."
+   "caption": "Prototype editor showing updated typography and a bottom toast notification indicating queued AI changes.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppj97hjj5nep9ee6sh-sm-dfac3547.webp",
    "position": 190,
-   "caption": "Color picker overlay open in the typography styling panel to change text color."
+   "caption": "Color picker overlay open in the typography styling panel to change text color.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Color Picker",
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppq3rg9b66867vf4w9-sm-b0af7e77.webp",
    "position": 191,
-   "caption": "Color picker popover showing a purple hue selected for text styling on the canvas."
+   "caption": "Color picker popover showing a purple hue selected for text styling on the canvas.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Color Picker"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppzt7g5c1fhymq9aqh-sm-a86f405d.webp",
    "position": 192,
-   "caption": "Split view with an AI chat conversation panel on the left and an interactive design prototype on the right."
+   "caption": "Split view with an AI chat conversation panel on the left and an interactive design prototype on the right.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppt3ayjxyacn5mtvg9-sm-6d39391a.webp",
    "position": 193,
-   "caption": "AI chat interface paired with an interactive website prototype and visual tweaking controls."
+   "caption": "AI chat interface paired with an interactive website prototype and visual tweaking controls.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppzr6g7nccyx3hjmas-sm-a50c8110.webp",
    "position": 194,
-   "caption": "Interactive prototype canvas with red drawn annotations and an active drawing toolbar."
+   "caption": "Interactive prototype canvas with red drawn annotations and an active drawing toolbar.",
+   "types": [
+    "Draw and Annotate"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppphe4p3knsn9vn9mj-sm-e737237a.webp",
    "position": 195,
-   "caption": "Presentation menu dropdown showing fullscreen and tab view options above a prototype preview."
+   "caption": "Presentation menu dropdown showing fullscreen and tab view options above a prototype preview.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppvam1w4rcskcsdhft-sm-0d9ea3db.webp",
    "position": 196,
-   "caption": "Full-screen preview of a website prototype showing hero branding and pricing details."
+   "caption": "Full-screen preview of a website prototype showing hero branding and pricing details.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp1ayq066rp8ry2yz8-sm-230e9d30.webp",
    "position": 197,
-   "caption": "Share and export options dropdown menu open on the prototype canvas screen."
+   "caption": "Share and export options dropdown menu open on the prototype canvas screen.",
+   "types": [
+    "Share",
+    "Import and Export"
+   ],
+   "elements": [
+    "Dropdown Menu",
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppbh7vkbh4n2q3fkqs-sm-20dbc079.webp",
    "position": 198,
-   "caption": "Share dropdown showing a confirmation state after copying the project link."
+   "caption": "Share dropdown showing a confirmation state after copying the project link.",
+   "types": [
+    "Acknowledgement and Success",
+    "Share"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp1z61xkj3gnkefr8w-sm-07c2ee41.webp",
    "position": 199,
-   "caption": "AI chat conversation detailing print-ready PDF export alongside the design preview."
+   "caption": "AI chat conversation detailing print-ready PDF export alongside the design preview.",
+   "types": [
+    "Import and Export"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp8r1e9fm7kq81ps6v-sm-1787ffc1.webp",
    "position": 200,
-   "caption": "Dashboard with a sidebar to create a new slide deck and recent design cards."
+   "caption": "Dashboard with a sidebar to create a new slide deck and recent design cards.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp39ykzgxbmnx579zb-sm-ada56f3f.webp",
    "position": 201,
-   "caption": "New slide deck creation form filled out with a project title and speaker notes enabled."
+   "caption": "New slide deck creation form filled out with a project title and speaker notes enabled.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp3ta1md1p848j7swb-sm-f18ce3ba.webp",
    "position": 202,
-   "caption": "AI design workspace with a chat prompt sidebar on the left and an empty canvas area on the right."
+   "caption": "AI design workspace with a chat prompt sidebar on the left and an empty canvas area on the right.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pprrzceg87285v52q6-sm-e689091b.webp",
    "position": 203,
-   "caption": "Workspace chat input filled with a prompt to generate a UI/UX portfolio slide deck."
+   "caption": "Workspace chat input filled with a prompt to generate a UI/UX portfolio slide deck.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pptm54bsqhgzt693z2-sm-143218ff.webp",
    "position": 204,
-   "caption": "Workspace displaying an in-progress AI response with generating status and placeholder canvas."
+   "caption": "Workspace displaying an in-progress AI response with generating status and placeholder canvas.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp78ftm2pf64vfhxb5-sm-346dd48b.webp",
    "position": 205,
-   "caption": "Split-screen presentation view showing generated slide deck preview on canvas alongside AI chat logs."
+   "caption": "Split-screen presentation view showing generated slide deck preview on canvas alongside AI chat logs.",
+   "types": [],
+   "elements": [
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppn45ax0vgjvp6fdaj-sm-7216327d.webp",
    "position": 206,
-   "caption": "Design system setup form with company info text fields and asset upload dropzones."
+   "caption": "Design system setup form with company info text fields and asset upload dropzones.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppcjfrk6tp82cxtnzb-sm-503fb8bf.webp",
    "position": 207,
-   "caption": "Design system setup form filled with company name and blurb description."
+   "caption": "Design system setup form filled with company name and blurb description.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp7cf9hye7qaarsb20-sm-2f996039.webp",
    "position": 208,
-   "caption": "Design system setup form with company details and an uploaded asset file attached."
+   "caption": "Design system setup form with company details and an uploaded asset file attached.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppp4jnrryjspq2y5gf-sm-e20d8f51.webp",
    "position": 209,
-   "caption": "Completed setup form with company details, uploaded assets, and design style notes."
+   "caption": "Completed setup form with company details, uploaded assets, and design style notes.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppgmz3k1t9zh32heqf-sm-3e37b546.webp",
    "position": 210,
-   "caption": "Generation confirmation screen displaying estimated duration and a generate button."
+   "caption": "Generation confirmation screen displaying estimated duration and a generate button.",
+   "types": [
+    "Action Option",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppmpwsqgwk9h7zy1m1-sm-3337ec2c.webp",
    "position": 211,
-   "caption": "Design system workspace displaying an AI chat panel with a usage limit warning."
+   "caption": "Design system workspace displaying an AI chat panel with a usage limit warning.",
+   "types": [
+    "Error"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp8qtqbrxfe0tcdkd5-sm-917b2bc4.webp",
    "position": 212,
-   "caption": "Generation progress screen showing an AI task checklist and estimated waiting time."
+   "caption": "Generation progress screen showing an AI task checklist and estimated waiting time.",
+   "types": [
+    "Loading",
+    "Progress"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppsdb9v74faahezhfz-sm-4aa2313a.webp",
    "position": 213,
-   "caption": "Review interface for a generated design system displaying draft logo previews and chat."
+   "caption": "Review interface for a generated design system displaying draft logo previews and chat.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppmcet01ahav813qhm-sm-684eff31.webp",
    "position": 214,
-   "caption": "Design system workspace displaying an AI chat panel on the left and a UI kit preview with tokens on the right."
+   "caption": "Design system workspace displaying an AI chat panel on the left and a UI kit preview with tokens on the right.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pptvehqf45vkksq7z0-sm-472821ce.webp",
    "position": 215,
-   "caption": "Design system workspace showing an AI chat panel beside a collapsible list of design tokens and components."
+   "caption": "Design system workspace showing an AI chat panel beside a collapsible list of design tokens and components.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp2awrkrz1x1g2rvvp-sm-38dd137b.webp",
    "position": 216,
-   "caption": "Home interface with an AI prompt input and a user profile context menu open in the lower sidebar."
+   "caption": "Home interface with an AI prompt input and a user profile context menu open in the lower sidebar.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp3jtjgf1nr5eh4p5w-sm-eb78af8b.webp",
    "position": 217,
-   "caption": "Home dashboard with an open flyout menu displaying a list of available interface languages."
+   "caption": "Home dashboard with an open flyout menu displaying a list of available interface languages.",
+   "types": [
+    "Settings and Preferences",
+    "Home"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp361efh5wmc81thhm-sm-2a3d0a6b.webp",
    "position": 218,
-   "caption": "Korean language home interface featuring a central prompt input bar and a collapsible left sidebar."
+   "caption": "Korean language home interface featuring a central prompt input bar and a collapsible left sidebar.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppgc03aj7wm55rfbdw-sm-b403507a.webp",
    "position": 219,
-   "caption": "Customization settings view with options to connect external apps or create custom skills."
+   "caption": "Customization settings view with options to connect external apps or create custom skills.",
+   "types": [
+    "Settings and Preferences",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pppv4zmzf21cf1802e-sm-2f352d65.webp",
    "position": 220,
-   "caption": "Code research preview view with a sidebar conversation list and bottom prompt composer."
+   "caption": "Code research preview view with a sidebar conversation list and bottom prompt composer.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppfswsy9t219eyvh84-sm-5489927d.webp",
    "position": 221,
-   "caption": "Plan and duration selection for a Claude gift subscription with interactive gift card preview."
+   "caption": "Plan and duration selection for a Claude gift subscription with interactive gift card preview.",
+   "types": [
+    "Checkout",
+    "Pricing",
+    "Subscription and Paywall",
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppt0n4q3qret7j4m56-sm-a365850a.webp",
    "position": 222,
-   "caption": "Gift personalization form with delivery options, recipient fields, and card preview."
+   "caption": "Gift personalization form with delivery options, recipient fields, and card preview.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppyaz2yaanyerrk8k4-sm-2758dad3.webp",
    "position": 223,
-   "caption": "Completed gift personalization form with recipient details, custom note, and live card preview."
+   "caption": "Completed gift personalization form with recipient details, custom note, and live card preview.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": [
+    "Color Picker",
+    "Radio Button",
+    "Text Field",
+    "Tile",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppmjzcmckenfy3yme1-sm-a3951ee1.webp",
    "position": 224,
-   "caption": "General settings page with user profile details, response preferences, and notification toggles."
+   "caption": "General settings page with user profile details, response preferences, and notification toggles.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppa9mygt74fe3ar1tx-sm-6bece227.webp",
    "position": 225,
-   "caption": "Appearance settings with options for color mode, background animation, chat font, and voice."
+   "caption": "Appearance settings with options for color mode, background animation, chat font, and voice.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppt6s29xtp08m3zf3q-sm-f4b398b2.webp",
    "position": 226,
-   "caption": "Account management settings showing session controls, organization ID, and active devices."
+   "caption": "Account management settings showing session controls, organization ID, and active devices.",
+   "types": [
+    "Settings and Preferences",
+    "Date and Time"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp0qmpvvc17fav9c3v-sm-02c76c0c.webp",
    "position": 227,
-   "caption": "Privacy settings displaying data protection links, export controls, and training opt-out toggles."
+   "caption": "Privacy settings displaying data protection links, export controls, and training opt-out toggles.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pphvbcj0zazkhg0a0m-sm-178385fe.webp",
    "position": 228,
-   "caption": "Billing settings displaying subscription plan details, payment method, invoices, and plan cancel."
+   "caption": "Billing settings displaying subscription plan details, payment method, invoices, and plan cancel.",
+   "types": [
+    "Settings and Preferences",
+    "Billing"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp7mp7b76g4a08jywx-sm-f8ffc4f4.webp",
    "position": 229,
-   "caption": "Usage limits dashboard displaying current session and weekly plan usage progress bars."
+   "caption": "Usage limits dashboard displaying current session and weekly plan usage progress bars.",
+   "types": [
+    "Settings and Preferences",
+    "Dashboard",
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppdsm9f4njwnz49f03-sm-338a70fd.webp",
    "position": 230,
-   "caption": "Connectors settings listing connected integrations like GitHub, Figma, Slack, and Google Drive."
+   "caption": "Connectors settings listing connected integrations like GitHub, Figma, Slack, and Google Drive.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppv00s84f9dyfpqqbz-sm-b48e7e7d.webp",
    "position": 231,
-   "caption": "General settings page showing profile text inputs and AI response instructions."
+   "caption": "General settings page showing profile text inputs and AI response instructions.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp7t24knqbvxkpp26c-sm-fdf6591a.webp",
    "position": 232,
-   "caption": "Profile settings with an updated occupation selection and personal AI preferences text box."
+   "caption": "Profile settings with an updated occupation selection and personal AI preferences text box.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences",
+    "Edit",
+    "Multi-Column Layout"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp8m4sv9nsyemnfv6g-sm-0222047d.webp",
    "position": 233,
-   "caption": "Profile settings screen displaying an account preferences updated toast notification."
+   "caption": "Profile settings screen displaying an account preferences updated toast notification.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppv4rhzmx636gyeab9-sm-ccc4bc50.webp",
    "position": 234,
-   "caption": "General settings page displaying a push notifications enabled confirmation toast."
+   "caption": "General settings page displaying a push notifications enabled confirmation toast.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp7z0m5rvs9meyz6b8-sm-b1cc5e4a.webp",
    "position": 235,
-   "caption": "General settings screen displaying appearance preferences with color mode, font, and voice options."
+   "caption": "General settings screen displaying appearance preferences with color mode, font, and voice options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppv5haf55j1hzdda0m-sm-7c39a6ed.webp",
    "position": 236,
-   "caption": "Chat home screen with a greeting, prompt input box, and model selector in dark mode."
+   "caption": "Chat home screen with a greeting, prompt input box, and model selector in dark mode.",
+   "types": [
+    "Home",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppbxj3ht2syxm5dx4b-sm-276b2dda.webp",
    "position": 237,
-   "caption": "Customization overview screen featuring options to connect apps and create new skills."
+   "caption": "Customization overview screen featuring options to connect apps and create new skills.",
+   "types": [
+    "Settings and Preferences",
+    "Feature Info",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pphxk4ytvfaa74f9av-sm-07c2b4b9.webp",
    "position": 238,
-   "caption": "Chat history list screen showing recent conversations and a search bar."
+   "caption": "Chat history list screen showing recent conversations and a search bar.",
+   "types": [
+    "Search",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pphngnvefb3vzavta1-sm-84494635.webp",
    "position": 239,
-   "caption": "Active chat conversation screen displaying visual analysis of an uploaded beach image."
+   "caption": "Active chat conversation screen displaying visual analysis of an uploaded beach image.",
+   "types": [
+    "Dark Mode"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppkjn7krrnbhqremzf-sm-86202bb3.webp",
    "position": 240,
-   "caption": "Export data modal dialog with date range filters and content type selection."
+   "caption": "Export data modal dialog with date range filters and content type selection.",
+   "types": [
+    "Settings and Preferences",
+    "Import and Export"
+   ],
+   "elements": [
+    "Chip",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppkvmjqeva7chyv3xp-sm-498ca27f.webp",
    "position": 241,
-   "caption": "Privacy settings page with an alert banner notifying that the data export has started."
+   "caption": "Privacy settings page with an alert banner notifying that the data export has started.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp4pmcbf79ry624jfh-sm-b1db2ee9.webp",
    "position": 242,
-   "caption": "Dialog asking for cancellation feedback with radio options and a feedback text box."
+   "caption": "Dialog asking for cancellation feedback with radio options and a feedback text box.",
+   "types": [
+    "Feedback",
+    "Cancel"
+   ],
+   "elements": [
+    "Radio Button",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pppr90e5k0yy38gazd-sm-aa681278.webp",
    "position": 243,
-   "caption": "Cancellation modal with a selected reason and an additional explanation text area."
+   "caption": "Cancellation modal with a selected reason and an additional explanation text area.",
+   "types": [
+    "Feedback",
+    "Cancel"
+   ],
+   "elements": [
+    "Radio Button",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppqzxfn1v604cgjnxd-sm-65da4140.webp",
    "position": 244,
-   "caption": "Billing settings showing scheduled cancellation date banner, payment method, and invoice list."
+   "caption": "Billing settings showing scheduled cancellation date banner, payment method, and invoice list.",
+   "types": [
+    "Settings and Preferences",
+    "Billing"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pphhw7qcs1g60jfxas-sm-8d1cb3fa.webp",
    "position": 245,
-   "caption": "Login landing page with email entry and Google sign-in options."
+   "caption": "Login landing page with email entry and Google sign-in options.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/pp3n2y3dmbhgmahk1s-sm-9ed0466b.webp",
    "position": 246,
-   "caption": "Magic link verification notice card prompting user to check their email."
+   "caption": "Magic link verification notice card prompting user to check their email.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M80XE5N4B1HFMD6HWBXGHQ74/ppsg8qtkvp6tkh8zzq-sm-89cd8154.webp",
    "position": 247,
-   "caption": "AI chat home screen with prompt input box and starter suggestion chips."
+   "caption": "AI chat home screen with prompt input box and starter suggestion chips.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Text Field",
+    "Chip"
+   ]
   }
  ]
 }

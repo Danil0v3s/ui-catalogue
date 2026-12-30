@@ -14,947 +14,1893 @@
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp6rnt5fytnajxkgmg-lg-087a8ce5.webp",
    "position": 1,
-   "caption": "Welcome screen introducing ride deals with sign-in buttons for phone and passkey."
+   "caption": "Welcome screen introducing ride deals with sign-in buttons for phone and passkey.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppczr5d5cj1rpshvq3-lg-6e06eaba.webp",
    "position": 2,
-   "caption": "Safety feature highlight screen with options to continue using phone or passkey."
+   "caption": "Safety feature highlight screen with options to continue using phone or passkey.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppbcykeyyfqnyjbfp8-lg-916d8728.webp",
    "position": 3,
-   "caption": "Phone number input screen with a country code selector and numeric keypad."
+   "caption": "Phone number input screen with a country code selector and numeric keypad.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppne5gg2x0sra1t1xb-lg-f2ff9637.webp",
    "position": 4,
-   "caption": "Bottom sheet offering verification code delivery via WhatsApp or SMS."
+   "caption": "Bottom sheet offering verification code delivery via WhatsApp or SMS.",
+   "types": [
+    "Verification",
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppg2bychg81rc6a7n0-lg-916ccaac.webp",
    "position": 5,
-   "caption": "One-time code verification screen displaying entered digits and keypad."
+   "caption": "One-time code verification screen displaying entered digits and keypad.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppztyg26182xbnkgb1-lg-ddc98792.webp",
    "position": 6,
-   "caption": "Brand splash screen with Spanish slogan and logo over a lime green background."
+   "caption": "Brand splash screen with Spanish slogan and logo over a lime green background.",
+   "types": [],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppkh7kncfdvm24pwh3-lg-2aa753cf.webp",
    "position": 7,
-   "caption": "Loading screen with a brand slogan, logo, and a circular progress spinner."
+   "caption": "Loading screen with a brand slogan, logo, and a circular progress spinner.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp8rkhkhsbtbrh3hc2-lg-6646c658.webp",
    "position": 8,
-   "caption": "Location prompt asking to confirm current city with map pin illustration."
+   "caption": "Location prompt asking to confirm current city with map pin illustration.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppyhzywqptdr24mq53-lg-39d91e8f.webp",
    "position": 9,
-   "caption": "Role selection screen asking if the user is a passenger or a driver with an illustration."
+   "caption": "Role selection screen asking if the user is a passenger or a driver with an illustration.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppz4kk9jk0438s0bhg-lg-f3a00a0e.webp",
    "position": 10,
-   "caption": "Welcome form field asking for user's name with an on-screen keyboard."
+   "caption": "Welcome form field asking for user's name with an on-screen keyboard.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppvyd6kan75tkj8wk3-lg-8ed67d9e.webp",
    "position": 11,
-   "caption": "Loading skeleton state displaying placeholder shapes over a map backdrop."
+   "caption": "Loading skeleton state displaying placeholder shapes over a map backdrop.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Skeleton"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppz9esg1pkx3jtffys-lg-4dd44a31.webp",
    "position": 12,
-   "caption": "Map home screen showing pickup location and available ride service cards."
+   "caption": "Map home screen showing pickup location and available ride service cards.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Search Bar",
+    "Card",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp47efdnjt39h9b2cm-lg-9de37305.webp",
    "position": 13,
-   "caption": "Expanded bottom sheet displaying destination input and transportation options."
+   "caption": "Expanded bottom sheet displaying destination input and transportation options.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppq3ya45fp4rfc6kas-lg-b862da66.webp",
    "position": 14,
-   "caption": "Destination search input with autocomplete address suggestions and an active keyboard."
+   "caption": "Destination search input with autocomplete address suggestions and an active keyboard.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppwyty81br0bq68t0e-lg-8cc0f7e1.webp",
    "position": 15,
-   "caption": "Ride selection screen with route map, vehicle options, fare stepper, and find driver button."
+   "caption": "Ride selection screen with route map, vehicle options, fare stepper, and find driver button.",
+   "types": [
+    "Pricing",
+    "Select"
+   ],
+   "elements": [
+    "Accordion",
+    "Switch",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppawxj4brj5q9grxn1-lg-de2aada1.webp",
    "position": 16,
-   "caption": "Driver search screen with fare status, countdown timer, and fare adjustment buttons."
+   "caption": "Driver search screen with fare status, countdown timer, and fare adjustment buttons.",
+   "types": [
+    "Action Option",
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppzr55x9a9zm47px10-lg-70b41941.webp",
    "position": 17,
-   "caption": "Map showing nearby drivers with a bottom sheet prompt to raise the ride fare."
+   "caption": "Map showing nearby drivers with a bottom sheet prompt to raise the ride fare.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppq4vx66be6qwwc5v5-lg-eae9861e.webp",
    "position": 18,
-   "caption": "Driver offer cards over map displaying vehicle details, prices, and accept buttons."
+   "caption": "Driver offer cards over map displaying vehicle details, prices, and accept buttons.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp36rqv9h43m74jb52-lg-d9f0a449.webp",
    "position": 19,
-   "caption": "Driver offer cards matching user fare with accept or decline options and a timer."
+   "caption": "Driver offer cards matching user fare with accept or decline options and a timer.",
+   "types": [
+    "Action Option",
+    "Pricing",
+    "Select",
+    "Timer and Clock"
+   ],
+   "elements": [
+    "Button",
+    "Badge",
+    "Banner",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppx1fk9ppw21x6y4pg-lg-7b069439.webp",
    "position": 20,
-   "caption": "Driver arrival card displaying estimated arrival time, car model, and contact button."
+   "caption": "Driver arrival card displaying estimated arrival time, car model, and contact button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp34vm21erva2kxbwn-sm-efb6954e.webp",
    "position": 21,
-   "caption": "Live map tracking the approaching vehicle with driver info and arrival time card."
+   "caption": "Live map tracking the approaching vehicle with driver info and arrival time card.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppqche73jt920evxhs-sm-c6abfbab.webp",
    "position": 22,
-   "caption": "Full screen map with a street location pin and a Done button to confirm the selected point."
+   "caption": "Full screen map with a street location pin and a Done button to confirm the selected point.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppxby68mpjzjgge953-sm-499b67ff.webp",
    "position": 23,
-   "caption": "Ride booking sheet over a map showing fare options, price adjustment stepper, and auto-accept toggle on."
+   "caption": "Ride booking sheet over a map showing fare options, price adjustment stepper, and auto-accept toggle on.",
+   "types": [
+    "Action Option",
+    "Checkout"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pps5jwc26qaxtfm999-sm-a7fffc36.webp",
    "position": 24,
-   "caption": "Bottom sheet input to set an entrance number with a numeric keypad."
+   "caption": "Bottom sheet input to set an entrance number with a numeric keypad.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppe5n0mj8svbcybdwn-sm-085284d2.webp",
    "position": 25,
-   "caption": "Ride booking bottom sheet over a route map with vehicle categories and an auto-accept toggle turned off."
+   "caption": "Ride booking bottom sheet over a route map with vehicle categories and an auto-accept toggle turned off.",
+   "types": [
+    "Action Option",
+    "Checkout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pppay4kq0w1rvws2cp-sm-67f7fa44.webp",
    "position": 26,
-   "caption": "Modal dialog describing standard ride features with a car illustration and an OK button."
+   "caption": "Modal dialog describing standard ride features with a car illustration and an OK button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppf6pbpz9sma6mnqn9-sm-1694627f.webp",
    "position": 27,
-   "caption": "Modal dialog explaining the Comfort ride tier with a car illustration and an OK confirmation button."
+   "caption": "Modal dialog explaining the Comfort ride tier with a car illustration and an OK confirmation button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppq4k3tf3k32jdmzqs-sm-dac03e2e.webp",
    "position": 28,
-   "caption": "Fare offer summary showing fare amount, payment method, ride toggle, and pickup and drop-off addresses."
+   "caption": "Fare offer summary showing fare amount, payment method, ride toggle, and pickup and drop-off addresses.",
+   "types": [
+    "Checkout",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppd5rx8ycdc05hf848-sm-f2230bc6.webp",
    "position": 29,
-   "caption": "Fare offer view showing suggested fare, SPEI payment method, and options button with a badge."
+   "caption": "Fare offer view showing suggested fare, SPEI payment method, and options button with a badge.",
+   "types": [
+    "Checkout",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppswbt5akxqa0p4grr-sm-37d2fa3d.webp",
    "position": 30,
-   "caption": "Map view with an overlay displaying ride categories, fare adjustment stepper, and vehicle icons."
+   "caption": "Map view with an overlay displaying ride categories, fare adjustment stepper, and vehicle icons.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppx3ct8c5rfa12yqtd-sm-bd835b8b.webp",
    "position": 31,
-   "caption": "Options bottom sheet with toggles for extra passengers, child seat, pet, and comments field."
+   "caption": "Options bottom sheet with toggles for extra passengers, child seat, pet, and comments field.",
+   "types": [
+    "Settings and Preferences",
+    "Action Option",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppg9zg4b9jwswf6jne-sm-fa05bf81.webp",
    "position": 32,
-   "caption": "Comments input sheet with a text area and keyboard open to type special requests for the driver."
+   "caption": "Comments input sheet with a text area and keyboard open to type special requests for the driver.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppej1yjv0t92h413hd-sm-c92591cd.webp",
    "position": 33,
-   "caption": "Payment method selection bottom sheet with options for Cash, SPEI, and CoDi."
+   "caption": "Payment method selection bottom sheet with options for Cash, SPEI, and CoDi.",
+   "types": [
+    "Payment Method",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppw0j60a471ff99624-sm-ef684088.webp",
    "position": 34,
-   "caption": "Fare offer summary displaying fare amount, SPEI payment option, and address fields."
+   "caption": "Fare offer summary displaying fare amount, SPEI payment option, and address fields.",
+   "types": [
+    "Checkout",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp0wwvph2tfg6w9gfh-sm-22901a1c.webp",
    "position": 35,
-   "caption": "Ride tracking screen showing driver arrival time, vehicle model, platinum badge, and map route."
+   "caption": "Ride tracking screen showing driver arrival time, vehicle model, platinum badge, and map route.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppv9krke819hetpcf2-sm-656575c0.webp",
    "position": 36,
-   "caption": "Live map tracking the approaching vehicle with driver info and contact options in a bottom sheet."
+   "caption": "Live map tracking the approaching vehicle with driver info and contact options in a bottom sheet.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppedwedg62006mey0j-sm-4fe8bd51.webp",
    "position": 37,
-   "caption": "Live map with driver arrival notice, wait time countdown timer, and an acknowledgement button."
+   "caption": "Live map with driver arrival notice, wait time countdown timer, and an acknowledgement button.",
+   "types": [
+    "Timer and Clock"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppwyz5peky72epqeks-sm-3ca837ec.webp",
    "position": 38,
-   "caption": "Map showing driver waiting at pickup spot with driver details and contact options in a bottom sheet."
+   "caption": "Map showing driver waiting at pickup spot with driver details and contact options in a bottom sheet.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp7qa0kfpjs6hkwsqk-sm-9c41b646.webp",
    "position": 39,
-   "caption": "Expanded ride sheet showing fare price, payment method, route details, and safety actions."
+   "caption": "Expanded ride sheet showing fare price, payment method, route details, and safety actions.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pppb1b9kj75wdgr1gj-sm-1d2f6f64.webp",
    "position": 40,
-   "caption": "In-transit ride tracking on map showing estimated arrival time and in-progress driver rating stars."
+   "caption": "In-transit ride tracking on map showing estimated arrival time and in-progress driver rating stars.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppybbawepey1x4wr99-sm-2a2e6e6e.webp",
    "position": 41,
-   "caption": "Post-ride rating prompt modal over the map with five stars and the driver's avatar."
+   "caption": "Post-ride rating prompt modal over the map with five stars and the driver's avatar.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp6emz4v0hdw6czw49-sm-715ad676.webp",
    "position": 42,
-   "caption": "Driver profile sheet displaying completed ride count, rating, verification link, and compliment badges."
+   "caption": "Driver profile sheet displaying completed ride count, rating, verification link, and compliment badges.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Badge",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppfr914xeew1m8cjca-sm-c8c5afa4.webp",
    "position": 43,
-   "caption": "Bottom sheet listing platform verification checks including license, criminal record, and ID card."
+   "caption": "Bottom sheet listing platform verification checks including license, criminal record, and ID card.",
+   "types": [
+    "Verification",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppn9ab8z9gzfwmyth6-sm-ab0ed13b.webp",
    "position": 44,
-   "caption": "Chat conversation with a driver displaying quick-reply suggestions and a translation notice."
+   "caption": "Chat conversation with a driver displaying quick-reply suggestions and a translation notice.",
+   "types": [],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppk1171pgds69p78nn-sm-d85cdc16.webp",
    "position": 45,
-   "caption": "Chat with a driver showing a sent message and remaining preset response chips."
+   "caption": "Chat with a driver showing a sent message and remaining preset response chips.",
+   "types": [],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp99pmnxkydkhz4y82-sm-ed7e2212.webp",
    "position": 46,
-   "caption": "Chat thread showing translated driver messages with quick response options below."
+   "caption": "Chat thread showing translated driver messages with quick response options below.",
+   "types": [],
+   "elements": [
+    "Banner",
+    "Chip",
+    "Divider",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pptzzx4cvrv8m0j44j-sm-73d75277.webp",
    "position": 47,
-   "caption": "Chat screen with a promotional banner for in-app calling and suggested quick replies."
+   "caption": "Chat screen with a promotional banner for in-app calling and suggested quick replies.",
+   "types": [],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppc837b03yzqvpv43s-sm-4fff5c9a.webp",
    "position": 48,
-   "caption": "Bottom sheet overlay presenting options to place a free internet call or regular call."
+   "caption": "Bottom sheet overlay presenting options to place a free internet call or regular call.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp9jx3matcye2bgvx2-sm-a86345fb.webp",
    "position": 49,
-   "caption": "Permission prompt asking for microphone access to enable in-app calling."
+   "caption": "Permission prompt asking for microphone access to enable in-app calling.",
+   "types": [
+    "Permission"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp2bdg8jww8p65kwae-sm-c5a61087.webp",
    "position": 50,
-   "caption": "Encrypted call screen showing connecting status with audio, mute, and end call controls."
+   "caption": "Encrypted call screen showing connecting status with audio, mute, and end call controls.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppr9zz5249g38vgn4z-sm-4358ca78.webp",
    "position": 51,
-   "caption": "Active in-app voice call screen displaying call duration and audio action buttons."
+   "caption": "Active in-app voice call screen displaying call duration and audio action buttons.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppj5vfg4bh1dzp8w53-sm-6216df6f.webp",
    "position": 52,
-   "caption": "Call screen overlay with a bottom sheet to choose between iPhone and speaker audio."
+   "caption": "Call screen overlay with a bottom sheet to choose between iPhone and speaker audio.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppzsz2mc7cs7xyyz6v-sm-771c8870.webp",
    "position": 53,
-   "caption": "Active in-app phone call showing driver avatar, call duration, and audio controls."
+   "caption": "Active in-app phone call showing driver avatar, call duration, and audio controls.",
+   "types": [],
+   "elements": [
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp833z05zakzamzbsm-sm-356d7ed8.webp",
    "position": 54,
-   "caption": "Safety features sheet with quick actions, emergency call button, and safety guides."
+   "caption": "Safety features sheet with quick actions, emergency call button, and safety guides.",
+   "types": [
+    "Action Option",
+    "Feature Info"
+   ],
+   "elements": [
+    "Tile",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp106gn1xhet688vxw-sm-65a0de7c.webp",
    "position": 55,
-   "caption": "Support chat empty state showing no messages yet and a message entry field."
+   "caption": "Support chat empty state showing no messages yet and a message entry field.",
+   "types": [
+    "Empty State",
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppehxzr7njwjnnm3z1-sm-320a8830.webp",
    "position": 56,
-   "caption": "Support chat screen with an automated prompt and service selection option chips."
+   "caption": "Support chat screen with an automated prompt and service selection option chips.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppgqqgmpey5htgjx1y-sm-57abb6e1.webp",
    "position": 57,
-   "caption": "Emergency contacts intro screen with a graphic explanation and an Add contact button."
+   "caption": "Emergency contacts intro screen with a graphic explanation and an Add contact button.",
+   "types": [
+    "Empty State",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppcs5bhej15965mvw7-sm-3364010e.webp",
    "position": 58,
-   "caption": "Emergency contacts list displaying a saved contact and an option to add another."
+   "caption": "Emergency contacts list displaying a saved contact and an option to add another.",
+   "types": [
+    "Settings and Preferences",
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppp21b33awzezmwymc-sm-bdbd3d05.webp",
    "position": 59,
-   "caption": "Form to enter a name and phone number for a new emergency contact."
+   "caption": "Form to enter a name and phone number for a new emergency contact.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp645mqg90mf2k0mgd-sm-460b91b8.webp",
    "position": 60,
-   "caption": "Emergency contacts screen displaying a saved contact name, phone number, and a delete action icon."
+   "caption": "Emergency contacts screen displaying a saved contact name, phone number, and a delete action icon.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppysvwg2vswjhh6990-sm-06e171f8.webp",
    "position": 61,
-   "caption": "Bottom sheet prompt asking for confirmation to remove an emergency contact."
+   "caption": "Bottom sheet prompt asking for confirmation to remove an emergency contact.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppybf0611qf2xj0y3e-sm-e8776e9c.webp",
    "position": 62,
-   "caption": "Empty state for emergency contacts with an illustration and a confirmation toast at the bottom."
+   "caption": "Empty state for emergency contacts with an illustration and a confirmation toast at the bottom.",
+   "types": [
+    "Acknowledgement and Success",
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp9z2w3vmm7bv7zca5-sm-16845c65.webp",
    "position": 63,
-   "caption": "Safety feature walkthrough slide explaining ride check notifications with an illustration."
+   "caption": "Safety feature walkthrough slide explaining ride check notifications with an illustration.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Progress Indicator",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppzg825xkb722mbz9x-sm-c5b5834a.webp",
    "position": 64,
-   "caption": "Walkthrough slide describing emergency contacts feature with a graphic illustration."
+   "caption": "Walkthrough slide describing emergency contacts feature with a graphic illustration.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Progress Indicator",
+    "Full-Screen Overlay",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppnpb3agfzcm9yzetz-sm-f224a929.webp",
    "position": 65,
-   "caption": "Emergency SOS screen showing current map location, vehicle details, and a Call 911 button."
+   "caption": "Emergency SOS screen showing current map location, vehicle details, and a Call 911 button.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp3q9qfyzt9y8czee7-sm-d67fa918.webp",
    "position": 66,
-   "caption": "Ride cancellation confirmation sheet showing driver arrival time and options to cancel or wait."
+   "caption": "Ride cancellation confirmation sheet showing driver arrival time and options to cancel or wait.",
+   "types": [
+    "Confirmation",
+    "Cancel"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pphkb85hsc7x2whg1w-sm-27969d0a.webp",
    "position": 67,
-   "caption": "List of reasons for canceling a ride booking displayed in a bottom sheet."
+   "caption": "List of reasons for canceling a ride booking displayed in a bottom sheet.",
+   "types": [
+    "Feedback",
+    "Cancel"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppmtt7zen5twnfm5fp-sm-d873a82d.webp",
    "position": 68,
-   "caption": "Comment input field for explaining problems with a ride before cancellation."
+   "caption": "Comment input field for explaining problems with a ride before cancellation.",
+   "types": [
+    "Feedback",
+    "Cancel"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppe4cdbwnzjrv0tj28-sm-f9ea1604.webp",
    "position": 69,
-   "caption": "Driver rating prompt in a bottom sheet displaying five stars over a map."
+   "caption": "Driver rating prompt in a bottom sheet displaying five stars over a map.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppjdmbtjcetsv1g17d-sm-2242521c.webp",
    "position": 70,
-   "caption": "Driver feedback sheet with a 5-star rating, compliment tag chips, and a comments row."
+   "caption": "Driver feedback sheet with a 5-star rating, compliment tag chips, and a comments row.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppzmqtv284pnr4fvz9-sm-5f7d4602.webp",
    "position": 71,
-   "caption": "Text entry field with keyboard open for typing a driver review comment."
+   "caption": "Text entry field with keyboard open for typing a driver review comment.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp2rkk4r1wg6smm6x1-sm-3e38f3e2.webp",
    "position": 72,
-   "caption": "Rating submission sheet displaying a selected compliment tag, comment preview, and Send button."
+   "caption": "Rating submission sheet displaying a selected compliment tag, comment preview, and Send button.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp2gcymfjhf3rrg84s-sm-8438b8b2.webp",
    "position": 73,
-   "caption": "Rating submission sheet showing multiple selected compliment tags and a written comment."
+   "caption": "Rating submission sheet showing multiple selected compliment tags and a written comment.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppv9ke0xfbpcknkv8s-sm-cc118975.webp",
    "position": 74,
-   "caption": "Courier delivery request setup over a map with vehicle type options and route fields."
+   "caption": "Courier delivery request setup over a map with vehicle type options and route fields.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppjk6p2sqs4fp6bnf4-sm-1de3f29c.webp",
    "position": 75,
-   "caption": "Route search interface with pickup point, destination input field, and on-screen keyboard."
+   "caption": "Route search interface with pickup point, destination input field, and on-screen keyboard.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp1dyb8vr3tc228m6j-sm-95b1f88e.webp",
    "position": 76,
-   "caption": "Destination address search showing a list of matching location results."
+   "caption": "Destination address search showing a list of matching location results.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppht499ehyfb2fcxjn-sm-99fe9e52.webp",
    "position": 77,
-   "caption": "Route overview displayed on a map with courier vehicle options and price estimates."
+   "caption": "Route overview displayed on a map with courier vehicle options and price estimates.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pppbkc1gbwppwte4ep-sm-d5144632.webp",
    "position": 78,
-   "caption": "Courier booking summary with route, delivery preferences, and payment method selected."
+   "caption": "Courier booking summary with route, delivery preferences, and payment method selected.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppnajne6z64ay5ch4w-sm-882e7cb0.webp",
    "position": 79,
-   "caption": "Finding couriers radar screen over map showing current price offer with adjustment buttons."
+   "caption": "Finding couriers radar screen over map showing current price offer with adjustment buttons.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppbkj6ngwg1t7kng73-sm-3c887a3a.webp",
    "position": 80,
-   "caption": "Courier search status displaying order summary details and a cancel order button."
+   "caption": "Courier search status displaying order summary details and a cancel order button.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pph56j57b7j2b14w97-sm-3626a40d.webp",
    "position": 81,
-   "caption": "Courier offers received showing driver cards with ratings, vehicle details, and accept buttons."
+   "caption": "Courier offers received showing driver cards with ratings, vehicle details, and accept buttons.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppyasrryn7bprsdbfs-sm-5d1c3c2f.webp",
    "position": 82,
-   "caption": "Live courier tracking map showing driver arrival time, vehicle details, courier profile, and support."
+   "caption": "Live courier tracking map showing driver arrival time, vehicle details, courier profile, and support.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp10d149axv4k5p3h4-sm-4ff29e47.webp",
    "position": 83,
-   "caption": "Scrollable order details screen showing pickup and delivery addresses, order notes, and cancel option."
+   "caption": "Scrollable order details screen showing pickup and delivery addresses, order notes, and cancel option.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppbxba99wrkqq7z0wf-sm-e9999a56.webp",
    "position": 84,
-   "caption": "Order details modal with delivery options, sender and recipient phone numbers, and optional comments."
+   "caption": "Order details modal with delivery options, sender and recipient phone numbers, and optional comments.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pprf8ps4kh6bwdbwa9-sm-817f81a5.webp",
    "position": 85,
-   "caption": "Order details modal with confirmation code protection selected and courier comment input."
+   "caption": "Order details modal with confirmation code protection selected and courier comment input.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppyrp70xt0qwwhs83n-sm-8fb5b7da.webp",
    "position": 86,
-   "caption": "Order details modal with filled package description text field and save button."
+   "caption": "Order details modal with filled package description text field and save button.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppc5zeybar8chq7hct-sm-6450de84.webp",
    "position": 87,
-   "caption": "Order details modal switched to door delivery, displaying pickup and delivery address fields."
+   "caption": "Order details modal switched to door delivery, displaying pickup and delivery address fields.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppj304z78gvvts9d8f-sm-bb05123e.webp",
    "position": 88,
-   "caption": "Order details modal scrolled to show delivery address, recipient phone number, and package description."
+   "caption": "Order details modal scrolled to show delivery address, recipient phone number, and package description.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp4w7ydxdwk7f32qqc-sm-08334046.webp",
    "position": 89,
-   "caption": "Information sheet explaining how delivery protection with confirmation code works."
+   "caption": "Information sheet explaining how delivery protection with confirmation code works.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp26w30bn1qjwcsh6e-sm-86805c23.webp",
    "position": 90,
-   "caption": "Price offering bottom sheet with a numeric keypad and recommended delivery fare."
+   "caption": "Price offering bottom sheet with a numeric keypad and recommended delivery fare.",
+   "types": [
+    "Pricing",
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppfggrvbwjh2av7eg2-sm-4c4bce16.webp",
    "position": 91,
-   "caption": "Safety options bottom sheet with emergency calling, support messaging, and trip sharing."
+   "caption": "Safety options bottom sheet with emergency calling, support messaging, and trip sharing.",
+   "types": [
+    "Action Option",
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppq10d8mycs2nzrcvv-sm-c7723576.webp",
    "position": 92,
-   "caption": "Support chat screen with service category selection chips and a message entry field."
+   "caption": "Support chat screen with service category selection chips and a message entry field.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp5tgp6rw9nz14e01y-sm-551c4330.webp",
    "position": 93,
-   "caption": "Bottom sheet input to enter a name and save an order as a reusable template."
+   "caption": "Bottom sheet input to enter a name and save an order as a reusable template.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp1dh0q93j64hv3m3b-sm-bbf8c4bf.webp",
    "position": 94,
-   "caption": "Template creation success modal featuring an illustration and an acknowledgment button."
+   "caption": "Template creation success modal featuring an illustration and an acknowledgment button.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppneq55d4zk0j354x1-sm-626d8188.webp",
    "position": 95,
-   "caption": "Action bottom sheet presenting options to find a new courier, edit details, or cancel the order."
+   "caption": "Action bottom sheet presenting options to find a new courier, edit details, or cancel the order.",
+   "types": [
+    "Action Option",
+    "Cancel"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppkvqhv24s4nfs805g-sm-6f97c930.webp",
    "position": 96,
-   "caption": "Cancellation confirmation sheet asking to confirm order cancellation or edit details."
+   "caption": "Cancellation confirmation sheet asking to confirm order cancellation or edit details.",
+   "types": [
+    "Confirmation",
+    "Cancel"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppqvcwt3azjjfq8sjz-sm-542d557b.webp",
    "position": 97,
-   "caption": "Freight booking form with pickup, destination, vehicle size options, and a create request button."
+   "caption": "Freight booking form with pickup, destination, vehicle size options, and a create request button.",
+   "types": [],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppx3r0rpm8307rcpf8-sm-bc19c4ed.webp",
    "position": 98,
-   "caption": "Empty state in requests view showing an empty message and a loading spinner."
+   "caption": "Empty state in requests view showing an empty message and a loading spinner.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppdx0nr90pjzzhx9p4-sm-ec08d03e.webp",
    "position": 99,
-   "caption": "Active freight request card showing status in progress, price, vehicle type, and addresses."
+   "caption": "Active freight request card showing status in progress, price, vehicle type, and addresses.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp6phq2qenb076p84v-sm-9cbdf652.webp",
    "position": 100,
-   "caption": "Address search with a text field, keyboard, and suggested locations."
+   "caption": "Address search with a text field, keyboard, and suggested locations.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppnsc4w28ywsdc7aww-sm-0e59e218.webp",
    "position": 101,
-   "caption": "Cargo drop-off point selection sheet with city and street address options."
+   "caption": "Cargo drop-off point selection sheet with city and street address options.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppgnjk1yx1bq303yen-sm-4bef09ae.webp",
    "position": 102,
-   "caption": "Destination address search with an active text field, keyboard, and results."
+   "caption": "Destination address search with an active text field, keyboard, and results.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppz044vrenpmtere6v-sm-15148e71.webp",
    "position": 103,
-   "caption": "Freight delivery request form with cargo details, vehicle size, and option chips."
+   "caption": "Freight delivery request form with cargo details, vehicle size, and option chips.",
+   "types": [],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp4dbfva8bhedhx32j-sm-bb3eb8a3.webp",
    "position": 104,
-   "caption": "Freight delivery request form displaying an attached cargo photo and options."
+   "caption": "Freight delivery request form displaying an attached cargo photo and options.",
+   "types": [],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppma0j7f80ewggs22v-sm-c8295c2f.webp",
    "position": 105,
-   "caption": "Freight delivery request form with an offered fare, cargo photo, and submit button."
+   "caption": "Freight delivery request form with an offered fare, cargo photo, and submit button.",
+   "types": [],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp5ed6mh3mrebjqc1t-sm-7f77aeee.webp",
    "position": 106,
-   "caption": "Order status sheet showing delivery route, offered fare, and loading cargo photo."
+   "caption": "Order status sheet showing delivery route, offered fare, and loading cargo photo.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp0frm5rs52excz38x-sm-a8c67fca.webp",
    "position": 107,
-   "caption": "Order summary sheet showing delivery route, fare, cargo photo, and cancel button."
+   "caption": "Order summary sheet showing delivery route, fare, cargo photo, and cancel button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppt7n97p0a3cvr2hty-sm-51954e5e.webp",
    "position": 108,
-   "caption": "Confirmation page notifying that the request has been sent and offers will arrive shortly."
+   "caption": "Confirmation page notifying that the request has been sent and offers will arrive shortly.",
+   "types": [
+    "Acknowledgement and Success",
+    "Confirmation",
+    "Loading"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppwd9sa0v93hxpb4tp-sm-2375c5d6.webp",
    "position": 109,
-   "caption": "List of available freight driver offers with pricing, vehicle models, and decline or accept buttons."
+   "caption": "List of available freight driver offers with pricing, vehicle models, and decline or accept buttons.",
+   "types": [
+    "Action Option",
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppm2c8a0j417kjw1ts-sm-99a9cbbe.webp",
    "position": 110,
-   "caption": "Recommended best offer and additional driver offers with vehicle and driver details."
+   "caption": "Recommended best offer and additional driver offers with vehicle and driver details.",
+   "types": [
+    "Action Option",
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp93xq4x194g1ea8wq-sm-41ed2131.webp",
    "position": 111,
-   "caption": "Freight ride tracking page displaying driver details, a map route, and a notification toast."
+   "caption": "Freight ride tracking page displaying driver details, a map route, and a notification toast.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pptyv611ffhdwffz2v-sm-25abe0f0.webp",
    "position": 112,
-   "caption": "Freight order details page showing driver info, pickup and dropoff points, and order action buttons."
+   "caption": "Freight order details page showing driver info, pickup and dropoff points, and order action buttons.",
+   "types": [],
+   "elements": [
+    "Button",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppgkj3q50t6vk408sy-sm-7107ce9b.webp",
    "position": 113,
-   "caption": "Bottom sheet displaying vehicle size options with weight and dimension details for freight cargo."
+   "caption": "Bottom sheet displaying vehicle size options with weight and dimension details for freight cargo.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppngcwg8hdqfz0f8sa-sm-aae8dbfc.webp",
    "position": 114,
-   "caption": "Bottom sheet explaining the criteria used to choose the best freight driver offer."
+   "caption": "Bottom sheet explaining the criteria used to choose the best freight driver offer.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp1myatww5qqd7jar2-sm-96df3a75.webp",
    "position": 115,
-   "caption": "List of driver freight offers with an open bottom sheet menu showing an option to send a complaint."
+   "caption": "List of driver freight offers with an open bottom sheet menu showing an option to send a complaint.",
+   "types": [
+    "Action Option",
+    "Flag and Report"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppsy3bvybwf1b73jss-sm-aad91892.webp",
    "position": 116,
-   "caption": "Report reason selection form in a bottom sheet with radio buttons, comments input, and submit button."
+   "caption": "Report reason selection form in a bottom sheet with radio buttons, comments input, and submit button.",
+   "types": [
+    "Feedback",
+    "Flag and Report"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppzxep6ajf1v0hv0m8-sm-82595f6a.webp",
    "position": 117,
-   "caption": "List of past and canceled freight requests with route locations and vehicle specifications."
+   "caption": "List of past and canceled freight requests with route locations and vehicle specifications.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": [
+    "Card",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp8401par7p8b9kfkb-sm-727053fc.webp",
    "position": 118,
-   "caption": "Active order confirmation screen asking if user agreed with the driver, with driver profile and map view."
+   "caption": "Active order confirmation screen asking if user agreed with the driver, with driver profile and map view.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppeys1n3x52939vh3q-sm-7eaaba33.webp",
    "position": 119,
-   "caption": "Expanded order details sheet showing freight parcel photo, pickup and delivery addresses, and action buttons."
+   "caption": "Expanded order details sheet showing freight parcel photo, pickup and delivery addresses, and action buttons.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppvmp74ctq898nqs44-sm-790e040f.webp",
    "position": 120,
-   "caption": "Confirmation bottom sheet prompting whether to choose another driver and cancel the current order."
+   "caption": "Confirmation bottom sheet prompting whether to choose another driver and cancel the current order.",
+   "types": [
+    "Confirmation",
+    "Cancel"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppzm3fqbztn592tfag-sm-b87fc406.webp",
    "position": 121,
-   "caption": "Pending screen confirming request submission with an illustration and a notification that offers will arrive."
+   "caption": "Pending screen confirming request submission with an illustration and a notification that offers will arrive.",
+   "types": [
+    "Acknowledgement and Success",
+    "Loading"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp2j00dgk7snqh97z2-sm-e29f673d.webp",
    "position": 122,
-   "caption": "Confirmation prompt asking whether to cancel the freight request when driver offers are available."
+   "caption": "Confirmation prompt asking whether to cancel the freight request when driver offers are available.",
+   "types": [
+    "Confirmation",
+    "Cancel"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppyfysr5xwvgparpnw-sm-d5fd1373.webp",
    "position": 123,
-   "caption": "Cancellation reasons list with radio button choices and an optional comments text field."
+   "caption": "Cancellation reasons list with radio button choices and an optional comments text field.",
+   "types": [
+    "Feedback",
+    "Cancel"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppsd3yz7r4p17xavs7-sm-aee9ec03.webp",
    "position": 124,
-   "caption": "Cancellation survey with a selected reason and a filled comments field ready to submit."
+   "caption": "Cancellation survey with a selected reason and a filled comments field ready to submit.",
+   "types": [
+    "Feedback",
+    "Cancel"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp7xa29pyxvsksq9nb-sm-99019439.webp",
    "position": 125,
-   "caption": "Ride booking form with route fields, transport type tabs, passenger count, and fare options."
+   "caption": "Ride booking form with route fields, transport type tabs, passenger count, and fare options.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppkcmepa0hb94jne37-sm-06a4168d.webp",
    "position": 126,
-   "caption": "Ride booking form filled with travel date, time, passenger count, and a cash fare offer."
+   "caption": "Ride booking form filled with travel date, time, passenger count, and a cash fare offer.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppq25x6f6qk7brw47h-sm-8ba3c953.webp",
    "position": 127,
-   "caption": "Ride booking form filled with date, passenger count, Mercado Pago payment, and trip notes."
+   "caption": "Ride booking form filled with date, passenger count, Mercado Pago payment, and trip notes.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppa79cnm9n4y4fhdxq-sm-638c852b.webp",
    "position": 128,
-   "caption": "Trip request status screen showing ride details while searching for available drivers."
+   "caption": "Trip request status screen showing ride details while searching for available drivers.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppcmzgjrmvb9b8pe89-sm-b8832531.webp",
    "position": 129,
-   "caption": "Driver offer card displaying proposed fare, driver rating, vehicle model, and accept option."
+   "caption": "Driver offer card displaying proposed fare, driver rating, vehicle model, and accept option.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppypc5eqr57a573eq5-sm-c592a881.webp",
    "position": 130,
-   "caption": "Driver details screen displaying rating, vehicle silhouette, contact buttons, and trip fare."
+   "caption": "Driver details screen displaying rating, vehicle silhouette, contact buttons, and trip fare.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppjqy797q2259vd6xt-sm-d2278451.webp",
    "position": 131,
-   "caption": "Trip overview screen showing confirmed driver info, pickup and drop-off addresses, and cancel."
+   "caption": "Trip overview screen showing confirmed driver info, pickup and drop-off addresses, and cancel.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppxjc860ty18k89qhb-sm-6bf38059.webp",
    "position": 132,
-   "caption": "Departure date selection modal with a scroll wheel picker over city-to-city trip details."
+   "caption": "Departure date selection modal with a scroll wheel picker over city-to-city trip details.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppk3xzpf8erz5reknd-sm-d560818b.webp",
    "position": 133,
-   "caption": "Departure time picker modal with hour, minute, and AM/PM wheels over the ride booking screen."
+   "caption": "Departure time picker modal with hour, minute, and AM/PM wheels over the ride booking screen.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppf2hm98b5h7cczhy2-sm-bc7509c4.webp",
    "position": 134,
-   "caption": "Driver's offer details showing price, rating, vehicle outline, and accept or decline buttons."
+   "caption": "Driver's offer details showing price, rating, vehicle outline, and accept or decline buttons.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppk55fnhxsgvwtmngy-sm-38bf9a87.webp",
    "position": 135,
-   "caption": "List of passenger reviews and ratings for a driver with action buttons to decline or accept."
+   "caption": "List of passenger reviews and ratings for a driver with action buttons to decline or accept.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppc4ven1a1425vvrnc-sm-4ee44676.webp",
    "position": 136,
-   "caption": "Open side navigation drawer displaying user profile, service categories, settings, and driver mode button."
+   "caption": "Open side navigation drawer displaying user profile, service categories, settings, and driver mode button.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": [
+    "Badge",
+    "Side Navigation",
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp1g3b3mr7nkdmfh00-sm-89a3cfd1.webp",
    "position": 137,
-   "caption": "Selection list of earning options for becoming a driver or courier across different vehicle types."
+   "caption": "Selection list of earning options for becoming a driver or courier across different vehicle types.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppc19692e14cr8sr2c-sm-63514731.webp",
    "position": 138,
-   "caption": "Profile settings form with name, email, and city fields beneath an avatar placeholder."
+   "caption": "Profile settings form with name, email, and city fields beneath an avatar placeholder.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppwh2ra3jb8jc8xkn0-sm-24916415.webp",
    "position": 139,
-   "caption": "Profile settings form with an updated avatar illustration, text inputs, and a save button."
+   "caption": "Profile settings form with an updated avatar illustration, text inputs, and a save button.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppn5vgx7jm6h2c9ehr-sm-bdfa4994.webp",
    "position": 140,
-   "caption": "List of driver earning options with vehicle icons and a toast confirming profile settings saved."
+   "caption": "List of driver earning options with vehicle icons and a toast confirming profile settings saved.",
+   "types": [
+    "Acknowledgement and Success",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppzzb9d8e6jdq19nrz-sm-970060a4.webp",
    "position": 141,
-   "caption": "Selfie instructions screen featuring an example photo and guidelines for taking a profile picture."
+   "caption": "Selfie instructions screen featuring an example photo and guidelines for taking a profile picture.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppz9z4nxb6d4pqt2br-sm-10419f2f.webp",
    "position": 142,
-   "caption": "Camera viewfinder with a face outline guide and a circular shutter button."
+   "caption": "Camera viewfinder with a face outline guide and a circular shutter button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp78fmvazrdd1s28gz-sm-e4879bc5.webp",
    "position": 143,
-   "caption": "Photo crop and rotate editor displaying an avatar image with edit controls."
+   "caption": "Photo crop and rotate editor displaying an avatar image with edit controls.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppe338t03vkc03sjfk-sm-1f5824cc.webp",
    "position": 144,
-   "caption": "Photo preview screen showing an avatar inside a circular frame with options to use or retake."
+   "caption": "Photo preview screen showing an avatar inside a circular frame with options to use or retake.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp7tpeyt6jaxyzm2n0-sm-edc71fac.webp",
    "position": 145,
-   "caption": "Profile settings screen displaying a confirmation toast that the profile picture has been uploaded."
+   "caption": "Profile settings screen displaying a confirmation toast that the profile picture has been uploaded.",
+   "types": [
+    "My Account and Profile",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppddz1akwfrydstbra-sm-81cb06f6.webp",
    "position": 146,
-   "caption": "City selection list with a search bar and regional locations."
+   "caption": "City selection list with a search bar and regional locations.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp5e6zr4ckv1k86zqe-sm-902be9bc.webp",
    "position": 147,
-   "caption": "City search input with typed query and matching location suggestions above keyboard."
+   "caption": "City search input with typed query and matching location suggestions above keyboard.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppqwjr0xc507es40bp-sm-6c1e9ba2.webp",
    "position": 148,
-   "caption": "List of past and cancelled rides with dates, addresses, and costs."
+   "caption": "List of past and cancelled rides with dates, addresses, and costs.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": [
+    "Divider",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppa8a76mfb8xnv18gy-sm-36823110.webp",
    "position": 149,
-   "caption": "Completed trip details with route map, driver info, and action buttons."
+   "caption": "Completed trip details with route map, driver info, and action buttons.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp0cp9kxa4ekg0tx59-sm-e11715ee.webp",
    "position": 150,
-   "caption": "Bottom section of ride details displaying payment total and a remove history button."
+   "caption": "Bottom section of ride details displaying payment total and a remove history button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppxz291kb12qpx9427-sm-483b2c3b.webp",
    "position": 151,
-   "caption": "Cancelled ride details showing route map, driver details, and contact button."
+   "caption": "Cancelled ride details showing route map, driver details, and contact button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppabwzg2ehxqm6x35y-sm-ae96aaa6.webp",
    "position": 152,
-   "caption": "Cancelled ride summary showing zero total paid and an option to remove from history."
+   "caption": "Cancelled ride summary showing zero total paid and an option to remove from history.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppgdq1f89p43wp0f46-sm-2ca0eb92.webp",
    "position": 153,
-   "caption": "Trip tax receipt preview with action buttons to download, share, or email."
+   "caption": "Trip tax receipt preview with action buttons to download, share, or email.",
+   "types": [
+    "Billing"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppwen375h2k51gchv8-sm-2b441d26.webp",
    "position": 154,
-   "caption": "Ride selection panel showing ride categories, fare counter, and a map with route directions."
+   "caption": "Ride selection panel showing ride categories, fare counter, and a map with route directions.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pppf78rs8kj7g08q68-sm-494eadfb.webp",
    "position": 155,
-   "caption": "Confirmation bottom sheet asking to remove a cancelled ride order from history."
+   "caption": "Confirmation bottom sheet asking to remove a cancelled ride order from history.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp9x5w4y247tztmbc0-sm-9509621f.webp",
    "position": 156,
-   "caption": "Notification list with announcements about safety, verified drivers, and 24/7 support."
+   "caption": "Notification list with announcements about safety, verified drivers, and 24/7 support.",
+   "types": [
+    "Notifications",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp1ks0hg9sg121bqm8-sm-4edc95ed.webp",
    "position": 157,
-   "caption": "Help center main menu listing ride, courier, freight, and general app issue categories."
+   "caption": "Help center main menu listing ride, courier, freight, and general app issue categories.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppg5g9vpk758cw6ycb-sm-0789d471.webp",
    "position": 158,
-   "caption": "City help section displaying article categories like service standards, safety, and payment."
+   "caption": "City help section displaying article categories like service standards, safety, and payment.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pphxaq1y1r11nysb57-sm-0cc28289.webp",
    "position": 159,
-   "caption": "Help guide article explaining service standards and etiquette recommendations for passengers."
+   "caption": "Help guide article explaining service standards and etiquette recommendations for passengers.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppja29z7gk98kyrvp2-sm-774914dd.webp",
    "position": 160,
-   "caption": "Driver mode home screen showing options to rent a car, drive, or deliver as a courier."
+   "caption": "Driver mode home screen showing options to rent a car, drive, or deliver as a courier.",
+   "types": [
+    "Action Option",
+    "Feature Info",
+    "Home"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp25y6zdz8gcjbfwct-sm-3800bcb6.webp",
    "position": 161,
-   "caption": "Introductory screen for renting a car to drive, featuring an illustration and a start button."
+   "caption": "Introductory screen for renting a car to drive, featuring an illustration and a start button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppyb0vqkbdp7d1b1yy-sm-56873fb6.webp",
    "position": 162,
-   "caption": "Driver registration form with input fields for name, phone number, and email."
+   "caption": "Driver registration form with input fields for name, phone number, and email.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp6kwjaan0gpcsapjj-sm-962fecbe.webp",
    "position": 163,
-   "caption": "Vehicle selection screen listing Car and Motorcycle options."
+   "caption": "Vehicle selection screen listing Car and Motorcycle options.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppsp413pm0bdhc0skx-sm-05b3489e.webp",
    "position": 164,
-   "caption": "Loading screen featuring a car driving along a circular path with status text."
+   "caption": "Loading screen featuring a car driving along a circular path with status text.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp8jrns4mhsnee9f43-sm-0fb83ea9.webp",
    "position": 165,
-   "caption": "Driver personal details form with photo upload and a step progress bar."
+   "caption": "Driver personal details form with photo upload and a step progress bar.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp87q6vxmjaza6mxme-sm-67fa4638.webp",
    "position": 166,
-   "caption": "Personal information form displaying validation errors and floating error notices."
+   "caption": "Personal information form displaying validation errors and floating error notices.",
+   "types": [
+    "Account Setup",
+    "Error"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp2w17q1azzdcpc5jd-sm-a9502841.webp",
    "position": 167,
-   "caption": "Settings menu displaying account preferences, display options, and account actions."
+   "caption": "Settings menu displaying account preferences, display options, and account actions.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppkjj5v8d30p56yq3t-sm-0af379f5.webp",
    "position": 168,
-   "caption": "Phone number input field with country code picker and numeric keypad."
+   "caption": "Phone number input field with country code picker and numeric keypad.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppsg76gz3n0p49deb6-sm-c7c4e984.webp",
    "position": 169,
-   "caption": "Verification code entry screen with four digit indicators and a resend timer."
+   "caption": "Verification code entry screen with four digit indicators and a resend timer.",
+   "types": [
+    "Verification",
+    "Timer and Clock"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppqsphh8546y4sv44x-sm-b6b6939f.webp",
    "position": 170,
-   "caption": "Settings list with a bottom toast notification indicating the number has been changed successfully."
+   "caption": "Settings list with a bottom toast notification indicating the number has been changed successfully.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pph5ra8x0qexnsjhek-sm-05bf25a3.webp",
    "position": 171,
-   "caption": "Error bottom sheet with a traffic cone illustration and an OK button."
+   "caption": "Error bottom sheet with a traffic cone illustration and an OK button.",
+   "types": [
+    "Error"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp4wgtvhwecb2q00n3-sm-a3fb568e.webp",
    "position": 172,
-   "caption": "List of app languages with a checkmark selecting English."
+   "caption": "List of app languages with a checkmark selecting English.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppz2zn738eqmygaj0g-sm-334755d8.webp",
    "position": 173,
-   "caption": "Settings for 24-hour time toggle and selection between kilometres and miles."
+   "caption": "Settings for 24-hour time toggle and selection between kilometres and miles.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp8056k94r1gqt54c5-sm-1f14ed5d.webp",
    "position": 174,
-   "caption": "Dark mode appearance options listing Off, Always enabled, and System with a selected checkmark."
+   "caption": "Dark mode appearance options listing Off, Always enabled, and System with a selected checkmark.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppnneqkqecr5gr54qr-sm-388a2716.webp",
    "position": 175,
-   "caption": "Dark mode home screen displaying a city map with pickup pin and transportation service cards below."
+   "caption": "Dark mode home screen displaying a city map with pickup pin and transportation service cards below.",
+   "types": [
+    "Home",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppqb56qkcvd5zqf0wd-sm-0f231ca0.webp",
    "position": 176,
-   "caption": "Ride selection sheet showing category options, pricing, and a Find a driver button over a dark map."
+   "caption": "Ride selection sheet showing category options, pricing, and a Find a driver button over a dark map.",
+   "types": [
+    "Browse and Discover",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp4vdz4f84yvsdgqcb-sm-1227ea82.webp",
    "position": 177,
-   "caption": "Active ride search screen with status text, fare adjustment options, and a countdown timer in dark mode."
+   "caption": "Active ride search screen with status text, fare adjustment options, and a countdown timer in dark mode.",
+   "types": [
+    "Loading",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppamn00grfgs5w25w3-sm-ddd96006.webp",
    "position": 178,
-   "caption": "Price offer entry sheet displaying custom fare, recommended prices, and a numeric keypad."
+   "caption": "Price offer entry sheet displaying custom fare, recommended prices, and a numeric keypad.",
+   "types": [
+    "Set",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp7n96eryggzrt59q2-sm-f7f843b1.webp",
    "position": 179,
-   "caption": "Driver offers list displaying incoming bids with driver ratings, vehicle types, and Accept buttons."
+   "caption": "Driver offers list displaying incoming bids with driver ratings, vehicle types, and Accept buttons.",
+   "types": [
+    "Action Option",
+    "Suggestions and Similar Items",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppgf09h1bbwbq3cqtv-sm-8e18a677.webp",
    "position": 180,
-   "caption": "Driver arrival status sheet with estimated time, car details, driver profile, and safety shortcuts."
+   "caption": "Driver arrival status sheet with estimated time, car details, driver profile, and safety shortcuts.",
+   "types": [
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppjtxkt4sb3rwm3700-sm-28cec0da.webp",
    "position": 181,
-   "caption": "Ride history list displaying previous trips, dates, route addresses, and cancellation statuses."
+   "caption": "Ride history list displaying previous trips, dates, route addresses, and cancellation statuses.",
+   "types": [
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp4qvch68dww7njjxd-sm-04fd5ce8.webp",
    "position": 182,
-   "caption": "Completed ride summary with route map, pickup and drop-off points, driver info, and fare breakdown."
+   "caption": "Completed ride summary with route map, pickup and drop-off points, driver info, and fare breakdown.",
+   "types": [
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppyz2qjacwyxf9qs0j-sm-69476d43.webp",
    "position": 183,
-   "caption": "Navigation preferences list with radio button choices for Apple Maps, Google Maps, and Waze."
+   "caption": "Navigation preferences list with radio button choices for Apple Maps, Google Maps, and Waze.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppey8d40ky2ms6jr3q-sm-bb9cb8c2.webp",
    "position": 184,
-   "caption": "Rules and terms menu showing links to terms, licenses, and privacy policy."
+   "caption": "Rules and terms menu showing links to terms, licenses, and privacy policy.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp57qswfca6h81v557-sm-544718ca.webp",
    "position": 185,
-   "caption": "List of legal documents and terms of use categories in Spanish."
+   "caption": "List of legal documents and terms of use categories in Spanish.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/ppk01rgbnhqvmprnr4-sm-5bb049bf.webp",
    "position": 186,
-   "caption": "Full text view of the general terms of use document in Spanish."
+   "caption": "Full text view of the general terms of use document in Spanish.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp1wndp811ad829tyn-sm-c87bbc20.webp",
    "position": 187,
-   "caption": "Logout confirmation dialog overlaying the settings menu."
+   "caption": "Logout confirmation dialog overlaying the settings menu.",
+   "types": [
+    "Settings and Preferences",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pprayds838rpqm5cm0-sm-5fc2a9eb.webp",
    "position": 188,
-   "caption": "Welcome screen with an illustration, value proposition, and login options."
+   "caption": "Welcome screen with an illustration, value proposition, and login options.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8E17MAT7S51NYAHYR8WPHVD/pp5ph2pb4n5gmbb0td-sm-eadc66b6.webp",
    "position": 189,
-   "caption": "Welcome screen with an illustration, value proposition, and login options."
+   "caption": "Welcome screen with an illustration, value proposition, and login options.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   }
  ]
 }

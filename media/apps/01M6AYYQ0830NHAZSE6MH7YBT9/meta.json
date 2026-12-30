@@ -14,547 +14,1170 @@
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp7m2nd24qpdz9tfmc-lg-f968c6e0.webp",
    "position": 1,
-   "caption": "Marketing landing page with a bold headline over a large photo of a woman, a balance card and a log in link."
+   "caption": "Marketing landing page with a bold headline over a large photo of a woman, a balance card and a log in link.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppvp3thcw39z3pmtwb-lg-d89f915d.webp",
    "position": 2,
-   "caption": "Login form with a country code picker, phone number field, social sign-in options and a QR code."
+   "caption": "Login form with a country code picker, phone number field, social sign-in options and a QR code.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field",
+    "Divider"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppx8zrmj1psmz92e29-lg-6168849f.webp",
    "position": 3,
-   "caption": "Login form with a phone number filled in, an active Continue button and a QR code for app login."
+   "caption": "Login form with a phone number filled in, an active Continue button and a QR code for app login.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppg33bzw2q0tkxh6j4-lg-da154243.webp",
    "position": 4,
-   "caption": "Error dialog saying the passcode or phone number is incorrect, with a Got it button."
+   "caption": "Error dialog saying the passcode or phone number is incorrect, with a Got it button.",
+   "types": [
+    "Login",
+    "Error"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp3z20vfjsrbwgh5dz-lg-99215bd1.webp",
    "position": 5,
-   "caption": "Empty six-digit passcode entry with a forgot passcode link beside a 3D padlock image."
+   "caption": "Empty six-digit passcode entry with a forgot passcode link beside a 3D padlock image.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppz2qgm3w032nyprdj-lg-43ba33cd.webp",
    "position": 6,
-   "caption": "Passcode entry with five of six digits filled in, a back arrow and a 3D padlock image."
+   "caption": "Passcode entry with five of six digits filled in, a back arrow and a 3D padlock image.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Text Field",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp06hd1j5bst86zdnw-lg-f68728a8.webp",
    "position": 7,
-   "caption": "Dialog asking to approve the login in the mobile app, with a 3D phone image and two steps."
+   "caption": "Dialog asking to approve the login in the mobile app, with a 3D phone image and two steps.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pptp1g1m4vp54wm3wq-lg-a3ffda89.webp",
    "position": 8,
-   "caption": "Blank light loading page with a faded logo mark in the centre."
+   "caption": "Blank light loading page with a faded logo mark in the centre.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pps5ney3vgdn38q3s7-lg-d6524f49.webp",
    "position": 9,
-   "caption": "Cookie consent dialog over a dimmed home dashboard showing a zero SGD balance."
+   "caption": "Cookie consent dialog over a dimmed home dashboard showing a zero SGD balance.",
+   "types": [
+    "Permission",
+    "Home"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppjvx443wezdfws3f0-lg-9f1b1fea.webp",
    "position": 10,
-   "caption": "Story-style welcome modal with a 3D card and money bag illustration and an Explore button."
+   "caption": "Story-style welcome modal with a 3D card and money bag illustration and an Explore button.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Progress Indicator",
+    "Full-Screen Overlay",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppkv0hy5wwvc8b7bv7-lg-163b93cc.webp",
    "position": 11,
-   "caption": "Home dashboard with a zero SGD account balance, quick actions and no transactions yet."
+   "caption": "Home dashboard with a zero SGD account balance, quick actions and no transactions yet.",
+   "types": [
+    "Wallet and Balance",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppxdj1ys1wfdcm60e7-lg-a1860986.webp",
    "position": 12,
-   "caption": "Home account view with SGD balance, quick actions and a list of recent transactions including a failed one."
+   "caption": "Home account view with SGD balance, quick actions and a list of recent transactions including a failed one.",
+   "types": [
+    "Wallet and Balance",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppmj9cfmd4hra977p4-lg-c5d72217.webp",
    "position": 13,
-   "caption": "Cards tab listing two virtual cards, one disposable, with their expiry dates."
+   "caption": "Cards tab listing two virtual cards, one disposable, with their expiry dates.",
+   "types": [
+    "Payment Method",
+    "Home",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppx1bkr0cge5cjae1r-lg-904341c0.webp",
    "position": 14,
-   "caption": "Stocks tab with investment balance, invest and withdraw actions, and a grid of today's top movers."
+   "caption": "Stocks tab with investment balance, invest and withdraw actions, and a grid of today's top movers.",
+   "types": [
+    "Wallet and Balance",
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Button",
+    "Side Navigation"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppmaszs0es3rernjn6-lg-e52f6684.webp",
    "position": 15,
-   "caption": "Side panel with details of a currency exchange transaction: status, fee, amount bought and rate."
+   "caption": "Side panel with details of a currency exchange transaction: status, fee, amount bought and rate.",
+   "types": [],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppvyt5892qd2grz4rd-lg-76a1bb25.webp",
    "position": 16,
-   "caption": "Add note dialog with an empty note field and Save note button over a transaction detail panel."
+   "caption": "Add note dialog with an empty note field and Save note button over a transaction detail panel.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp1y51ws70k4x0x3sj-lg-b3348acd.webp",
    "position": 17,
-   "caption": "Add note dialog with a typed note in the field, ready to save, over transaction details."
+   "caption": "Add note dialog with a typed note in the field, ready to save, over transaction details.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppm52zwk5891rgazsz-lg-1dbedd5f.webp",
    "position": 18,
-   "caption": "Account home with transactions list and a side panel showing a currency sale's details and saved note."
+   "caption": "Account home with transactions list and a side panel showing a currency sale's details and saved note.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppcpeb2vry6mvx2s2g-lg-a6bda1fa.webp",
    "position": 19,
-   "caption": "Top-up form with a currency picker, an empty amount field, quick amount chips and a card payment method."
+   "caption": "Top-up form with a currency picker, an empty amount field, quick amount chips and a card payment method.",
+   "types": [
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppr7nqhsxgszc64dz4-lg-1e80cf52.webp",
    "position": 20,
-   "caption": "Top-up form with SGD 20 entered, quick amount chips, a card payment method and an enabled add button."
+   "caption": "Top-up form with SGD 20 entered, quick amount chips, a card payment method and an enabled add button.",
+   "types": [
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppnqcks20211xm335b-sm-08aaf01b.webp",
    "position": 21,
-   "caption": "Empty card details form with card number, expiry date and CVV fields and a disabled add button."
+   "caption": "Empty card details form with card number, expiry date and CVV fields and a disabled add button.",
+   "types": [
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppytwtzr649w8fh8rp-sm-444a1482.webp",
    "position": 22,
-   "caption": "Card details form with an invalid card number highlighted in red and empty expiry and CVV fields."
+   "caption": "Card details form with an invalid card number highlighted in red and empty expiry and CVV fields.",
+   "types": [
+    "Error",
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp0znj7cnwxz0dpfmq-sm-47b82eea.webp",
    "position": 23,
-   "caption": "Completed card details form with a Visa card number, masked expiry and CVV, and an Add SGD 20 button."
+   "caption": "Completed card details form with a Visa card number, masked expiry and CVV, and an Add SGD 20 button.",
+   "types": [
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppttvjm6ancfqb17kp-sm-5cc5a4cb.webp",
    "position": 24,
-   "caption": "Failed deposit dialog with a red cross, a retry button and an option to try another method."
+   "caption": "Failed deposit dialog with a red cross, a retry button and an option to try another method.",
+   "types": [
+    "Error"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppkadq3570p2jmwn71-sm-b49504ab.webp",
    "position": 25,
-   "caption": "Modal listing ways to add money: debit or credit card, or a regular bank transfer."
+   "caption": "Modal listing ways to add money: debit or credit card, or a regular bank transfer.",
+   "types": [
+    "Payment Method",
+    "Select"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppxbgccsgfmdhx6qab-sm-9ef03048.webp",
    "position": 26,
-   "caption": "Bank transfer details with copyable beneficiary, account and bank name, plus transfer limits and notes."
+   "caption": "Bank transfer details with copyable beneficiary, account and bank name, plus transfer limits and notes.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp18p23gm13vcy84b1-sm-4d218743.webp",
    "position": 27,
-   "caption": "Accounts dialog listing all accounts, Singapore Dollar and US Dollar balances over a dimmed home page."
+   "caption": "Accounts dialog listing all accounts, Singapore Dollar and US Dollar balances over a dimmed home page.",
+   "types": [
+    "Wallet and Balance",
+    "Select"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pph00d3t2ftphvf1kx-sm-7f6a35e7.webp",
    "position": 28,
-   "caption": "Home page showing a US Dollar account balance, quick actions and a currency exchange transaction."
+   "caption": "Home page showing a US Dollar account balance, quick actions and a currency exchange transaction.",
+   "types": [
+    "Wallet and Balance",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp5q9heg1ae9fbgfge-sm-1fd1e3db.webp",
    "position": 29,
-   "caption": "Singapore Dollar account page with a zero balance, flag icon and a Statement button."
+   "caption": "Singapore Dollar account page with a zero balance, flag icon and a Statement button.",
+   "types": [
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppwjgs9k3fmnxwz4zq-sm-b58920a2.webp",
    "position": 30,
-   "caption": "Statement form with PDF or Excel toggle, start and end month fields and a Generate button."
+   "caption": "Statement form with PDF or Excel toggle, start and end month fields and a Generate button.",
+   "types": [
+    "Import and Export"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppkh78z0d3sv4zrcv1-sm-44c59481.webp",
    "position": 31,
-   "caption": "Month picker dialog for choosing a statement start month over the statement form."
+   "caption": "Month picker dialog for choosing a statement start month over the statement form.",
+   "types": [
+    "Calendar",
+    "Date and Time",
+    "Import and Export"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppyj4rfm92e8kwpd1j-sm-bd4df579.webp",
    "position": 32,
-   "caption": "Dialog with a clock icon saying the statement is being generated and takes a few minutes."
+   "caption": "Dialog with a clock icon saying the statement is being generated and takes a few minutes.",
+   "types": [
+    "Acknowledgement and Success",
+    "Loading"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp318w1k92ap94kfbv-sm-4ad3b411.webp",
    "position": 33,
-   "caption": "Statement form with a dark toast saying the statement is ready and a Download link."
+   "caption": "Statement form with a dark toast saying the statement is ready and a Download link.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppwbvsaqvhrzxg1h93-sm-2350798a.webp",
    "position": 34,
-   "caption": "Cards tab on the home page listing one virtual card with its last digits and expiry date."
+   "caption": "Cards tab on the home page listing one virtual card with its last digits and expiry date.",
+   "types": [
+    "Payment Method",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppws8wxv5g6fmx5zgr-sm-32463527.webp",
    "position": 35,
-   "caption": "Side panel with virtual card details and options to freeze it, unblock CVV, or open settings."
+   "caption": "Side panel with virtual card details and options to freeze it, unblock CVV, or open settings.",
+   "types": [
+    "Action Option",
+    "Payment Method"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp6gbcbamvxbkzhj7p-sm-adc1f20f.webp",
    "position": 36,
-   "caption": "Side panel showing a pink disposable virtual card with options to unblock CVV and open settings."
+   "caption": "Side panel showing a pink disposable virtual card with options to unblock CVV and open settings.",
+   "types": [
+    "Action Option",
+    "Payment Method"
+   ],
+   "elements": [
+    "Card",
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pptxxg5w3v172za3k0-sm-a417dd29.webp",
    "position": 37,
-   "caption": "Frozen virtual card shown faded in a side panel with an unfreeze option and a frozen label in the list."
+   "caption": "Frozen virtual card shown faded in a side panel with an unfreeze option and a frozen label in the list.",
+   "types": [
+    "Payment Method",
+    "Other Action"
+   ],
+   "elements": [
+    "Badge",
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppykdaaqcxk8qqvk14-sm-3264ba78.webp",
    "position": 38,
-   "caption": "Dialog asking to unblock the card PIN and CVV for three more attempts, with confirm and cancel buttons."
+   "caption": "Dialog asking to unblock the card PIN and CVV for three more attempts, with confirm and cancel buttons.",
+   "types": [
+    "Confirmation",
+    "Payment Method"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pppahba8244d8k6ep6-sm-c098819b.webp",
    "position": 39,
-   "caption": "Success dialog with a checkmark confirming the card PIN and CVV have been unblocked."
+   "caption": "Success dialog with a checkmark confirming the card PIN and CVV have been unblocked.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp8wbrkv6c0ehnphgw-sm-aae9a05e.webp",
    "position": 40,
-   "caption": "Card settings page for a disposable Mastercard with a single red Terminate card option."
+   "caption": "Card settings page for a disposable Mastercard with a single red Terminate card option.",
+   "types": [
+    "Settings and Preferences",
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp3c13t1v56genn6ze-sm-928d09ca.webp",
    "position": 41,
-   "caption": "Terminate card confirmation dialog warning the action is irreversible, with Cancel and Confirm buttons."
+   "caption": "Terminate card confirmation dialog warning the action is irreversible, with Cancel and Confirm buttons.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp632cv23ky1vdx2m0-sm-4145f90c.webp",
    "position": 42,
-   "caption": "Success modal with a checkmark confirming the card was terminated and permanently removed."
+   "caption": "Success modal with a checkmark confirming the card was terminated and permanently removed.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppebxf5ptrct684htn-sm-b91360f9.webp",
    "position": 43,
-   "caption": "Home page Cards tab listing one remaining virtual card with its expiry date, beside a side menu."
+   "caption": "Home page Cards tab listing one remaining virtual card with its expiry date, beside a side menu.",
+   "types": [
+    "Payment Method",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp636hhc976m9rmt45-sm-04eda6db.webp",
    "position": 44,
-   "caption": "Stocks home with a market news story, a grid of popular stock logos with price changes, and transactions."
+   "caption": "Stocks home with a market news story, a grid of popular stock logos with price changes, and transactions.",
+   "types": [
+    "Home",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppc7rgg5wf6h1adezb-sm-c39b1e2f.webp",
    "position": 45,
-   "caption": "Stocks home scrolled to popular stock logos, recent buy and sell transactions and regulatory disclaimers."
+   "caption": "Stocks home scrolled to popular stock logos, recent buy and sell transactions and regulatory disclaimers.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppmqnytam0a8x9nmy7-sm-2f98552f.webp",
    "position": 46,
-   "caption": "Invest page with available balance, stock search, top movers grid and most traded stock cards."
+   "caption": "Invest page with available balance, stock search, top movers grid and most traded stock cards.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppprt8adwwasp5235y-sm-2a069603.webp",
    "position": 47,
-   "caption": "Invest page with popular stocks grid and stock collection cards with 3D images for new and tech stocks."
+   "caption": "Invest page with popular stocks grid and stock collection cards with 3D images for new and tech stocks.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp88c8a2jqde5rmhq5-sm-d5658757.webp",
    "position": 48,
-   "caption": "Invest search with an Apple stock query, available balance and a single matching result row with price."
+   "caption": "Invest search with an Apple stock query, available balance and a single matching result row with price.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp7zjj3ehyapbpzjrp-sm-d7a0d45d.webp",
    "position": 49,
-   "caption": "Apple stock overview with buy and sell buttons, key stats, analyst rating bars and an intraday price chart."
+   "caption": "Apple stock overview with buy and sell buttons, key stats, analyst rating bars and an intraday price chart.",
+   "types": [
+    "Pricing",
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Tab"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppmf64ze7pr6cezaaf-sm-242336ad.webp",
    "position": 50,
-   "caption": "Apple stock financials tab with annual income statement and balance sheet bar charts beside a price chart."
+   "caption": "Apple stock financials tab with annual income statement and balance sheet bar charts beside a price chart.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp04719axn2p1326tv-sm-86571026.webp",
    "position": 51,
-   "caption": "Apple stock news tab listing dated headlines with ticker changes and thumbnails next to a price chart."
+   "caption": "Apple stock news tab listing dated headlines with ticker changes and thumbnails next to a price chart.",
+   "types": [
+    "Charts"
+   ],
+   "elements": [
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppgfxea2n1mf4kp0dx-sm-68135fbd.webp",
    "position": 52,
-   "caption": "Apple stock orders tab showing no pending orders and trading disclosures beside a price chart."
+   "caption": "Apple stock orders tab showing no pending orders and trading disclosures beside a price chart.",
+   "types": [
+    "Empty State",
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppzar300dnkyypq9qf-sm-a8027eb7.webp",
    "position": 53,
-   "caption": "Apple stock transactions tab with dated buy and sell entries, share amounts and prices beside a price chart."
+   "caption": "Apple stock transactions tab with dated buy and sell entries, share amounts and prices beside a price chart.",
+   "types": [
+    "Charts",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppxyvwv6m8xsswr89e-sm-1a12c74a.webp",
    "position": 54,
-   "caption": "Apple stock overview with analyst price targets in dollars beside a one-day line price chart."
+   "caption": "Apple stock overview with analyst price targets in dollars beside a one-day line price chart.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppm4czv0crfttft6h5-sm-af9356ac.webp",
    "position": 55,
-   "caption": "Apple stock overview with analyst price targets switched to percentages next to a daily price chart."
+   "caption": "Apple stock overview with analyst price targets switched to percentages next to a daily price chart.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppbv9z8nrc88g3bygk-sm-5eecdd8f.webp",
    "position": 56,
-   "caption": "Apple stock price chart set to one month with a crosshair tooltip showing a date and price."
+   "caption": "Apple stock price chart set to one month with a crosshair tooltip showing a date and price.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp5fgt3c4h0a98xzpp-sm-b840faf8.webp",
    "position": 57,
-   "caption": "News article about Apple shareholders with headline, source details and a stock ticker photo."
+   "caption": "News article about Apple shareholders with headline, source details and a stock ticker photo.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp7w48agvft3ycjsz2-sm-3484b37c.webp",
    "position": 58,
-   "caption": "Scrolled news article body text with a sticky headline bar and regulatory disclaimer footer."
+   "caption": "Scrolled news article body text with a sticky headline bar and regulatory disclaimer footer.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pppcg1mne0rhs6ncq0-sm-c4ce4819.webp",
    "position": 59,
-   "caption": "Stock buy form with share and USD amount fields, live price and an order type toggle."
+   "caption": "Stock buy form with share and USD amount fields, live price and an order type toggle.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppr04wbx4jx1f13vv4-sm-de6ae024.webp",
    "position": 60,
-   "caption": "Dialog for setting a limit price with an empty USD amount field over the stock buy form."
+   "caption": "Dialog for setting a limit price with an empty USD amount field over the stock buy form.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp0cvjsnvfc29mhyby-sm-d177a3ef.webp",
    "position": 61,
-   "caption": "Limit price dialog with a dollar amount entered and an active Continue button."
+   "caption": "Limit price dialog with a dollar amount entered and an active Continue button.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppzd8wbhtryg6mzajp-sm-3703f66b.webp",
    "position": 62,
-   "caption": "Limit order buy form showing the set limit price and a 90-day expiry with edit links."
+   "caption": "Limit order buy form showing the set limit price and a 90-day expiry with edit links.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppn3hcqrtvgmyp27qc-sm-21d55024.webp",
    "position": 63,
-   "caption": "Limit order buy form with the expiry changed to a specific date and the limit price set."
+   "caption": "Limit order buy form with the expiry changed to a specific date and the limit price set.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp45hk9tj6dsm6yw9a-sm-e6dcf365.webp",
    "position": 64,
-   "caption": "Completed limit order form buying one share with total cost, fee note and an active Buy button."
+   "caption": "Completed limit order form buying one share with total cost, fee note and an active Buy button.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp1qsw29nj277pzx1h-sm-663ca49a.webp",
    "position": 65,
-   "caption": "Order review summary listing shares, limit price, fees, total cost and expiry above a Submit button."
+   "caption": "Order review summary listing shares, limit price, fees, total cost and expiry above a Submit button.",
+   "types": [
+    "Confirmation",
+    "Checkout"
+   ],
+   "elements": [
+    "Link"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppe9vn6f8234yn3swd-sm-c1fedc70.webp",
    "position": 66,
-   "caption": "Success dialog with a checkmark saying the order was transferred, over the order summary."
+   "caption": "Success dialog with a checkmark saying the order was transferred, over the order summary.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppdct533akv4dfc4cr-sm-ec4de5ef.webp",
    "position": 67,
-   "caption": "Stock detail page with buy and sell buttons, orders tab showing a pending limit buy, and an intraday price chart."
+   "caption": "Stock detail page with buy and sell buttons, orders tab showing a pending limit buy, and an intraday price chart.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppn5yf2cwsbgan0h70-sm-56abcb85.webp",
    "position": 68,
-   "caption": "Expiry date dialog with radio options for 90 days, today, 6 months or custom, over a limit buy order form."
+   "caption": "Expiry date dialog with radio options for 90 days, today, 6 months or custom, over a limit buy order form.",
+   "types": [
+    "Set",
+    "Date and Time"
+   ],
+   "elements": [
+    "Radio Button",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp7xxyw64nx5z614y0-sm-b559a173.webp",
    "position": 69,
-   "caption": "Expiry date dialog with custom option selected and an expiry date field showing 25 February 2025."
+   "caption": "Expiry date dialog with custom option selected and an expiry date field showing 25 February 2025.",
+   "types": [
+    "Set",
+    "Date and Time"
+   ],
+   "elements": [
+    "Radio Button",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppr6r9dd6w6tp8n1tq-sm-60fefd54.webp",
    "position": 70,
-   "caption": "Calendar dialog for picking an order expiry date in February 2025, with past days greyed out."
+   "caption": "Calendar dialog for picking an order expiry date in February 2025, with past days greyed out.",
+   "types": [
+    "Set",
+    "Calendar",
+    "Date and Time"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppqbk7pcg7cbm4eesw-sm-35560340.webp",
    "position": 71,
-   "caption": "Expiry date dialog with custom option chosen and 28 February 2025 filled in, ready to schedule."
+   "caption": "Expiry date dialog with custom option chosen and 28 February 2025 filled in, ready to schedule.",
+   "types": [
+    "Set",
+    "Date and Time"
+   ],
+   "elements": [
+    "Radio Button",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pphvza7cc79dkgb4pq-sm-bdbc2ec3.webp",
    "position": 72,
-   "caption": "Dialog warning that dollar-based and fractional share orders are unavailable for limit orders."
+   "caption": "Dialog warning that dollar-based and fractional share orders are unavailable for limit orders.",
+   "types": [
+    "Error"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppn05x3465j7954wvv-sm-7a16d181.webp",
    "position": 73,
-   "caption": "Fee breakdown popup listing a stock fair usage fee over a limit buy order summary."
+   "caption": "Fee breakdown popup listing a stock fair usage fee over a limit buy order summary.",
+   "types": [
+    "Billing"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp1vqhnn2m1q69ge65-sm-c6e76961.webp",
    "position": 74,
-   "caption": "Fee breakdown popup expanded to explain the stock fair usage fee outside the free-trade allowance."
+   "caption": "Fee breakdown popup expanded to explain the stock fair usage fee outside the free-trade allowance.",
+   "types": [
+    "Billing"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp7syph5e0kce7f5gt-sm-4412a041.webp",
    "position": 75,
-   "caption": "Pending limit buy order for AAPL showing shares, limit price, estimated cost, expiry and a cancel chip."
+   "caption": "Pending limit buy order for AAPL showing shares, limit price, estimated cost, expiry and a cancel chip.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppdcka5rmj6bdyns8z-sm-0222e464.webp",
    "position": 76,
-   "caption": "Dialog asking to confirm canceling a pending stock order with Yes, cancel and No buttons."
+   "caption": "Dialog asking to confirm canceling a pending stock order with Yes, cancel and No buttons.",
+   "types": [
+    "Confirmation",
+    "Cancel"
+   ],
+   "elements": [
+    "Button",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp93d2ph48retcmm13-sm-bed011c6.webp",
    "position": 77,
-   "caption": "Modal with a checkmark confirming the stock order has been cancelled over the order details."
+   "caption": "Modal with a checkmark confirming the stock order has been cancelled over the order details.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppb6nct285bvtkk1hg-sm-ca81c7e9.webp",
    "position": 78,
-   "caption": "Sell stock form converting one AAPL share to USD with fee note and a disabled sell button."
+   "caption": "Sell stock form converting one AAPL share to USD with fee note and a disabled sell button.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppc9e6zctbbxmq14zh-sm-99ae32c2.webp",
    "position": 79,
-   "caption": "Empty sell stock form with AAPL and USD amount fields showing owned shares and balance."
+   "caption": "Empty sell stock form with AAPL and USD amount fields showing owned shares and balance.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp958hfsmbzkpqtrhe-sm-3ec8cb55.webp",
    "position": 80,
-   "caption": "Sell stock form filled with all owned fractional AAPL shares and a minimum order value warning."
+   "caption": "Sell stock form filled with all owned fractional AAPL shares and a minimum order value warning.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppgnhanxe20dyjf6g5-sm-81cb7bd5.webp",
    "position": 81,
-   "caption": "Sell order review listing shares, price, traded value, fees, total credit and settlement date."
+   "caption": "Sell order review listing shares, price, traded value, fees, total credit and settlement date.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppy199mt9n062r8s1x-sm-8ead58b0.webp",
    "position": 82,
-   "caption": "Success dialog saying the order has been transferred over a dimmed sell order review."
+   "caption": "Success dialog saying the order has been transferred over a dimmed sell order review.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppvpsqw25kdf9aeqcn-sm-c9ef26c9.webp",
    "position": 83,
-   "caption": "Apple stock page with buy and sell buttons, pending sell order and a large intraday price chart."
+   "caption": "Apple stock page with buy and sell buttons, pending sell order and a large intraday price chart.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppn4fsf5ff33br9d3v-sm-4d9b791a.webp",
    "position": 84,
-   "caption": "Hub page with a sidebar menu and an Essentials section holding a single Cards tile."
+   "caption": "Hub page with a sidebar menu and an Essentials section holding a single Cards tile.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp78dwhmpjs48tfk56-sm-b5f384b1.webp",
    "position": 85,
-   "caption": "Cards page listing one virtual card with its last digits and expiry date."
+   "caption": "Cards page listing one virtual card with its last digits and expiry date.",
+   "types": [
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppwhkpt2v0typ5z43f-sm-f8a023a0.webp",
    "position": 86,
-   "caption": "Profile menu with help, language, security options, privacy, about us and log out rows."
+   "caption": "Profile menu with help, language, security options, privacy, about us and log out rows.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppksz33pfas11vm4kt-sm-35f8042f.webp",
    "position": 87,
-   "caption": "Help center with a search field and a list of topic categories like cards, transfers and crypto."
+   "caption": "Help center with a search field and a list of topic categories like cards, transfers and crypto.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppef2bq459vnyjk9f2-sm-1dc08402.webp",
    "position": 88,
-   "caption": "Help search results listing matching articles for the query \"create\"."
+   "caption": "Help search results listing matching articles for the query \"create\".",
+   "types": [
+    "Help and Support",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppd2s2cgehhtf9d8cx-sm-728c19c2.webp",
    "position": 89,
-   "caption": "Skeleton placeholders shown while a help article page loads."
+   "caption": "Skeleton placeholders shown while a help article page loads.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Skeleton"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppj7tqcawxen6pz39s-sm-a17b4596.webp",
    "position": 90,
-   "caption": "Help article about exchange rates with headings, bullet steps and inline links."
+   "caption": "Help article about exchange rates with headings, bullet steps and inline links.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppwzyk1sq9s3b765r4-sm-fcf7b374.webp",
    "position": 91,
-   "caption": "Language picker dialog listing languages with flag icons over the dimmed profile page."
+   "caption": "Language picker dialog listing languages with flag icons over the dimmed profile page.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Tile",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp2xhr8hys9vf17jd2-sm-16713c55.webp",
    "position": 92,
-   "caption": "Profile menu shown in Bulgarian after switching the app language."
+   "caption": "Profile menu shown in Bulgarian after switching the app language.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pphzep999rp279pbaz-sm-170a46bf.webp",
    "position": 93,
-   "caption": "Issue picker listing fraud-related problems like scams, lost phone and unrecognised payments."
+   "caption": "Issue picker listing fraud-related problems like scams, lost phone and unrecognised payments.",
+   "types": [
+    "Help and Support",
+    "Flag and Report"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppp4530zr4x2v8ehs2-sm-43494b22.webp",
    "position": 94,
-   "caption": "Instructions to find a transaction to report, with a list illustration and a View transactions button."
+   "caption": "Instructions to find a transaction to report, with a list illustration and a View transactions button.",
+   "types": [
+    "Feature Info",
+    "Help and Support"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp9fern0ckm6tmarvq-sm-5c19d4fb.webp",
    "position": 95,
-   "caption": "Blank page with a centered 'Something went wrong' error heading and a back arrow."
+   "caption": "Blank page with a centered 'Something went wrong' error heading and a back arrow.",
+   "types": [
+    "Error"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppxhzq20hn39rjry1b-sm-f76f29f6.webp",
    "position": 96,
-   "caption": "Lost or stolen device recovery intro listing three numbered steps with a Get started button."
+   "caption": "Lost or stolen device recovery intro listing three numbered steps with a Get started button.",
+   "types": [
+    "Feature Info",
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppzmk1gbj1phwrj88x-sm-3aba023a.webp",
    "position": 97,
-   "caption": "Secure account steps with collapsed sections to log out devices and freeze cards, plus a Confirm button."
+   "caption": "Secure account steps with collapsed sections to log out devices and freeze cards, plus a Confirm button.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppppstcxfw0ftj3dbt-sm-49acb2d7.webp",
    "position": 98,
-   "caption": "Expanded device list with checkboxes for choosing which devices to log out, above a freeze cards section."
+   "caption": "Expanded device list with checkboxes for choosing which devices to log out, above a freeze cards section.",
+   "types": [
+    "Confirmation",
+    "Select"
+   ],
+   "elements": [
+    "Accordion",
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppe33s175w93ab9wmj-sm-1951df5f.webp",
    "position": 99,
-   "caption": "Identity verification page with a QR code to scan and finish a selfie check on a phone."
+   "caption": "Identity verification page with a QR code to scan and finish a selfie check on a phone.",
+   "types": [
+    "Verification"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp17svwxp49c7mtq3s-sm-17b5748a.webp",
    "position": 100,
-   "caption": "Verification waiting page asking the user to keep the page open until the phone selfie check finishes."
+   "caption": "Verification waiting page asking the user to keep the page open until the phone selfie check finishes.",
+   "types": [
+    "Verification",
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp1jf2ymcps2ctjqqg-sm-a404f945.webp",
    "position": 101,
-   "caption": "Create new passcode step with six empty digit boxes split into two groups."
+   "caption": "Create new passcode step with six empty digit boxes split into two groups.",
+   "types": [
+    "Set",
+    "Forgot Password"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp65nq3bzjfq4ndt4s-sm-476cca82.webp",
    "position": 102,
-   "caption": "Confirm new passcode step with digit boxes partly filled with masked dots."
+   "caption": "Confirm new passcode step with digit boxes partly filled with masked dots.",
+   "types": [
+    "Confirmation",
+    "Forgot Password"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp1cw8cpgpy1q33xr6-sm-0125e837.webp",
    "position": 103,
-   "caption": "Device management list of mobile devices and web browsers with Remove access and Log out buttons."
+   "caption": "Device management list of mobile devices and web browsers with Remove access and Log out buttons.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp88z4f627jkhkhhzf-sm-e5d4272a.webp",
    "position": 104,
-   "caption": "Device detail for an iPhone 14 Pro with a location map, last activity, login date and a remove access button."
+   "caption": "Device detail for an iPhone 14 Pro with a location map, last activity, login date and a remove access button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp7tfh49h9z662j4wp-sm-fd5589be.webp",
    "position": 105,
-   "caption": "Empty passkeys page with a 3D person-and-key icon and a note that passkeys will appear here."
+   "caption": "Empty passkeys page with a 3D person-and-key icon and a note that passkeys will appear here.",
+   "types": [
+    "Settings and Preferences",
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppc1brax1vmqr6ntxe-sm-0570dcf3.webp",
    "position": 106,
-   "caption": "Privacy settings with marketing, promotions and messaging toggles, some switched on."
+   "caption": "Privacy settings with marketing, promotions and messaging toggles, some switched on.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp1qb8vgxrbem96b03-sm-6bcd618f.webp",
    "position": 107,
-   "caption": "Privacy settings with marketing and promotion toggles turned off and friend messaging still on."
+   "caption": "Privacy settings with marketing and promotion toggles turned off and friend messaging still on.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppvbnzk5cdr22zbdqk-sm-90a3fd04.webp",
    "position": 108,
-   "caption": "About us page with links to the blog, the community and social media profiles."
+   "caption": "About us page with links to the blog, the community and social media profiles.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp1hnzv741h1mpc485-sm-f2775bd2.webp",
    "position": 109,
-   "caption": "Logged-out notice explaining the session ended due to inactivity, with a shield logo and log in link."
+   "caption": "Logged-out notice explaining the session ended due to inactivity, with a shield logo and log in link.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Banner"
+   ]
   }
  ]
 }

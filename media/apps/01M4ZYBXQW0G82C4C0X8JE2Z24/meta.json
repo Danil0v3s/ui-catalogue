@@ -14,1292 +14,2699 @@
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppaxd0tmjcwe20jzm4-lg-e30c10d8.webp",
    "position": 1,
-   "caption": "Minimal splash screen displaying a yellow hexagon logo centered on a white background."
+   "caption": "Minimal splash screen displaying a yellow hexagon logo centered on a white background.",
+   "types": [],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp8wtn8cs87brvz279-lg-32c2b8e3.webp",
    "position": 2,
-   "caption": "Welcome screen on a yellow background with app branding and buttons to create or sign in."
+   "caption": "Welcome screen on a yellow background with app branding and buttons to create or sign in.",
+   "types": [],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppwxx2y4cp5w101tqd-lg-fff8bbde.webp",
    "position": 3,
-   "caption": "Phone number entry form with country code selector, empty input field, and numeric keyboard."
+   "caption": "Phone number entry form with country code selector, empty input field, and numeric keyboard.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppvcktnmrbwg3bwsp6-lg-2949bc54.webp",
    "position": 4,
-   "caption": "Filled phone number entry form with active next button and keyboard visible."
+   "caption": "Filled phone number entry form with active next button and keyboard visible.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppc65rykmhe8hbcere-lg-ab714160.webp",
    "position": 5,
-   "caption": "Phone number screen showing a floating loading pill while submitting credentials."
+   "caption": "Phone number screen showing a floating loading pill while submitting credentials.",
+   "types": [
+    "Signup",
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp0w3tdsng40j70anf-lg-4f63252d.webp",
    "position": 6,
-   "caption": "SMS verification screen with six OTP input boxes, first digit entered, and number pad."
+   "caption": "SMS verification screen with six OTP input boxes, first digit entered, and number pad.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppc8bk2ad0qf1jnrwk-lg-78254ddb.webp",
    "position": 7,
-   "caption": "Completed SMS verification code screen with active confirmation button."
+   "caption": "Completed SMS verification code screen with active confirmation button.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp4k4j2dd2h4y1x41r-lg-26a3bfca.webp",
    "position": 8,
-   "caption": "SMS verification screen with loading indicator displayed over the entered code."
+   "caption": "SMS verification screen with loading indicator displayed over the entered code.",
+   "types": [
+    "Verification",
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppw9qeezsd8az4bb0g-lg-5858115e.webp",
    "position": 9,
-   "caption": "Location permission request screen with a small globe illustration and a confirmation button."
+   "caption": "Location permission request screen with a small globe illustration and a confirmation button.",
+   "types": [
+    "Account Setup",
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp572z1hq2d2hrn4jn-lg-6ec65890.webp",
    "position": 10,
-   "caption": "Push notification prompt screen featuring a bell illustration and accept or skip buttons."
+   "caption": "Push notification prompt screen featuring a bell illustration and accept or skip buttons.",
+   "types": [
+    "Account Setup",
+    "Permission"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppc2qadweq4q8wgrm0-lg-80cf26fa.webp",
    "position": 11,
-   "caption": "App tracking transparency permission prompt with an illustration of hand peace sign."
+   "caption": "App tracking transparency permission prompt with an illustration of hand peace sign.",
+   "types": [
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppaa45e69ke8zztr16-lg-1fe2208c.webp",
    "position": 12,
-   "caption": "Name and birthday entry fields with an empty form layout and continue button."
+   "caption": "Name and birthday entry fields with an empty form layout and continue button.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp4d7f65pkq00cwm6x-lg-c04e471f.webp",
    "position": 13,
-   "caption": "Birthday entry form with a numeric keypad displayed below."
+   "caption": "Birthday entry form with a numeric keypad displayed below.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppmpz875e4zydnq8ts-lg-78b4e58e.webp",
    "position": 14,
-   "caption": "Gender selection form showing radio button options for woman, man, and nonbinary."
+   "caption": "Gender selection form showing radio button options for woman, man, and nonbinary.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp4mzqmxe2qcjh3mxv-lg-a3f0175e.webp",
    "position": 15,
-   "caption": "Selected gender option showing an expandable link to add more gender details."
+   "caption": "Selected gender option showing an expandable link to add more gender details.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppbwvfkeq6a4k59pmv-lg-63be25b5.webp",
    "position": 16,
-   "caption": "Bottom sheet overlay presenting specific gender identity options with radio buttons."
+   "caption": "Bottom sheet overlay presenting specific gender identity options with radio buttons.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppn2sf447r638ykvke-lg-4ce5007d.webp",
    "position": 17,
-   "caption": "Bottom sheet with cis woman selected and a chip added to the main screen behind it."
+   "caption": "Bottom sheet with cis woman selected and a chip added to the main screen behind it.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp2dez5tbcrcmhwzj1-lg-ac427577.webp",
    "position": 18,
-   "caption": "Gender selection screen displaying a chosen gender with a removable tag underneath."
+   "caption": "Gender selection screen displaying a chosen gender with a removable tag underneath.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button",
+    "Tile",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppg765325ppdvttj50-lg-83720ed7.webp",
    "position": 19,
-   "caption": "Toggle and chip selectors to configure gender visibility on the public profile."
+   "caption": "Toggle and chip selectors to configure gender visibility on the public profile.",
+   "types": [
+    "Account Setup",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppqdmtfjtymgcqr70c-lg-7b7dd9c9.webp",
    "position": 20,
-   "caption": "Gender visibility options with chip selection and a toggle to show on profile."
+   "caption": "Gender visibility options with chip selection and a toggle to show on profile.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Switch",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppz3641k96khnnqch2-sm-e436e092.webp",
    "position": 21,
-   "caption": "Empty email input form for account recovery with a skip link."
+   "caption": "Empty email input form for account recovery with a skip link.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppv7m9m52cfbdrh1nh-sm-80eddb3a.webp",
    "position": 22,
-   "caption": "Email address input field filled in with a proceed arrow button."
+   "caption": "Email address input field filled in with a proceed arrow button.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppr6dpgvddeqfbvxc1-sm-98061ab9.webp",
    "position": 23,
-   "caption": "Mode selection between Date and BFF with Date radio option selected."
+   "caption": "Mode selection between Date and BFF with Date radio option selected.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppgts2x9ccac6f2je4-sm-aba4cc77.webp",
    "position": 24,
-   "caption": "Mode selection screen with the BFF option chosen via radio button."
+   "caption": "Mode selection screen with the BFF option chosen via radio button.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppcptmhp8j8ax3ghmk-sm-f6cfe33d.webp",
    "position": 25,
-   "caption": "Photo upload grid showing six empty slots with add icons."
+   "caption": "Photo upload grid showing six empty slots with add icons.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppp8dx5e2y652hyjd2-sm-12b836b9.webp",
    "position": 26,
-   "caption": "Photo grid with two uploaded profile pictures and remaining empty slots."
+   "caption": "Photo grid with two uploaded profile pictures and remaining empty slots.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppskwabvqav2d5xbv8-sm-82085d94.webp",
    "position": 27,
-   "caption": "Feature explanation for BFF mode with an illustration and got it button."
+   "caption": "Feature explanation for BFF mode with an illustration and got it button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp5c8jyn2hss18vwmp-sm-002e889b.webp",
    "position": 28,
-   "caption": "Informational page explaining gender options and commitment to inclusion."
+   "caption": "Informational page explaining gender options and commitment to inclusion.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppka9r9tzxgf69ktex-sm-887af4d5.webp",
    "position": 29,
-   "caption": "Profile photo setup screen with an open sheet to import photos or take a new one."
+   "caption": "Profile photo setup screen with an open sheet to import photos or take a new one.",
+   "types": [
+    "Account Setup",
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppr32bqetm54gbwab0-sm-f8a6ea73.webp",
    "position": 30,
-   "caption": "Photo crop tool with a grid overlay and thumbnail gallery below."
+   "caption": "Photo crop tool with a grid overlay and thumbnail gallery below.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp2125c75rqyg4ye87-sm-941be354.webp",
    "position": 31,
-   "caption": "Photo upload screen showing a banner alert with progress."
+   "caption": "Photo upload screen showing a banner alert with progress.",
+   "types": [
+    "Account Setup",
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppsvxxb1yh2e1pn4z9-sm-f10c21a0.webp",
    "position": 32,
-   "caption": "Popup modal offering tips on selecting profile photos with a continue button."
+   "caption": "Popup modal offering tips on selecting profile photos with a continue button.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pphyfqcb6aqsx2g2m7-sm-7c0a98f0.webp",
    "position": 33,
-   "caption": "Modal displaying photo guidelines with a photo example and a Done button."
+   "caption": "Modal displaying photo guidelines with a photo example and a Done button.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppc2b24fv8j4jea918-sm-5633af24.webp",
    "position": 34,
-   "caption": "Life stage and experience selection screen with category chips and a profile toggle."
+   "caption": "Life stage and experience selection screen with category chips and a profile toggle.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pprpbpwbayatd0cmky-sm-b6932333.webp",
    "position": 35,
-   "caption": "Life stage selection with two chips selected and an enabled next button."
+   "caption": "Life stage selection with two chips selected and an enabled next button.",
+   "types": [
+    "Account Setup",
+    "Select",
+    "Progress"
+   ],
+   "elements": [
+    "Chip",
+    "Divider",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp10aa0dz00mgnjg34-sm-d06574b3.webp",
    "position": 36,
-   "caption": "Interest selection screen with a search bar and suggested hobby chips."
+   "caption": "Interest selection screen with a search bar and suggested hobby chips.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppp3h6vdmrk3dz8x5a-sm-1776cb8b.webp",
    "position": 37,
-   "caption": "Interests screen showing five selected tags filled in black and remaining suggestions below."
+   "caption": "Interests screen showing five selected tags filled in black and remaining suggestions below.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp23stw1rwz1pzqad4-sm-a4436d72.webp",
    "position": 38,
-   "caption": "Relationship status selection screen with radio-style list options."
+   "caption": "Relationship status selection screen with radio-style list options.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppk28qfaa7y0q552g1-sm-09f3d480.webp",
    "position": 39,
-   "caption": "Relationship status screen with single selected and an active next button."
+   "caption": "Relationship status screen with single selected and an active next button.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Radio Button",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppxd922n2x73t6pvvn-sm-f1c9fd2f.webp",
    "position": 40,
-   "caption": "Community values and guidelines screen with a hero photo and accept button."
+   "caption": "Community values and guidelines screen with a hero photo and accept button.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp2g1vrpqvbm3m3z6m-sm-0564c745.webp",
    "position": 41,
-   "caption": "Discovery profile card showing user photo and introductory gesture tutorial arrows."
+   "caption": "Discovery profile card showing user photo and introductory gesture tutorial arrows.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card",
+    "Coach Marks"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp8126czk2146z7ytk-sm-3c775e5f.webp",
    "position": 42,
-   "caption": "Dating profile card showing user photo, verification badge, and shared interests."
+   "caption": "Dating profile card showing user photo, verification badge, and shared interests.",
+   "types": [
+    "User / Group Profile",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp9d04yzyy5m04jx22-sm-448b279d.webp",
    "position": 43,
-   "caption": "User profile swipe card with portrait photo and action buttons."
+   "caption": "User profile swipe card with portrait photo and action buttons.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pprsmka13kzxcpt1pz-sm-213a4034.webp",
    "position": 44,
-   "caption": "Bottom sheet notification informing the user they are out of likes with an upgrade button."
+   "caption": "Bottom sheet notification informing the user they are out of likes with an upgrade button.",
+   "types": [
+    "Action Option",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppzk317y839qhd3tmj-sm-5be313e6.webp",
    "position": 45,
-   "caption": "Discovery profile card showing an outdoor photo and like options."
+   "caption": "Discovery profile card showing an outdoor photo and like options.",
+   "types": [
+    "User / Group Profile",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppjff5vkz0dmjsrmxj-sm-4a0d023d.webp",
    "position": 46,
-   "caption": "Bottom sheet prompt encouraging the user to verify their profile photo."
+   "caption": "Bottom sheet prompt encouraging the user to verify their profile photo.",
+   "types": [
+    "Verification",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp5nj05pqya3betz4t-sm-c4713d91.webp",
    "position": 47,
-   "caption": "Dating card stack being swiped right with a like confirmation icon."
+   "caption": "Dating card stack being swiped right with a like confirmation icon.",
+   "types": [
+    "Browse and Discover",
+    "Like and Upvote"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp8pwr8d2vbwshvx6y-sm-a9e3b8a7.webp",
    "position": 48,
-   "caption": "User profile card with full-screen photo and conversation prompts."
+   "caption": "User profile card with full-screen photo and conversation prompts.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppwc5rxsws7sm6s4cx-sm-e5938422.webp",
    "position": 49,
-   "caption": "Profile card being swiped left with a rejection dismiss indicator."
+   "caption": "Profile card being swiped left with a rejection dismiss indicator.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp9z9kzqta1j0qgdm9-sm-d33502f9.webp",
    "position": 50,
-   "caption": "Profile card display with an encouraging tooltip banner at the top."
+   "caption": "Profile card display with an encouraging tooltip banner at the top.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card",
+    "Tooltip",
+    "Coach Marks"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppzt9v5bsa9paza4bd-sm-14dd1cc1.webp",
    "position": 51,
-   "caption": "Profile discovery screen with a top feedback banner overlay."
+   "caption": "Profile discovery screen with a top feedback banner overlay.",
+   "types": [
+    "Acknowledgement and Success",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Banner",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp61mtkqfpxdggjwa5-sm-85379387.webp",
    "position": 52,
-   "caption": "User dating profile section showing bio details, relationship goals, habits, and background info tags."
+   "caption": "User dating profile section showing bio details, relationship goals, habits, and background info tags.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Card",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp5cmxkd9x7rq4qf7v-sm-2797a232.webp",
    "position": 53,
-   "caption": "Dating profile showing life details, personal interests tags, and user lifestyle photos."
+   "caption": "Dating profile showing life details, personal interests tags, and user lifestyle photos.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppq6dmb64yh081hh2z-sm-611465a1.webp",
    "position": 54,
-   "caption": "User photo with a note button and location distance indicator below."
+   "caption": "User photo with a note button and location distance indicator below.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp8rb9tn68k2cebztd-sm-1465e635.webp",
    "position": 55,
-   "caption": "Bottom of profile card displaying location information and like, pass, and superswipe action buttons."
+   "caption": "Bottom of profile card displaying location information and like, pass, and superswipe action buttons.",
+   "types": [
+    "Action Option",
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppx556r3fv01bpbrcz-sm-b6487589.webp",
    "position": 56,
-   "caption": "Bottom sheet input to compose and send a note replying to a user's photo with virtual keyboard open."
+   "caption": "Bottom sheet input to compose and send a note replying to a user's photo with virtual keyboard open.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppnyw40ggrrwkdkw4j-sm-42cedfa1.webp",
    "position": 57,
-   "caption": "Replying to a photo in a bottom sheet with typed message, character count, and active send button."
+   "caption": "Replying to a photo in a bottom sheet with typed message, character count, and active send button.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppzpc683q3cfdw6t6s-sm-943ae349.webp",
    "position": 58,
-   "caption": "Confirmation bottom sheet indicating a note was sent, with an illustration and confirmation button."
+   "caption": "Confirmation bottom sheet indicating a note was sent, with an illustration and confirmation button.",
+   "types": [
+    "Acknowledgement and Success",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp8bq72ajprnneszzz-sm-db636cd4.webp",
    "position": 59,
-   "caption": "User dating profile card with location information and swipe action buttons."
+   "caption": "User dating profile card with location information and swipe action buttons.",
+   "types": [
+    "User / Group Profile",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppjfka0b4me3mhf7kw-sm-57b9cca0.webp",
    "position": 60,
-   "caption": "User profile screen showing a SuperSwipe star animation feedback overlay."
+   "caption": "User profile screen showing a SuperSwipe star animation feedback overlay.",
+   "types": [
+    "Browse and Discover",
+    "Like and Upvote"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppj7jj6yt5x4jqq4d8-sm-b38832f7.webp",
    "position": 61,
-   "caption": "Match announcement screen showing matched profile photos and a message input prompt."
+   "caption": "Match announcement screen showing matched profile photos and a message input prompt.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp6m4yy4ah1gw9yr7g-sm-139dda91.webp",
    "position": 62,
-   "caption": "Match announcement screen with an introductory message typed into the bottom text bar."
+   "caption": "Match announcement screen with an introductory message typed into the bottom text bar.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppvxva6j7fxew3jrdm-sm-357e80c0.webp",
    "position": 63,
-   "caption": "Direct message thread with a single outgoing text bubble and bottom message bar."
+   "caption": "Direct message thread with a single outgoing text bubble and bottom message bar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppkxf934qd34w7jdwt-sm-3214ba32.webp",
    "position": 64,
-   "caption": "Chat conversation screen displaying sent and received messages along with an inline photo."
+   "caption": "Chat conversation screen displaying sent and received messages along with an inline photo.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp1qjbjtc4dnhn4kwz-sm-2e002bac.webp",
    "position": 65,
-   "caption": "Friend discovery filters with age and distance range sliders and interest tag selections."
+   "caption": "Friend discovery filters with age and distance range sliders and interest tag selections.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Tab"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp3af0cm7c1qgv6f3a-sm-665fea50.webp",
    "position": 66,
-   "caption": "BFF filter settings with an adjusted age slider, distance controls, and an Apply button."
+   "caption": "BFF filter settings with an adjusted age slider, distance controls, and an Apply button.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppg86agpr8b17bgbdb-sm-c84e459f.webp",
    "position": 67,
-   "caption": "Filter settings scrolled down showing distance, interest options, and language selection row."
+   "caption": "Filter settings scrolled down showing distance, interest options, and language selection row.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp356rkc5zthsddf6q-sm-ed86b8b8.webp",
    "position": 68,
-   "caption": "Filter preferences displaying chosen language, interest tags, and an Apply button."
+   "caption": "Filter preferences displaying chosen language, interest tags, and an Apply button.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppv7btyr4570s0mps9-sm-d6b179c3.webp",
    "position": 69,
-   "caption": "Loading screen with a centered yellow hexagon logo and top progress indicator."
+   "caption": "Loading screen with a centered yellow hexagon logo and top progress indicator.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppftm5mjdkjc5va0ec-sm-bf62acc9.webp",
    "position": 70,
-   "caption": "Profile discovery card showing a user photo, verification badge, name, and action buttons."
+   "caption": "Profile discovery card showing a user photo, verification badge, name, and action buttons.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp6qrfqg82s3wj2nhe-sm-0bcb63db.webp",
    "position": 71,
-   "caption": "Dialog prompt over search filters prompting user to add profile languages first."
+   "caption": "Dialog prompt over search filters prompting user to add profile languages first.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp91k5j3bfznsaa1na-sm-ab85aa1d.webp",
    "position": 72,
-   "caption": "Language selection list with a search bar and checkboxes."
+   "caption": "Language selection list with a search bar and checkboxes.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox",
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp0gaka08hj0wpe370-sm-599c4c88.webp",
    "position": 73,
-   "caption": "Language search results with keyboard active and English listed."
+   "caption": "Language search results with keyboard active and English listed.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox",
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppm10mtrdvrkht3kgn-sm-89f363b3.webp",
    "position": 74,
-   "caption": "Language selection list with English selected and save counter updated."
+   "caption": "Language selection list with English selected and save counter updated.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppq5d67svnhpre55qs-sm-adb81f49.webp",
    "position": 75,
-   "caption": "Filter settings screen showing selected interests and language preference."
+   "caption": "Filter settings screen showing selected interests and language preference.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp429ed7jr0v3x6ksk-sm-121b90e6.webp",
    "position": 76,
-   "caption": "Boost paywall screen featuring Unlimited Backtrack and plan options."
+   "caption": "Boost paywall screen featuring Unlimited Backtrack and plan options.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Tab",
+    "Tile",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppxkdkg4fhx0qc854a-sm-909c9779.webp",
    "position": 77,
-   "caption": "Premium subscription screen highlighting features and subscription durations."
+   "caption": "Premium subscription screen highlighting features and subscription durations.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppmgkjd9hdcy6nrxxc-sm-c9636ef4.webp",
    "position": 78,
-   "caption": "Subscription paywall displaying Boost plan durations, prices, and feature list with a purchase button."
+   "caption": "Subscription paywall displaying Boost plan durations, prices, and feature list with a purchase button.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppy8bkv8vf3dvkykh3-sm-8b868ae8.webp",
    "position": 79,
-   "caption": "Paywall screen scrolled down, showing Boost feature bullet points and Premium upsell card."
+   "caption": "Paywall screen scrolled down, showing Boost feature bullet points and Premium upsell card.",
+   "types": [
+    "Feature Info",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp3hrc4pacpebvresf-sm-b5f9d05e.webp",
    "position": 80,
-   "caption": "Modal bottom sheet listing all Boost features and a prompt to explore Premium."
+   "caption": "Modal bottom sheet listing all Boost features and a prompt to explore Premium.",
+   "types": [
+    "Feature Info",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp2pecnvaf7fg1nv7n-sm-4530f2f1.webp",
    "position": 81,
-   "caption": "Scrolled view of Boost feature sheet showing backtrack, rematch, and Premium perks."
+   "caption": "Scrolled view of Boost feature sheet showing backtrack, rematch, and Premium perks.",
+   "types": [
+    "Feature Info",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pph79wx318rcdskp4j-sm-bad4eb1e.webp",
    "position": 82,
-   "caption": "Photo verification prompt showing sample pose to copy and verification instructions."
+   "caption": "Photo verification prompt showing sample pose to copy and verification instructions.",
+   "types": [
+    "Verification",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppbkvnedjwynrgj09j-sm-eab9cdba.webp",
    "position": 83,
-   "caption": "Camera viewfinder with pose thumbnail guide and capture button for selfie verification."
+   "caption": "Camera viewfinder with pose thumbnail guide and capture button for selfie verification.",
+   "types": [
+    "Verification"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppym1h3ebyhhp0pfvk-sm-43a89153.webp",
    "position": 84,
-   "caption": "Review screen comparing user selfie with sample pose alongside agree and submit button."
+   "caption": "Review screen comparing user selfie with sample pose alongside agree and submit button.",
+   "types": [
+    "Verification",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppybr5f804p0d95cye-sm-9fe832da.webp",
    "position": 85,
-   "caption": "Profile editing screen showing photo gallery grid, verification status, and interest chips."
+   "caption": "Profile editing screen showing photo gallery grid, verification status, and interest chips.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp0f5ga72fbr6da1az-sm-842a23f0.webp",
    "position": 86,
-   "caption": "Menu for selecting connection type between date and bff modes."
+   "caption": "Menu for selecting connection type between date and bff modes.",
+   "types": [
+    "Settings and Preferences",
+    "Action Option",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button",
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppr73ycvjbbj7x7gj2-sm-540d7501.webp",
    "position": 87,
-   "caption": "BFF profile card view showing user photo, age, and occupation."
+   "caption": "BFF profile card view showing user photo, age, and occupation.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppyag4wxkem2mmrzrr-sm-de6b6f99.webp",
    "position": 88,
-   "caption": "Feature onboarding card explaining daily curated matches."
+   "caption": "Feature onboarding card explaining daily curated matches.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp6fyqmtd3v4w1316e-sm-3a170e89.webp",
    "position": 89,
-   "caption": "Feature guide slide encouraging complete profile details to get matches."
+   "caption": "Feature guide slide encouraging complete profile details to get matches.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Full-Screen Overlay",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppq6619eqy1zethpdr-sm-4aba6ad0.webp",
    "position": 90,
-   "caption": "Discover feed showing recommended candidate cards in a carousel."
+   "caption": "Discover feed showing recommended candidate cards in a carousel.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Badge",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppeprm4avbkq69evm8-sm-fb75a1c9.webp",
    "position": 91,
-   "caption": "Horizontal swipeable card view showing recommended profile."
+   "caption": "Horizontal swipeable card view showing recommended profile.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pps15nt5np7fgezkzc-sm-2ef5e589.webp",
    "position": 92,
-   "caption": "Confirmation state displaying that the selected user was liked."
+   "caption": "Confirmation state displaying that the selected user was liked.",
+   "types": [
+    "Acknowledgement and Success",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppvgk01tmxbdcc70mc-sm-1413b037.webp",
    "position": 93,
-   "caption": "Empty state for the Liked You tab showing text indicating where incoming likes will appear."
+   "caption": "Empty state for the Liked You tab showing text indicating where incoming likes will appear.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppbvpby1ykd0dfcwhc-sm-54a0abaf.webp",
    "position": 94,
-   "caption": "Likes feed displaying featured profiles in a carousel, filter chips, and a blurred grid."
+   "caption": "Likes feed displaying featured profiles in a carousel, filter chips, and a blurred grid.",
+   "types": [
+    "Subscription and Paywall",
+    "Notifications",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppctqejf6tzq6mbk52-sm-62649f5d.webp",
    "position": 95,
-   "caption": "Likes list with filter chips at the top and photo cards of users who sent likes."
+   "caption": "Likes list with filter chips at the top and photo cards of users who sent likes.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppf701x43nm20hrkgg-sm-4adbb34b.webp",
    "position": 96,
-   "caption": "Likes feed filtered by Really into you with profile cards and a CTA button at the bottom."
+   "caption": "Likes feed filtered by Really into you with profile cards and a CTA button at the bottom.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppm073a7h3xr19zvrm-sm-a49ed93a.webp",
    "position": 97,
-   "caption": "Likes feed filtered by Notes showing blurred cards and an upgrade button."
+   "caption": "Likes feed filtered by Notes showing blurred cards and an upgrade button.",
+   "types": [
+    "Subscription and Paywall",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppgcdhqxjwq2ev5wft-sm-985433c1.webp",
    "position": 98,
-   "caption": "Empty chats screen with an illustration, call to action to find matches, and a spotlight promo card."
+   "caption": "Empty chats screen with an illustration, call to action to find matches, and a spotlight promo card.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Banner",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp3rcaxg22ca369qnh-sm-16889af6.webp",
    "position": 99,
-   "caption": "Matches and chats screen with a match card prompt, opening moves banner, and find match button."
+   "caption": "Matches and chats screen with a match card prompt, opening moves banner, and find match button.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppmmgmb2g58b3yxc00-sm-fd210463.webp",
    "position": 100,
-   "caption": "Chat inbox with a horizontal match queue and an active conversation list."
+   "caption": "Chat inbox with a horizontal match queue and an active conversation list.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppzdjahrng2nkgq5zr-sm-d2e52493.webp",
    "position": 101,
-   "caption": "New match chat view with prompt suggestions and a message input field."
+   "caption": "New match chat view with prompt suggestions and a message input field.",
+   "types": [],
+   "elements": [
+    "Banner",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp3h6p7nfehmks13nz-sm-c368e0fd.webp",
    "position": 102,
-   "caption": "Active chat thread between matches with message bubbles and input toolbar."
+   "caption": "Active chat thread between matches with message bubbles and input toolbar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp7z4s4w2fsa39cn9f-sm-f6bcf60a.webp",
    "position": 103,
-   "caption": "Chat log showing sent video, voice note, and call history entries with redial options."
+   "caption": "Chat log showing sent video, voice note, and call history entries with redial options.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp0v73hkep4amcbpp0-sm-328549ba.webp",
    "position": 104,
-   "caption": "Opening Moves settings list with three empty slots to add prompts for matches."
+   "caption": "Opening Moves settings list with three empty slots to add prompts for matches.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp0ja3gwfvry56pm5m-sm-a6ff9dbb.webp",
    "position": 105,
-   "caption": "Bottom sheet overlay presenting choices to add a photo and caption or text opening move."
+   "caption": "Bottom sheet overlay presenting choices to add a photo and caption or text opening move.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp2r1c26qka68sx3pv-sm-b9a64226.webp",
    "position": 106,
-   "caption": "Photo preview with a list of unselected caption prompts and a Save button."
+   "caption": "Photo preview with a list of unselected caption prompts and a Save button.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppy4897e54vn8cpdjj-sm-5c51b7e1.webp",
    "position": 107,
-   "caption": "Photo preview with the first caption prompt selected via radio button."
+   "caption": "Photo preview with the first caption prompt selected via radio button.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp032eegtnd0py1m4f-sm-3cf4a477.webp",
    "position": 108,
-   "caption": "Opening Moves screen showing one configured photo prompt and two empty slots."
+   "caption": "Opening Moves screen showing one configured photo prompt and two empty slots.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppccc134hfbkt2gj24-sm-ecd524c8.webp",
    "position": 109,
-   "caption": "List of prompt questions with radio buttons and an option to write a custom opening move."
+   "caption": "List of prompt questions with radio buttons and an option to write a custom opening move.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppsd4crgt8vaq87rmz-sm-68b86e42.webp",
    "position": 110,
-   "caption": "Text entry screen for writing a custom opening question with a character count indicator."
+   "caption": "Text entry screen for writing a custom opening question with a character count indicator.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppacree2p3q50q3k1q-sm-210d9faf.webp",
    "position": 111,
-   "caption": "Text input filled with a custom question prompt before saving."
+   "caption": "Text input filled with a custom question prompt before saving.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp1zs17vznnhtr4kfj-sm-6607bc1f.webp",
    "position": 112,
-   "caption": "List of opening move prompts with the newly created custom prompt selected."
+   "caption": "List of opening move prompts with the newly created custom prompt selected.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp4hgmcer0b2zeqshv-sm-6bf4fd78.webp",
    "position": 113,
-   "caption": "Overview list showing active opening moves and a slot to add a third move."
+   "caption": "Overview list showing active opening moves and a slot to add a third move.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp1xh2hcvtwksnapbj-sm-acc76f53.webp",
    "position": 114,
-   "caption": "Expired match profile card with options to remove or rematch."
+   "caption": "Expired match profile card with options to remove or rematch.",
+   "types": [
+    "Action Option",
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppzrvakba5sjwqamwf-sm-061af042.webp",
    "position": 115,
-   "caption": "Chat inbox showing active matches carousel and a list of message conversations."
+   "caption": "Chat inbox showing active matches carousel and a list of message conversations.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppsp6ak77v7cbjj88j-sm-b2720479.webp",
    "position": 116,
-   "caption": "Active search bar over conversations list with a keyboard displayed."
+   "caption": "Active search bar over conversations list with a keyboard displayed.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppxbrgmwbfvmp7yvmb-sm-3b3d1a0f.webp",
    "position": 117,
-   "caption": "Search results list showing a matching conversation contact."
+   "caption": "Search results list showing a matching conversation contact.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppcwbgyr5bvxxzj4z3-sm-3f32117a.webp",
    "position": 118,
-   "caption": "Chat view showing an expiring match prompt with an option to extend time."
+   "caption": "Chat view showing an expiring match prompt with an option to extend time.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppk6mtz4g2tts7pf5d-sm-81312037.webp",
    "position": 119,
-   "caption": "Modal dialog offering to extend the match duration by 24 hours."
+   "caption": "Modal dialog offering to extend the match duration by 24 hours.",
+   "types": [
+    "Action Option",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp754ge1t9zq5477pm-sm-5b4a49de.webp",
    "position": 120,
-   "caption": "Chat screen showing a success banner confirming the match extension."
+   "caption": "Chat screen showing a success banner confirming the match extension.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppxgrf6vcjr9wf5mzb-sm-bb0ee793.webp",
    "position": 121,
-   "caption": "Direct message chat thread showing text messages, photos, and a GIF with a message input bar below."
+   "caption": "Direct message chat thread showing text messages, photos, and a GIF with a message input bar below.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppejxhmtcfdfkyqdxx-sm-03da8f24.webp",
    "position": 122,
-   "caption": "Camera viewfinder screen with options to toggle between Video and Photo recording modes."
+   "caption": "Camera viewfinder screen with options to toggle between Video and Photo recording modes.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp6rn2gxkz74j3dh6n-sm-7b5fac27.webp",
    "position": 123,
-   "caption": "Active video recording screen showing a circular record button with progress indicator."
+   "caption": "Active video recording screen showing a circular record button with progress indicator.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp8zbz82gxpshtm7hm-sm-e9f6eb29.webp",
    "position": 124,
-   "caption": "Recorded video preview screen with a Send button and cancel option."
+   "caption": "Recorded video preview screen with a Send button and cancel option.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pptfge2ya07ttb29tg-sm-f071dac3.webp",
    "position": 125,
-   "caption": "Chat thread showing a newly recorded video message in sending status."
+   "caption": "Chat thread showing a newly recorded video message in sending status.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp7faqpnryxcm09qcb-sm-a0f0187d.webp",
    "position": 126,
-   "caption": "Chat thread displaying the delivered video note message."
+   "caption": "Chat thread displaying the delivered video note message.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp6fkfefabk669smn4-sm-7e9c484f.webp",
    "position": 127,
-   "caption": "Chat screen during voice recording with a timer and slide-to-cancel prompt."
+   "caption": "Chat screen during voice recording with a timer and slide-to-cancel prompt.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppczg50pk6z212mhxr-sm-c4857a9e.webp",
    "position": 128,
-   "caption": "Chat conversation with a delivered playable voice note message."
+   "caption": "Chat conversation with a delivered playable voice note message.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp8q61jfbavt6xpe2c-sm-034aa670.webp",
    "position": 129,
-   "caption": "Outgoing voice call screen with user's background photo and an end call button."
+   "caption": "Outgoing voice call screen with user's background photo and an end call button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp5y842cywe4ahsk6w-sm-129084be.webp",
    "position": 130,
-   "caption": "Active voice call screen displaying call duration, mute, end call, and video toggle buttons."
+   "caption": "Active voice call screen displaying call duration, mute, end call, and video toggle buttons.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppnhq1frv7n1t9w53t-sm-9cce500e.webp",
    "position": 131,
-   "caption": "Chat thread showing media messages, audio notes, and a logged completed call with a redial option."
+   "caption": "Chat thread showing media messages, audio notes, and a logged completed call with a redial option.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp61mft3sabjf0ep07-sm-ce98c5a5.webp",
    "position": 132,
-   "caption": "Post-call feedback prompt asking to rate call quality with five unfilled stars."
+   "caption": "Post-call feedback prompt asking to rate call quality with five unfilled stars.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp4s7qhhwfdzjbzb0h-sm-21e53804.webp",
    "position": 133,
-   "caption": "Active voice call screen showing the microphone muted icon."
+   "caption": "Active voice call screen showing the microphone muted icon.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppeq3aagz7nbsdy4xd-sm-897735ce.webp",
    "position": 134,
-   "caption": "Call quality feedback prompt with five filled stars and a button to submit."
+   "caption": "Call quality feedback prompt with five filled stars and a button to submit.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp15yq8vbpn5vjnpka-sm-bef7e0fa.webp",
    "position": 135,
-   "caption": "Direct message screen showing sent media and call history details."
+   "caption": "Direct message screen showing sent media and call history details.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp5f2t75ee5tx902g4-sm-44114142.webp",
    "position": 136,
-   "caption": "Outgoing call screen with recipient name, calling status, and end call button."
+   "caption": "Outgoing call screen with recipient name, calling status, and end call button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppbh1kcex9kbfbate1-sm-6ac5cadd.webp",
    "position": 137,
-   "caption": "Active video call screen displaying elapsed time, camera preview, and call control buttons."
+   "caption": "Active video call screen displaying elapsed time, camera preview, and call control buttons.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp31sgm5wpsfqdezjc-sm-d18aff4c.webp",
    "position": 138,
-   "caption": "Conversation thread with an action sheet overlay showing options like Open Share Date and Unmatch."
+   "caption": "Conversation thread with an action sheet overlay showing options like Open Share Date and Unmatch.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp6ps1m4x77zgcmf8b-sm-fc5fcbb0.webp",
    "position": 139,
-   "caption": "Form fields for entering date, time, and location to share date details."
+   "caption": "Form fields for entering date, time, and location to share date details.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppbks1vv6f5v8d8jae-sm-69c63579.webp",
    "position": 140,
-   "caption": "Date details form with an open calendar date picker dialog."
+   "caption": "Date details form with an open calendar date picker dialog.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppxyxj0ns378sb1zz7-sm-2b4ace3d.webp",
    "position": 141,
-   "caption": "Date details form with the date field populated."
+   "caption": "Date details form with the date field populated.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppv3vxz1997a283ede-sm-b76a3345.webp",
    "position": 142,
-   "caption": "Date details form showing an open wheel time picker."
+   "caption": "Date details form showing an open wheel time picker.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pppyzzcdxm5zv7byxa-sm-b0817ab9.webp",
    "position": 143,
-   "caption": "Date details form with time picker set to 10:00."
+   "caption": "Date details form with time picker set to 10:00.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppng3wx7pt6hjcvx75-sm-58ff0970.webp",
    "position": 144,
-   "caption": "Search field overlay with on-screen keyboard for finding a location."
+   "caption": "Search field overlay with on-screen keyboard for finding a location.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppyp2hwnm888g6yrvx-sm-3c4e05ea.webp",
    "position": 145,
-   "caption": "Search results list displaying places and addresses in New York."
+   "caption": "Search results list displaying places and addresses in New York.",
+   "types": [
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppjew4ejnwqrqvg74a-sm-39d9d084.webp",
    "position": 146,
-   "caption": "Form for entering date details including date, time, and location."
+   "caption": "Form for entering date details including date, time, and location.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp6w519b5fpm9s3cn5-sm-404235f9.webp",
    "position": 147,
-   "caption": "Card preview of planned date details with sharing options."
+   "caption": "Card preview of planned date details with sharing options.",
+   "types": [
+    "Date and Time",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pphkwmjgkmr5tvtkng-sm-7de65665.webp",
    "position": 148,
-   "caption": "Confirmation dialog asking to delete date details."
+   "caption": "Confirmation dialog asking to delete date details.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppby6dbjgk1vn6y1ej-sm-bdc70f52.webp",
    "position": 149,
-   "caption": "Chat conversation screen with a toast notification that date details were deleted."
+   "caption": "Chat conversation screen with a toast notification that date details were deleted.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pptdpcarzyd2qjcbmx-sm-cdc5097b.webp",
    "position": 150,
-   "caption": "Bottom sheet survey asking if the user met their match in person."
+   "caption": "Bottom sheet survey asking if the user met their match in person.",
+   "types": [
+    "Action Option",
+    "Feedback"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppz1x8q1tp9g6w1935-sm-8c187731.webp",
    "position": 151,
-   "caption": "Thank you confirmation sheet with a hands-heart illustration after submitting feedback."
+   "caption": "Thank you confirmation sheet with a hands-heart illustration after submitting feedback.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppmx85fhwkq8ev7n0y-sm-9104622c.webp",
    "position": 152,
-   "caption": "Bottom sheet explaining consequences before unmatching or reporting a user."
+   "caption": "Bottom sheet explaining consequences before unmatching or reporting a user.",
+   "types": [
+    "Action Option",
+    "Ban and Block"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pphkxdgh6vn3qb8re1-sm-c2c1aab3.webp",
    "position": 153,
-   "caption": "Bottom sheet asking the user to select a reason for unmatching."
+   "caption": "Bottom sheet asking the user to select a reason for unmatching.",
+   "types": [
+    "Action Option",
+    "Feedback"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppajj7rf6pyq2qct2c-sm-49b8a3c4.webp",
    "position": 154,
-   "caption": "Report user intro sheet explaining the process with steps and options to start report or unmatch."
+   "caption": "Report user intro sheet explaining the process with steps and options to start report or unmatch.",
+   "types": [
+    "Feature Info",
+    "Flag and Report"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp8dp5k05t8resyv6y-sm-f5c0426a.webp",
    "position": 155,
-   "caption": "Report category selection sheet with a list of broad report reasons over a chat screen."
+   "caption": "Report category selection sheet with a list of broad report reasons over a chat screen.",
+   "types": [
+    "Select",
+    "Flag and Report"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppm4f9gtmfmtehkz7c-sm-12f64854.webp",
    "position": 156,
-   "caption": "Profile report options sheet asking to choose between photos or videos and profile text."
+   "caption": "Profile report options sheet asking to choose between photos or videos and profile text.",
+   "types": [
+    "Select",
+    "Flag and Report"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppyk13jzn3ak26bpx5-sm-cc121a77.webp",
    "position": 157,
-   "caption": "Profile text violation reasons listed in a bottom sheet with descriptive subheadings."
+   "caption": "Profile text violation reasons listed in a bottom sheet with descriptive subheadings.",
+   "types": [
+    "Select",
+    "Flag and Report"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppcd0kkay0s8negcc9-sm-f943cc07.webp",
    "position": 158,
-   "caption": "Specific violation options sheet for reporting promotional content."
+   "caption": "Specific violation options sheet for reporting promotional content.",
+   "types": [
+    "Select",
+    "Flag and Report"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp4dze968ec6hgj6qk-sm-96c96579.webp",
    "position": 159,
-   "caption": "Confirmation sheet stating the user has been blocked and reported with a green checkmark."
+   "caption": "Confirmation sheet stating the user has been blocked and reported with a green checkmark.",
+   "types": [
+    "Acknowledgement and Success",
+    "Ban and Block"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppjagxxwtfg0fd5qg7-sm-f40d2aa7.webp",
    "position": 160,
-   "caption": "User profile dashboard showing completion progress, upgrade perks, and plan comparison."
+   "caption": "User profile dashboard showing completion progress, upgrade perks, and plan comparison.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Banner",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pprmt6rrmjh0tngvr1-sm-3341fdbd.webp",
    "position": 161,
-   "caption": "Profile tab with photo insights bar charts and performance metrics banner."
+   "caption": "Profile tab with photo insights bar charts and performance metrics banner.",
+   "types": [
+    "My Account and Profile",
+    "Charts"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp5fnpfc4ccx2v6gx4-sm-27aa9ab1.webp",
    "position": 162,
-   "caption": "Safety and wellbeing resources tab with mental health cards and support links."
+   "caption": "Safety and wellbeing resources tab with mental health cards and support links.",
+   "types": [
+    "My Account and Profile",
+    "Help and Support"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp4bdbt6zmgt8pvq1n-sm-83911a93.webp",
    "position": 163,
-   "caption": "Dating profile editor showing profile strength, a photo grid, and profile verification status."
+   "caption": "Dating profile editor showing profile strength, a photo grid, and profile verification status.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp1dxqpdm1y5wjss7h-sm-234b258c.webp",
    "position": 164,
-   "caption": "Dating profile editor with uploaded photos and selected interest tags."
+   "caption": "Dating profile editor with uploaded photos and selected interest tags.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppqf62tc73x1w8kb71-sm-f13e5151.webp",
    "position": 165,
-   "caption": "Dating profile setup showing empty slots to add interest badges, causes, and qualities."
+   "caption": "Dating profile setup showing empty slots to add interest badges, causes, and qualities.",
+   "types": [
+    "Account Setup",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppw2f1cf7q4hsw4h0v-sm-8ffbe19e.webp",
    "position": 166,
-   "caption": "Profile customization view showing selected interest tags, causes, and personal qualities."
+   "caption": "Profile customization view showing selected interest tags, causes, and personal qualities.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pptwk1t7g2ykbm1r2z-sm-eaf507d7.webp",
    "position": 167,
-   "caption": "Profile editor showing filled prompt, bio input, and personal details."
+   "caption": "Profile editor showing filled prompt, bio input, and personal details.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp7mgtxkjcsed0t3b4-sm-bd43f4df.webp",
    "position": 168,
-   "caption": "Profile editing section with an empty bio text area and personal attribute fields."
+   "caption": "Profile editing section with an empty bio text area and personal attribute fields.",
+   "types": [
+    "Account Setup",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppbxafyqnf0hc82k1d-sm-42d334d0.webp",
    "position": 169,
-   "caption": "Profile editor with entered bio text and a list of basic info fields to complete."
+   "caption": "Profile editor with entered bio text and a list of basic info fields to complete.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppw8rbnm5j35ydemy6-sm-8b8ad432.webp",
    "position": 170,
-   "caption": "List of personal lifestyle attributes to add to a dating profile."
+   "caption": "List of personal lifestyle attributes to add to a dating profile.",
+   "types": [
+    "Account Setup",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppzg7rv2wrb1kkva4g-sm-77f20d6b.webp",
    "position": 171,
-   "caption": "Profile detail setup screen with personal traits and lifestyle attributes list."
+   "caption": "Profile detail setup screen with personal traits and lifestyle attributes list.",
+   "types": [
+    "Account Setup",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppafb9h6bskf2pdcqz-sm-0e1c2edd.webp",
    "position": 172,
-   "caption": "Profile preferences screen with languages and Spotify connected account options."
+   "caption": "Profile preferences screen with languages and Spotify connected account options.",
+   "types": [
+    "Account Setup",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp97cpk6n7y0mnkv4r-sm-54209458.webp",
    "position": 173,
-   "caption": "User profile dashboard showing subscription plans and premium feature comparison table."
+   "caption": "User profile dashboard showing subscription plans and premium feature comparison table.",
+   "types": [
+    "My Account and Profile",
+    "Pricing"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pptahbt24ht6r0s23m-sm-004b17f5.webp",
    "position": 174,
-   "caption": "Profile completion checklist presented as a grid of section tiles with progress count."
+   "caption": "Profile completion checklist presented as a grid of section tiles with progress count.",
+   "types": [
+    "Account Setup",
+    "Progress"
+   ],
+   "elements": [
+    "Tile",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppzp1ph5t2d8pfp4sk-sm-ca2245c9.webp",
    "position": 175,
-   "caption": "Bio entry screen with an intro text box, tip card, and basic profile info list."
+   "caption": "Bio entry screen with an intro text box, tip card, and basic profile info list.",
+   "types": [
+    "Account Setup",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp6d02s5e190ett7qt-sm-e46fb937.webp",
    "position": 176,
-   "caption": "Writing a bio text field with software keyboard open and action buttons."
+   "caption": "Writing a bio text field with software keyboard open and action buttons.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppnbypvxsey0c4edwv-sm-2a92bc7a.webp",
    "position": 177,
-   "caption": "Profile editing screen displaying a toast confirmation for feedback received."
+   "caption": "Profile editing screen displaying a toast confirmation for feedback received.",
+   "types": [
+    "Acknowledgement and Success",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppdt1hnfcd245a9xgs-sm-75dd0635.webp",
    "position": 178,
-   "caption": "List of profile fields including work, education, gender, location, and lifestyle details to fill out."
+   "caption": "List of profile fields including work, education, gender, location, and lifestyle details to fill out.",
+   "types": [
+    "Account Setup",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp7735hcjkh5w772p3-sm-63475092.webp",
    "position": 179,
-   "caption": "Profile editing menu with basic work, education, and location information filled in."
+   "caption": "Profile editing menu with basic work, education, and location information filled in.",
+   "types": [
+    "Account Setup",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pphc8mbr9pas5ckxdt-sm-e395d5f0.webp",
    "position": 180,
-   "caption": "Profile completion checklist showing a 55% progress indicator and category tiles."
+   "caption": "Profile completion checklist showing a 55% progress indicator and category tiles.",
+   "types": [
+    "Account Setup",
+    "Progress"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppkecd9rxxrwth3kxg-sm-73aeab70.webp",
    "position": 181,
-   "caption": "Form for adding education details with fields for institution and graduation year."
+   "caption": "Form for adding education details with fields for institution and graduation year.",
+   "types": [
+    "Account Setup",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp5xwqtv2zkb9byhrb-sm-2721f65c.webp",
    "position": 182,
-   "caption": "Education details form with institution entered as Columbia University."
+   "caption": "Education details form with institution entered as Columbia University.",
+   "types": [
+    "Account Setup",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp0vpr1955s11nee49-sm-e5eeed0b.webp",
    "position": 183,
-   "caption": "Graduation year selection with a scrollable year picker wheel at the bottom."
+   "caption": "Graduation year selection with a scrollable year picker wheel at the bottom.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp1ybnq6byz5sbav7p-sm-37365a8d.webp",
    "position": 184,
-   "caption": "Graduation year picker wheel set to 2017 with Cancel and Next buttons."
+   "caption": "Graduation year picker wheel set to 2017 with Cancel and Next buttons.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppaqtt1dntszf7032y-sm-cb592c30.webp",
    "position": 185,
-   "caption": "Completed education entry showing institution and graduation year."
+   "caption": "Completed education entry showing institution and graduation year.",
+   "types": [
+    "Account Setup",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pps6skh93cfmxs8zbg-sm-e354e1c3.webp",
    "position": 186,
-   "caption": "Profile editing screen listing personal details such as work, education, and lifestyle habits."
+   "caption": "Profile editing screen listing personal details such as work, education, and lifestyle habits.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp0d8h8agkehnx6sew-sm-9158c5a7.webp",
    "position": 187,
-   "caption": "City search view with a search input and open on-screen keyboard."
+   "caption": "City search view with a search input and open on-screen keyboard.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppq78gnt12z5r951nr-sm-27683f29.webp",
    "position": 188,
-   "caption": "Search results list for city query New York with matching location suggestions."
+   "caption": "Search results list for city query New York with matching location suggestions.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pphs02qfajn2zqbdf1-sm-0d5bb07c.webp",
    "position": 189,
-   "caption": "List of profile attributes and personal details to add to a dating profile."
+   "caption": "List of profile attributes and personal details to add to a dating profile.",
+   "types": [
+    "Account Setup",
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppyx30j6tzw4gmbnz5-sm-c96b43af.webp",
    "position": 190,
-   "caption": "Height selection modal sheet displaying a wheel picker set to 160 cm."
+   "caption": "Height selection modal sheet displaying a wheel picker set to 160 cm.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppk5hsxczwfdkm7kek-sm-104838be.webp",
    "position": 191,
-   "caption": "Height selection modal sheet showing 180 cm selected on the wheel picker."
+   "caption": "Height selection modal sheet showing 180 cm selected on the wheel picker.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppqhrg7fhtynjqnz1q-sm-371d81d9.webp",
    "position": 192,
-   "caption": "Modal question asking about workout frequency with option buttons and a skip link."
+   "caption": "Modal question asking about workout frequency with option buttons and a skip link.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppf7nxmh06def929rd-sm-d99515d3.webp",
    "position": 193,
-   "caption": "Modal question asking about drinking habits with a list of selection options."
+   "caption": "Modal question asking about drinking habits with a list of selection options.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp7w5c4fmmxjwz3a05-sm-b5073478.webp",
    "position": 194,
-   "caption": "Dating intentions selection sheet with unselected checkboxes for relationship goals."
+   "caption": "Dating intentions selection sheet with unselected checkboxes for relationship goals.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp08yvt467q5j1eh4t-sm-dc3ff6d1.webp",
    "position": 195,
-   "caption": "Dating intentions selection sheet with two relationship choices selected."
+   "caption": "Dating intentions selection sheet with two relationship choices selected.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp9k0ysn4z794ggadq-sm-dec521cd.webp",
    "position": 196,
-   "caption": "Completion sheet with a full progress bar and a 'That's everything!' message."
+   "caption": "Completion sheet with a full progress bar and a 'That's everything!' message.",
+   "types": [
+    "Account Setup",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppghz88ejeev48x1af-sm-7ae3ce4c.webp",
    "position": 197,
-   "caption": "Dating profile edit form with prompts, bio text box, and basic info details."
+   "caption": "Dating profile edit form with prompts, bio text box, and basic info details.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp3wezjr8vd5cmjkt3-sm-c7839eda.webp",
    "position": 198,
-   "caption": "Category tabs and a vertical list of conversation prompt questions."
+   "caption": "Category tabs and a vertical list of conversation prompt questions.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp1q1nbx705bcb638h-sm-e6b6a9be.webp",
    "position": 199,
-   "caption": "Horizontally scrolled prompt categories with a list of conversation starters."
+   "caption": "Horizontally scrolled prompt categories with a list of conversation starters.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppkt7chd2d685p4q50-sm-89a924e1.webp",
    "position": 200,
-   "caption": "Prompt response text input field with on-screen keyboard and add photo option."
+   "caption": "Prompt response text input field with on-screen keyboard and add photo option.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppe4ha6pk42wag49v2-sm-a622b082.webp",
    "position": 201,
-   "caption": "Entered prompt answer text with character count and an add photo banner."
+   "caption": "Entered prompt answer text with character count and an add photo banner.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppsz8bhyym4ea38f5h-sm-819391ba.webp",
    "position": 202,
-   "caption": "Completed prompt answer with attached photo preview and a save button."
+   "caption": "Completed prompt answer with attached photo preview and a save button.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppm4v7y795jcavtfnn-sm-eace0881.webp",
    "position": 203,
-   "caption": "Photo crop tool with grid overlay, thumbnail preview, and upload button."
+   "caption": "Photo crop tool with grid overlay, thumbnail preview, and upload button.",
+   "types": [],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppnsa1bfheywp14xs6-sm-505f3bd1.webp",
    "position": 204,
-   "caption": "Dating profile edit screen with options to add interests, causes, qualities, and prompts."
+   "caption": "Dating profile edit screen with options to add interests, causes, qualities, and prompts.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pphxt002vbshr6p2sw-sm-6bcadd1d.webp",
    "position": 205,
-   "caption": "Interest selection screen with categorised tag chips for self-care and sports."
+   "caption": "Interest selection screen with categorised tag chips for self-care and sports.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp0v8m5qpjmvfdebtd-sm-57ece29a.webp",
    "position": 206,
-   "caption": "Interest selection screen showing category chips for creativity and going out."
+   "caption": "Interest selection screen showing category chips for creativity and going out.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp6ph6xfremgh4yfqn-sm-6a1faf96.webp",
    "position": 207,
-   "caption": "Interest selection screen showing 5 selected interest chips with a confirmation message."
+   "caption": "Interest selection screen showing 5 selected interest chips with a confirmation message.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppfdxr9rt2sp82wqmj-sm-362b2abb.webp",
    "position": 208,
-   "caption": "Favorite interest selection screen with a radio list of chosen interests."
+   "caption": "Favorite interest selection screen with a radio list of chosen interests.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pptv6yrz3raytveq8d-sm-a0fb2f44.webp",
    "position": 209,
-   "caption": "Favorite interest screen with 'Art' selected via radio button."
+   "caption": "Favorite interest screen with 'Art' selected via radio button.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppvbhg1jr6a8ydsaft-sm-0f97da57.webp",
    "position": 210,
-   "caption": "Profile screen with a toast confirmation banner and updated interest badges."
+   "caption": "Profile screen with a toast confirmation banner and updated interest badges.",
+   "types": [
+    "Acknowledgement and Success",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pppnf0gkma21eefx75-sm-7b3a743b.webp",
    "position": 211,
-   "caption": "Subscription comparison table detailing Premium+ and Premium plan perks."
+   "caption": "Subscription comparison table detailing Premium+ and Premium plan perks.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppn6j5a8yyjhjbjvvq-sm-8fbaa874.webp",
    "position": 212,
-   "caption": "Spotlight purchase modal with spotlight pack selection cards and price details."
+   "caption": "Spotlight purchase modal with spotlight pack selection cards and price details.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppf0f1smah7bvvwjn3-sm-c050145d.webp",
    "position": 213,
-   "caption": "Spotlight purchase modal showing smaller quantity packages to buy."
+   "caption": "Spotlight purchase modal showing smaller quantity packages to buy.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppsnyqk0tw7p47q08j-sm-47138a1f.webp",
    "position": 214,
-   "caption": "Profile safety and wellbeing section with resource cards and get help button."
+   "caption": "Profile safety and wellbeing section with resource cards and get help button.",
+   "types": [
+    "My Account and Profile",
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppakb1x90ngfmhp4t0-sm-7f1a7596.webp",
    "position": 215,
-   "caption": "Mental exhaustion guide page with illustrated header and advice article cards."
+   "caption": "Mental exhaustion guide page with illustrated header and advice article cards.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppjxv4y4ktbej6fqkp-sm-921b1a6a.webp",
    "position": 216,
-   "caption": "Mental exhaustion wellness resources list with app guides and external support links."
+   "caption": "Mental exhaustion wellness resources list with app guides and external support links.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppwxek9af85ve94xbz-sm-eaa526a8.webp",
    "position": 217,
-   "caption": "Help Hub screen with topic categories, popular safety links, and support chat button."
+   "caption": "Help Hub screen with topic categories, popular safety links, and support chat button.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pptw2gaqsfg7apjnwc-sm-774e0fe6.webp",
    "position": 218,
-   "caption": "Empty notifications state in Help Hub with flag illustration and informational message."
+   "caption": "Empty notifications state in Help Hub with flag illustration and informational message.",
+   "types": [
+    "Empty State",
+    "Help and Support",
+    "Notifications"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp7mz73dazzeh3n50m-sm-7e9d1408.webp",
    "position": 219,
-   "caption": "Active support notifications list showing an open user report item."
+   "caption": "Active support notifications list showing an open user report item.",
+   "types": [
+    "Help and Support",
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pprt3df89qhwarrrbw-sm-b56b23f5.webp",
    "position": 220,
-   "caption": "Help center categories with stacked article links under Finding love and Chat with people."
+   "caption": "Help center categories with stacked article links under Finding love and Chat with people.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp4h2rs6jrzzna19qz-sm-53386430.webp",
    "position": 221,
-   "caption": "Help center topics list showing articles for chatting and meeting people in real life."
+   "caption": "Help center topics list showing articles for chatting and meeting people in real life.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pph2nrfy2e0hgrqrq4-sm-49d70c17.webp",
    "position": 222,
-   "caption": "Support article explaining how to recommend a profile to a friend."
+   "caption": "Support article explaining how to recommend a profile to a friend.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppn881ddz5wm6gk1gj-sm-cc3ea116.webp",
    "position": 223,
-   "caption": "Bottom of support article with bullet points and a persistent card to start a support chat."
+   "caption": "Bottom of support article with bullet points and a persistent card to start a support chat.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp60n0kz6bef3fmw72-sm-ab688324.webp",
    "position": 224,
-   "caption": "AI support chat interface greeting the user with an introductory message."
+   "caption": "AI support chat interface greeting the user with an introductory message.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp0vdk3c85hhjpbjcn-sm-323ef40b.webp",
    "position": 225,
-   "caption": "AI support chat with a suggested question prompt entered in the input field."
+   "caption": "AI support chat with a suggested question prompt entered in the input field.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp0h5kg4kx136ydze9-sm-585e2c5a.webp",
    "position": 226,
-   "caption": "AI support chat showing the user's sent message bubble and typing indicator."
+   "caption": "AI support chat showing the user's sent message bubble and typing indicator.",
+   "types": [
+    "Help and Support",
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppd6tjgkaxtf92gqha-sm-b10c6c61.webp",
    "position": 227,
-   "caption": "AI support chat showing assistant response and a chat ended status label."
+   "caption": "AI support chat showing assistant response and a chat ended status label.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppwyn3ndrgcy2007ha-sm-a0cdf2d4.webp",
    "position": 228,
-   "caption": "Timeline displaying the status and progress of a submitted user report."
+   "caption": "Timeline displaying the status and progress of a submitted user report.",
+   "types": [
+    "Help and Support",
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppdrnxc2pk3vcypay0-sm-672b661e.webp",
    "position": 229,
-   "caption": "Support resources page with safety and emotional wellbeing options."
+   "caption": "Support resources page with safety and emotional wellbeing options.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppnp8a0z7rpvty5zp3-sm-9e8b7202.webp",
    "position": 230,
-   "caption": "Settings menu showing toggles for connection type, date mode, snooze, and incognito mode."
+   "caption": "Settings menu showing toggles for connection type, date mode, snooze, and incognito mode.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppd0c50ee72w4az7c9-sm-14a843dd.webp",
    "position": 231,
-   "caption": "Settings screen with options for notifications, privacy, legal, and account actions."
+   "caption": "Settings screen with options for notifications, privacy, legal, and account actions.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppxks5arpsbv2m0xhg-sm-31c2d2a7.webp",
    "position": 232,
-   "caption": "Confirmation dialog asking to confirm turning off Date mode and warning of lost matches."
+   "caption": "Confirmation dialog asking to confirm turning off Date mode and warning of lost matches.",
+   "types": [
+    "Settings and Preferences",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp4ydtz8vbfqjm8a2c-sm-0283a084.webp",
    "position": 233,
-   "caption": "Settings screen after canceling or completing the date mode toggle change."
+   "caption": "Settings screen after canceling or completing the date mode toggle change.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppkyr8cpen7snhtwdp-sm-93b831b6.webp",
    "position": 234,
-   "caption": "Bottom sheet explaining how incognito mode works with an action to enable it."
+   "caption": "Bottom sheet explaining how incognito mode works with an action to enable it.",
+   "types": [
+    "Action Option",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppryps18jp28npcr15-sm-a8becc56.webp",
    "position": 235,
-   "caption": "Paywall offering premium subscription plans to unlock incognito mode."
+   "caption": "Paywall offering premium subscription plans to unlock incognito mode.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pptds3m59x1zhfqsw7-sm-669e01a9.webp",
    "position": 236,
-   "caption": "Settings screen with a bottom sheet confirmation stating Auto-Spotlight is enabled."
+   "caption": "Settings screen with a bottom sheet confirmation stating Auto-Spotlight is enabled.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppetarc7q11q5q3gvn-sm-951d951a.webp",
    "position": 237,
-   "caption": "General settings list displaying various toggles and preferences for dating modes and profile visibility."
+   "caption": "General settings list displaying various toggles and preferences for dating modes and profile visibility.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp5gycr6xw4gtmggna-sm-07da4e72.webp",
    "position": 238,
-   "caption": "Settings screen with a bottom sheet prompt introducing Travel Mode."
+   "caption": "Settings screen with a bottom sheet prompt introducing Travel Mode.",
+   "types": [
+    "Settings and Preferences",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp6n9xfyq49kssagc8-sm-9c5ccdae.webp",
    "position": 239,
-   "caption": "Search screen with an on-screen keyboard for entering a travel destination."
+   "caption": "Search screen with an on-screen keyboard for entering a travel destination.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppbd2vpytz4stb72b8-sm-9b5f70d0.webp",
    "position": 240,
-   "caption": "Search results list showing regions and locations in Singapore."
+   "caption": "Search results list showing regions and locations in Singapore.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pppa4n26qe9jr7b8wv-sm-c3395ffb.webp",
    "position": 241,
-   "caption": "Paywall displaying premium subscription plans and perks for Travel mode."
+   "caption": "Paywall displaying premium subscription plans and perks for Travel mode.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppve1m924j6r463kky-sm-d2c22cba.webp",
    "position": 242,
-   "caption": "Autoplay settings screen with radio options, currently set to Wi-Fi and cellular data."
+   "caption": "Autoplay settings screen with radio options, currently set to Wi-Fi and cellular data.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp4amd0ch09s43cmm4-sm-a5013441.webp",
    "position": 243,
-   "caption": "Autoplay settings screen with the radio option selected to never autoplay videos."
+   "caption": "Autoplay settings screen with the radio option selected to never autoplay videos.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppb1zwe91gq692054e-sm-0ec268a5.webp",
    "position": 244,
-   "caption": "Notification settings categories list."
+   "caption": "Notification settings categories list.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppqmh6jpkbpn7ygex3-sm-783ef9c9.webp",
    "position": 245,
-   "caption": "Message notifications toggle options with all switches on."
+   "caption": "Message notifications toggle options with all switches on.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppqaeza0sz82yz3k3c-sm-e8f7e4a8.webp",
    "position": 246,
-   "caption": "Message notification settings with push notifications disabled."
+   "caption": "Message notification settings with push notifications disabled.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppnjbbptre6xqxxd2p-sm-d8031a8b.webp",
    "position": 247,
-   "caption": "Security and privacy menu options."
+   "caption": "Security and privacy menu options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp9eems9reqph1bhf7-sm-3a1629d5.webp",
    "position": 248,
-   "caption": "Manage login methods with linked phone and additional social options."
+   "caption": "Manage login methods with linked phone and additional social options.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pptzgdf190nax53gn0-sm-95915e26.webp",
    "position": 249,
-   "caption": "Sign in page with multiple authentication options."
+   "caption": "Sign in page with multiple authentication options.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppv9abr3gn9tsbd0ae-sm-0e045135.webp",
    "position": 250,
-   "caption": "Dialog prompt asking for a reason before deleting the account over the settings menu."
+   "caption": "Dialog prompt asking for a reason before deleting the account over the settings menu.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Feedback"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppqv7pdnnd2314tg26-sm-ba43bdd5.webp",
    "position": 251,
-   "caption": "Confirmation dialog asking the user to confirm deleting their account."
+   "caption": "Confirmation dialog asking the user to confirm deleting their account.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp9n4chasz6k1m72vt-sm-8c4bf9c2.webp",
    "position": 252,
-   "caption": "Dialog with an empty text input prompting to type delete to confirm account removal."
+   "caption": "Dialog with an empty text input prompting to type delete to confirm account removal.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppbdcwt08attvrbrzb-sm-6da724cc.webp",
    "position": 253,
-   "caption": "Dialog with delete typed into the confirmation text field with the keyboard displayed."
+   "caption": "Dialog with delete typed into the confirmation text field with the keyboard displayed.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppb4jb2xbjp5yjczgf-sm-657472f3.webp",
    "position": 254,
-   "caption": "Yellow welcome screen with app logo and buttons to create an account or sign in."
+   "caption": "Yellow welcome screen with app logo and buttons to create an account or sign in.",
+   "types": [],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppg5fz61gf7g3ckncr-sm-9d2d7c07.webp",
    "position": 255,
-   "caption": "Phone number entry form with country code selector and numeric keypad."
+   "caption": "Phone number entry form with country code selector and numeric keypad.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/pp0fnzeht7rye52090-sm-c1af2b83.webp",
    "position": 256,
-   "caption": "Phone number entered in input field with active proceed button."
+   "caption": "Phone number entered in input field with active proceed button.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppka4aa4jm6dxp8fs6-sm-fe96e8f4.webp",
    "position": 257,
-   "caption": "Profile discovery screen with a top notification banner welcoming the user back."
+   "caption": "Profile discovery screen with a top notification banner welcoming the user back.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZYBXQW0G82C4C0X8JE2Z24/ppvdc71mspg8ysyz4n-sm-a6f2127f.webp",
    "position": 258,
-   "caption": "Dating card feed showing a candidate profile photo with swipe action buttons."
+   "caption": "Dating card feed showing a candidate profile photo with swipe action buttons.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   }
  ]
 }

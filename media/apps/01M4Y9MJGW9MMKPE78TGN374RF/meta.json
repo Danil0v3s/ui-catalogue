@@ -14,1802 +14,3634 @@
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppdmcxp47f97zezngq-lg-79b5a6a8.webp",
    "position": 1,
-   "caption": "Minimal white splash screen centered with the brand's pink emblem."
+   "caption": "Minimal white splash screen centered with the brand's pink emblem.",
+   "types": [],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppaa15q03wpxyqdw69-lg-21c51433.webp",
    "position": 2,
-   "caption": "Login and signup sheet with phone number input and social sign-in options."
+   "caption": "Login and signup sheet with phone number input and social sign-in options.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Button",
+    "Divider"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp9cep1mdg9k0ase4h-lg-bf75b19c.webp",
    "position": 3,
-   "caption": "Phone number entry form on an open bottom sheet with a numeric keypad displayed."
+   "caption": "Phone number entry form on an open bottom sheet with a numeric keypad displayed.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppd21awj3zamy1j2wq-lg-1582513d.webp",
    "position": 4,
-   "caption": "Empty verification code entry screen with numeric keypad visible."
+   "caption": "Empty verification code entry screen with numeric keypad visible.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pph0ghf6a82md6exst-lg-6b1b7b9a.webp",
    "position": 5,
-   "caption": "Verification code entry with digits being typed via the numeric keyboard."
+   "caption": "Verification code entry with digits being typed via the numeric keyboard.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp0q24jwd0btb3av9m-lg-70a34106.webp",
    "position": 6,
-   "caption": "Signup form requesting legal name, date of birth, and email address."
+   "caption": "Signup form requesting legal name, date of birth, and email address.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppv62bh1p8qmfd63we-lg-572c0c14.webp",
    "position": 7,
-   "caption": "Account details form with legal name entered and keyboard active."
+   "caption": "Account details form with legal name entered and keyboard active.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pps5k1yesg78mx13dp-lg-736d56b9.webp",
    "position": 8,
-   "caption": "Account creation form with an active date-of-birth wheel picker."
+   "caption": "Account creation form with an active date-of-birth wheel picker.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pppy8855c80cytmcdt-lg-74a74efd.webp",
    "position": 9,
-   "caption": "Sign-up form with birthdate selector and an email input field with keyboard active."
+   "caption": "Sign-up form with birthdate selector and an email input field with keyboard active.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppdy1m079r00qbc7ay-lg-3b22bdf1.webp",
    "position": 10,
-   "caption": "Sign-up form with birthdate and a filled-in email address field."
+   "caption": "Sign-up form with birthdate and a filled-in email address field.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp6c3x5vxs11j8tnp9-lg-1c520641.webp",
    "position": 11,
-   "caption": "Completed account details form with name, birthdate, email, and agree button."
+   "caption": "Completed account details form with name, birthdate, email, and agree button.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppgfha9j5bws0hxyhp-lg-6ef546e6.webp",
    "position": 12,
-   "caption": "Community commitment policy agreement sheet with agree and decline buttons."
+   "caption": "Community commitment policy agreement sheet with agree and decline buttons.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppystszegatgevbrwq-lg-96a6f19d.webp",
    "position": 13,
-   "caption": "Bottom sheet asking the user to turn on notifications with a toggle switch."
+   "caption": "Bottom sheet asking the user to turn on notifications with a toggle switch.",
+   "types": [
+    "Permission"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppp2gz4e1jag9vr83d-lg-0bfba236.webp",
    "position": 14,
-   "caption": "System notification permission dialog overlaid on an in-app prompt sheet."
+   "caption": "System notification permission dialog overlaid on an in-app prompt sheet.",
+   "types": [
+    "Permission"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp1aydz5x8j4rrdtc3-lg-f51ee620.webp",
    "position": 15,
-   "caption": "Guided feature intro showcasing experiences and services within a mock screen."
+   "caption": "Guided feature intro showcasing experiences and services within a mock screen.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppzqc5t9czs59p4kag-lg-3b9b435a.webp",
    "position": 16,
-   "caption": "Home explore feed showing property cards and category tabs under a search bar."
+   "caption": "Home explore feed showing property cards and category tabs under a search bar.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Search Bar",
+    "Tab",
+    "Badge",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppm2kjqzvgw19t6p54-lg-d8a0afc1.webp",
    "position": 17,
-   "caption": "Homes feed displaying popular stays in Philadelphia and Miami with photos and pricing."
+   "caption": "Homes feed displaying popular stays in Philadelphia and Miami with photos and pricing.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppkv5mw3q7cjs4fqbm-lg-a0990ffa.webp",
    "position": 18,
-   "caption": "Stay recommendations feed showing options in San Juan and Washington D.C."
+   "caption": "Stay recommendations feed showing options in San Juan and Washington D.C.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp84pncny40p93zvkz-lg-c9b11983.webp",
    "position": 19,
-   "caption": "Experiences tab featuring exclusive Originals and activities happening in New York City."
+   "caption": "Experiences tab featuring exclusive Originals and activities happening in New York City.",
+   "types": [
+    "Browse and Discover",
+    "Date and Time"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppqdahr7gxcd7958e3-lg-ed912128.webp",
    "position": 20,
-   "caption": "Informational bottom sheet explaining that services on the platform are vetted for quality."
+   "caption": "Informational bottom sheet explaining that services on the platform are vetted for quality.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppw5nr7r7ef84m4v4c-sm-9da2c785.webp",
    "position": 21,
-   "caption": "Services tab showing categories like photography, chefs, and massages with local options."
+   "caption": "Services tab showing categories like photography, chefs, and massages with local options.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppzvx7znvwa3gvekma-sm-2b002c4a.webp",
    "position": 22,
-   "caption": "Search destination sheet with destination suggestions and expandable date and guest cards."
+   "caption": "Search destination sheet with destination suggestions and expandable date and guest cards.",
+   "types": [
+    "Filter and Sort",
+    "Search"
+   ],
+   "elements": [
+    "Card",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pps4mh4qq4nkwrgf92-sm-a4d517b9.webp",
    "position": 23,
-   "caption": "Search destination suggestions list with an open search input and software keyboard."
+   "caption": "Search destination suggestions list with an open search input and software keyboard.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppkdgypkfnshf6ev02-sm-3a6aacd5.webp",
    "position": 24,
-   "caption": "Search input with matching borough suggestions for New York and an active keyboard."
+   "caption": "Search input with matching borough suggestions for New York and an active keyboard.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppnjtg67qc67cjhyka-sm-24e0e5e5.webp",
    "position": 25,
-   "caption": "Calendar date selection sheet with month view and date flexibility options."
+   "caption": "Calendar date selection sheet with month view and date flexibility options.",
+   "types": [
+    "Filter and Sort",
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp9tqtf0ndf4vmgade-sm-02846f3c.webp",
    "position": 26,
-   "caption": "Calendar with selected check-in and check-out dates highlighted."
+   "caption": "Calendar with selected check-in and check-out dates highlighted.",
+   "types": [
+    "Filter and Sort",
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pph610vaagxn0rq5ps-sm-7ec8248a.webp",
    "position": 27,
-   "caption": "Date selection view showing highlighted dates and day flexibility chips at the bottom."
+   "caption": "Date selection view showing highlighted dates and day flexibility chips at the bottom.",
+   "types": [
+    "Filter and Sort",
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp0em9k3e0cd5brh4x-sm-9d97d977.webp",
    "position": 28,
-   "caption": "Circular dial slider configured to select a stay duration of three months."
+   "caption": "Circular dial slider configured to select a stay duration of three months.",
+   "types": [
+    "Filter and Sort",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp45g0569pfhwcqgp0-sm-37c1807b.webp",
    "position": 29,
-   "caption": "Circular dial control adjusted to a one-month stay duration."
+   "caption": "Circular dial control adjusted to a one-month stay duration.",
+   "types": [
+    "Filter and Sort",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppha34qcc37xk010mm-sm-a47c3988.webp",
    "position": 30,
-   "caption": "Flexible date selection modal with stay duration chips and month tiles."
+   "caption": "Flexible date selection modal with stay duration chips and month tiles.",
+   "types": [
+    "Search",
+    "Calendar",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp0pzbd148f29qz437-sm-83d515ec.webp",
    "position": 31,
-   "caption": "Flexible date selector with weekend duration selected and upcoming months."
+   "caption": "Flexible date selector with weekend duration selected and upcoming months.",
+   "types": [
+    "Search",
+    "Calendar",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppfx147exbe0rxh011-sm-2581e69f.webp",
    "position": 32,
-   "caption": "Guest count selection modal showing steppers for adults, children, infants, and pets."
+   "caption": "Guest count selection modal showing steppers for adults, children, infants, and pets.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppbys36k9c9a1g0tac-sm-02e46c6b.webp",
    "position": 33,
-   "caption": "Guest selection modal with one adult selected using increment stepper."
+   "caption": "Guest selection modal with one adult selected using increment stepper.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppssyeasw07v0d646n-sm-f942e8ab.webp",
    "position": 34,
-   "caption": "Interactive map showing rental price pins with a bottom sheet preview of listing cards."
+   "caption": "Interactive map showing rental price pins with a bottom sheet preview of listing cards.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp0ghj64k7c87t1c6d-sm-4810ae12.webp",
    "position": 35,
-   "caption": "Rental listings search results feed with listing photo cards and floating map button."
+   "caption": "Rental listings search results feed with listing photo cards and floating map button.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Banner",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp9m0xr9mm8r37577j-sm-1e2d501b.webp",
    "position": 36,
-   "caption": "Scrollable search results list displaying rental cards with ratings, prices, and photos."
+   "caption": "Scrollable search results list displaying rental cards with ratings, prices, and photos.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp7b3yn6q62pet2czf-sm-2591c7bd.webp",
    "position": 37,
-   "caption": "Rental listing overview showing the living room photo, room specs, guest favorite rating, and price."
+   "caption": "Rental listing overview showing the living room photo, room specs, guest favorite rating, and price.",
+   "types": [],
+   "elements": [
+    "Button",
+    "Banner",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppdd74wg82rrmyc470-sm-381d6bdc.webp",
    "position": 38,
-   "caption": "Rental listing photo carousel showcasing the bedroom along with room title and nightly rate."
+   "caption": "Rental listing photo carousel showcasing the bedroom along with room title and nightly rate.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp410rm5np52jh8w5g-sm-a7e3b3e4.webp",
    "position": 39,
-   "caption": "Listing highlights and description section detailing check-in experience and property info."
+   "caption": "Listing highlights and description section detailing check-in experience and property info.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp05x2c785xgfxwq22-sm-1f86f900.webp",
    "position": 40,
-   "caption": "Sleeping arrangements thumbnail and a list of included amenities for the listing."
+   "caption": "Sleeping arrangements thumbnail and a list of included amenities for the listing.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pphq5t4yy6s76096b2-sm-250ea9fa.webp",
    "position": 41,
-   "caption": "Amenities list followed by a map preview of the rental location."
+   "caption": "Amenities list followed by a map preview of the rental location.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp8jwq6efqkjnqajbp-sm-ca2cfbe9.webp",
    "position": 42,
-   "caption": "Interactive map showing the verified neighborhood location of the listing."
+   "caption": "Interactive map showing the verified neighborhood location of the listing.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppq602j4yac9pjxm8q-sm-fe3deec0.webp",
    "position": 43,
-   "caption": "Guest favorite badge, aggregate rating, and user reviews preview for the accommodation."
+   "caption": "Guest favorite badge, aggregate rating, and user reviews preview for the accommodation.",
+   "types": [],
+   "elements": [
+    "Divider"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppwqzh7c8n2xdvejmz-sm-65c740fd.webp",
    "position": 44,
-   "caption": "Host profile card displaying ratings, years hosting, fun facts, and house guidelines."
+   "caption": "Host profile card displaying ratings, years hosting, fun facts, and house guidelines.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Badge",
+    "Divider",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppmsvmahp23pnpmf2p-sm-e66e6b81.webp",
    "position": 45,
-   "caption": "Host profile and bio section on a listing page with a message host button and reserve footer."
+   "caption": "Host profile and bio section on a listing page with a message host button and reserve footer.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppy5tyz7ak5ycmt9kx-sm-4f4798ef.webp",
    "position": 46,
-   "caption": "Policies, house rules, and safety details section on a listing detail page with a reserve footer."
+   "caption": "Policies, house rules, and safety details section on a listing detail page with a reserve footer.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp43qyhacfxf7dw3sk-sm-29f11cf1.webp",
    "position": 47,
-   "caption": "Trip review screen showing listing summary, pricing, cancellation policy, and payment schedule options."
+   "caption": "Trip review screen showing listing summary, pricing, cancellation policy, and payment schedule options.",
+   "types": [
+    "Checkout",
+    "Progress"
+   ],
+   "elements": [
+    "Card",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp29dcwmn9wm48rfr2-sm-41bccdf2.webp",
    "position": 48,
-   "caption": "Payment method selection list with PayPal selected and a connect button."
+   "caption": "Payment method selection list with PayPal selected and a connect button.",
+   "types": [
+    "Payment Method",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp6agq27gmk7sdg7ht-sm-26094dc0.webp",
    "position": 49,
-   "caption": "Payment method selection screen with credit or debit card chosen."
+   "caption": "Payment method selection screen with credit or debit card chosen.",
+   "types": [
+    "Payment Method",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppnv41jyezf4fjd61k-sm-88c38489.webp",
    "position": 50,
-   "caption": "Card details entry form with numeric keyboard displayed over an overlay."
+   "caption": "Card details entry form with numeric keyboard displayed over an overlay.",
+   "types": [
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp9mttfpv5jectsywp-sm-4f37fd38.webp",
    "position": 51,
-   "caption": "Filled credit card entry form with numeric keyboard and card details."
+   "caption": "Filled credit card entry form with numeric keyboard and card details.",
+   "types": [
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp2t934e224b4qgtk1-sm-dc93046a.webp",
    "position": 52,
-   "caption": "Disabled payment options list with a three-dot loading animation."
+   "caption": "Disabled payment options list with a three-dot loading animation.",
+   "types": [
+    "Loading",
+    "Payment Method"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp8jt0ndevs1cy1cce-sm-c939ce56.webp",
    "position": 53,
-   "caption": "Add profile photo prompt with a large initial avatar placeholder and an add photo button."
+   "caption": "Add profile photo prompt with a large initial avatar placeholder and an add photo button.",
+   "types": [
+    "Account Setup",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppk5kkwtp9xd9vnj7y-sm-761d781c.webp",
    "position": 54,
-   "caption": "Action sheet overlaying profile photo screen with options to select from library or take a photo."
+   "caption": "Action sheet overlaying profile photo screen with options to select from library or take a photo.",
+   "types": [
+    "Account Setup",
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppyhk0txyqdzavmns7-sm-01c4e65f.webp",
    "position": 55,
-   "caption": "Profile picture preview screen with circular crop frame on a dark background."
+   "caption": "Profile picture preview screen with circular crop frame on a dark background.",
+   "types": [
+    "Account Setup",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppqk822p2mcf2h665f-sm-ecea220f.webp",
    "position": 56,
-   "caption": "Profile picture preview screen showing a circular progress animation around the user avatar."
+   "caption": "Profile picture preview screen showing a circular progress animation around the user avatar.",
+   "types": [
+    "Account Setup",
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppkjchgrqnw4ngkvsx-sm-2fccc5e4.webp",
    "position": 57,
-   "caption": "Booking request review screen showing listing summary, trip dates, and price details."
+   "caption": "Booking request review screen showing listing summary, trip dates, and price details.",
+   "types": [
+    "Confirmation",
+    "Checkout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppant8xxp0qjw4mdr8-sm-2066c105.webp",
    "position": 58,
-   "caption": "Checkout screen showing price breakdown and request to book submission button."
+   "caption": "Checkout screen showing price breakdown and request to book submission button.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp6pa0nj67ez70p2dg-sm-deb2021f.webp",
    "position": 59,
-   "caption": "Loading screen with animated dots while getting reservation ready."
+   "caption": "Loading screen with animated dots while getting reservation ready.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp109edvnv7zpre077-sm-1962b880.webp",
    "position": 60,
-   "caption": "Loading screen reviewing payment details with a 3D payment terminal illustration."
+   "caption": "Loading screen reviewing payment details with a 3D payment terminal illustration.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppd5t662cybhm96ez9-sm-81e559f4.webp",
    "position": 61,
-   "caption": "Identity verification prompt with an ID card illustration and continue button."
+   "caption": "Identity verification prompt with an ID card illustration and continue button.",
+   "types": [
+    "Verification",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppamda4wzw1e8jsaz9-sm-8795c8ad.webp",
    "position": 62,
-   "caption": "ID selection screen with country dropdown and document options including driver's license and passport."
+   "caption": "ID selection screen with country dropdown and document options including driver's license and passport.",
+   "types": [
+    "Verification",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppqh49ke7y47tbg8q9-sm-cad13a5e.webp",
    "position": 63,
-   "caption": "ID selection screen showing passport chosen and an enabled continue button."
+   "caption": "ID selection screen showing passport chosen and an enabled continue button.",
+   "types": [
+    "Verification",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppw1wfknj1y5vcn4hb-sm-f30c97c9.webp",
    "position": 64,
-   "caption": "Camera viewfinder with a rectangular outline for scanning a passport page."
+   "caption": "Camera viewfinder with a rectangular outline for scanning a passport page.",
+   "types": [
+    "Verification"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppcx1at9revm37khqt-sm-3bde8cd2.webp",
    "position": 65,
-   "caption": "Review screen for the captured passport photo with options to retake or submit."
+   "caption": "Review screen for the captured passport photo with options to retake or submit.",
+   "types": [
+    "Verification",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp3vej0w76qe6vpkdc-sm-7275df79.webp",
    "position": 66,
-   "caption": "Choice between manual photo review and automatic facial recognition for selfie verification."
+   "caption": "Choice between manual photo review and automatic facial recognition for selfie verification.",
+   "types": [
+    "Verification",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppkzvpskxwepdy45ma-sm-8f9001d6.webp",
    "position": 67,
-   "caption": "Selfie verification method screen with manual photo review selected and continue button active."
+   "caption": "Selfie verification method screen with manual photo review selected and continue button active.",
+   "types": [
+    "Verification",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppsy51715pvmd4ng9s-sm-d13b1b11.webp",
    "position": 68,
-   "caption": "Camera viewfinder with a circular guide prompting to center face for a selfie."
+   "caption": "Camera viewfinder with a circular guide prompting to center face for a selfie.",
+   "types": [
+    "Verification"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pparefm0y9t4kvhjeb-sm-75c2ef00.webp",
    "position": 69,
-   "caption": "Camera confirmation screen displaying a checkmark inside the circle and a Got it button."
+   "caption": "Camera confirmation screen displaying a checkmark inside the circle and a Got it button.",
+   "types": [
+    "Verification",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppbk2hb1nhhv4svpxm-sm-89fa55cc.webp",
    "position": 70,
-   "caption": "Stay pending status screen with booking details card and Got it confirmation button."
+   "caption": "Stay pending status screen with booking details card and Got it confirmation button.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp174hwzw97jadxrya-sm-f0b38578.webp",
    "position": 71,
-   "caption": "Trips screen with an ID review notification banner and pending booking listing card."
+   "caption": "Trips screen with an ID review notification banner and pending booking listing card.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp0tfcgsnakychfw5b-sm-b722af03.webp",
    "position": 72,
-   "caption": "Photo tour screen categorized by room with a horizontal carousel at the top."
+   "caption": "Photo tour screen categorized by room with a horizontal carousel at the top.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppaq0y0q67wrbk46vq-sm-37b5b702.webp",
    "position": 73,
-   "caption": "Photo tour overview showing scrolled categories and living room photo gallery."
+   "caption": "Photo tour overview showing scrolled categories and living room photo gallery.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp5w3dg9ecfjzxff3n-sm-d5f21d25.webp",
    "position": 74,
-   "caption": "Scrolled photo gallery showing photos of the living room and shared kitchen."
+   "caption": "Scrolled photo gallery showing photos of the living room and shared kitchen.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppjk3v7qwe9ttq7xfk-sm-f919b802.webp",
    "position": 75,
-   "caption": "Full screen photo viewer showing a living room picture with photo counter in dark header."
+   "caption": "Full screen photo viewer showing a living room picture with photo counter in dark header.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppfk94d4mf9m8eh7wf-sm-035afa15.webp",
    "position": 76,
-   "caption": "Bottom sheet modal containing full textual description about the home, space, and access."
+   "caption": "Bottom sheet modal containing full textual description about the home, space, and access.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppz2cy8zkz7mm4g58j-sm-2e4eb663.webp",
    "position": 77,
-   "caption": "Bedroom photo gallery screen showing bed arrangements and room angles in a grid."
+   "caption": "Bedroom photo gallery screen showing bed arrangements and room angles in a grid.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppe7409wvg200g2cav-sm-b39220f1.webp",
    "position": 78,
-   "caption": "List of bathroom amenities with icons and item descriptions."
+   "caption": "List of bathroom amenities with icons and item descriptions.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp2amsvvxempfjqj78-sm-44a92520.webp",
    "position": 79,
-   "caption": "Map view displaying the approximate location of a rental property."
+   "caption": "Map view displaying the approximate location of a rental property.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp7pqm29kp5p681c4c-sm-ebe1bb12.webp",
    "position": 80,
-   "caption": "Search input overlay with an on-screen keyboard."
+   "caption": "Search input overlay with an on-screen keyboard.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppha1w0rrgytrf9heq-sm-f2b26935.webp",
    "position": 81,
-   "caption": "Search input with suggestions for nearby airports."
+   "caption": "Search input with suggestions for nearby airports.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppkv0tb10pm8c58qs9-sm-56fee7f0.webp",
    "position": 82,
-   "caption": "Map view showing transit route and distance to an airport with a location card preview."
+   "caption": "Map view showing transit route and distance to an airport with a location card preview.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppe980kdg6g49cd9nj-sm-be8892c3.webp",
    "position": 83,
-   "caption": "Guest favorite rating breakdown and list of host reviews."
+   "caption": "Guest favorite rating breakdown and list of host reviews.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pprygd7g91kk1hpy8g-sm-a227081b.webp",
    "position": 84,
-   "caption": "Detailed list of user reviews with ratings and stay information."
+   "caption": "Detailed list of user reviews with ratings and stay information.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp3pj6hegf1eperkyj-sm-72a1d51b.webp",
    "position": 85,
-   "caption": "Reviews search results with matching keywords highlighted in text."
+   "caption": "Reviews search results with matching keywords highlighted in text.",
+   "types": [
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppwd4xdgd8cqz73eyn-sm-27051d34.webp",
    "position": 86,
-   "caption": "Reviews list with an open bottom sheet for sorting options."
+   "caption": "Reviews list with an open bottom sheet for sorting options.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppf41tgwe4fejbj9y8-sm-2458f46e.webp",
    "position": 87,
-   "caption": "Bottom sheet modal selecting the Most recent review sorting option."
+   "caption": "Bottom sheet modal selecting the Most recent review sorting option.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Radio Button",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp2ke9w9fggpndsymh-sm-e3d420c6.webp",
    "position": 88,
-   "caption": "Reviews feed sorted by most recent with rating stars and reviewer details."
+   "caption": "Reviews feed sorted by most recent with rating stars and reviewer details.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp4v1rzxpf4rrnjb4j-sm-6f194739.webp",
    "position": 89,
-   "caption": "Host contact page showing frequently asked questions in collapsed sections."
+   "caption": "Host contact page showing frequently asked questions in collapsed sections.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppe1vxx0jn2z4hxnpb-sm-42523e29.webp",
    "position": 90,
-   "caption": "Host contact page with expanded FAQ sections for check-in and house rules."
+   "caption": "Host contact page with expanded FAQ sections for check-in and house rules.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppx7nyestjndpv5d7p-sm-bb172d41.webp",
    "position": 91,
-   "caption": "Message composition form to contact a host before booking a stay."
+   "caption": "Message composition form to contact a host before booking a stay.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp6e9ts5gr61fe01pj-sm-ea52e2e4.webp",
    "position": 92,
-   "caption": "Host inquiry form filled with a question and an active Send message button."
+   "caption": "Host inquiry form filled with a question and an active Send message button.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppgyn3ktd1zv4zhfx4-sm-a6fc77d7.webp",
    "position": 93,
-   "caption": "Host messaging screen showing a loading indicator on the submit button."
+   "caption": "Host messaging screen showing a loading indicator on the submit button.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp98avdxf11t18eccp-sm-531d1ca2.webp",
    "position": 94,
-   "caption": "Confirmation screen indicating that a message has been sent to the host."
+   "caption": "Confirmation screen indicating that a message has been sent to the host.",
+   "types": [
+    "Acknowledgement and Success",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppdhy6j4w9q800jk4g-sm-7bf0616e.webp",
    "position": 95,
-   "caption": "Policy details showing refund terms and cancellation deadlines."
+   "caption": "Policy details showing refund terms and cancellation deadlines.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pphgttxjyfq95t0pc7-sm-eecc3c6e.webp",
    "position": 96,
-   "caption": "House rules list detailing check-in hours, guest limits, and restrictions."
+   "caption": "House rules list detailing check-in hours, guest limits, and restrictions.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp51krjnqsch6dch25-sm-53189b31.webp",
    "position": 97,
-   "caption": "Radio button options for selecting the reason to report a listing."
+   "caption": "Radio button options for selecting the reason to report a listing.",
+   "types": [
+    "Flag and Report"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pptm9p5zm4q297nkbr-sm-81e8b12d.webp",
    "position": 98,
-   "caption": "Selected radio button option for reporting an inaccurate or fake listing."
+   "caption": "Selected radio button option for reporting an inaccurate or fake listing.",
+   "types": [
+    "Flag and Report"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp4zxehvc5at66y008-sm-3c9960cd.webp",
    "position": 99,
-   "caption": "Confirmation screen thanking the user for submitting a listing report."
+   "caption": "Confirmation screen thanking the user for submitting a listing report.",
+   "types": [
+    "Acknowledgement and Success",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp5gfxh5xpxcf7p8f9-sm-59d8c972.webp",
    "position": 100,
-   "caption": "Bottom sheet input to name and create a new wishlist for a property."
+   "caption": "Bottom sheet input to name and create a new wishlist for a property.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppcfks12j3xdrgzy5m-sm-a12d78b0.webp",
    "position": 101,
-   "caption": "Property listing details with a toast confirming it was saved to a wishlist."
+   "caption": "Property listing details with a toast confirming it was saved to a wishlist.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppf8a2xgg6bz985rx1-sm-e0399ba5.webp",
    "position": 102,
-   "caption": "Host passport card opening in a modal sheet displaying photo, review count, rating, and bio highlights."
+   "caption": "Host passport card opening in a modal sheet displaying photo, review count, rating, and bio highlights.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp5x0vyrgjjrf3en8b-sm-721c15d0.webp",
    "position": 103,
-   "caption": "Expanded host profile sheet with host statistics, work, fun facts, and personal details."
+   "caption": "Expanded host profile sheet with host statistics, work, fun facts, and personal details.",
+   "types": [
+    "User / Group Profile",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppm44brh58rcca4n8r-sm-3dc8bd54.webp",
    "position": 104,
-   "caption": "Scrolled view of host profile showing identity verification and self-written introduction."
+   "caption": "Scrolled view of host profile showing identity verification and self-written introduction.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppqy23qje4rwdhxmb1-sm-2b1e0c4c.webp",
    "position": 105,
-   "caption": "Host profile section featuring guest reviews, ratings, and a grid of personal interests."
+   "caption": "Host profile section featuring guest reviews, ratings, and a grid of personal interests.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppz18p1822ash5qahj-sm-f6212de3.webp",
    "position": 106,
-   "caption": "Host profile showing travel stamps of places visited and listing previews."
+   "caption": "Host profile showing travel stamps of places visited and listing previews.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp48zggj6675acrd5p-sm-d0d8b370.webp",
    "position": 107,
-   "caption": "Horizontal scroll of decorative travel stamps indicating past trips on host profile."
+   "caption": "Horizontal scroll of decorative travel stamps indicating past trips on host profile.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppv2e8rqgjh4yty2xh-sm-7a12cc0d.webp",
    "position": 108,
-   "caption": "Filter modal showing recommended filters, place type options, and a price range histogram slider."
+   "caption": "Filter modal showing recommended filters, place type options, and a price range histogram slider.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppy5qaaqp6k81a5m4x-sm-e5a5fe29.webp",
    "position": 109,
-   "caption": "Filter sheet with free cancellation selected under recommendations and a price histogram."
+   "caption": "Filter sheet with free cancellation selected under recommendations and a price histogram.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp6b43kt4dvadgvwrn-sm-196df9e9.webp",
    "position": 110,
-   "caption": "Filter sheet with Entire home selected under type of place and an active price range histogram."
+   "caption": "Filter sheet with Entire home selected under type of place and an active price range histogram.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppyjxvz38t8e4skr94-sm-b32cee0b.webp",
    "position": 111,
-   "caption": "Price range inputs and room count steppers on a search filter sheet."
+   "caption": "Price range inputs and room count steppers on a search filter sheet.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppn5e6bm73ytrwwzz7-sm-06503161.webp",
    "position": 112,
-   "caption": "Filter sheet displaying bedrooms set to one plus, bed controls, and amenities chips."
+   "caption": "Filter sheet displaying bedrooms set to one plus, bed controls, and amenities chips.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppwsj0k3pq8tnwwme0-sm-8fca7cff.webp",
    "position": 113,
-   "caption": "Amenities and booking options filter chips with standout stays cards."
+   "caption": "Amenities and booking options filter chips with standout stays cards.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp89b8wct6w8d0zpc0-sm-e5911bd9.webp",
    "position": 114,
-   "caption": "Amenities section with Wifi and Free cancellation chips selected."
+   "caption": "Amenities section with Wifi and Free cancellation chips selected.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppsdavf6za27vmx6tj-sm-b6a80386.webp",
    "position": 115,
-   "caption": "Filter options showing booking options, standout stays cards, and collapsible categories."
+   "caption": "Filter options showing booking options, standout stays cards, and collapsible categories.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppgp6859gfkradddjs-sm-2f263d83.webp",
    "position": 116,
-   "caption": "Filter panel with booking options, standout stay types, and property type selection chips."
+   "caption": "Filter panel with booking options, standout stay types, and property type selection chips.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppzkwv70rnfh24q254-sm-c48494bb.webp",
    "position": 117,
-   "caption": "Listing search results feed displaying rental apartment cards with photos and pricing."
+   "caption": "Listing search results feed displaying rental apartment cards with photos and pricing.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Badge",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp67r1zj21cynxf1je-sm-d8ac04d4.webp",
    "position": 118,
-   "caption": "Interactive map showing rental price pins across New York City with a bottom sheet handle."
+   "caption": "Interactive map showing rental price pins across New York City with a bottom sheet handle.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppvzwkqqvnve22h5y4-sm-ab4fbc3b.webp",
    "position": 119,
-   "caption": "Map view with a selected accommodation preview card showing photo, rating, and price."
+   "caption": "Map view with a selected accommodation preview card showing photo, rating, and price.",
+   "types": [
+    "Pricing",
+    "Search"
+   ],
+   "elements": [
+    "Button",
+    "Card",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppy0mehvr50xeyp9xm-sm-f20800b6.webp",
    "position": 120,
-   "caption": "Date selection modal for experiences with quick options like Today, Tomorrow, and This weekend."
+   "caption": "Date selection modal for experiences with quick options like Today, Tomorrow, and This weekend.",
+   "types": [
+    "Search",
+    "Date and Time"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppfkcetqx5j1fdq43p-sm-f4a2b7cd.webp",
    "position": 121,
-   "caption": "Guest counter selector overlay with stepper controls for adults, children, and infants."
+   "caption": "Guest counter selector overlay with stepper controls for adults, children, and infants.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp2mnsq2vh5qvdxzwk-sm-2b7bef8c.webp",
    "position": 122,
-   "caption": "Guest selector with one adult incremented and interactive stepper controls."
+   "caption": "Guest selector with one adult incremented and interactive stepper controls.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppgkszma8x93wj1kat-sm-7187e869.webp",
    "position": 123,
-   "caption": "Experience search results feed showing jet ski activity with multi-photo grid cards."
+   "caption": "Experience search results feed showing jet ski activity with multi-photo grid cards.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp13b654jsr5m5atrt-sm-94189763.webp",
    "position": 124,
-   "caption": "Search results list showing outdoor inline skating and boat experiences in Miami."
+   "caption": "Search results list showing outdoor inline skating and boat experiences in Miami.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppmce2jwbk6816s7v3-sm-3bdd645f.webp",
    "position": 125,
-   "caption": "Experience details page with photo collage, jet ski tour title, rating, host, and sticky booking bar."
+   "caption": "Experience details page with photo collage, jet ski tour title, rating, host, and sticky booking bar.",
+   "types": [],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppxb2knpdkm7z761k2-sm-e2498fe1.webp",
    "position": 126,
-   "caption": "Itinerary list detailing the experience schedule with thumbnails for each activity step."
+   "caption": "Itinerary list detailing the experience schedule with thumbnails for each activity step.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppd3fqvv20x6g2c8dq-sm-cbcd3042.webp",
    "position": 127,
-   "caption": "Available booking time slots carousel above an embedded map showing the meeting point."
+   "caption": "Available booking time slots carousel above an embedded map showing the meeting point.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp8yet1t40n2x3y0mg-sm-241202ba.webp",
    "position": 128,
-   "caption": "Availability cards with remaining spots and a map section indicating the meeting spot."
+   "caption": "Availability cards with remaining spots and a map section indicating the meeting spot.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp58mamygr2vq4q8a1-sm-df00f344.webp",
    "position": 129,
-   "caption": "Interactive map showing the exact meeting point in Miami Beach for the booked activity."
+   "caption": "Interactive map showing the exact meeting point in Miami Beach for the booked activity.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppq08c1emz6p52fra2-sm-336be8cb.webp",
    "position": 130,
-   "caption": "Host profile card displaying an avatar photo, bio description, and a message button."
+   "caption": "Host profile card displaying an avatar photo, bio description, and a message button.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppk7tsmk1915sgws0b-sm-4def1cff.webp",
    "position": 131,
-   "caption": "Reviews carousel preview and listed requirements under things to know before booking."
+   "caption": "Reviews carousel preview and listed requirements under things to know before booking.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppkn5pnrd03r9tfcp3-sm-1dc9d5a4.webp",
    "position": 132,
-   "caption": "Cancellation policy information and a quality vetting badge seal on an experience page."
+   "caption": "Cancellation policy information and a quality vetting badge seal on an experience page.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppvmedwmb3tmm7yppd-sm-33f74e44.webp",
    "position": 133,
-   "caption": "Time slot selection bottom sheet for an experience with guest counter and available hours."
+   "caption": "Time slot selection bottom sheet for an experience with guest counter and available hours.",
+   "types": [
+    "Select",
+    "Date and Time"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pppzcspkrzzm0ppq00-sm-081da743.webp",
    "position": 134,
-   "caption": "Checkout screen displaying experience details, date, guest count, and cancellation policy."
+   "caption": "Checkout screen displaying experience details, date, guest count, and cancellation policy.",
+   "types": [
+    "Confirmation",
+    "Checkout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppq8nfcz9bjc8q5jkz-sm-89bce529.webp",
    "position": 135,
-   "caption": "Bottom section of the checkout page with payment method selection, coupon input, and price breakdown."
+   "caption": "Bottom section of the checkout page with payment method selection, coupon input, and price breakdown.",
+   "types": [
+    "Checkout",
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp1et67p6ntfh692rb-sm-ea5bd176.webp",
    "position": 136,
-   "caption": "Notice screen explaining bank confirmation is required, with a 3D payment terminal illustration."
+   "caption": "Notice screen explaining bank confirmation is required, with a 3D payment terminal illustration.",
+   "types": [
+    "Verification",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppabd9mgpkq3d4ywpr-sm-bcdcf91d.webp",
    "position": 137,
-   "caption": "Confirmation screen showing pending reservation status awaiting identity verification."
+   "caption": "Confirmation screen showing pending reservation status awaiting identity verification.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp58wy9f8mbdg8kj58-sm-bb95bbed.webp",
    "position": 138,
-   "caption": "Trips screen with an ID review banner and upcoming booked experience card."
+   "caption": "Trips screen with an ID review banner and upcoming booked experience card.",
+   "types": [],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppe7jdc76jr3kam1wp-sm-3221e8ec.webp",
    "position": 139,
-   "caption": "Experience type selection sheet displaying various activity category chips."
+   "caption": "Experience type selection sheet displaying various activity category chips.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp6tppzvkw3hwm06ef-sm-6ee3ad41.webp",
    "position": 140,
-   "caption": "Experience type filter modal with selected categories and an updated results count."
+   "caption": "Experience type filter modal with selected categories and an updated results count.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pppb5yv5x7jsqh70z0-sm-673bbaf9.webp",
    "position": 141,
-   "caption": "Search results feed showing filtered experiences in a grid layout."
+   "caption": "Search results feed showing filtered experiences in a grid layout.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppj9685vq0ae6rbd2p-sm-6abe7306.webp",
    "position": 142,
-   "caption": "Duration filter modal with a range slider over the search results."
+   "caption": "Duration filter modal with a range slider over the search results.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pprh57cx9t1hwbxk0k-sm-217d1c7e.webp",
    "position": 143,
-   "caption": "Duration slider adjusted to a specific maximum time in a bottom sheet modal."
+   "caption": "Duration slider adjusted to a specific maximum time in a bottom sheet modal.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppwgq4a6pyvfzf3gbd-sm-58799548.webp",
    "position": 144,
-   "caption": "Filtered search results displaying available experiences matching selected duration."
+   "caption": "Filtered search results displaying available experiences matching selected duration.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppxxw43eyzbemer18w-sm-6f9d549f.webp",
    "position": 145,
-   "caption": "Photography service listing with host profile, pricing packages, and reserve bar."
+   "caption": "Photography service listing with host profile, pricing packages, and reserve bar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppsd4q84w02vpa9ejg-sm-c4865acd.webp",
    "position": 146,
-   "caption": "Card modal detailing a photo shoot package with an image and pricing info."
+   "caption": "Card modal detailing a photo shoot package with an image and pricing info.",
+   "types": [],
+   "elements": [
+    "Card",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppewhdge1t2atra5cs-sm-32646e90.webp",
    "position": 147,
-   "caption": "Swipeable card showing complete tour package details and pricing."
+   "caption": "Swipeable card showing complete tour package details and pricing.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp99vakxq7tvyq9gmb-sm-a9cfb19a.webp",
    "position": 148,
-   "caption": "Host profile qualifications section with background info and contact button."
+   "caption": "Host profile qualifications section with background info and contact button.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppncgxpwvcmmhey9gk-sm-d46244b8.webp",
    "position": 149,
-   "caption": "Portfolio photo collage and customer review cards for a photography service."
+   "caption": "Portfolio photo collage and customer review cards for a photography service.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp2gg5zrqv3352wbeh-sm-7272f59c.webp",
    "position": 150,
-   "caption": "Map displaying location distance between home and service destination."
+   "caption": "Map displaying location distance between home and service destination.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppb2bydf06kbxv2q40-sm-38d05e66.webp",
    "position": 151,
-   "caption": "Experience requirements, cancellation policy, and vetting quality badge."
+   "caption": "Experience requirements, cancellation policy, and vetting quality badge.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp0cebjt1g0jw54w99-sm-a973031d.webp",
    "position": 152,
-   "caption": "Scheduling screen with guest count, calendar date selection, and time slot options."
+   "caption": "Scheduling screen with guest count, calendar date selection, and time slot options.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pprayz1vavva727ps1-sm-13897a12.webp",
    "position": 153,
-   "caption": "Selected photo shoot time slot with pricing and a Next button on a schedule sheet."
+   "caption": "Selected photo shoot time slot with pricing and a Next button on a schedule sheet.",
+   "types": [
+    "Pricing",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pptd1r07q2eex1xnmh-sm-8aa065be.webp",
    "position": 154,
-   "caption": "Confirm and pay checkout overview with experience details, date, guests, and payment method."
+   "caption": "Confirm and pay checkout overview with experience details, date, guests, and payment method.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppnn9ghqj0df3jzz0j-sm-cd1f7a37.webp",
    "position": 155,
-   "caption": "Payment confirmation screen showing payment method, coupon entry, price breakdown, and pay button."
+   "caption": "Payment confirmation screen showing payment method, coupon entry, price breakdown, and pay button.",
+   "types": [
+    "Checkout",
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppnwhfwksn59fhje54-sm-b80a089b.webp",
    "position": 156,
-   "caption": "Confirmation screen displaying a photo card with booking details and a Next button."
+   "caption": "Confirmation screen displaying a photo card with booking details and a Next button.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppg9by9y1t7y92jxba-sm-3179c31f.webp",
    "position": 157,
-   "caption": "Trips tab showing upcoming booked photo shoot card and link to past trips."
+   "caption": "Trips tab showing upcoming booked photo shoot card and link to past trips.",
+   "types": [],
+   "elements": [
+    "Banner",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppqpp4f0ac8gj6ssqv-sm-148e08e2.webp",
    "position": 158,
-   "caption": "Modal sheet introducing how to save favorite places to wishlists."
+   "caption": "Modal sheet introducing how to save favorite places to wishlists.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Coach Marks"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppnmbrm0kc5jhgybna-sm-9531e51d.webp",
    "position": 159,
-   "caption": "Wishlists overview screen showing a single tile for recently viewed listings."
+   "caption": "Wishlists overview screen showing a single tile for recently viewed listings.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppyaw4gqhcw94e989m-sm-d24b5b1a.webp",
    "position": 160,
-   "caption": "Wishlists screen with a grid of saved collection folders."
+   "caption": "Wishlists screen with a grid of saved collection folders.",
+   "types": [],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppf6z7v2zm9g91tdtq-sm-9d4b6e63.webp",
    "position": 161,
-   "caption": "Empty state screen for recently viewed listings with an exploration button."
+   "caption": "Empty state screen for recently viewed listings with an exploration button.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp4rm5z4pvy7yejm7f-sm-d1381b71.webp",
    "position": 162,
-   "caption": "Grid of recently viewed properties with photos, details, and ratings."
+   "caption": "Grid of recently viewed properties with photos, details, and ratings.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp7j2kjm8gt499xb3r-sm-bf4ace31.webp",
    "position": 163,
-   "caption": "Grid of saved wishlists in edit mode with remove buttons over each card."
+   "caption": "Grid of saved wishlists in edit mode with remove buttons over each card.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pphdyffy6ayz26dj4h-sm-68ad9842.webp",
    "position": 164,
-   "caption": "Confirmation alert asking to permanently delete a selected wishlist."
+   "caption": "Confirmation alert asking to permanently delete a selected wishlist.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppsb2816a889rfxrmq-sm-b71326af.webp",
    "position": 165,
-   "caption": "Wishlists overview in edit mode showing remaining collections after deletion."
+   "caption": "Wishlists overview in edit mode showing remaining collections after deletion.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp5fcvqrnete4khgy7-sm-9cdd0b5b.webp",
    "position": 166,
-   "caption": "Wishlists screen displaying saved property collections with an edit option."
+   "caption": "Wishlists screen displaying saved property collections with an edit option.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp4w6jabdsr7s3c3mz-sm-6abb81b0.webp",
    "position": 167,
-   "caption": "Empty trips tab showing an illustration of an itinerary and a button to get started."
+   "caption": "Empty trips tab showing an illustration of an itinerary and a button to get started.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pptpms00byvgc0m41c-sm-7f42ed8c.webp",
    "position": 168,
-   "caption": "Trips screen with an upcoming experience reservation card and a profile completion banner."
+   "caption": "Trips screen with an upcoming experience reservation card and a profile completion banner.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp9150e7h0wv3ejx2r-sm-88dc281d.webp",
    "position": 169,
-   "caption": "Trips feed displaying upcoming reservations for Miami Beach and New York."
+   "caption": "Trips feed displaying upcoming reservations for Miami Beach and New York.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pptjmg35jtxghr1vqt-sm-c6db127e.webp",
    "position": 170,
-   "caption": "Trip details for a New York apartment stay showing check-in time and directions."
+   "caption": "Trip details for a New York apartment stay showing check-in time and directions.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pptksggd8c29bshm35-sm-e00a129e.webp",
    "position": 171,
-   "caption": "Trip itinerary showing stay check-in, check-out and recommended local experiences."
+   "caption": "Trip itinerary showing stay check-in, check-out and recommended local experiences.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppzjm95gg3ttvphc95-sm-c473865f.webp",
    "position": 172,
-   "caption": "Intro screen encouraging the user to complete their profile with a preview card of their avatar."
+   "caption": "Intro screen encouraging the user to complete their profile with a preview card of their avatar.",
+   "types": [
+    "Account Setup",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pphfdvx6ek3pg9tcgb-sm-e8117444.webp",
    "position": 173,
-   "caption": "Menu to add basic profile details including location, languages, and decade born."
+   "caption": "Menu to add basic profile details including location, languages, and decade born.",
+   "types": [
+    "Account Setup",
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppcp4xm10t719p4zwg-sm-cffb2461.webp",
    "position": 174,
-   "caption": "Modal sheet with an empty search field to find and set your home city."
+   "caption": "Modal sheet with an empty search field to find and set your home city.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp0by88cpvsy3k7gs1-sm-f5509d38.webp",
    "position": 175,
-   "caption": "Search results list matching typed city query with an active keyboard."
+   "caption": "Search results list matching typed city query with an active keyboard.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp7shmnt89mqdaxf26-sm-41beefde.webp",
    "position": 176,
-   "caption": "City search results with Los Angeles selected and a checkmark displayed."
+   "caption": "City search results with Los Angeles selected and a checkmark displayed.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppgqmj8w5jn1tzd5cm-sm-98aa57f2.webp",
    "position": 177,
-   "caption": "List of languages with search input and checkboxes in an open bottom sheet."
+   "caption": "List of languages with search input and checkboxes in an open bottom sheet.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppf4qh3ztntszpv81h-sm-7a236ecc.webp",
    "position": 178,
-   "caption": "Languages selection bottom sheet showing English checked."
+   "caption": "Languages selection bottom sheet showing English checked.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppczyxmtj1eqxg0jx4-sm-b41957e7.webp",
    "position": 179,
-   "caption": "Bottom sheet toggle to show or hide the birth decade on the profile."
+   "caption": "Bottom sheet toggle to show or hide the birth decade on the profile.",
+   "types": [
+    "Account Setup",
+    "Set"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp5k9ec9ckjr6hfd0a-sm-f71debc7.webp",
    "position": 180,
-   "caption": "Bottom sheet modal with a toggle switch to display birth decade on profile."
+   "caption": "Bottom sheet modal with a toggle switch to display birth decade on profile.",
+   "types": [
+    "Account Setup",
+    "My Account and Profile"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppab9c32sxm1e87008-sm-ca4ea004.webp",
    "position": 181,
-   "caption": "Form listing completed basic profile details including location, languages, and decade born."
+   "caption": "Form listing completed basic profile details including location, languages, and decade born.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppegvt96rxy4b23yyq-sm-f5921441.webp",
    "position": 182,
-   "caption": "Tag selection screen showing interest chips with icons."
+   "caption": "Tag selection screen showing interest chips with icons.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppneyzaa2tgxctna4d-sm-9332d06e.webp",
    "position": 183,
-   "caption": "Interest tag selection screen with two selected items highlighted in black."
+   "caption": "Interest tag selection screen with two selected items highlighted in black.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppbden161d2c5g36dz-sm-a14bf347.webp",
    "position": 184,
-   "caption": "Horizontal card carousel displaying prompt cards to share optional personal trivia."
+   "caption": "Horizontal card carousel displaying prompt cards to share optional personal trivia.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppcvmxt1gt9ssnwagj-sm-08879c0f.webp",
    "position": 185,
-   "caption": "Input card prompting for a fun fact with an open on-screen keyboard."
+   "caption": "Input card prompting for a fun fact with an open on-screen keyboard.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppjz32czay6npyja64-sm-ed78611f.webp",
    "position": 186,
-   "caption": "Card prompt filled with text and showing remaining character counter above the keyboard."
+   "caption": "Card prompt filled with text and showing remaining character counter above the keyboard.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppwb785swgsgyjvm4e-sm-bd072233.webp",
    "position": 187,
-   "caption": "Profile intro text input area with placeholder text and an open keyboard."
+   "caption": "Profile intro text input area with placeholder text and an open keyboard.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp9c8nnk6kt7x131mx-sm-55a5bfbb.webp",
    "position": 188,
-   "caption": "Form step to enter a personal bio or intro text for a profile."
+   "caption": "Form step to enter a personal bio or intro text for a profile.",
+   "types": [
+    "Account Setup",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppww34rct1xk5rje9m-sm-8a702734.webp",
    "position": 189,
-   "caption": "Privacy preference step with a toggle to display travel history stamps on profile."
+   "caption": "Privacy preference step with a toggle to display travel history stamps on profile.",
+   "types": [
+    "Account Setup",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppnyfg9ze1kfy1sp1x-sm-c2ffe73c.webp",
    "position": 190,
-   "caption": "Profile preview showing photo, location, basic details, and verified badge."
+   "caption": "Profile preview showing photo, location, basic details, and verified badge.",
+   "types": [
+    "My Account and Profile",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp8hj6a6kr8gp97fjk-sm-adfefde8.webp",
    "position": 191,
-   "caption": "Trip reservation overview showing listing photo, check-in details, and quick links."
+   "caption": "Trip reservation overview showing listing photo, check-in details, and quick links.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppzg7dwtb37cwwepnj-sm-59412b9f.webp",
    "position": 192,
-   "caption": "Reservation details section showing guest count, confirmation code, and safety tips."
+   "caption": "Reservation details section showing guest count, confirmation code, and safety tips.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppmaq7s05n1spfczn4-sm-af8328ca.webp",
    "position": 193,
-   "caption": "Reservation options with actions to change, cancel, or download receipt alongside a location map."
+   "caption": "Reservation options with actions to change, cancel, or download receipt alongside a location map.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppxjcxh5dn4n12m6qc-sm-1243d9ef.webp",
    "position": 194,
-   "caption": "Address and directions from the host with a map preview and copy actions."
+   "caption": "Address and directions from the host with a map preview and copy actions.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pprdxnahjyfbkzzjty-sm-bddb5286.webp",
    "position": 195,
-   "caption": "Check-in instructions, Wi-Fi info, and house manual details."
+   "caption": "Check-in instructions, Wi-Fi info, and house manual details.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pptyh6ga114mbhg9xk-sm-c1955229.webp",
    "position": 196,
-   "caption": "Rules, instructions, and an offer to add travel insurance to the reservation."
+   "caption": "Rules, instructions, and an offer to add travel insurance to the reservation.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppmbhbwqw9wmge6ntr-sm-6e425065.webp",
    "position": 197,
-   "caption": "Travel insurance upsell and host profile card with a button to call the host."
+   "caption": "Travel insurance upsell and host profile card with a button to call the host.",
+   "types": [
+    "Promotions and Rewards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppddc53c82d882kyh7-sm-f2c3e747.webp",
    "position": 198,
-   "caption": "Host info, payment summary, receipt link, and customer support options."
+   "caption": "Host info, payment summary, receipt link, and customer support options.",
+   "types": [
+    "Billing"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pprbnqb49gw39hqq4q-sm-64286db4.webp",
    "position": 199,
-   "caption": "Travel insurance offering page with coverage details, pricing, and confirm button."
+   "caption": "Travel insurance offering page with coverage details, pricing, and confirm button.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppvg7nty8jw5bxh1zy-sm-8001b5e3.webp",
    "position": 200,
-   "caption": "Bottom sheet explaining trip cancellation insurance coverage terms and conditions."
+   "caption": "Bottom sheet explaining trip cancellation insurance coverage terms and conditions.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppy8s7dpddm0w7gapv-sm-4b54bf18.webp",
    "position": 201,
-   "caption": "Support chat screen with automated bot messages and selectable topic options for trip assistance."
+   "caption": "Support chat screen with automated bot messages and selectable topic options for trip assistance.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppagvz3sqx0990y7gf-sm-22cb2d77.webp",
    "position": 202,
-   "caption": "Support conversation showing user selection and follow-up automated options for changing a reservation."
+   "caption": "Support conversation showing user selection and follow-up automated options for changing a reservation.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pprcqjjdetreb4xjf4-sm-64e119fc.webp",
    "position": 203,
-   "caption": "Trips screen displaying upcoming reservations and experiences grouped by location in list cards."
+   "caption": "Trips screen displaying upcoming reservations and experiences grouped by location in list cards.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppa0r0tag693r1e6nh-sm-d7785003.webp",
    "position": 204,
-   "caption": "List of cancellation reasons presented in a bottom sheet with forward chevrons."
+   "caption": "List of cancellation reasons presented in a bottom sheet with forward chevrons.",
+   "types": [
+    "Cancel",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp0ensk3typ16xjyby-sm-08be7859.webp",
    "position": 205,
-   "caption": "Cancellation summary with reservation details, refund policy, and total refund breakdown."
+   "caption": "Cancellation summary with reservation details, refund policy, and total refund breakdown.",
+   "types": [
+    "Confirmation",
+    "Cancel"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppfaa0dhnfmyykc42x-sm-f5adfc95.webp",
    "position": 206,
-   "caption": "Itemized refund breakdown detailing accommodation, service fees, and taxes with a cancel button."
+   "caption": "Itemized refund breakdown detailing accommodation, service fees, and taxes with a cancel button.",
+   "types": [
+    "Cancel"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppfzfy83vqw0yqn2vn-sm-3e2e0842.webp",
    "position": 207,
-   "caption": "Cancelled reservation detail screen with listing photo, host message option, and confirmation code."
+   "caption": "Cancelled reservation detail screen with listing photo, host message option, and confirmation code.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp96z8sbx3fyywjagc-sm-038775c0.webp",
    "position": 208,
-   "caption": "Lower section of cancelled reservation detail with receipt access and support options."
+   "caption": "Lower section of cancelled reservation detail with receipt access and support options.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp3vfn3wr06zwjn38z-sm-fb454332.webp",
    "position": 209,
-   "caption": "Empty messages screen with category filter chips and a button to view all messages."
+   "caption": "Empty messages screen with category filter chips and a button to view all messages.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppeqkdkss6833ayewd-sm-e0f361fc.webp",
    "position": 210,
-   "caption": "Messages list showing conversations with hosts, booking statuses, and action buttons."
+   "caption": "Messages list showing conversations with hosts, booking statuses, and action buttons.",
+   "types": [],
+   "elements": [
+    "Button",
+    "Stacked List",
+    "Top Navigation Bar",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppz0fxb0gxmet4yg13-sm-f7ac65c5.webp",
    "position": 211,
-   "caption": "Chat view with a host showing message history, a safety notice banner, and a call-to-action button."
+   "caption": "Chat view with a host showing message history, a safety notice banner, and a call-to-action button.",
+   "types": [
+    "Guided Tour and Tutorial"
+   ],
+   "elements": [
+    "Banner",
+    "Top Navigation Bar",
+    "Coach Marks"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppwsbbqy856zm2804e-sm-9035d8b2.webp",
    "position": 212,
-   "caption": "Chat screen with an open on-screen keyboard while typing a reply to the host."
+   "caption": "Chat screen with an open on-screen keyboard while typing a reply to the host.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppc3qt6ymb1780c16v-sm-83eae3e3.webp",
    "position": 213,
-   "caption": "Chat conversation screen displaying the newly sent reply to the host."
+   "caption": "Chat conversation screen displaying the newly sent reply to the host.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppyk0r7y73xf8p80p5-sm-414e0d76.webp",
    "position": 214,
-   "caption": "Trip details and conversation actions sheet with booking preview and options."
+   "caption": "Trip details and conversation actions sheet with booking preview and options.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp5x8a0pagcakcrvkv-sm-bb685d75.webp",
    "position": 215,
-   "caption": "Messages inbox showing swipe action options to star or archive a conversation."
+   "caption": "Messages inbox showing swipe action options to star or archive a conversation.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppgne7rhes5qn6jnaz-sm-5baeeaea.webp",
    "position": 216,
-   "caption": "Swiping a message item further to trigger the archive action."
+   "caption": "Swiping a message item further to trigger the archive action.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppwc5ybs5tm2q9ep9z-sm-5f87b7f9.webp",
    "position": 217,
-   "caption": "Messages inbox after archiving a conversation item."
+   "caption": "Messages inbox after archiving a conversation item.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppbzf53jv12g8vejhj-sm-7e7b40be.webp",
    "position": 218,
-   "caption": "Active search view in messages with filter chips and recent message results."
+   "caption": "Active search view in messages with filter chips and recent message results.",
+   "types": [
+    "Loading",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppeqfeztg300s2gn6j-sm-d461efe8.webp",
    "position": 219,
-   "caption": "Keyword search results in messages with highlighted query matches."
+   "caption": "Keyword search results in messages with highlighted query matches.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp3vyga2nxcvtk7gnm-sm-c067caca.webp",
    "position": 220,
-   "caption": "Messages inbox screen displaying a Messaging settings bottom sheet menu."
+   "caption": "Messages inbox screen displaying a Messaging settings bottom sheet menu.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp1wmf6s3syv45hta7-sm-0c0831c0.webp",
    "position": 221,
-   "caption": "Empty state screen for archived messages with an icon and a call-to-action button."
+   "caption": "Empty state screen for archived messages with an icon and a call-to-action button.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp0m15jtfmkb48hcxh-sm-9c4d4a52.webp",
    "position": 222,
-   "caption": "Archived messages screen displaying a list with a single archived message thread."
+   "caption": "Archived messages screen displaying a list with a single archived message thread.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppf8pdtj0mxajfawjx-sm-b45249b6.webp",
    "position": 223,
-   "caption": "Feedback topic selection sheet with an unselected inbox option and cancel or next buttons."
+   "caption": "Feedback topic selection sheet with an unselected inbox option and cancel or next buttons.",
+   "types": [
+    "Feedback",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp0a47d8c80ftbyp3n-sm-4924fb59.webp",
    "position": 224,
-   "caption": "Feedback topic selection sheet with the inbox option selected."
+   "caption": "Feedback topic selection sheet with the inbox option selected.",
+   "types": [
+    "Feedback",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp7k4vkmh0j218mjwd-sm-92f8c727.webp",
    "position": 225,
-   "caption": "Text entry screen for feedback details with a toggle to report a bug."
+   "caption": "Text entry screen for feedback details with a toggle to report a bug.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp6sssevkbn6cq6dxb-sm-f9b2307f.webp",
    "position": 226,
-   "caption": "Feedback input form with typed text and an active on-screen keyboard."
+   "caption": "Feedback input form with typed text and an active on-screen keyboard.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pprjzn7ym6stgxm1dy-sm-afc9c84a.webp",
    "position": 227,
-   "caption": "Feedback input screen showing entered text, bug reporting toggle enabled, and keyboard visible."
+   "caption": "Feedback input screen showing entered text, bug reporting toggle enabled, and keyboard visible.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppegpg6kpwdgzhej76-sm-519a7e08.webp",
    "position": 228,
-   "caption": "Confirmation sheet with a checkmark badge stating feedback has been sent."
+   "caption": "Confirmation sheet with a checkmark badge stating feedback has been sent.",
+   "types": [
+    "Acknowledgement and Success",
+    "Feedback"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp92aje448y5pqk26n-sm-700fcad3.webp",
    "position": 229,
-   "caption": "Profile tab displaying user avatar, name, location, and quick action cards."
+   "caption": "Profile tab displaying user avatar, name, location, and quick action cards.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp30n7a10yyacc8vng-sm-ea3f5dd3.webp",
    "position": 230,
-   "caption": "Profile settings menu with a list of account options and links."
+   "caption": "Profile settings menu with a list of account options and links.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pptf50z17q09x33h7c-sm-ed290353.webp",
    "position": 231,
-   "caption": "Notifications feed listing recent account updates and reminders."
+   "caption": "Notifications feed listing recent account updates and reminders.",
+   "types": [
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppjya02ef23q7dwh1s-sm-53617a38.webp",
    "position": 232,
-   "caption": "User profile screen displaying avatar, location, fun facts, bio, and list of interests."
+   "caption": "User profile screen displaying avatar, location, fun facts, bio, and list of interests.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppdh9as06ec0x4y34k-sm-6cfdc887.webp",
    "position": 233,
-   "caption": "Identity verification status screen showing verification date and policy details."
+   "caption": "Identity verification status screen showing verification date and policy details.",
+   "types": [
+    "Verification",
+    "Feature Info"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppygfxdaedscxk8b2v-sm-98e88e7f.webp",
    "position": 234,
-   "caption": "Empty state for past trips with an illustration of a suitcase and a button to book a trip."
+   "caption": "Empty state for past trips with an illustration of a suitcase and a button to book a trip.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppdfa03505vc969rg5-sm-e9f587a1.webp",
    "position": 235,
-   "caption": "Timeline view of past trips grouped by year with thumbnail photos and dates."
+   "caption": "Timeline view of past trips grouped by year with thumbnail photos and dates.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": [
+    "Card",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp112yydwtnvn4hyt2-sm-62cd1fbb.webp",
    "position": 236,
-   "caption": "Empty state for guest connections with 3D figurines illustration and a call to action."
+   "caption": "Empty state for guest connections with 3D figurines illustration and a call to action.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp92xyjt8crtgfrgzb-sm-a4da2393.webp",
    "position": 237,
-   "caption": "Bottom sheet asking what the user wants to host with options for Home, Experience, and Service."
+   "caption": "Bottom sheet asking what the user wants to host with options for Home, Experience, and Service.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp3c8d674ygmmem3re-sm-0cd612c7.webp",
    "position": 238,
-   "caption": "Bottom sheet with Home selected to host and an active Next button."
+   "caption": "Bottom sheet with Home selected to host and an active Next button.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp3vzhv9adb07tky25-sm-1a17f5c1.webp",
    "position": 239,
-   "caption": "Overview of the three-step listing creation process with illustrations and a Get started button."
+   "caption": "Overview of the three-step listing creation process with illustrations and a Get started button.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Divider"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp5p3s87tsnft8acw9-sm-12aae87e.webp",
    "position": 240,
-   "caption": "Introduction to step one of listing a place with a 3D isometric house illustration."
+   "caption": "Introduction to step one of listing a place with a 3D isometric house illustration.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppkq6s4pbst6yxr31a-sm-80c5ec39.webp",
    "position": 241,
-   "caption": "Grid of property types such as House, Apartment, and Cabin to describe the place."
+   "caption": "Grid of property types such as House, Apartment, and Cabin to describe the place.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppqc3mp8astr7m9h5v-sm-0dcd52ca.webp",
    "position": 242,
-   "caption": "Property type grid with Apartment selected and an active Next button."
+   "caption": "Property type grid with Apartment selected and an active Next button.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp5wnvht85027550gk-sm-2ba56ffb.webp",
    "position": 243,
-   "caption": "Selection screen for privacy type with An entire place selected among card options."
+   "caption": "Selection screen for privacy type with An entire place selected among card options.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppj37skey8thj8j4nf-sm-d706b2a9.webp",
    "position": 244,
-   "caption": "Map view with an Enter your address search input to locate the listing."
+   "caption": "Map view with an Enter your address search input to locate the listing.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppb99mvjpftzw247h9-sm-4c5f7c0b.webp",
    "position": 245,
-   "caption": "Address search input modal with a search field and an option to use current location."
+   "caption": "Address search input modal with a search field and an option to use current location.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp2p02gc5xqmmnmcwz-sm-658e9dfe.webp",
    "position": 246,
-   "caption": "Address search input showing predictive address suggestions in a list."
+   "caption": "Address search input showing predictive address suggestions in a list.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pph2gr5pbmwq6t0f22-sm-aec0882d.webp",
    "position": 247,
-   "caption": "Address confirmation form with address fields, a location toggle, and an error toast."
+   "caption": "Address confirmation form with address fields, a location toggle, and an error toast.",
+   "types": [
+    "Error"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppbcs3sv3n81t2ppdn-sm-29fa9d71.webp",
    "position": 248,
-   "caption": "Address settings view displaying an approximate map location circle and an error toast."
+   "caption": "Address settings view displaying an approximate map location circle and an error toast.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp5f9fcpesnbtjs16f-sm-2a1ff9b7.webp",
    "position": 249,
-   "caption": "Map view for adjusting and confirming the exact location pin of a property listing."
+   "caption": "Map view for adjusting and confirming the exact location pin of a property listing.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp5fw9zpnyrp942kz5-sm-69bb9971.webp",
    "position": 250,
-   "caption": "Form step for selecting guest capacity, rooms, beds with steppers and lock availability options."
+   "caption": "Form step for selecting guest capacity, rooms, beds with steppers and lock availability options.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppextpgv2e0613h8dm-sm-44d2b0e9.webp",
    "position": 251,
-   "caption": "Basic listing details form with steppers for guests and a selected radio button for bedroom lock."
+   "caption": "Basic listing details form with steppers for guests and a selected radio button for bedroom lock.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppydzdm0fwyxmnkqzv-sm-427edeac.webp",
    "position": 252,
-   "caption": "Intro screen for listing step 2 featuring a 3D isometric house illustration."
+   "caption": "Intro screen for listing step 2 featuring a 3D isometric house illustration.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppgts0b5g3vq81axq4-sm-88abc497.webp",
    "position": 253,
-   "caption": "Amenity selection screen displaying guest favorite options in a grid with icons."
+   "caption": "Amenity selection screen displaying guest favorite options in a grid with icons.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pptshxwpr6sxv1zk55-sm-26bd2c23.webp",
    "position": 254,
-   "caption": "Amenity selection screen with a loading state on the bottom next action button."
+   "caption": "Amenity selection screen with a loading state on the bottom next action button.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppma6zw5xwyy4s0wx0-sm-695d2044.webp",
    "position": 255,
-   "caption": "Photo upload screen with options to add existing photos or take new ones."
+   "caption": "Photo upload screen with options to add existing photos or take new ones.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp9grv0gxkqb2qppp6-sm-ddf87152.webp",
    "position": 256,
-   "caption": "Photo review screen with a grid of uploaded apartment pictures and a drag-to-reorder prompt."
+   "caption": "Photo review screen with a grid of uploaded apartment pictures and a drag-to-reorder prompt.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppe50jfhgx75asgq2z-sm-eff6dbc9.webp",
    "position": 257,
-   "caption": "Apartment title input screen showing an active text field with a character counter and open keyboard."
+   "caption": "Apartment title input screen showing an active text field with a character counter and open keyboard.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppqxvscvh4q67bdt40-sm-b4885e20.webp",
    "position": 258,
-   "caption": "Apartment title entry screen filled with a headline and navigation buttons at the bottom."
+   "caption": "Apartment title entry screen filled with a headline and navigation buttons at the bottom.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp6qqnavpgbs0n62f6-sm-52294c65.webp",
    "position": 259,
-   "caption": "Intro screen for step three featuring an isometric 3D illustration of an apartment interior."
+   "caption": "Intro screen for step three featuring an isometric 3D illustration of an apartment interior.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppvgvc72fcmj46wbac-sm-39fa9271.webp",
    "position": 260,
-   "caption": "Weekend price setting screen featuring a large price display and a percentage slider."
+   "caption": "Weekend price setting screen featuring a large price display and a percentage slider.",
+   "types": [
+    "Pricing",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp3tdt2nv4v3ebb8fr-sm-dcf9d3f7.webp",
    "position": 261,
-   "caption": "Slider control for setting weekend pricing premium during host listing setup."
+   "caption": "Slider control for setting weekend pricing premium during host listing setup.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppmr8fb4amaw3ar47a-sm-98aaac32.webp",
    "position": 262,
-   "caption": "List of selectable discount options with checkboxes for a new accommodation listing."
+   "caption": "List of selectable discount options with checkboxes for a new accommodation listing.",
+   "types": [
+    "Select",
+    "Set"
+   ],
+   "elements": [
+    "Checkbox",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp95cvwv8gwvt4p3za-sm-358d1397.webp",
    "position": 263,
-   "caption": "Checklist form for disclosing safety devices and property safety details."
+   "caption": "Checklist form for disclosing safety devices and property safety details.",
+   "types": [],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp5n9damtz0thqb3ck-sm-ccaa6343.webp",
    "position": 264,
-   "caption": "Empty state screen for host listings with an invitation to create a new listing."
+   "caption": "Empty state screen for host listings with an invitation to create a new listing.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppjas1yhfyybanhek5-sm-e4fc5531.webp",
    "position": 265,
-   "caption": "Loading transition state showing an island 3D graphic with text indicating a switch to hosting."
+   "caption": "Loading transition state showing an island 3D graphic with text indicating a switch to hosting.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppv28547fcdm2612j4-sm-736ecebf.webp",
    "position": 266,
-   "caption": "Loading transition view displaying a 3D isometric house graphic while switching to host mode."
+   "caption": "Loading transition view displaying a 3D isometric house graphic while switching to host mode.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppy96p2h072gxp1e4y-sm-5de25365.webp",
    "position": 267,
-   "caption": "Host today tab showing an empty state with an open guestbook illustration and tab bar."
+   "caption": "Host today tab showing an empty state with an open guestbook illustration and tab bar.",
+   "types": [
+    "Empty State",
+    "Dashboard"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp6z3n2kk9n7hj7kg4-sm-2d3a931d.webp",
    "position": 268,
-   "caption": "Host upcoming reservations tab showing empty state and a prompt card to confirm details."
+   "caption": "Host upcoming reservations tab showing empty state and a prompt card to confirm details.",
+   "types": [
+    "Empty State",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppmebjjaj928g95mbf-sm-e1314c2d.webp",
    "position": 269,
-   "caption": "Checklist of final verification steps required before publishing a listing."
+   "caption": "Checklist of final verification steps required before publishing a listing.",
+   "types": [
+    "Verification",
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppw7vbkz7y9n8jm1rw-sm-300e94b3.webp",
    "position": 270,
-   "caption": "Video submission screen for verifying listing location with an upload button and alternative options."
+   "caption": "Video submission screen for verifying listing location with an upload button and alternative options.",
+   "types": [
+    "Verification"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp6xc3rcc5yq611ksb-sm-8379202d.webp",
    "position": 271,
-   "caption": "Choice of alternative verification methods including asking someone else or taking photos."
+   "caption": "Choice of alternative verification methods including asking someone else or taking photos.",
+   "types": [
+    "Verification",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppa0btzpeby611aewx-sm-ef114ac7.webp",
    "position": 272,
-   "caption": "Alternative verification method selection with the 'Ask someone else' option selected."
+   "caption": "Alternative verification method selection with the 'Ask someone else' option selected.",
+   "types": [
+    "Verification",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppxsa6q5sk156mmq05-sm-e9280bb0.webp",
    "position": 273,
-   "caption": "Empty email input field to delegate location verification to another person."
+   "caption": "Empty email input field to delegate location verification to another person.",
+   "types": [
+    "Verification",
+    "Invite Teammates"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp436d05v7x501g7bk-sm-6a4eca31.webp",
    "position": 274,
-   "caption": "Email field filled in with a recipient's address to send a verification request."
+   "caption": "Email field filled in with a recipient's address to send a verification request.",
+   "types": [
+    "Verification",
+    "Invite Teammates"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp0djb6h35n0vfawgg-sm-d68e3024.webp",
    "position": 275,
-   "caption": "Text input area with keyboard open for adding optional entry instructions."
+   "caption": "Text input area with keyboard open for adding optional entry instructions.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppsq8mqwkzy5e59shb-sm-041d798b.webp",
    "position": 276,
-   "caption": "Instructions input populated with text and keyboard active."
+   "caption": "Instructions input populated with text and keyboard active.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pprasg4vsvj5j89mra-sm-4693284b.webp",
    "position": 277,
-   "caption": "Verification request review screen previewing the email to be sent with listing details and action buttons."
+   "caption": "Verification request review screen previewing the email to be sent with listing details and action buttons.",
+   "types": [
+    "Verification",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pph1hhdher51157n1v-sm-36bea76b.webp",
    "position": 278,
-   "caption": "Sent verification request confirmation with a toast notification banner at the bottom."
+   "caption": "Sent verification request confirmation with a toast notification banner at the bottom.",
+   "types": [
+    "Verification",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppt7jfnqcnjg5b5c0h-sm-6fbf0b80.webp",
    "position": 279,
-   "caption": "Empty host calendar screen explaining that published listings will appear here."
+   "caption": "Empty host calendar screen explaining that published listings will appear here.",
+   "types": [
+    "Empty State",
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppbdg1y5f2pqsb97pa-sm-4f7c1e5f.webp",
    "position": 280,
-   "caption": "Host listings screen showing a draft property listing card requiring action."
+   "caption": "Host listings screen showing a draft property listing card requiring action.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppkdpk72p8xec9awxm-sm-514ad3a8.webp",
    "position": 281,
-   "caption": "Hosting menu showing links to reservations, earnings, insights, and account navigation."
+   "caption": "Hosting menu showing links to reservations, earnings, insights, and account navigation.",
+   "types": [
+    "Settings and Preferences",
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppn80mvmabz4v41yvj-sm-ff4dbb99.webp",
    "position": 282,
-   "caption": "Bottom section of the host menu with support links, feedback, and a log out button."
+   "caption": "Bottom section of the host menu with support links, feedback, and a log out button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppj7pmmw36g8cmbatg-sm-18aecbf0.webp",
    "position": 283,
-   "caption": "Host earnings dashboard showing a payout alert banner and a monthly bar chart overview."
+   "caption": "Host earnings dashboard showing a payout alert banner and a monthly bar chart overview.",
+   "types": [
+    "Wallet and Balance",
+    "Charts"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp6vgy8yxy0hdsfje9-sm-6cc8f258.webp",
    "position": 284,
-   "caption": "Scrolled host earnings view showing monthly revenue chart and upcoming reservations section."
+   "caption": "Scrolled host earnings view showing monthly revenue chart and upcoming reservations section.",
+   "types": [
+    "Wallet and Balance",
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppjam0vqrmkk6ky3rf-sm-b39fc448.webp",
    "position": 285,
-   "caption": "Insights opportunities tab displaying a list of hosting resource articles."
+   "caption": "Insights opportunities tab displaying a list of hosting resource articles.",
+   "types": [
+    "Browse and Discover",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp8r5vg3eyq2hv996j-sm-1db9fed9.webp",
    "position": 286,
-   "caption": "Host stats dashboard showing overall rating, response rate, earnings, and views."
+   "caption": "Host stats dashboard showing overall rating, response rate, earnings, and views.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppwaqab7wze4xaf9te-sm-8498e3ee.webp",
    "position": 287,
-   "caption": "Superhost progress tab with qualification assessment period and criteria metrics."
+   "caption": "Superhost progress tab with qualification assessment period and criteria metrics.",
+   "types": [
+    "Progress",
+    "Achievements and Awards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppcw9bhz8qvtqccpk1-sm-c7ad6c1a.webp",
    "position": 288,
-   "caption": "Superhost program informational screen introducing benefits with an action button."
+   "caption": "Superhost program informational screen introducing benefits with an action button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppr2mxpvfd9j7vfj3s-sm-6cb03112.webp",
    "position": 289,
-   "caption": "Details about Superhost benefits explaining rewards and increased bookings."
+   "caption": "Details about Superhost benefits explaining rewards and increased bookings.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppzgpej3x0a7dqjsq4-sm-f8eae2bb.webp",
    "position": 290,
-   "caption": "Guidebooks overview screen with an add button and introductory images."
+   "caption": "Guidebooks overview screen with an add button and introductory images.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp095qeah7ezv6zeee-sm-e7fea1b6.webp",
    "position": 291,
-   "caption": "Host guidebook creation screen with action chips and an add recommendations card."
+   "caption": "Host guidebook creation screen with action chips and an add recommendations card.",
+   "types": [
+    "Empty State",
+    "Edit"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp1bm2xaqv7qp53z1m-sm-3c48e165.webp",
    "position": 292,
-   "caption": "Listing selection modal sheet with an unselected property checkbox."
+   "caption": "Listing selection modal sheet with an unselected property checkbox.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppac9b05v7t0n1rqex-sm-5522dc3d.webp",
    "position": 293,
-   "caption": "Listing selection modal sheet with one listing selected."
+   "caption": "Listing selection modal sheet with one listing selected.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppfdhtywryhv540kxk-sm-13308b63.webp",
    "position": 294,
-   "caption": "Guidebook editor screen showing one linked listing."
+   "caption": "Guidebook editor screen showing one linked listing.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp9ky55hj47dfrjsz9-sm-45c357be.webp",
    "position": 295,
-   "caption": "Bottom sheet modal to choose what to add to the guidebook."
+   "caption": "Bottom sheet modal to choose what to add to the guidebook.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppdrcbazgsmwb6t9v7-sm-4b51a911.webp",
    "position": 296,
-   "caption": "Place search screen with focused text field and on-screen keyboard."
+   "caption": "Place search screen with focused text field and on-screen keyboard.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppvrkwfgysah22eyrm-sm-4a14696b.webp",
    "position": 297,
-   "caption": "Search input with autocompleted location suggestions."
+   "caption": "Search input with autocompleted location suggestions.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppac7e0k3jc1f3nr5n-sm-0daf024d.webp",
    "position": 298,
-   "caption": "Category selection modal for a guidebook recommendation with an unselected radio option."
+   "caption": "Category selection modal for a guidebook recommendation with an unselected radio option.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppxqf8erb7wp6fy41d-sm-7c2c60a9.webp",
    "position": 299,
-   "caption": "Category selection sheet with the Food scene option selected and an enabled Save button."
+   "caption": "Category selection sheet with the Food scene option selected and an enabled Save button.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp70m3yqm9gek3x5d6-sm-dba8b463.webp",
    "position": 300,
-   "caption": "Guidebook builder showing added places, categorized sections, and options to add more advice."
+   "caption": "Guidebook builder showing added places, categorized sections, and options to add more advice.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppyvwsbr558dcbk12r-sm-f3de72d1.webp",
    "position": 301,
-   "caption": "Empty form in a bottom sheet to add city advice by choosing a topic and typing details."
+   "caption": "Empty form in a bottom sheet to add city advice by choosing a topic and typing details.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp4w499rzaq06skbg6-sm-cc79b080.webp",
    "position": 302,
-   "caption": "Advice creation modal with Getting around category selected and placeholder text displayed."
+   "caption": "Advice creation modal with Getting around category selected and placeholder text displayed.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pppn89t9nay7vn6888-sm-830e07bc.webp",
    "position": 303,
-   "caption": "Advice creation sheet filled with title and details, ready to add to the guidebook."
+   "caption": "Advice creation sheet filled with title and details, ready to add to the guidebook.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppf1t0ad8t2kbe8x47-sm-18f579a0.webp",
    "position": 304,
-   "caption": "Preview of a host guidebook featuring recommended places and transit tips."
+   "caption": "Preview of a host guidebook featuring recommended places and transit tips.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppzb4sbtrr5hcae7kq-sm-f9ff6a8f.webp",
    "position": 305,
-   "caption": "Guidebooks overview screen displaying a created guidebook card with a delete icon."
+   "caption": "Guidebooks overview screen displaying a created guidebook card with a delete icon.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppt5mk78qv19hpyh1b-sm-f8de467d.webp",
    "position": 306,
-   "caption": "Form to edit a guidebook title and cover photo with a preview card."
+   "caption": "Form to edit a guidebook title and cover photo with a preview card.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pph3f09wqgyqk731cb-sm-69fabafa.webp",
    "position": 307,
-   "caption": "Action sheet prompting to choose a photo from the library or take a new photo."
+   "caption": "Action sheet prompting to choose a photo from the library or take a new photo.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppwr293pkhdxcn44y5-sm-9227bc03.webp",
    "position": 308,
-   "caption": "Guidebook cover editor displaying an uploaded landscape photo preview."
+   "caption": "Guidebook cover editor displaying an uploaded landscape photo preview.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppp75k96y56fsb4ejm-sm-d4b18d72.webp",
    "position": 309,
-   "caption": "Guidebook content editor with added places and management action buttons."
+   "caption": "Guidebook content editor with added places and management action buttons.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppcpkj8gkegagedr52-sm-1a02d597.webp",
    "position": 310,
-   "caption": "Directory listing local co-hosts near Seattle with ratings and bios on cards."
+   "caption": "Directory listing local co-hosts near Seattle with ratings and bios on cards.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppqae4q7c45yrpcp0k-sm-ef068623.webp",
    "position": 311,
-   "caption": "Co-host profile overview detailing host statistics and experience."
+   "caption": "Co-host profile overview detailing host statistics and experience.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppcr6ydsdp5h39ajkm-sm-a010a2b9.webp",
    "position": 312,
-   "caption": "Co-host services list highlighting offerings like listing setup and messaging."
+   "caption": "Co-host services list highlighting offerings like listing setup and messaging.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp2z9am5kwxf28gf8a-sm-d31296ec.webp",
    "position": 313,
-   "caption": "Message composition modal with an empty text box and on-screen keyboard."
+   "caption": "Message composition modal with an empty text box and on-screen keyboard.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppd3tyjd01nhpq59kk-sm-7d9f7691.webp",
    "position": 314,
-   "caption": "Message composition modal with typed text and an active Send message button."
+   "caption": "Message composition modal with typed text and an active Send message button.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppp4g5e1x205de5e27-sm-54ec7595.webp",
    "position": 315,
-   "caption": "Co-hosts list showing profiles and a confirmation banner for a sent message."
+   "caption": "Co-hosts list showing profiles and a confirmation banner for a sent message.",
+   "types": [
+    "Acknowledgement and Success",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppnbb04krdvzexx3sg-sm-fc6d161b.webp",
    "position": 316,
-   "caption": "Bottom sheet modal listing co-host service categories with All services selected."
+   "caption": "Bottom sheet modal listing co-host service categories with All services selected.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppzc0te3fpmmdhw0xk-sm-ee33baae.webp",
    "position": 317,
-   "caption": "Bottom sheet modal with Listing setup highlighted among service categories."
+   "caption": "Bottom sheet modal with Listing setup highlighted among service categories.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppzppdnv6sxjvg92x9-sm-8e3cd3d2.webp",
    "position": 318,
-   "caption": "Filtered feed of co-hosts showing their experience and service details."
+   "caption": "Filtered feed of co-hosts showing their experience and service details.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp3pjc3j2tjqyp0mba-sm-d78c4f1e.webp",
    "position": 319,
-   "caption": "Host referral landing page with a 3D illustration and explanation of steps."
+   "caption": "Host referral landing page with a 3D illustration and explanation of steps.",
+   "types": [
+    "Promotions and Rewards",
+    "Invite and Refer Friends"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pppsev531cee9cw1vt-sm-3b36faaf.webp",
    "position": 320,
-   "caption": "Scrolled referral details page listing the steps of how the host referral works."
+   "caption": "Scrolled referral details page listing the steps of how the host referral works.",
+   "types": [
+    "Feature Info",
+    "Invite and Refer Friends"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppbfzz756sqednjdea-sm-44fe24ab.webp",
    "position": 321,
-   "caption": "Bottom sheet modal to choose a host category for referral with reward amounts."
+   "caption": "Bottom sheet modal to choose a host category for referral with reward amounts.",
+   "types": [
+    "Invite and Refer Friends",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp3x842cm7976tdqt4-sm-8461e6d7.webp",
    "position": 322,
-   "caption": "Bottom sheet showing Experience category selected with active Create referral link button."
+   "caption": "Bottom sheet showing Experience category selected with active Create referral link button.",
+   "types": [
+    "Invite and Refer Friends",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp8q6pnxhh2rpbetbs-sm-dcd334e8.webp",
    "position": 323,
-   "caption": "Host referral screen displaying a Link Copied toast notification at the bottom."
+   "caption": "Host referral screen displaying a Link Copied toast notification at the bottom.",
+   "types": [
+    "Acknowledgement and Success",
+    "Invite and Refer Friends"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppdtr28dqt43pby2a7-sm-50ef27ec.webp",
    "position": 324,
-   "caption": "Gift cards landing screen with hero imagery and options to buy or redeem."
+   "caption": "Gift cards landing screen with hero imagery and options to buy or redeem.",
+   "types": [
+    "Feature Info",
+    "Shop and Storefront"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppwsp14t9268aady48-sm-ef8e81d3.webp",
    "position": 325,
-   "caption": "Gift card design picker displaying a large preview and a selection grid."
+   "caption": "Gift card design picker displaying a large preview and a selection grid.",
+   "types": [
+    "Shop and Storefront",
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppg0bsfn7as6hb36p6-sm-8669d035.webp",
    "position": 326,
-   "caption": "Gift card customization screen with an illustrated design selected in the preview."
+   "caption": "Gift card customization screen with an illustrated design selected in the preview.",
+   "types": [
+    "Shop and Storefront",
+    "Select"
+   ],
+   "elements": [
+    "Tile",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp5ah1eppg17989965-sm-f4b982b0.webp",
    "position": 327,
-   "caption": "Gift card purchase details form with amount options, delivery method, and recipient fields."
+   "caption": "Gift card purchase details form with amount options, delivery method, and recipient fields.",
+   "types": [
+    "Shop and Storefront",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp46hnx20r3vjng8vz-sm-7b2251ba.webp",
    "position": 328,
-   "caption": "Gift card amount selection with a preset value highlighted and delivery method options."
+   "caption": "Gift card amount selection with a preset value highlighted and delivery method options.",
+   "types": [
+    "Shop and Storefront",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppmpv205tndv3ddz8h-sm-9b8ec1b3.webp",
    "position": 329,
-   "caption": "Gift card order form with recipient details entered and fields for custom message and sender."
+   "caption": "Gift card order form with recipient details entered and fields for custom message and sender.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pper7q2bze6x9pzbkq-sm-16434886.webp",
    "position": 330,
-   "caption": "Gift card message and sender form with terms and conditions shown below."
+   "caption": "Gift card message and sender form with terms and conditions shown below.",
+   "types": [
+    "Shop and Storefront"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppahag8bsc3g1rtxs5-sm-13b9fa53.webp",
    "position": 331,
-   "caption": "Completed gift card configuration form with sender name and an Add to cart button."
+   "caption": "Completed gift card configuration form with sender name and an Add to cart button.",
+   "types": [
+    "Shop and Storefront"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppa2m02wvzt6sz3qk5-sm-ed6e4b6f.webp",
    "position": 332,
-   "caption": "Order confirmation screen for a gift card showing recipient details, send date, and greeting."
+   "caption": "Order confirmation screen for a gift card showing recipient details, send date, and greeting.",
+   "types": [
+    "Checkout",
+    "Cart and Bag"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pppccqy0xqxzyv8cnk-sm-b04c2ba3.webp",
    "position": 333,
-   "caption": "Gift card order summary showing card details, total amount, and link to add another card."
+   "caption": "Gift card order summary showing card details, total amount, and link to add another card.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppp02e5q3cbgnq1ma3-sm-cb4885ac.webp",
    "position": 334,
-   "caption": "Account settings menu listing options like personal info, security, and payments."
+   "caption": "Account settings menu listing options like personal info, security, and payments.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppk7d99txdbwev36dy-sm-d44ae069.webp",
    "position": 335,
-   "caption": "Personal info list showing legal name, contact details, and edit actions."
+   "caption": "Personal info list showing legal name, contact details, and edit actions.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppbr0v4bd78y7bk1re-sm-46305d0e.webp",
    "position": 336,
-   "caption": "In-line editing form for legal first and last name."
+   "caption": "In-line editing form for legal first and last name.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp5ccapcyyvjc2bsag-sm-cbe55940.webp",
    "position": 337,
-   "caption": "Login and security settings tab with options to update password and deactivate account."
+   "caption": "Login and security settings tab with options to update password and deactivate account.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppmqv1cs0jw7f6fb7s-sm-685ec923.webp",
    "position": 338,
-   "caption": "Shared access settings tab explaining trusted device access and request reviews."
+   "caption": "Shared access settings tab explaining trusted device access and request reviews.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pps8eve072f3kb4gwj-sm-b4cdf72a.webp",
    "position": 339,
-   "caption": "Password update form with empty input fields for current, new, and confirm password."
+   "caption": "Password update form with empty input fields for current, new, and confirm password.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pph497gbteng7g7rgq-sm-19842eae.webp",
    "position": 340,
-   "caption": "Password update form with filled password inputs and password strength indicator."
+   "caption": "Password update form with filled password inputs and password strength indicator.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp8bpcqchqfjb23de6-sm-08d15699.webp",
    "position": 341,
-   "caption": "Radio button survey asking why the user is deactivating their account with an inactive Continue button."
+   "caption": "Radio button survey asking why the user is deactivating their account with an inactive Continue button.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Feedback"
+   ],
+   "elements": [
+    "Radio Button",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppg4m5k38gpdqv3b7p-sm-b2d3c244.webp",
    "position": 342,
-   "caption": "Deactivation survey with a reason selected and an active Continue button."
+   "caption": "Deactivation survey with a reason selected and an active Continue button.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Feedback",
+    "Progress"
+   ],
+   "elements": [
+    "Radio Button",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp60gxbem5ae2aj8d3-sm-3847a803.webp",
    "position": 343,
-   "caption": "Confirmation screen detailing consequences before deactivating an account."
+   "caption": "Confirmation screen detailing consequences before deactivating an account.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppscpk226k6spwz8d2-sm-6da57cd3.webp",
    "position": 344,
-   "caption": "Success message indicating that the account has been deactivated."
+   "caption": "Success message indicating that the account has been deactivated.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppsbzyw1w5b059cwwq-sm-6db3d9fa.webp",
    "position": 345,
-   "caption": "Payments and payouts menu with links for traveling and hosting options."
+   "caption": "Payments and payouts menu with links for traveling and hosting options.",
+   "types": [
+    "Settings and Preferences",
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppr9fj2ddhxmzy16x6-sm-506f0377.webp",
    "position": 346,
-   "caption": "Login and security settings screen reflecting that the password was updated seconds ago."
+   "caption": "Login and security settings screen reflecting that the password was updated seconds ago.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppkgtg341nrvv8c7yx-sm-9c497181.webp",
    "position": 347,
-   "caption": "Taxes settings showing taxpayer information and VAT management buttons."
+   "caption": "Taxes settings showing taxpayer information and VAT management buttons.",
+   "types": [
+    "Settings and Preferences",
+    "Billing"
+   ],
+   "elements": [
+    "Tab"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppqgzk6fdcan2fttfv-sm-bbc53ddc.webp",
    "position": 348,
-   "caption": "Tax documents tab showing annual tax document issuance history."
+   "caption": "Tax documents tab showing annual tax document issuance history.",
+   "types": [
+    "Settings and Preferences",
+    "Billing"
+   ],
+   "elements": [
+    "Tab"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppaym4xwk6eygtcc93-sm-6fe29b4a.webp",
    "position": 349,
-   "caption": "Translation settings toggle page with English translation turned off."
+   "caption": "Translation settings toggle page with English translation turned off.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pph49t2j6vtdmfvnws-sm-fc9ffcdc.webp",
    "position": 350,
-   "caption": "Translation settings toggle page with English translation enabled."
+   "caption": "Translation settings toggle page with English translation enabled.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp7h0pz5pt3gdp5h6y-sm-335ce51b.webp",
    "position": 351,
-   "caption": "Form to enter a work email address with the onscreen keyboard visible."
+   "caption": "Form to enter a work email address with the onscreen keyboard visible.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pp9wvn91fye6ejzg3n-sm-2243e1d8.webp",
    "position": 352,
-   "caption": "Help menu displaying a stacked list of support and reporting options."
+   "caption": "Help menu displaying a stacked list of support and reporting options.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppqmwhcx39c9jn8g7b-sm-e97b3248.webp",
    "position": 353,
-   "caption": "Help Center home page with a search bar, user tabs, and verification alert card."
+   "caption": "Help Center home page with a search bar, user tabs, and verification alert card.",
+   "types": [
+    "Help and Support",
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Tab"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppcb5y25nkgqeybgp2-sm-4b9253ed.webp",
    "position": 354,
-   "caption": "Privacy preferences page with toggle switches for read receipts and search engine indexing."
+   "caption": "Privacy preferences page with toggle switches for read receipts and search engine indexing.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppc521z77hbwthfd7b-sm-5bbca511.webp",
    "position": 355,
-   "caption": "Privacy settings page featuring multiple toggle switches for review display options."
+   "caption": "Privacy settings page featuring multiple toggle switches for review display options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pphb3pqfzkfdss9zna-sm-2415582b.webp",
    "position": 356,
-   "caption": "Empty state indicating no co-hosts nearby with a 3D car illustration and a notify button."
+   "caption": "Empty state indicating no co-hosts nearby with a 3D car illustration and a notify button.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppc3kvcy2qg208se55-sm-9187c52e.webp",
    "position": 357,
-   "caption": "No co-hosts found screen showing a toast confirmation that notifications are enabled."
+   "caption": "No co-hosts found screen showing a toast confirmation that notifications are enabled.",
+   "types": [
+    "Acknowledgement and Success",
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/ppb89f9rz82jep6s2n-sm-53b9e4ee.webp",
    "position": 358,
-   "caption": "Profile menu displaying an action sheet confirmation to log out."
+   "caption": "Profile menu displaying an action sheet confirmation to log out.",
+   "types": [
+    "Settings and Preferences",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pptwxw0652qvh80mew-sm-64a11971.webp",
    "position": 359,
-   "caption": "SMS verification code input modal with an active numeric keypad."
+   "caption": "SMS verification code input modal with an active numeric keypad.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4Y9MJGW9MMKPE78TGN374RF/pph690kmfnneygsbtx-sm-750242ae.webp",
    "position": 360,
-   "caption": "Explore home feed featuring search bar, category tabs, and recent home listings."
+   "caption": "Explore home feed featuring search bar, category tabs, and recent home listings.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Banner",
+    "Card"
+   ]
   }
  ]
 }

@@ -14,737 +14,1628 @@
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp72n24mdh37f5z4g3-lg-68a2f13e.webp",
    "position": 1,
-   "caption": "Shopping home with a central search bar surrounded by floating product cards and brand photos."
+   "caption": "Shopping home with a central search bar surrounded by floating product cards and brand photos.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppcnjn58vkewr67s3t-lg-ab1952a3.webp",
    "position": 2,
-   "caption": "Sign-in card with an email field, continue button and passkey sign-in option."
+   "caption": "Sign-in card with an email field, continue button and passkey sign-in option.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp5n6d3k7by591tzqm-lg-c837a068.webp",
    "position": 3,
-   "caption": "Sign-in card with the email field focused and filled in above a continue button."
+   "caption": "Sign-in card with the email field focused and filled in above a continue button.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Button",
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pprt07fkj4xmttrrdr-lg-52c41420.webp",
    "position": 4,
-   "caption": "Email confirmation step with six empty code boxes and a change email address link."
+   "caption": "Email confirmation step with six empty code boxes and a change email address link.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp1rx0xb5r25d20f2k-lg-1350f5d9.webp",
    "position": 5,
-   "caption": "Email confirmation with all six code digits entered in highlighted boxes."
+   "caption": "Email confirmation with all six code digits entered in highlighted boxes.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppnwjwt7fs7j6nvmg5-lg-931255cd.webp",
    "position": 6,
-   "caption": "Email confirmation with a purple check mark showing the code was accepted."
+   "caption": "Email confirmation with a purple check mark showing the code was accepted.",
+   "types": [
+    "Verification",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pparmmfezbh1zq4kn8-lg-84f8f527.webp",
    "position": 7,
-   "caption": "Signing-in status with a lettered avatar and a blurred email below it."
+   "caption": "Signing-in status with a lettered avatar and a blurred email below it.",
+   "types": [
+    "Login",
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pphrfn89jg1v4jvz3p-lg-44fb8b21.webp",
    "position": 8,
-   "caption": "Signed-in shopping home with a search bar surrounded by floating product cards and brand photos."
+   "caption": "Signed-in shopping home with a search bar surrounded by floating product cards and brand photos.",
+   "types": [
+    "Browse and Discover",
+    "Home",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Banner",
+    "Avatar",
+    "Logo",
+    "Side Navigation"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppjq0cqz3jf57vx0f9-lg-f36b7a4a.webp",
    "position": 9,
-   "caption": "Home page with a central search box showing suggested prompts, surrounded by floating product cards."
+   "caption": "Home page with a central search box showing suggested prompts, surrounded by floating product cards.",
+   "types": [
+    "Home",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppffxs5bc0pzerxb0v-lg-ebd3a500.webp",
    "position": 10,
-   "caption": "Search box filled with a natural-language coffee request and a matching suggestion below it."
+   "caption": "Search box filled with a natural-language coffee request and a matching suggestion below it.",
+   "types": [
+    "Home",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppa4jfecqpcw5a6xw4-lg-560074f9.webp",
    "position": 11,
-   "caption": "AI assistant thinking state listing the product search queries it is running for coffee beans."
+   "caption": "AI assistant thinking state listing the product search queries it is running for coffee beans.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppeawx06cwm7x9jys2-lg-50b6cce8.webp",
    "position": 12,
-   "caption": "AI assistant answer on dark chocolate coffee with a product block still loading below."
+   "caption": "AI assistant answer on dark chocolate coffee with a product block still loading below.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppedc09n06fnc5pnk1-lg-014b5ec9.webp",
    "position": 13,
-   "caption": "AI shopping answer with rows of coffee bean product cards grouped by flavor style, with prices and ratings."
+   "caption": "AI shopping answer with rows of coffee bean product cards grouped by flavor style, with prices and ratings.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Search"
+   ],
+   "elements": [
+    "Card",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppvjvn6xbarpdsvbew-lg-2b36a932.webp",
    "position": 14,
-   "caption": "AI comparison of two recommended coffees side by side with images, ratings and bullet-point reasons."
+   "caption": "AI comparison of two recommended coffees side by side with images, ratings and bullet-point reasons.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppqktdqsy6tj3tba4f-lg-4ac642a8.webp",
    "position": 15,
-   "caption": "AI answer with two top coffee picks and a follow-up question offering brew method choice chips."
+   "caption": "AI answer with two top coffee picks and a follow-up question offering brew method choice chips.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp2yn2e28zdhykzcap-lg-3f4f4761.webp",
    "position": 16,
-   "caption": "Search results grid of coffee products with filter chips, related shops carousel and a floating query bar."
+   "caption": "Search results grid of coffee products with filter chips, related shops carousel and a floating query bar.",
+   "types": [
+    "Pricing",
+    "Shop and Storefront",
+    "Filter and Sort",
+    "Search"
+   ],
+   "elements": [
+    "Card",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppfzkhddxc4r9evxr4-lg-e6356885.webp",
    "position": 17,
-   "caption": "AI search results for coffee beans with filter chips, related shop cards and a product grid."
+   "caption": "AI search results for coffee beans with filter chips, related shop cards and a product grid.",
+   "types": [
+    "Filter and Sort",
+    "Search"
+   ],
+   "elements": [
+    "Card",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pprxmgsyds6qn1h508-lg-013fd9e8.webp",
    "position": 18,
-   "caption": "Scrolled product results grid with a more results button and related search cards below."
+   "caption": "Scrolled product results grid with a more results button and related search cards below.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Search"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp42qtgwhnbtv3srjx-lg-e97f9537.webp",
    "position": 19,
-   "caption": "AI shopping assistant reply recommending two coffees with photos, reasons and follow-up choice chips."
+   "caption": "AI shopping assistant reply recommending two coffees with photos, reasons and follow-up choice chips.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppcpgsba7xv3jmytfe-lg-e99d39b8.webp",
    "position": 20,
-   "caption": "Feedback dialog asking which recommended products were liked, with a comment box and submit button."
+   "caption": "Feedback dialog asking which recommended products were liked, with a comment box and submit button.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppabjay2wv0e2anpm9-sm-bce31ec1.webp",
    "position": 21,
-   "caption": "Feedback dialog with a thumbs-up selected in green on the first recommended product."
+   "caption": "Feedback dialog with a thumbs-up selected in green on the first recommended product.",
+   "types": [
+    "Feedback",
+    "Like and Upvote"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pppv28tq0q08fb9jqn-sm-783f4cbd.webp",
    "position": 22,
-   "caption": "Feedback dialog with one product liked in green and another disliked in red."
+   "caption": "Feedback dialog with one product liked in green and another disliked in red.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pps6trawpfhfsghd67-sm-ba1a54fb.webp",
    "position": 23,
-   "caption": "Feedback dialog with rated products and a typed comment about the recommendations."
+   "caption": "Feedback dialog with rated products and a typed comment about the recommendations.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Button",
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppbjyaec42sst4ebb5-sm-e9df64b4.webp",
    "position": 24,
-   "caption": "AI assistant reply with product recommendations and a toast confirming feedback was submitted."
+   "caption": "AI assistant reply with product recommendations and a toast confirming feedback was submitted.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp3n825xkrhxe4e84n-sm-7b82c444.webp",
    "position": 25,
-   "caption": "Coffee bag product page with photo thumbnails, grind options, quantity stepper and buy or subscribe choices."
+   "caption": "Coffee bag product page with photo thumbnails, grind options, quantity stepper and buy or subscribe choices.",
+   "types": [],
+   "elements": [
+    "Radio Button",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppt0n661f60qvna8mx-sm-2802b0b7.webp",
    "position": 26,
-   "caption": "Product page showing the back of a coffee bag, with variant options, quantity and purchase buttons."
+   "caption": "Product page showing the back of a coffee bag, with variant options, quantity and purchase buttons.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppghkajm8bh3xrxm2c-sm-c68c9148.webp",
    "position": 27,
-   "caption": "Product page scrolled to its description, refund policy, rating summary and review cards."
+   "caption": "Product page scrolled to its description, refund policy, rating summary and review cards.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp3gecsq9hyt5dxg4m-sm-047673a2.webp",
    "position": 28,
-   "caption": "Carousels of more products from the same brand and related coffee brands, with prices and ratings."
+   "caption": "Carousels of more products from the same brand and related coffee brands, with prices and ratings.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppyyewtka5r1cbbxxq-sm-181f3393.webp",
    "position": 29,
-   "caption": "Page bottom with product carousel, top brands cards, and footer with app store badges and QR code."
+   "caption": "Page bottom with product carousel, top brands cards, and footer with app store badges and QR code.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppre9x93t1zyr3f9nn-sm-15c4dad7.webp",
    "position": 30,
-   "caption": "Full-screen product photo viewer of a coffee bag with close button and previous and next arrows."
+   "caption": "Full-screen product photo viewer of a coffee bag with close button and previous and next arrows.",
+   "types": [],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp09q5y4gdcaxsn9ja-sm-ac9ff7a7.webp",
    "position": 31,
-   "caption": "Coffee brand storefront with a hero banner, category chips, filter chips and a product card grid."
+   "caption": "Coffee brand storefront with a hero banner, category chips, filter chips and a product card grid.",
+   "types": [
+    "Shop and Storefront",
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Button",
+    "Search Bar",
+    "Card",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pps6rbyapj15c7vedg-sm-5ba04122.webp",
    "position": 32,
-   "caption": "Side panel over a coffee storefront listing shop categories and a reviews summary with a 4.8 rating."
+   "caption": "Side panel over a coffee storefront listing shop categories and a reviews summary with a 4.8 rating.",
+   "types": [
+    "Shop and Storefront"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppn7gkrxrqwkhhab10-sm-1e8635b2.webp",
    "position": 33,
-   "caption": "Side panel listing customer reviews with star ratings, dates and Helpful buttons over a storefront."
+   "caption": "Side panel listing customer reviews with star ratings, dates and Helpful buttons over a storefront.",
+   "types": [],
+   "elements": [
+    "Card",
+    "Stacked List",
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppn0scdrbf4kd313cf-sm-67879405.webp",
    "position": 34,
-   "caption": "Seller info panel with store location, privacy and refund policies, contact details and a report link."
+   "caption": "Seller info panel with store location, privacy and refund policies, contact details and a report link.",
+   "types": [
+    "Help and Support",
+    "Shop and Storefront"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppzwfz9bj20q081ezh-sm-a36dbec8.webp",
    "position": 35,
-   "caption": "Scrolled storefront showing a grid of coffee bag product cards with ratings, prices and favorite hearts."
+   "caption": "Scrolled storefront showing a grid of coffee bag product cards with ratings, prices and favorite hearts.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp3ga1b1b5cspew4as-sm-009c301e.webp",
    "position": 36,
-   "caption": "Coffee brand storefront after following, with the Follow button replaced by a check icon."
+   "caption": "Coffee brand storefront after following, with the Follow button replaced by a check icon.",
+   "types": [
+    "Shop and Storefront",
+    "Follow and Subscribe"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppw4q2y1dvc82sjttj-sm-4ec9c820.webp",
    "position": 37,
-   "caption": "Grid of coffee products with filter chips along the top."
+   "caption": "Grid of coffee products with filter chips along the top.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp3zbrk4r2gkxnm8n4-sm-0d7ab637.webp",
    "position": 38,
-   "caption": "Filter dropdown menu showing flavor profile checkbox options over a product grid."
+   "caption": "Filter dropdown menu showing flavor profile checkbox options over a product grid.",
+   "types": [
+    "Shop and Storefront",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp6traanjgx4gcttx7-sm-062fd823.webp",
    "position": 39,
-   "caption": "Filter popover with nutty and boozy checkboxes selected."
+   "caption": "Filter popover with nutty and boozy checkboxes selected.",
+   "types": [
+    "Shop and Storefront",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp6kjjb8nqtpep9y97-sm-397d90d9.webp",
    "position": 40,
-   "caption": "Filtered product catalog displaying matching coffee bags in a grid."
+   "caption": "Filtered product catalog displaying matching coffee bags in a grid.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp602jwavxqarxdwmb-sm-cdb571ff.webp",
    "position": 41,
-   "caption": "Storefront search results showing matching products for french toast."
+   "caption": "Storefront search results showing matching products for french toast.",
+   "types": [
+    "Shop and Storefront",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppca9vthd75fj8hvhf-sm-c1bbbd0d.webp",
    "position": 42,
-   "caption": "Product detail page with an open contextual options menu."
+   "caption": "Product detail page with an open contextual options menu.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp2whwywxx0ejzaajk-sm-6c9ff033.webp",
    "position": 43,
-   "caption": "Contact dialog modal overlaying a coffee product detail page."
+   "caption": "Contact dialog modal overlaying a coffee product detail page.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppq4zbvf9c4pprapbf-sm-dcf4c030.webp",
    "position": 44,
-   "caption": "Coffee product page with image thumbnails, grind options, quantity stepper, and buy or add to cart buttons."
+   "caption": "Coffee product page with image thumbnails, grind options, quantity stepper, and buy or add to cart buttons.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppyx67ga7cb169qpc8-sm-a506668f.webp",
    "position": 45,
-   "caption": "Coffee product page with the add to cart button showing a loading spinner after being pressed."
+   "caption": "Coffee product page with the add to cart button showing a loading spinner after being pressed.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pph48wwqsfwpezk002-sm-01859bd3.webp",
    "position": 46,
-   "caption": "Coffee product page with an Added to cart confirmation on the button and the cart icon highlighted."
+   "caption": "Coffee product page with an Added to cart confirmation on the button and the cart icon highlighted.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pptzwkw1q16grspyf9-sm-5f703481.webp",
    "position": 47,
-   "caption": "Coffee product page with a Share link copied toast at the bottom after tapping Share."
+   "caption": "Coffee product page with a Share link copied toast at the bottom after tapping Share.",
+   "types": [
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp9way79xryza89w82-sm-bc4ad3a1.webp",
    "position": 48,
-   "caption": "Reviews side panel with a 4.8 rating breakdown, search field, filter dropdowns, and review cards."
+   "caption": "Reviews side panel with a 4.8 rating breakdown, search field, filter dropdowns, and review cards.",
+   "types": [
+    "Charts",
+    "Date and Time"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp9sh5agp1btsp3gdp-sm-1f6c4bbc.webp",
    "position": 49,
-   "caption": "Scrolled reviews side panel listing customer review cards with star ratings and helpful buttons."
+   "caption": "Scrolled reviews side panel listing customer review cards with star ratings and helpful buttons.",
+   "types": [],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp39pwcr6zc17wbs3z-sm-b24c1cb8.webp",
    "position": 50,
-   "caption": "Reviews side panel over a coffee product page with a sort dropdown set to Most relevant."
+   "caption": "Reviews side panel over a coffee product page with a sort dropdown set to Most relevant.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp4pwe45acgga7msf8-sm-5759e695.webp",
    "position": 51,
-   "caption": "Product reviews panel with sort options dropdown where Newest is selected."
+   "caption": "Product reviews panel with sort options dropdown where Newest is selected.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppb06055r1ppfzea2v-sm-83bfbecb.webp",
    "position": 52,
-   "caption": "Reviews side panel with rating summary, filter chips and newest review cards beside a coffee product."
+   "caption": "Reviews side panel with rating summary, filter chips and newest review cards beside a coffee product.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppz5rm4197t0013stq-sm-c53af07a.webp",
    "position": 53,
-   "caption": "Search results page showing a No matching results message under filter chips and a prompt bar."
+   "caption": "Search results page showing a No matching results message under filter chips and a prompt bar.",
+   "types": [
+    "Empty State",
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppwkwrqcy4yyxwy6sj-sm-dcc326b0.webp",
    "position": 54,
-   "caption": "AI search results grid of coffee products with related shops row, filter chips and a favorited item."
+   "caption": "AI search results grid of coffee products with related shops row, filter chips and a favorited item.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Button",
+    "Card",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppzshh3kt0pq22h2r0-sm-1b9a3036.webp",
    "position": 55,
-   "caption": "Search history panel listing past AI shopping queries with thumbnails and timestamps."
+   "caption": "Search history panel listing past AI shopping queries with thumbnails and timestamps.",
+   "types": [
+    "Search",
+    "Date and Time"
+   ],
+   "elements": [
+    "Stacked List",
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppgn6av622958m6wft-sm-14665e2f.webp",
    "position": 56,
-   "caption": "AI shopping answer for a boyfriend gift query with grouped product carousels and an ask bar."
+   "caption": "AI shopping answer for a boyfriend gift query with grouped product carousels and an ask bar.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppffw4bqcfpabf7yhp-sm-7eced8ce.webp",
    "position": 57,
-   "caption": "Search history side panel listing past AI shopping queries, with a delete icon on a hovered item."
+   "caption": "Search history side panel listing past AI shopping queries, with a delete icon on a hovered item.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pphxrwdkn0mkzkhhtk-sm-28b53ed0.webp",
    "position": 58,
-   "caption": "Delete conversation confirmation dialog with Cancel and red Delete buttons over the search history panel."
+   "caption": "Delete conversation confirmation dialog with Cancel and red Delete buttons over the search history panel.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp78cg4b62sax5mn2a-sm-24f35d23.webp",
    "position": 59,
-   "caption": "Search history side panel with the deleted conversation removed from the list of past queries."
+   "caption": "Search history side panel with the deleted conversation removed from the list of past queries.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pprwbb49k24r7j6nm1-sm-8f820762.webp",
    "position": 60,
-   "caption": "Filters side panel with sort-by radio options, expandable categories and a price range slider over product results."
+   "caption": "Filters side panel with sort-by radio options, expandable categories and a price range slider over product results.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppgvf20006xvtw8m3e-sm-cf84abd1.webp",
    "position": 61,
-   "caption": "Filters side panel with the Relevance sort option selected above category, color, size and price filters."
+   "caption": "Filters side panel with the Relevance sort option selected above category, color, size and price filters.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppbrzs6aezsd3e4j45-sm-61b731db.webp",
    "position": 62,
-   "caption": "Scrolled filters panel showing gender, price slider, star rating options and a shipping address choice."
+   "caption": "Scrolled filters panel showing gender, price slider, star rating options and a shipping address choice.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Divider",
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppggy0q140d9af4see-sm-86f7c455.webp",
    "position": 63,
-   "caption": "Filters panel with the price range slider dragged to a 0 to 1360 maximum and a Clear link."
+   "caption": "Filters panel with the price range slider dragged to a 0 to 1360 maximum and a Clear link.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pph310atktrqkmmhdz-sm-8042290e.webp",
    "position": 64,
-   "caption": "Filters panel with three stars and up rating selected, shipping address and seller checkboxes below."
+   "caption": "Filters panel with three stars and up rating selected, shipping address and seller checkboxes below.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp72zfqhx5r5f29ypn-sm-346f6194.webp",
    "position": 65,
-   "caption": "Grey skeleton placeholders for filter chips and product cards while results load under an AI prompt bar."
+   "caption": "Grey skeleton placeholders for filter chips and product cards while results load under an AI prompt bar.",
+   "types": [
+    "Loading",
+    "Search"
+   ],
+   "elements": [
+    "Skeleton"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp7saqm4772w9y1pa5-sm-846d9fd9.webp",
    "position": 66,
-   "caption": "Coffee search results with active Ratings and Price filter chips, related shop cards and product grid."
+   "caption": "Coffee search results with active Ratings and Price filter chips, related shop cards and product grid.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover",
+    "Filter and Sort",
+    "Search"
+   ],
+   "elements": [
+    "Badge",
+    "Card",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppc5064emccqgj2znc-sm-f296c3d2.webp",
    "position": 67,
-   "caption": "Product results grid narrowed by Sells from, Ratings and Price chips, showing local coffee products."
+   "caption": "Product results grid narrowed by Sells from, Ratings and Price chips, showing local coffee products.",
+   "types": [
+    "Filter and Sort",
+    "Search"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppmagew2sftecwjaw2-sm-2e2f159f.webp",
    "position": 68,
-   "caption": "Shopping category tiles above a grid of women's fashion store cards with ratings and an AI search bar."
+   "caption": "Shopping category tiles above a grid of women's fashion store cards with ratings and an AI search bar.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Tile",
+    "Card",
+    "Grid List"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp5m2cj1gzrer8jpzh-sm-632e2f90.webp",
    "position": 69,
-   "caption": "Grid of women's and men's fashion store cards with product photos, ratings and savings badges."
+   "caption": "Grid of women's and men's fashion store cards with product photos, ratings and savings badges.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp4n0b1m7stnr7cvxk-sm-c3aa9f0d.webp",
    "position": 70,
-   "caption": "Empty cart message above a row of recently viewed products with prices and save buttons."
+   "caption": "Empty cart message above a row of recently viewed products with prices and save buttons.",
+   "types": [
+    "Empty State",
+    "Cart and Bag"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppp4aas8n1c8b9yzbt-sm-5a9d06d8.webp",
    "position": 71,
-   "caption": "Cart with one coffee item, quantity stepper, subtotal and checkout button above saved products."
+   "caption": "Cart with one coffee item, quantity stepper, subtotal and checkout button above saved products.",
+   "types": [
+    "Cart and Bag"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppcczx1qb81ycvwb21-sm-05db8857.webp",
    "position": 72,
-   "caption": "Cart with one coffee bag, quantity stepper, subtotal and a loading checkout button above recently viewed items."
+   "caption": "Cart with one coffee bag, quantity stepper, subtotal and a loading checkout button above recently viewed items.",
+   "types": [
+    "Cart and Bag"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pptbthwjegj91tzwah-sm-85ad58c4.webp",
    "position": 73,
-   "caption": "Checkout sign-up step asking for a mobile phone number beside an order summary with total."
+   "caption": "Checkout sign-up step asking for a mobile phone number beside an order summary with total.",
+   "types": [
+    "Signup",
+    "Checkout"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppgkf7728yd8fyg7fz-sm-dac0f99d.webp",
    "position": 74,
-   "caption": "Mobile phone number field filled in with a US flag during checkout sign-up, next to the order summary."
+   "caption": "Mobile phone number field filled in with a US flag during checkout sign-up, next to the order summary.",
+   "types": [
+    "Signup",
+    "Checkout"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pptpppxgw50172mnmq-sm-87d398a1.webp",
    "position": 75,
-   "caption": "Six-box verification code entry to confirm identity during checkout, beside the order summary."
+   "caption": "Six-box verification code entry to confirm identity during checkout, beside the order summary.",
+   "types": [
+    "Verification",
+    "Checkout"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppbdb5b3x3k2bj205f-sm-2bf75dd6.webp",
    "position": 76,
-   "caption": "Filled six-digit verification code with a loading spinner while the code is checked at checkout."
+   "caption": "Filled six-digit verification code with a loading spinner while the code is checked at checkout.",
+   "types": [
+    "Verification",
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppgxjhk123rqp7mw5x-sm-68211439.webp",
    "position": 77,
-   "caption": "Checkout form with empty delivery address fields, shipping method, payment notice and a discount code field."
+   "caption": "Checkout form with empty delivery address fields, shipping method, payment notice and a discount code field.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp5bavthngdem1zvjq-sm-fa04cd88.webp",
    "position": 78,
-   "caption": "Checkout delivery form with country set to Singapore and first and last name being typed."
+   "caption": "Checkout delivery form with country set to Singapore and first and last name being typed.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppdazqrcv6njqpqj9v-sm-b9aaa697.webp",
    "position": 79,
-   "caption": "Checkout address field with a dropdown of autocomplete address suggestions under the typed street."
+   "caption": "Checkout address field with a dropdown of autocomplete address suggestions under the typed street.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppp2v66dgabdbegf21-sm-2aa158be.webp",
    "position": 80,
-   "caption": "Checkout delivery form with filled name and address, loading shipping options, and an order summary."
+   "caption": "Checkout delivery form with filled name and address, loading shipping options, and an order summary.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": [
+    "Text Field",
+    "Skeleton"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp6ep9gxc1785yr59c-sm-8e8420a7.webp",
    "position": 81,
-   "caption": "Checkout delivery form with a FedEx shipping method selected and updated order total."
+   "caption": "Checkout delivery form with a FedEx shipping method selected and updated order total.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": [
+    "Text Field",
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppqwe36w72st1egzm0-sm-24fd4572.webp",
    "position": 82,
-   "caption": "Payment section with pay now or installments options, empty credit card fields and an order summary."
+   "caption": "Payment section with pay now or installments options, empty credit card fields and an order summary.",
+   "types": [
+    "Checkout",
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppjh4mbcth16z1maas-sm-53336b48.webp",
    "position": 83,
-   "caption": "Payment section with credit card number, expiry and security code filled in beside the order summary."
+   "caption": "Payment section with credit card number, expiry and security code filled in beside the order summary.",
+   "types": [
+    "Checkout",
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp42f903vn9x9086w8-sm-fdfcc644.webp",
    "position": 84,
-   "caption": "Bottom of checkout with marketing opt-ins, suggested add-on products and a Pay now button."
+   "caption": "Bottom of checkout with marketing opt-ins, suggested add-on products and a Pay now button.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Checkout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp60bhwf321nwb4q90-sm-65656116.webp",
    "position": 85,
-   "caption": "Post-purchase upsell offering a discounted coffee bag with a countdown timer after payment confirmation."
+   "caption": "Post-purchase upsell offering a discounted coffee bag with a countdown timer after payment confirmation.",
+   "types": [
+    "Promotions and Rewards",
+    "Timer and Clock"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppkq5a0yq3hkj3ebax-sm-28faa78a.webp",
    "position": 86,
-   "caption": "Order confirmation thank-you page with survey prompt, order details and a dark order summary panel."
+   "caption": "Order confirmation thank-you page with survey prompt, order details and a dark order summary panel.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Banner",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppseyb7drprj3ez7v5-sm-975a20d4.webp",
    "position": 87,
-   "caption": "Order confirmation footer with a refer-a-friend $10 offer form and continue shopping button."
+   "caption": "Order confirmation footer with a refer-a-friend $10 offer form and continue shopping button.",
+   "types": [
+    "Invite and Refer Friends"
+   ],
+   "elements": [
+    "Button",
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppkmh88gcqhb34thp8-sm-ce2dcf6a.webp",
    "position": 88,
-   "caption": "Checkout form with card details, a text offers phone field with Subscribe button, and an order summary."
+   "caption": "Checkout form with card details, a text offers phone field with Subscribe button, and an order summary.",
+   "types": [
+    "Checkout",
+    "Follow and Subscribe"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp7frx5qm2nz2dqab6-sm-6db6db6b.webp",
    "position": 89,
-   "caption": "Checkout with a text offers verification code field and Submit Code button beside the order summary."
+   "caption": "Checkout with a text offers verification code field and Submit Code button beside the order summary.",
+   "types": [
+    "Verification",
+    "Checkout"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppbhdr0cvjqhmnprjr-sm-6ef95601.webp",
    "position": 90,
-   "caption": "Checkout with a four-digit verification code entered for text offers, ready to submit."
+   "caption": "Checkout with a four-digit verification code entered for text offers, ready to submit.",
+   "types": [
+    "Verification",
+    "Checkout"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp6ry6y0kxwaxd1smj-sm-02acb5db.webp",
    "position": 91,
-   "caption": "Checkout showing a green \"You're subscribed!\" message for text offers above recommended products."
+   "caption": "Checkout showing a green \"You're subscribed!\" message for text offers above recommended products.",
+   "types": [
+    "Acknowledgement and Success",
+    "Checkout"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppanrhv1hvaqj0r5d6-sm-43440259.webp",
    "position": 92,
-   "caption": "Checkout with a discount code typed into the order summary field and a highlighted Apply button."
+   "caption": "Checkout with a discount code typed into the order summary field and a highlighted Apply button.",
+   "types": [
+    "Checkout",
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppnjsqnra22kw23m3d-sm-7e53aa6a.webp",
    "position": 93,
-   "caption": "Checkout with a red-outlined discount code field and an error asking for a valid code or gift card."
+   "caption": "Checkout with a red-outlined discount code field and an error asking for a valid code or gift card.",
+   "types": [
+    "Error",
+    "Checkout"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pps2zx1zdgbtgb28sh-sm-c0228b4e.webp",
    "position": 94,
-   "caption": "Order confirmation page with a post-purchase survey asking how you heard about the store, using choice chips."
+   "caption": "Order confirmation page with a post-purchase survey asking how you heard about the store, using choice chips.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppzh07gyj1fhd10pvx-sm-bc590e54.webp",
    "position": 95,
-   "caption": "Post-purchase survey with the Other chip selected and an empty Please specify field below it."
+   "caption": "Post-purchase survey with the Other chip selected and an empty Please specify field below it.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppjjyg3ssnyrzvqbbe-sm-26a446b1.webp",
    "position": 96,
-   "caption": "Post-purchase survey with Other selected and Community typed into the specify field."
+   "caption": "Post-purchase survey with Other selected and Community typed into the specify field.",
+   "types": [
+    "Feedback",
+    "Quiz"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppw3kh5ystf3qc7q36-sm-f53e2da7.webp",
    "position": 97,
-   "caption": "Order confirmation with a survey question asking which new coffee flavor you want, with an empty answer box."
+   "caption": "Order confirmation with a survey question asking which new coffee flavor you want, with an empty answer box.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pptbnp93edtgdpmj95-sm-24fb1c89.webp",
    "position": 98,
-   "caption": "Survey question about new coffee flavors with Mint typed into the answer field."
+   "caption": "Survey question about new coffee flavors with Mint typed into the answer field.",
+   "types": [
+    "Feedback",
+    "Quiz"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppa6a0nwk5smw1pfxb-sm-711e6553.webp",
    "position": 99,
-   "caption": "Survey asking purchase likelihood on a 0 to 10 scale from very unlikely to very likely."
+   "caption": "Survey asking purchase likelihood on a 0 to 10 scale from very unlikely to very likely.",
+   "types": [
+    "Feedback",
+    "Quiz"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp2hk2jx8dd322kpmd-sm-86910507.webp",
    "position": 100,
-   "caption": "Thank-you message confirming the survey response was submitted, above the order details."
+   "caption": "Thank-you message confirming the survey response was submitted, above the order details.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppv1a6mbpfj72whmtb-sm-2f10f35b.webp",
    "position": 101,
-   "caption": "Order confirmation page with a refer-a-friend card, email invite field, referral link and share icons."
+   "caption": "Order confirmation page with a refer-a-friend card, email invite field, referral link and share icons.",
+   "types": [
+    "Invite and Refer Friends"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppej0wm3rw0jvns52p-sm-1c28d287.webp",
    "position": 102,
-   "caption": "Refer-a-friend card on an order confirmation page with an email typed into the invite field."
+   "caption": "Refer-a-friend card on an order confirmation page with an email typed into the invite field.",
+   "types": [
+    "Invite and Refer Friends"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppc05hgd59wwe4h1mw-sm-0a5a2ed7.webp",
    "position": 103,
-   "caption": "Referral card showing a green invite-sent success message below the email field on an order page."
+   "caption": "Referral card showing a green invite-sent success message below the email field on an order page.",
+   "types": [
+    "Acknowledgement and Success",
+    "Invite and Refer Friends"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppqcagw6bbd3dd6ta8-sm-3aaecb93.webp",
    "position": 104,
-   "caption": "Cashback offers page with balance, category filter chips and rows of discounted products by brand."
+   "caption": "Cashback offers page with balance, category filter chips and rows of discounted products by brand.",
+   "types": [
+    "Promotions and Rewards",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppky9ken7tcys9p688-sm-edc4116e.webp",
    "position": 105,
-   "caption": "Cashback offers page with an open menu offering Activity and How it works options."
+   "caption": "Cashback offers page with an open menu offering Activity and How it works options.",
+   "types": [
+    "Action Option",
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppeb7efapb70fv25d0-sm-10106b2a.webp",
    "position": 106,
-   "caption": "Dialog showing empty cashback activity with a $0.00 balance and a link to learn more."
+   "caption": "Dialog showing empty cashback activity with a $0.00 balance and a link to learn more.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp07d8778nmfpb76sd-sm-0de90f1e.webp",
    "position": 107,
-   "caption": "Store offers feed with a dropdown on a brand row offering Visit store, Not interested and Report store."
+   "caption": "Store offers feed with a dropdown on a brand row offering Visit store, Not interested and Report store.",
+   "types": [
+    "Action Option",
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp8krar2ekvdf0gxpj-sm-498b53d4.webp",
    "position": 108,
-   "caption": "Not interested dialog listing reasons for hiding a store, over a dimmed offers feed."
+   "caption": "Not interested dialog listing reasons for hiding a store, over a dimmed offers feed.",
+   "types": [
+    "Feedback",
+    "Select"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppnce91h7sph3xn7dx-sm-e0467450.webp",
    "position": 109,
-   "caption": "Offers feed with the hidden store gone and a toast saying recommendations will improve."
+   "caption": "Offers feed with the hidden store gone and a toast saying recommendations will improve.",
+   "types": [
+    "Acknowledgement and Success",
+    "Promotions and Rewards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppjsv7gstbht4g4gx5-sm-af7266cd.webp",
    "position": 110,
-   "caption": "Exclusive offers feed with category chips and swipeable product rows grouped by store."
+   "caption": "Exclusive offers feed with category chips and swipeable product rows grouped by store.",
+   "types": [
+    "Promotions and Rewards",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp1783ehmzs3ra3rg1-sm-896118e0.webp",
    "position": 111,
-   "caption": "Report store dialog with three reason radio buttons over a dimmed exclusive offers page."
+   "caption": "Report store dialog with three reason radio buttons over a dimmed exclusive offers page.",
+   "types": [
+    "Flag and Report"
+   ],
+   "elements": [
+    "Radio Button",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppzhxknd0vhes4kttg-sm-02daeac9.webp",
    "position": 112,
-   "caption": "Report store dialog with the Other reason selected and the Next button now enabled."
+   "caption": "Report store dialog with the Other reason selected and the Next button now enabled.",
+   "types": [
+    "Select",
+    "Flag and Report"
+   ],
+   "elements": [
+    "Radio Button",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pppxgcs2z0rrh1r8y0-sm-5cf2469f.webp",
    "position": 113,
-   "caption": "Report store dialog with an empty optional Tell us more text box and Back and Report buttons."
+   "caption": "Report store dialog with an empty optional Tell us more text box and Back and Report buttons.",
+   "types": [
+    "Flag and Report"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp7yp3k5hdfdhhm9g8-sm-cd77654e.webp",
    "position": 114,
-   "caption": "Report store dialog with a typed explanation about a similar clothing brand ready to submit."
+   "caption": "Report store dialog with a typed explanation about a similar clothing brand ready to submit.",
+   "types": [
+    "Flag and Report"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp0jyxdr47dndkjz5n-sm-1ac5c55d.webp",
    "position": 115,
-   "caption": "Exclusive store offers page with product carousels and a Report sent toast at the bottom."
+   "caption": "Exclusive store offers page with product carousels and a Report sent toast at the bottom.",
+   "types": [
+    "Acknowledgement and Success",
+    "Promotions and Rewards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp4prxzckkj1mam3yf-sm-63511b2f.webp",
    "position": 116,
-   "caption": "Saved page with followed store logos in a row above a grid of liked product cards."
+   "caption": "Saved page with followed store logos in a row above a grid of liked product cards.",
+   "types": [
+    "Followers and Following"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppxxhfe39hwte1djba-sm-90cc02e5.webp",
    "position": 117,
-   "caption": "Account overview with followed store, latest order card, saved Visa card and a side menu of account sections."
+   "caption": "Account overview with followed store, latest order card, saved Visa card and a side menu of account sections.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppv80cjf51na9ee1hj-sm-0449463c.webp",
    "position": 118,
-   "caption": "Following list of four followed stores, each with a round logo and a verified badge."
+   "caption": "Following list of four followed stores, each with a round logo and a verified badge.",
+   "types": [
+    "Followers and Following"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppatc0t448yan607hw-sm-b086ac08.webp",
    "position": 119,
-   "caption": "Saved products grid with product photos, discount tags, prices and filled heart buttons."
+   "caption": "Saved products grid with product photos, discount tags, prices and filled heart buttons.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pprt67twnnv6pqbtpa-sm-1c307f78.webp",
    "position": 120,
-   "caption": "Empty installments page saying no installments found and purchases on installments will appear here."
+   "caption": "Empty installments page saying no installments found and purchases on installments will appear here.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppcvysqy1g31rr64jb-sm-88972240.webp",
    "position": 121,
-   "caption": "Order history list with a single order card showing store, status, item count, price and date."
+   "caption": "Order history list with a single order card showing store, status, item count, price and date.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppdcfz7ye45enr8z41-sm-e7dbbcc7.webp",
    "position": 122,
-   "caption": "Order details with app download banner and QR code, shipment item, receipt link and store contact card."
+   "caption": "Order details with app download banner and QR code, shipment item, receipt link and store contact card.",
+   "types": [],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pps9zr5kbxbxjz23at-sm-4d23f270.webp",
    "position": 123,
-   "caption": "Order details with an open menu offering mark as delivered, copy order number and delete."
+   "caption": "Order details with an open menu offering mark as delivered, copy order number and delete.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp09m8fm1eysn3vh8f-sm-e2726fd5.webp",
    "position": 124,
-   "caption": "Order details in transit with a FedEx tracking number and an \"Order number copied\" toast at the bottom."
+   "caption": "Order details in transit with a FedEx tracking number and an \"Order number copied\" toast at the bottom.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppnm4mqf7bs8kc4rnw-sm-6c6328e5.webp",
    "position": 125,
-   "caption": "Order receipt dialog with item, subtotal, shipping, tax, total, payment card and shipping address."
+   "caption": "Order receipt dialog with item, subtotal, shipping, tax, total, payment card and shipping address.",
+   "types": [
+    "Billing"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppkwt48b8b1z8ftrnw-sm-3f921eae.webp",
    "position": 126,
-   "caption": "Support page with cards linking to the help center and the privacy policy."
+   "caption": "Support page with cards linking to the help center and the privacy policy.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppatb1pdwe9vkwn1rs-sm-d7fb0662.webp",
    "position": 127,
-   "caption": "Settings overview with a grid of cards for account, addresses, receipts, connections and privacy."
+   "caption": "Settings overview with a grid of cards for account, addresses, receipts, connections and privacy.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Tab",
+    "Tile",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp89bgzkg5fjj34trn-sm-780ac3d9.webp",
    "position": 128,
-   "caption": "Account and login settings with email, phone, name rows, an add passkey card and log out of all devices."
+   "caption": "Account and login settings with email, phone, name rows, an add passkey card and log out of all devices.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp5eeeg5z28nrkp1y6-sm-cd1ce0c2.webp",
    "position": 129,
-   "caption": "Saved addresses list showing one default address with a more menu and an add address button."
+   "caption": "Saved addresses list showing one default address with a more menu and an add address button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppgsepevzjswa1s2s9-sm-6f7a8949.webp",
    "position": 130,
-   "caption": "In-store receipts setting with a toggle to sync a saved Visa card's receipts to order history."
+   "caption": "In-store receipts setting with a toggle to sync a saved Visa card's receipts to order history.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp5k78zw8259pd2xdb-sm-c41ebc38.webp",
    "position": 131,
-   "caption": "Connections page for linking external accounts, with no connected accounts listed."
+   "caption": "Connections page for linking external accounts, with no connected accounts listed.",
+   "types": [
+    "Settings and Preferences",
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppf490w09xckx6pj8s-sm-65093ca9.webp",
    "position": 132,
-   "caption": "Data and privacy settings with a data sharing opt-out link and a delete account button."
+   "caption": "Data and privacy settings with a data sharing opt-out link and a delete account button.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppbs9f3t8ydt4dbk12-sm-d153fe08.webp",
    "position": 133,
-   "caption": "Signed-out page with a sign-in prompt, footer links, QR code and app store download badges."
+   "caption": "Signed-out page with a sign-in prompt, footer links, QR code and app store download badges.",
+   "types": [
+    "Login"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp9ap7ts24qrphxz7q-sm-54a906d8.webp",
    "position": 134,
-   "caption": "Update name dialog with first and last name fields and a disabled save button over account settings."
+   "caption": "Update name dialog with first and last name fields and a disabled save button over account settings.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp8303r6btv7g3shpt-sm-3f9e2ff8.webp",
    "position": 135,
-   "caption": "Update name dialog with an edited first name and an enabled black save button."
+   "caption": "Update name dialog with an edited first name and an enabled black save button.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppw0qykswe8evhdt83-sm-c942b7a1.webp",
    "position": 136,
-   "caption": "Account and login settings showing the updated name, a passkey prompt and a Name saved toast."
+   "caption": "Account and login settings showing the updated name, a passkey prompt and a Name saved toast.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppqws3y273az8z021k-sm-15d14e2a.webp",
    "position": 137,
-   "caption": "Account and login settings listing a newly created Apple Passwords passkey with an add button."
+   "caption": "Account and login settings listing a newly created Apple Passwords passkey with an add button.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppcdtn3tdb58byexxn-sm-5b50a5bf.webp",
    "position": 138,
-   "caption": "Account deletion card listing the data that will be erased, with a red delete button and site footer."
+   "caption": "Account deletion card listing the data that will be erased, with a red delete button and site footer.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppae4ye0x91earfs56-sm-655c54e6.webp",
    "position": 139,
-   "caption": "Account deletion step asking for a six-digit email verification code in empty boxes."
+   "caption": "Account deletion step asking for a six-digit email verification code in empty boxes.",
+   "types": [
+    "Verification",
+    "Delete and Deactivate Account"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppre6zk73mgfh45dfs-sm-b7da11be.webp",
    "position": 140,
-   "caption": "Six-digit email verification code partly filled in to confirm deleting the account."
+   "caption": "Six-digit email verification code partly filled in to confirm deleting the account.",
+   "types": [
+    "Verification",
+    "Delete and Deactivate Account"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppn4w04j5wpet42c2m-sm-0e69aa7a.webp",
    "position": 141,
-   "caption": "Message confirming the deletion request was received and data will be deleted within 30 days."
+   "caption": "Message confirming the deletion request was received and data will be deleted within 30 days.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/pp7mg8svncyz6kyy4c-sm-8f98667f.webp",
    "position": 142,
-   "caption": "Sign-in card with an email field, purple Continue button and a passkey sign-in option."
+   "caption": "Sign-in card with an email field, purple Continue button and a passkey sign-in option.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppd8n3nbxn2kxg5fyk-sm-7e75b4d6.webp",
    "position": 143,
-   "caption": "Sign-in card with a filled, focused email field and a password manager key icon."
+   "caption": "Sign-in card with a filled, focused email field and a password manager key icon.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppw4h46appjwcynmch-sm-54c7cf35.webp",
    "position": 144,
-   "caption": "Six-digit code entry boxes for a code sent to a phone, with passkey and email code options."
+   "caption": "Six-digit code entry boxes for a code sent to a phone, with passkey and email code options.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppyg4bf9etn1qe2g54-sm-6e14d99a.webp",
    "position": 145,
-   "caption": "Verification code boxes filled with six digits and a link to try another way."
+   "caption": "Verification code boxes filled with six digits and a link to try another way.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppys661jjvg6gz58xh-sm-042cddc1.webp",
    "position": 146,
-   "caption": "Signing-in message under a purple initials avatar in a centered card."
+   "caption": "Signing-in message under a purple initials avatar in a centered card.",
+   "types": [
+    "Login",
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6AZ4G1AEDBR3HQ96X6AGWA3/ppm24mpskr1v6bgztk-sm-bcf75b85.webp",
    "position": 147,
-   "caption": "Settings page with cards for account and login, connections, and data and privacy, plus a sign-out button."
+   "caption": "Settings page with cards for account and login, connections, and data and privacy, plus a sign-out button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Card"
+   ]
   }
  ]
 }

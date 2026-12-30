@@ -14,802 +14,1675 @@
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppekxd4fw3eh3n0880-lg-af046831.webp",
    "position": 1,
-   "caption": "Splash with a frosted app logo tile centred on a soft purple and blue gradient background."
+   "caption": "Splash with a frosted app logo tile centred on a soft purple and blue gradient background.",
+   "types": [],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pph9jp36bkq1r93b8a-lg-1d7c4211.webp",
    "position": 2,
-   "caption": "Welcome page with a logo, an AI cosmetologist tagline, email sign-in and no-account buttons over a gradient."
+   "caption": "Welcome page with a logo, an AI cosmetologist tagline, email sign-in and no-account buttons over a gradient.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp5ycj6erxt5c551qe-lg-78f10e87.webp",
    "position": 3,
-   "caption": "Email entry page with an empty email field, a disabled Continue button and a support email above the keyboard."
+   "caption": "Email entry page with an empty email field, a disabled Continue button and a support email above the keyboard.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppb0zc3jtpgvn1ppth-lg-6e3785c1.webp",
    "position": 4,
-   "caption": "Email entry page with a typed, blurred email address and an active purple Continue button."
+   "caption": "Email entry page with a typed, blurred email address and an active purple Continue button.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppcz98bgt1jvk4r0rp-lg-94f0e4f8.webp",
    "position": 5,
-   "caption": "Email entry page with a spinner beside the typed email while the address is being checked."
+   "caption": "Email entry page with a spinner beside the typed email while the address is being checked.",
+   "types": [
+    "Login",
+    "Loading"
+   ],
+   "elements": [
+    "Text Field",
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppb4gfwnt4gf42wc96-lg-b6714675.webp",
    "position": 6,
-   "caption": "Email code entry with an empty verification field, a resend timer and a number pad."
+   "caption": "Email code entry with an empty verification field, a resend timer and a number pad.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppr1623anty47282ce-lg-0f84b9e0.webp",
    "position": 7,
-   "caption": "Email code entry with a six-digit code typed in, a resend countdown and an active Continue button."
+   "caption": "Email code entry with a six-digit code typed in, a resend countdown and an active Continue button.",
+   "types": [
+    "Verification",
+    "Timer and Clock"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppfqfswn0ew0q2k63t-lg-2a9d4d11.webp",
    "position": 8,
-   "caption": "Welcome page with a logo, tagline and a spinner in the lower button as sign-in finishes."
+   "caption": "Welcome page with a logo, tagline and a spinner in the lower button as sign-in finishes.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppat25w523nqad1sjs-lg-bba63195.webp",
    "position": 9,
-   "caption": "Smiling 3D mascot face greeting the user with an intro message about boosting skincare results."
+   "caption": "Smiling 3D mascot face greeting the user with an intro message about boosting skincare results.",
+   "types": [
+    "Guided Tour and Tutorial"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppry70609fbbaye28d-lg-fd6c6d87.webp",
    "position": 10,
-   "caption": "Age question from a smiling mascot with five rounded age range options to pick from."
+   "caption": "Age question from a smiling mascot with five rounded age range options to pick from.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppadmmdt027p2zw2d2-lg-ffd8c79a.webp",
    "position": 11,
-   "caption": "Age question with the 25 to 34 option highlighted by a pink outline."
+   "caption": "Age question with the 25 to 34 option highlighted by a pink outline.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppm42vw5g1exs33jbe-lg-1854cb18.webp",
    "position": 12,
-   "caption": "Skin sensitivity question with sensitive and non-sensitive option cards with icons."
+   "caption": "Skin sensitivity question with sensitive and non-sensitive option cards with icons.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppnd1j7bktkhr84adw-lg-a3a32cb8.webp",
    "position": 13,
-   "caption": "Encouraging message from a 3D smiling mascot with a Let's start button."
+   "caption": "Encouraging message from a 3D smiling mascot with a Let's start button.",
+   "types": [
+    "Acknowledgement and Success",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppk0trr8f17dmak0ep-lg-881459ba.webp",
    "position": 14,
-   "caption": "Multi-select list of skin concerns with icons and empty check circles; Next button disabled."
+   "caption": "Multi-select list of skin concerns with icons and empty check circles; Next button disabled.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppzx7m11eqzh517a1t-lg-4f250caf.webp",
    "position": 15,
-   "caption": "Skin concerns list with Pimples or acne checked in pink and the Next button now active."
+   "caption": "Skin concerns list with Pimples or acne checked in pink and the Next button now active.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppte7hyn3qbtnf5yat-lg-80818268.webp",
    "position": 16,
-   "caption": "Scrolled skin concerns list with icons for puffy eyes, dryness and more, Dark circles checked."
+   "caption": "Scrolled skin concerns list with icons for puffy eyes, dryness and more, Dark circles checked.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pphb6rhppehpxerv57-lg-504eb2f7.webp",
    "position": 17,
-   "caption": "Skincare budget question with four price tier options, each with a colored icon and short note."
+   "caption": "Skincare budget question with four price tier options, each with a colored icon and short note.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppt501d1t6x2nbzjqn-lg-553c4230.webp",
    "position": 18,
-   "caption": "Skin questionnaire asking about chronic conditions, with selectable tiles for rosacea, eczema and psoriasis."
+   "caption": "Skin questionnaire asking about chronic conditions, with selectable tiles for rosacea, eczema and psoriasis.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp1x7x64rx6pr6ety1-lg-4bc250b3.webp",
    "position": 19,
-   "caption": "Chronic skin conditions question with \"No, I don't\" selected and an active Continue button."
+   "caption": "Chronic skin conditions question with \"No, I don't\" selected and an active Continue button.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppcwd7yga74mqawm4e-lg-c33ea87a.webp",
    "position": 20,
-   "caption": "Question asking whether to add a Korean skincare routine to the plan, with a photo and Yes or Not Now."
+   "caption": "Question asking whether to add a Korean skincare routine to the plan, with a photo and Yes or Not Now.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppwzz17gndz6es1pth-sm-7c3de72c.webp",
    "position": 21,
-   "caption": "Notification permission prompt with a phone lock screen mockup showing a skincare reminder."
+   "caption": "Notification permission prompt with a phone lock screen mockup showing a skincare reminder.",
+   "types": [
+    "Permission",
+    "Notifications"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp0tmx7s2c777pbg5s-sm-4a5e4db9.webp",
    "position": 22,
-   "caption": "Face scanner intro with a face photo labeled with wrinkles, pigmentation and oily skin callouts."
+   "caption": "Face scanner intro with a face photo labeled with wrinkles, pigmentation and oily skin callouts.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp1pvas6s2375z4q3d-sm-06460a1c.webp",
    "position": 23,
-   "caption": "Face scan tip card over a selfie camera view telling the user to find an area with good lighting."
+   "caption": "Face scan tip card over a selfie camera view telling the user to find an area with good lighting.",
+   "types": [
+    "Guided Tour and Tutorial"
+   ],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppwmqqrvyysz75gg3p-sm-8cf7e06b.webp",
    "position": 24,
-   "caption": "Face scan tip card over a camera view advising removing glasses and makeup for best results."
+   "caption": "Face scan tip card over a camera view advising removing glasses and makeup for best results.",
+   "types": [
+    "Guided Tour and Tutorial"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pph4x2v0sscpj68fch-sm-e1939627.webp",
    "position": 25,
-   "caption": "Plain white prompt asking to allow camera and photo gallery access to scan skin, with a Continue button."
+   "caption": "Plain white prompt asking to allow camera and photo gallery access to scan skin, with a Continue button.",
+   "types": [
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp5xyz47rapd42ebc9-sm-25d2f933.webp",
    "position": 26,
-   "caption": "Dark face scanner view with a lighting OK indicator, help and close buttons, and a glowing Start button."
+   "caption": "Dark face scanner view with a lighting OK indicator, help and close buttons, and a glowing Start button.",
+   "types": [],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppdr1dyj04y7xh70mn-sm-7d804dc0.webp",
    "position": 27,
-   "caption": "Face scanner with an oval ring partly filled green, prompting the user to move their head slowly."
+   "caption": "Face scanner with an oval ring partly filled green, prompting the user to move their head slowly.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator",
+    "Coach Marks"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppvzcgbdjv37prwjgq-sm-4d7980e0.webp",
    "position": 28,
-   "caption": "Face scanner with the oval progress ring fully filled in green as the head scan completes."
+   "caption": "Face scanner with the oval progress ring fully filled in green as the head scan completes.",
+   "types": [],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppa077jawc0r5t0qea-sm-6b2a749e.webp",
    "position": 29,
-   "caption": "Sheet over a blurred camera asking to allow photo processing for algorithm training, with two choices."
+   "caption": "Sheet over a blurred camera asking to allow photo processing for algorithm training, with two choices.",
+   "types": [
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppcmxnbnj4250nvmyz-sm-5192ab94.webp",
    "position": 30,
-   "caption": "Black loading view with two progress bars for analysing scan results and building a scan report."
+   "caption": "Black loading view with two progress bars for analysing scan results and building a scan report.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp88gh3acmqqg24s0w-sm-4aa550e9.webp",
    "position": 31,
-   "caption": "Dark loading view with two checked progress bars for analysing scan results and building a skin report."
+   "caption": "Dark loading view with two checked progress bars for analysing scan results and building a skin report.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppwx0q358dqsth1mk1-sm-fe2b83ae.webp",
    "position": 32,
-   "caption": "Skin analysis results with filter chips for wrinkles and freckles above a card on post-acne spots on cheeks."
+   "caption": "Skin analysis results with filter chips for wrinkles and freckles above a card on post-acne spots on cheeks.",
+   "types": [
+    "Progress"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp49b2fqhaeyg351kc-sm-13cfbe41.webp",
    "position": 33,
-   "caption": "Skin analysis report listing face-area concerns with cropped face photos above filter chips for skin issues."
+   "caption": "Skin analysis report listing face-area concerns with cropped face photos above filter chips for skin issues.",
+   "types": [
+    "Progress"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppk52pzseezs2s6fsx-sm-456c93fe.webp",
    "position": 34,
-   "caption": "Skin analysis report scrolled to skin strength cards and a skin profile summary of goal and skin type."
+   "caption": "Skin analysis report scrolled to skin strength cards and a skin profile summary of goal and skin type.",
+   "types": [
+    "Progress"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppy6egp3dm21jyayek-sm-76d46c89.webp",
    "position": 35,
-   "caption": "Skin strengths carousel swiped to a balanced hydration card above the skin profile summary."
+   "caption": "Skin strengths carousel swiped to a balanced hydration card above the skin profile summary.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppa4evjr640zvdngza-sm-f378d118.webp",
    "position": 36,
-   "caption": "Main goal validation card with face crops, an alignment badge and a scale from not present to aligns."
+   "caption": "Main goal validation card with face crops, an alignment badge and a scale from not present to aligns.",
+   "types": [
+    "Goal and Task",
+    "Charts",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pppbrs6f28rxsr0vwh-sm-4258d4aa.webp",
    "position": 37,
-   "caption": "Numbered skincare recommendations for post-acne spots covering cleansing, treatment, hydration and SPF."
+   "caption": "Numbered skincare recommendations for post-acne spots covering cleansing, treatment, hydration and SPF.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppa2zg3xmsvy2f3vrz-sm-b4d38917.webp",
    "position": 38,
-   "caption": "Generate routine card with product thumbnails and a message from the AI skincare assistant summarizing the report."
+   "caption": "Generate routine card with product thumbnails and a message from the AI skincare assistant summarizing the report.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp01zmkvvhgq209jdh-sm-2ca28ccc.webp",
    "position": 39,
-   "caption": "Blank light gray page with a small centered loading spinner."
+   "caption": "Blank light gray page with a small centered loading spinner.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppdcqgynzgqfzdxyy5-sm-5782a582.webp",
    "position": 40,
-   "caption": "Dark starry loading page showing a large product count while the skincare program is tailored."
+   "caption": "Dark starry loading page showing a large product count while the skincare program is tailored.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppznqezjteeb8v77ka-sm-2d8f4a7a.webp",
    "position": 41,
-   "caption": "Personalized skincare program reveal with a large number of matched products on a gradient background."
+   "caption": "Personalized skincare program reveal with a large number of matched products on a gradient background.",
+   "types": [
+    "Account Setup",
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp8b2b7vgg2jyvf3hf-sm-869fd451.webp",
    "position": 42,
-   "caption": "Commitment prompt with a slide-to-commit control and a cited research card below."
+   "caption": "Commitment prompt with a slide-to-commit control and a cited research card below.",
+   "types": [
+    "Account Setup",
+    "Confirmation"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp436gvv7wgtxba06q-sm-d4ff59ad.webp",
    "position": 43,
-   "caption": "Completed slide-to-commit control with a celebratory message and falling confetti."
+   "caption": "Completed slide-to-commit control with a celebratory message and falling confetti.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppnwk22jm39ewvyc3h-sm-5048d55f.webp",
    "position": 44,
-   "caption": "Premium paywall with before and after photos, a free trial toggle and weekly or yearly plans."
+   "caption": "Premium paywall with before and after photos, a free trial toggle and weekly or yearly plans.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Radio Button",
+    "Switch",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppkfrtksxd21wqjsse-sm-d78780bf.webp",
    "position": 45,
-   "caption": "Personalized skincare routine with morning, evening and weekly tabs and a recommended cleanser product."
+   "caption": "Personalized skincare routine with morning, evening and weekly tabs and a recommended cleanser product.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppdsw3yqgkmcs3qmh2-sm-39266fc8.webp",
    "position": 46,
-   "caption": "Feedback request sheet with a support agent photo, personal note, signature and two buttons."
+   "caption": "Feedback request sheet with a support agent photo, personal note, signature and two buttons.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppj9hhbqd9baycezeb-sm-5c88363d.webp",
    "position": 47,
-   "caption": "Daily home with a greeting, day selector and checklist of first steps and daily plan tasks."
+   "caption": "Daily home with a greeting, day selector and checklist of first steps and daily plan tasks.",
+   "types": [
+    "Goal and Task",
+    "Home"
+   ],
+   "elements": [
+    "Checkbox",
+    "Divider",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppz68ajtm3astr5yxr-sm-dbbe12b3.webp",
    "position": 48,
-   "caption": "Premium paywall with before-and-after photos, free trial toggle, and weekly or yearly plan options."
+   "caption": "Premium paywall with before-and-after photos, free trial toggle, and weekly or yearly plan options.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp62pajy95pxph4w6b-sm-aeb342bb.webp",
    "position": 49,
-   "caption": "Premium paywall with free trial switched on, showing 3-day trial plans and a start trial button."
+   "caption": "Premium paywall with free trial switched on, showing 3-day trial plans and a start trial button.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Radio Button",
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppz0979n7rwmepn72r-sm-79f26e13.webp",
    "position": 50,
-   "caption": "Loading spinner over a blurred premium paywall while the trial purchase processes."
+   "caption": "Loading spinner over a blurred premium paywall while the trial purchase processes.",
+   "types": [
+    "Loading",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppe20xm83h1gwbc1r3-sm-5d8e8038.webp",
    "position": 51,
-   "caption": "AI skincare assistant start page with a smiling avatar, suggested prompt bubbles, chat history and New Chat button."
+   "caption": "AI skincare assistant start page with a smiling avatar, suggested prompt bubbles, chat history and New Chat button.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Date and Time"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppkt3e1s26j6wc5y2z-sm-fa4aec52.webp",
    "position": 52,
-   "caption": "Empty AI chat with suggested skincare question bubbles and a message field above the keyboard."
+   "caption": "Empty AI chat with suggested skincare question bubbles and a message field above the keyboard.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppzjh6ypeht124ptey-sm-bb85c66d.webp",
    "position": 53,
-   "caption": "AI chat with a typed breakout question in the message field and an active send button."
+   "caption": "AI chat with a typed breakout question in the message field and an active send button.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppmzsd7wpzf0ypky0n-sm-c2a8e572.webp",
    "position": 54,
-   "caption": "Sent question bubble in an AI chat with a typing indicator while the assistant composes a reply."
+   "caption": "Sent question bubble in an AI chat with a typing indicator while the assistant composes a reply.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp9gb1fqdrqwrzy0ts-sm-99fae1d6.webp",
    "position": 55,
-   "caption": "AI assistant reply recommending skincare products for a breakout under the user's question bubble."
+   "caption": "AI assistant reply recommending skincare products for a breakout under the user's question bubble.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp1zpmpcvd8q3shf98-sm-3a7faeed.webp",
    "position": 56,
-   "caption": "End of an AI skincare answer followed by suggested follow-up question bubbles and a message field."
+   "caption": "End of an AI skincare answer followed by suggested follow-up question bubbles and a message field.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppyhd60djhem32vypr-sm-399396b4.webp",
    "position": 57,
-   "caption": "Full list of suggested skincare chat prompts over a blurred background with a close button."
+   "caption": "Full list of suggested skincare chat prompts over a blurred background with a close button.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp9ka06d36kyb1q680-sm-d1fbd6ca.webp",
    "position": 58,
-   "caption": "AI chat reply long-pressed, with a context menu offering Copy Text, Add to Saved and Share."
+   "caption": "AI chat reply long-pressed, with a context menu offering Copy Text, Add to Saved and Share.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppxq33es4jzm4c5vmh-sm-24ce66e9.webp",
    "position": 59,
-   "caption": "AI skincare assistant chat with a bookmarked reply and a question input field at the bottom."
+   "caption": "AI skincare assistant chat with a bookmarked reply and a question input field at the bottom.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp7np0r8h8e89pf8f8-sm-6b84ebd8.webp",
    "position": 60,
-   "caption": "Overlay to start a new scan with Face and Cosmetics & Food cards showing remaining free scans."
+   "caption": "Overlay to start a new scan with Face and Cosmetics & Food cards showing remaining free scans.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Tile",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppjxb60kgsmh469sr0-sm-7be63139.webp",
    "position": 61,
-   "caption": "New scan picker overlay with Face and Cosmetics & Food options and a close button."
+   "caption": "New scan picker overlay with Face and Cosmetics & Food options and a close button.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": [
+    "Tile",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppnjyzab7ab9p7we86-sm-847f84cb.webp",
    "position": 62,
-   "caption": "Product scan tip showing a hand holding a cleanser in a camera frame, step one card and Next button."
+   "caption": "Product scan tip showing a hand holding a cleanser in a camera frame, step one card and Next button.",
+   "types": [
+    "Guided Tour and Tutorial"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp1vfk12955svj8kq9-sm-5d81612f.webp",
    "position": 63,
-   "caption": "Second tutorial tip suggesting uploading a product photo from the gallery, with a Got it button."
+   "caption": "Second tutorial tip suggesting uploading a product photo from the gallery, with a Got it button.",
+   "types": [
+    "Guided Tour and Tutorial"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppfdeh3kb65rm65vd2-sm-988f0a8a.webp",
    "position": 64,
-   "caption": "Camera viewfinder with scan frame corners, shutter button, gallery picker and remaining scans count."
+   "caption": "Camera viewfinder with scan frame corners, shutter button, gallery picker and remaining scans count.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppaznjhq928qyvq3gv-sm-b8ef76fd.webp",
    "position": 65,
-   "caption": "Captured product photo with a scanning line animation and a processing the image message."
+   "caption": "Captured product photo with a scanning line animation and a processing the image message.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppsmhnawaasdyw8p65-sm-5a580ee3.webp",
    "position": 66,
-   "caption": "Scanned skincare product result with an 80% fit score, ratings, Amazon price and action buttons."
+   "caption": "Scanned skincare product result with an 80% fit score, ratings, Amazon price and action buttons.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppwp9cz0dwhca3saej-sm-a950c2ab.webp",
    "position": 67,
-   "caption": "Report form asking what's wrong with the scanned product, with a list of radio-button reasons."
+   "caption": "Report form asking what's wrong with the scanned product, with a list of radio-button reasons.",
+   "types": [
+    "Feedback",
+    "Flag and Report"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppx1ak64b8j5tszamj-sm-cb30d610.webp",
    "position": 68,
-   "caption": "Scrolled list of report reasons including shops and prices and other, with a disabled Next button."
+   "caption": "Scrolled list of report reasons including shops and prices and other, with a disabled Next button.",
+   "types": [
+    "Feedback",
+    "Flag and Report"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppynfa3frvt5ydnaw7-sm-6d2c2e3c.webp",
    "position": 69,
-   "caption": "Report reason list with Other selected by a pink check and an active blue Next button."
+   "caption": "Report reason list with Other selected by a pink check and an active blue Next button.",
+   "types": [
+    "Select",
+    "Flag and Report"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppbw8fx0en95xetr1s-sm-ee118b9f.webp",
    "position": 70,
-   "caption": "Empty text box asking what's wrong with the product, with a Skip link and keyboard open."
+   "caption": "Empty text box asking what's wrong with the product, with a Skip link and keyboard open.",
+   "types": [
+    "Feedback",
+    "Flag and Report"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp91necrwvxys5992d-sm-a4f8a699.webp",
    "position": 71,
-   "caption": "Feedback text box filled with a short note, a smiling mascot and an active Next button above the keyboard."
+   "caption": "Feedback text box filled with a short note, a smiling mascot and an active Next button above the keyboard.",
+   "types": [
+    "Feedback",
+    "Flag and Report"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppsmhnawaasdyw8p65-sm-5a580ee3.webp",
    "position": 72,
-   "caption": "Scanned skincare product page with an 80% fit score, ratings, an Amazon price and a Wrong? report button."
+   "caption": "Scanned skincare product page with an 80% fit score, ratings, an Amazon price and a Wrong? report button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp9r8xgqs7tv3amngp-sm-edefb496.webp",
    "position": 73,
-   "caption": "Daily skincare home with a day selector, first-steps checklist and morning and evening routine tasks."
+   "caption": "Daily skincare home with a day selector, first-steps checklist and morning and evening routine tasks.",
+   "types": [
+    "Goal and Task",
+    "Home"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppnejrae81hdcn3cr0-sm-5080a7ff.webp",
    "position": 74,
-   "caption": "Evening home view with day 1 marked complete and the daily plan tasks checked off."
+   "caption": "Evening home view with day 1 marked complete and the daily plan tasks checked off.",
+   "types": [
+    "Goal and Task",
+    "Home"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppgfkkpf1fa40v2ap0-sm-59598670.webp",
    "position": 75,
-   "caption": "Completed routine tasks, a skin diary mood picker with face icons and recommended routine products."
+   "caption": "Completed routine tasks, a skin diary mood picker with face icons and recommended routine products.",
+   "types": [
+    "Home",
+    "Quiz"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppdntrn01nbvcz4pcn-sm-5619aa43.webp",
    "position": 76,
-   "caption": "Recommended skincare products in a horizontal card row with fit scores and Amazon price buttons."
+   "caption": "Recommended skincare products in a horizontal card row with fit scores and Amazon price buttons.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Home"
+   ],
+   "elements": [
+    "Badge",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppqamsy9395zkw5n6d-sm-7552e1ba.webp",
    "position": 77,
-   "caption": "Suggested questions for an AI cosmetologist, an ask field and a blurred daily affirmation to reveal."
+   "caption": "Suggested questions for an AI cosmetologist, an ask field and a blurred daily affirmation to reveal.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppsmf3n502771sv1q3-sm-849cf02e.webp",
    "position": 78,
-   "caption": "Guided morning routine video with a woman cleansing, step cards and playback controls."
+   "caption": "Guided morning routine video with a woman cleansing, step cards and playback controls.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": [
+    "Animation and Video"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppprhqsmr3333zkh5w-sm-909b6df8.webp",
    "position": 79,
-   "caption": "Routine video on step 2, toner, with a step card row, scrubber and play controls."
+   "caption": "Routine video on step 2, toner, with a step card row, scrubber and play controls.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": [
+    "Animation and Video"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp3wc1wx98t7491qwm-sm-4adc5d2b.webp",
    "position": 80,
-   "caption": "Loading transition for routine step 3, face serum, over a blurred gradient with player controls."
+   "caption": "Loading transition for routine step 3, face serum, over a blurred gradient with player controls.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppcct76k8bwst7y5qm-sm-19011655.webp",
    "position": 81,
-   "caption": "Skin diary entry with an empty photo placeholder, skin feeling rating and morning and evening routine chips."
+   "caption": "Skin diary entry with an empty photo placeholder, skin feeling rating and morning and evening routine chips.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp1n9pnb5nnnrmcxdr-sm-8832610b.webp",
    "position": 82,
-   "caption": "Skin diary entry with an attached selfie photo, skin feeling Good and routine step chips to tick off."
+   "caption": "Skin diary entry with an attached selfie photo, skin feeling Good and routine step chips to tick off.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pprm33wp7mprf0zgmx-sm-22f0d428.webp",
    "position": 83,
-   "caption": "Skin diary with morning routine chips animating away as steps are marked done, beside an attached photo."
+   "caption": "Skin diary with morning routine chips animating away as steps are marked done, beside an attached photo.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppfj66zrzkynj4ggrv-sm-0db5d0b9.webp",
    "position": 84,
-   "caption": "Skin diary questions about period, supplements, sleep and activity with choice chips and sliders."
+   "caption": "Skin diary questions about period, supplements, sleep and activity with choice chips and sliders.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppzxyk659ywby2mesv-sm-5e9bb043.webp",
    "position": 85,
-   "caption": "Supplements question expanded into an empty text box with the keyboard open in a skin diary."
+   "caption": "Supplements question expanded into an empty text box with the keyboard open in a skin diary.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp1w2kdpsdfjc1tm9j-sm-28346f93.webp",
    "position": 86,
-   "caption": "Supplements text box filled with \"vitamin D\" and the keyboard open in a skin diary."
+   "caption": "Supplements text box filled with \"vitamin D\" and the keyboard open in a skin diary.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp9qn38a90758jzpbe-sm-4e67ef25.webp",
    "position": 87,
-   "caption": "Sliders for sleep, physical activity and sun exposure plus other factor chips in a skin diary."
+   "caption": "Sliders for sleep, physical activity and sun exposure plus other factor chips in a skin diary.",
+   "types": [
+    "Goal and Task",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp968ym22yjvajbtsm-sm-a6646032.webp",
    "position": 88,
-   "caption": "Sleep slider moved to Great with a smiling emoji bubble above it, among other skin diary questions."
+   "caption": "Sleep slider moved to Great with a smiling emoji bubble above it, among other skin diary questions.",
+   "types": [
+    "Goal and Task",
+    "Select"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp8jzpk48rpsctxjjf-sm-ccb5abc5.webp",
    "position": 89,
-   "caption": "Skin diary questions on sleep, activity and sun exposure answered with emoji sliders."
+   "caption": "Skin diary questions on sleep, activity and sun exposure answered with emoji sliders.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppy4xhee4j8zf49vd3-sm-c45c0878.webp",
    "position": 90,
-   "caption": "Skin diary with lifestyle factor chips, a water glass counter and an empty note field."
+   "caption": "Skin diary with lifestyle factor chips, a water glass counter and an empty note field.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppm8v22yetyd7qqvq7-sm-47d76ba4.webp",
    "position": 91,
-   "caption": "Skin diary water counter raised to 4 of 8 glasses, with factor chips and a note field."
+   "caption": "Skin diary water counter raised to 4 of 8 glasses, with factor chips and a note field.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppf42w8ss44mrgn2tb-sm-2753bcdb.webp",
    "position": 92,
-   "caption": "Skin diary scrolled to the note field below factor chips and the water counter."
+   "caption": "Skin diary scrolled to the note field below factor chips and the water counter.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppt7e703f205cdtyg9-sm-96019753.webp",
    "position": 93,
-   "caption": "Skin diary with a typed note about hydrated skin above the Complete button."
+   "caption": "Skin diary with a typed note about hydrated skin above the Complete button.",
+   "types": [
+    "Goal and Task"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppms0mmws39pk5ttqk-sm-76038bdf.webp",
    "position": 94,
-   "caption": "AI assistant reply with skincare advice, suggested question bubbles and a message field."
+   "caption": "AI assistant reply with skincare advice, suggested question bubbles and a message field.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppx1kjztnza3c7prez-sm-edf69bf7.webp",
    "position": 95,
-   "caption": "Daily plan with checked routines and confetti, a skin mood picker and product cards."
+   "caption": "Daily plan with checked routines and confetti, a skin mood picker and product cards.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp2f8t4h4pnpnmpxp7-sm-0b644015.webp",
    "position": 96,
-   "caption": "Daily plan with all routines and the skin diary checked off above recommended product cards."
+   "caption": "Daily plan with all routines and the skin diary checked off above recommended product cards.",
+   "types": [
+    "Goal and Task",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppcnkmgrjy5xdbfykf-sm-bc412fe0.webp",
    "position": 97,
-   "caption": "Home feed with AI cosmetologist question chips and a daily affirmation card on a soft purple gradient."
+   "caption": "Home feed with AI cosmetologist question chips and a daily affirmation card on a soft purple gradient.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppqp1hfmjgxbm20ef8-sm-f2ea4664.webp",
    "position": 98,
-   "caption": "Share affirmation sheet with a gradient quote card and options for Stories, Post, Copy Text and Save."
+   "caption": "Share affirmation sheet with a gradient quote card and options for Stories, Post, Copy Text and Save.",
+   "types": [
+    "Share"
+   ],
+   "elements": [
+    "Button",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp86770sbnq8w4ajgx-sm-70514371.webp",
    "position": 99,
-   "caption": "Share affirmation sheet with the copy option changed to a Copied! confirmation label."
+   "caption": "Share affirmation sheet with the copy option changed to a Copied! confirmation label.",
+   "types": [
+    "Acknowledgement and Success",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppcgb9wq45q1jaqf7n-sm-ff3683f7.webp",
    "position": 100,
-   "caption": "Gift card offer for a one-week premium membership with a 3D gift box and a Send gift card button."
+   "caption": "Gift card offer for a one-week premium membership with a 3D gift box and a Send gift card button.",
+   "types": [
+    "Promotions and Rewards",
+    "Invite and Refer Friends"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppekcneast1pnrvyzx-sm-9b3c12a2.webp",
    "position": 101,
-   "caption": "Products tab with a cosmetics search bar, shelf shortcuts and swipeable product cards with fit scores."
+   "caption": "Products tab with a cosmetics search bar, shelf shortcuts and swipeable product cards with fit scores.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Search Bar",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp5hr99pnj6e1ybycr-sm-b80a5b4a.webp",
    "position": 102,
-   "caption": "Products tab scrolled sideways to Recent Scans, above a carousel of recommended acne spot patches."
+   "caption": "Products tab scrolled sideways to Recent Scans, above a carousel of recommended acne spot patches.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppbad1695fnpf013eq-sm-57a7f56d.webp",
    "position": 103,
-   "caption": "Recommended skincare product cards with fit percentages and Amazon price buttons in horizontal rows."
+   "caption": "Recommended skincare product cards with fit percentages and Amazon price buttons in horizontal rows.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppepsjwgwz6q64dfqg-sm-10f10704.webp",
    "position": 104,
-   "caption": "Hydrating serum recommendations shown as product cards with fit scores and Amazon prices."
+   "caption": "Hydrating serum recommendations shown as product cards with fit scores and Amazon prices.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp66kb3bqj44vx9jcd-sm-52199284.webp",
    "position": 105,
-   "caption": "Cosmetics search field with a list of popular product searches, heart icons and an open keyboard."
+   "caption": "Cosmetics search field with a list of popular product searches, heart icons and an open keyboard.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pprqkgp9gjhk9106vw-sm-ac460fad.webp",
    "position": 106,
-   "caption": "Search results for a typed brand name listing skincare products with thumbnails and heart icons."
+   "caption": "Search results for a typed brand name listing skincare products with thumbnails and heart icons.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppgzs01wqrhwp1gwkd-sm-4996655d.webp",
    "position": 107,
-   "caption": "Scrolled list of brand search results showing skincare products with thumbnails and heart icons."
+   "caption": "Scrolled list of brand search results showing skincare products with thumbnails and heart icons.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Card",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppb8krtjgrm7xx00h1-sm-d32824ed.webp",
    "position": 108,
-   "caption": "Product sheet loading with grey placeholder shapes for an image, title and score cards."
+   "caption": "Product sheet loading with grey placeholder shapes for an image, title and score cards.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Skeleton"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppdwr564a2qrsfgn8e-sm-4bd6635b.webp",
    "position": 109,
-   "caption": "Moisturizer details with a product photo, a 67% fit score, skin fit ratings and an Amazon buy price."
+   "caption": "Moisturizer details with a product photo, a 67% fit score, skin fit ratings and an Amazon buy price.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp3raqrdfzwcnn499a-sm-c2afc60b.webp",
    "position": 110,
-   "caption": "Personalized skincare routine with morning, evening and weekly tabs and a recommended cleanser card."
+   "caption": "Personalized skincare routine with morning, evening and weekly tabs and a recommended cleanser card.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Accordion",
+    "Tab",
+    "Banner",
+    "Divider",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp5k3b844ze1t4svz4-sm-1a6c11ec.webp",
    "position": 111,
-   "caption": "Expanded routine formula panel listing skin goal, age, skin type, price range and concerns."
+   "caption": "Expanded routine formula panel listing skin goal, age, skin type, price range and concerns.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Accordion",
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp197vxe5ebhjjdv55-sm-2c3b7760.webp",
    "position": 112,
-   "caption": "Morning routine step for a moisturizer with fit score, verification badge and reason it was picked."
+   "caption": "Morning routine step for a moisturizer with fit score, verification badge and reason it was picked.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppw5pmebc5g3x96fxs-sm-162f3f0c.webp",
    "position": 113,
-   "caption": "Routine scrolled into the evening section showing a pre-cleanser oil with fit and verified badges."
+   "caption": "Routine scrolled into the evening section showing a pre-cleanser oil with fit and verified badges.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp01hmwvrfbykxwnrk-sm-a9e33268.webp",
    "position": 114,
-   "caption": "Buy routine page with Essential, Advanced and All Extra tiers and selectable pre-cleanser products."
+   "caption": "Buy routine page with Essential, Advanced and All Extra tiers and selectable pre-cleanser products.",
+   "types": [
+    "Select",
+    "Cart and Bag"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppg9cabs0whjj8wec0-sm-b1156d42.webp",
    "position": 115,
-   "caption": "Essential routine tier with a sunscreen step offering three product options to choose from."
+   "caption": "Essential routine tier with a sunscreen step offering three product options to choose from.",
+   "types": [
+    "Select",
+    "Cart and Bag"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppeezwt0z906ats3v8-sm-9e1a1990.webp",
    "position": 116,
-   "caption": "Skincare shelf tab listing one saved cleanser with its fit score and a cart icon."
+   "caption": "Skincare shelf tab listing one saved cleanser with its fit score and a cart icon.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp1h2tc88awwex0s2v-sm-cf688d50.webp",
    "position": 117,
-   "caption": "Scans tab listing a previously scanned balm with its fit score and time scanned."
+   "caption": "Scans tab listing a previously scanned balm with its fit score and time scanned.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppmak1yat8nwvsv2zb-sm-0cae7dd9.webp",
    "position": 118,
-   "caption": "Sunscreen moisturizer detail sheet with product photo, 87% skin fit score, ratings and Amazon price."
+   "caption": "Sunscreen moisturizer detail sheet with product photo, 87% skin fit score, ratings and Amazon price.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppjdajkpk59j02fan7-sm-278ac4d0.webp",
    "position": 119,
-   "caption": "AI assistant explanation of product suitability with suggested follow-up questions and buy link."
+   "caption": "AI assistant explanation of product suitability with suggested follow-up questions and buy link.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pppyt60xgk1xrhgbyv-sm-453d302a.webp",
    "position": 120,
-   "caption": "Alternative skincare products in a sideways carousel with fit scores and prices, then application tips."
+   "caption": "Alternative skincare products in a sideways carousel with fit scores and prices, then application tips.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp11w1ycm0jaa0x5q0-sm-6b03906f.webp",
    "position": 121,
-   "caption": "How-to-apply instructions for sunscreen with a tutorial video link and overall review rating."
+   "caption": "How-to-apply instructions for sunscreen with a tutorial video link and overall review rating.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppf7gpcvw7pd5xb73d-sm-42c2f40d.webp",
    "position": 122,
-   "caption": "Review summary with 4.5 rating, sources and lists of positive and negative review points."
+   "caption": "Review summary with 4.5 rating, sources and lists of positive and negative review points.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppznvgac8wnc4d90sh-sm-0e9bed3b.webp",
    "position": 123,
-   "caption": "Full ingredient list for a moisturizer followed by an Amazon buy-online option with price."
+   "caption": "Full ingredient list for a moisturizer followed by an Amazon buy-online option with price.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp3hsdg5vfercabm3q-sm-23a6e65a.webp",
    "position": 124,
-   "caption": "Save product overlay with My Shelf and Wishlist tiles over a blurred product page."
+   "caption": "Save product overlay with My Shelf and Wishlist tiles over a blurred product page.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp4mv1dvhj4a40kjbk-sm-2cce8ce7.webp",
    "position": 125,
-   "caption": "Sunscreen product page with photo, 87% skin fit score, ratings and Amazon buy price."
+   "caption": "Sunscreen product page with photo, 87% skin fit score, ratings and Amazon buy price.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp480z8kkhc4wfe11h-sm-51b842e4.webp",
    "position": 126,
-   "caption": "Sunscreen product page with filled heart showing it was saved to the wishlist."
+   "caption": "Sunscreen product page with filled heart showing it was saved to the wishlist.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppvhnbb41yxjs5k7mh-sm-ea95b51a.webp",
    "position": 127,
-   "caption": "Product fit assessment with an 87% gauge and a written explanation of skin suitability."
+   "caption": "Product fit assessment with an 87% gauge and a written explanation of skin suitability.",
+   "types": [
+    "Charts"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp7wyq6y6y7x6x6y63-sm-9f504535.webp",
    "position": 128,
-   "caption": "Numbered breakdown of skin fit, effectiveness and safety along a vertical timeline."
+   "caption": "Numbered breakdown of skin fit, effectiveness and safety along a vertical timeline.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppvjgb8shgtth5rc4e-sm-0a13c423.webp",
    "position": 129,
-   "caption": "List of scientific sources with organisation logos and links behind a product assessment."
+   "caption": "List of scientific sources with organisation logos and links behind a product assessment.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pphjycq0924xvm0sex-sm-ac19434f.webp",
    "position": 130,
-   "caption": "Sources list ending with a medical director's photo, signature and approval credit."
+   "caption": "Sources list ending with a medical director's photo, signature and approval credit.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppn5rxqjta5e1ee0r9-sm-ab1051dd.webp",
    "position": 131,
-   "caption": "Insights page with swipeable article cards about the scanners and a skincare trends section with photos."
+   "caption": "Insights page with swipeable article cards about the scanners and a skincare trends section with photos.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp55whv5qb93ym80ej-sm-2791ed08.webp",
    "position": 132,
-   "caption": "Scrolled insights feed with article cards, a face massage carousel and skincare guide cards."
+   "caption": "Scrolled insights feed with article cards, a face massage carousel and skincare guide cards.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppx8gvgeseegm41d85-sm-fd1d02f3.webp",
    "position": 133,
-   "caption": "Skincare guide cards in a horizontal row with tags, read time and a lock on premium content."
+   "caption": "Skincare guide cards in a horizontal row with tags, read time and a lock on premium content.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp3bvg7q9e34ewef26-sm-bfee2b14.webp",
    "position": 134,
-   "caption": "Step-by-step skincare video guides carousel with a Watch & Learn button below guide cards."
+   "caption": "Step-by-step skincare video guides carousel with a Watch & Learn button below guide cards.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppc2jffbxv9gyze5av-sm-4f63aec7.webp",
    "position": 135,
-   "caption": "Story-style article page showing a phone scanning a cleanser bottle with segmented progress bars."
+   "caption": "Story-style article page showing a phone scanning a cleanser bottle with segmented progress bars.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp0gym6xmqmess0qj3-sm-bb7f1c28.webp",
    "position": 136,
-   "caption": "Story slide with a photo of a hand scanning a skincare tube and an Upload photo option."
+   "caption": "Story slide with a photo of a hand scanning a skincare tube and an Upload photo option.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppxet06tv74yn6tpav-sm-ebfe9411.webp",
    "position": 137,
-   "caption": "Forehead massage program detail with a large photo, target and time chips, about text and a start button."
+   "caption": "Forehead massage program detail with a large photo, target and time chips, about text and a start button.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppdsgapnq60xtcyaaf-sm-dd857a52.webp",
    "position": 138,
-   "caption": "List of five massage videos with thumbnails and durations above a start full program button."
+   "caption": "List of five massage videos with thumbnails and durations above a start full program button.",
+   "types": [
+    "Class and Lesson Detail",
+    "Date and Time"
+   ],
+   "elements": [
+    "Card",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppwbcnenh3z0d679vd-sm-21ed6925.webp",
    "position": 139,
-   "caption": "Scrolled list of facial massage video lessons with thumbnails and minutes, plus a start program button."
+   "caption": "Scrolled list of facial massage video lessons with thumbnails and minutes, plus a start program button.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppqsbmj3zh7w6bm0hp-sm-96320720.webp",
    "position": 140,
-   "caption": "Paywall for a hair treatment guide with a checklist of benefits, lifetime price and continue button."
+   "caption": "Paywall for a hair treatment guide with a checklist of benefits, lifetime price and continue button.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppwkfyrr9jhdee5f4m-sm-48d287f8.webp",
    "position": 141,
-   "caption": "Profile tab with an avatar placeholder, user name and a monthly scans and diary calendar."
+   "caption": "Profile tab with an avatar placeholder, user name and a monthly scans and diary calendar.",
+   "types": [
+    "My Account and Profile",
+    "Calendar"
+   ],
+   "elements": [
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppey1m8acap8x7qdgk-sm-28e4c75a.webp",
    "position": 142,
-   "caption": "Profile menu grouped into personal and help sections with skin profile, routine, subscription and FAQ rows."
+   "caption": "Profile menu grouped into personal and help sections with skin profile, routine, subscription and FAQ rows.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp1mxtkzcmfbenmq8k-sm-c23ff07a.webp",
    "position": 143,
-   "caption": "Bottom of the profile menu with social links, legal pages, log out, delete account and version info."
+   "caption": "Bottom of the profile menu with social links, legal pages, log out, delete account and version info.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppjbcsatzyqa5nayk9-sm-ff10eeaf.webp",
    "position": 144,
-   "caption": "Profile with an uploaded photo avatar above a scans and diary calendar and a premium upgrade button."
+   "caption": "Profile with an uploaded photo avatar above a scans and diary calendar and a premium upgrade button.",
+   "types": [
+    "My Account and Profile",
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppt20zmw1ajfp510fy-sm-aa7a5d1c.webp",
    "position": 145,
-   "caption": "Skin profile list with face scan photo, target goal, gender, age and skin type rows and a Close button."
+   "caption": "Skin profile list with face scan photo, target goal, gender, age and skin type rows and a Close button.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppmr0n2hg5wh12py36-sm-86dddc1f.webp",
    "position": 146,
-   "caption": "Scrolled skin profile list showing skin concerns, skin and health conditions and focus face area."
+   "caption": "Scrolled skin profile list showing skin concerns, skin and health conditions and focus face area.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppxtbe79bcc0nm0zcn-sm-15928ff5.webp",
    "position": 147,
-   "caption": "Routine preferences list with price range, current routine and Korean skincare settings and a Close button."
+   "caption": "Routine preferences list with price range, current routine and Korean skincare settings and a Close button.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppgk55maspn5tspw0w-sm-c4385831.webp",
    "position": 148,
-   "caption": "Budget question with four price tier option cards, each with an icon and short description."
+   "caption": "Budget question with four price tier option cards, each with an icon and short description.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppds0znq8ftse87g0x-sm-1d5fc1c9.webp",
    "position": 149,
-   "caption": "Routine preferences list showing the updated Professional & Innovative price range."
+   "caption": "Routine preferences list showing the updated Professional & Innovative price range.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp7mm89yc2296jx29x-sm-922c7f19.webp",
    "position": 150,
-   "caption": "Progress tracking sheet with an assistant message, a dated face scan entry, on-track badge and scan button."
+   "caption": "Progress tracking sheet with an assistant message, a dated face scan entry, on-track badge and scan button.",
+   "types": [
+    "Progress",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppjscmzz1k16373jzt-sm-e87a05e9.webp",
    "position": 151,
-   "caption": "App settings with a single language row and a note about changing it in system settings."
+   "caption": "App settings with a single language row and a note about changing it in system settings.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp1sh7j7qmqq8e3cqt-sm-a3e9d921.webp",
    "position": 152,
-   "caption": "Log out confirmation dialog warning face scans will be deleted, over a profile menu with legal links."
+   "caption": "Log out confirmation dialog warning face scans will be deleted, over a profile menu with legal links.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppaz493j7hy9xnw01s-sm-4edf8f14.webp",
    "position": 153,
-   "caption": "Reset account confirmation dialog warning that all data and progress will be permanently deleted."
+   "caption": "Reset account confirmation dialog warning that all data and progress will be permanently deleted.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp1fytxa9e48zwrq8f-sm-1dd5b85d.webp",
    "position": 154,
-   "caption": "Sign-in welcome with logo on a purple-blue gradient, email sign-in button and no-account option."
+   "caption": "Sign-in welcome with logo on a purple-blue gradient, email sign-in button and no-account option.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppt3kt9m19550vthzb-sm-9e2da1e3.webp",
    "position": 155,
-   "caption": "Registered email entry with an empty field, disabled Continue button and keyboard open."
+   "caption": "Registered email entry with an empty field, disabled Continue button and keyboard open.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppq5ywxx1rtarav0k7-sm-85705fff.webp",
    "position": 156,
-   "caption": "Email entry filled in with an enabled glowing Continue button above the keyboard."
+   "caption": "Email entry filled in with an enabled glowing Continue button above the keyboard.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppej9z5h8j096d02yc-sm-052d7c76.webp",
    "position": 157,
-   "caption": "Email verification code entry with resend countdown, disabled Continue button and number pad."
+   "caption": "Email verification code entry with resend countdown, disabled Continue button and number pad.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp754vbmg174n7s1h7-sm-76089ede.webp",
    "position": 158,
-   "caption": "Six-digit email verification code entered with an enabled Continue button and number pad."
+   "caption": "Six-digit email verification code entered with an enabled Continue button and number pad.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp4ph6ps8gjd7grm0j-sm-e8fac8aa.webp",
    "position": 159,
-   "caption": "Welcome back message with a smiling gradient blob illustration and a Let's start button."
+   "caption": "Welcome back message with a smiling gradient blob illustration and a Let's start button.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp028mxhfzkh1bt4tg-sm-87a12dd1.webp",
    "position": 160,
-   "caption": "Daily skincare plan home with day selector, routine checklist with locked tasks and premium upsell."
+   "caption": "Daily skincare plan home with day selector, routine checklist with locked tasks and premium upsell.",
+   "types": [
+    "Goal and Task",
+    "Home"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   }
  ]
 }

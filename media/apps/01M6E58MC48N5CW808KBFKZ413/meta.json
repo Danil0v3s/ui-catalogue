@@ -14,712 +14,1557 @@
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp9qm3qa831enw0ps1-lg-f27135c3.webp",
    "position": 1,
-   "caption": "Cryptocurrency swap homepage with Sell and Buy inputs, navigation bar, and Connect button."
+   "caption": "Cryptocurrency swap homepage with Sell and Buy inputs, navigation bar, and Connect button.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppr0x9tzpedhhns9bg-lg-62da3a63.webp",
    "position": 2,
-   "caption": "Swap homepage with an open modal panel displaying available crypto wallet connection options."
+   "caption": "Swap homepage with an open modal panel displaying available crypto wallet connection options.",
+   "types": [
+    "Login",
+    "Action Option"
+   ],
+   "elements": [
+    "Divider",
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppkqqks0pba0qbdd2v-lg-cd80a2e3.webp",
    "position": 3,
-   "caption": "Token swap trading form displaying Sell and Buy inputs with a connected wallet address in the header."
+   "caption": "Token swap trading form displaying Sell and Buy inputs with a connected wallet address in the header.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppyss12dnmemrqtv1j-lg-cd0b0b5e.webp",
    "position": 4,
-   "caption": "Modal dialog displaying a QR code to connect using the Uniswap mobile app wallet."
+   "caption": "Modal dialog displaying a QR code to connect using the Uniswap mobile app wallet.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp7brp0qjwk3d7jn1t-lg-c93c2d90.webp",
    "position": 5,
-   "caption": "Token swap trading interface with a floating network warning notification in the bottom right."
+   "caption": "Token swap trading interface with a floating network warning notification in the bottom right.",
+   "types": [
+    "Error"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp0a9j00zkm7k0psz5-lg-006b7ffe.webp",
    "position": 6,
-   "caption": "Cryptocurrency swap form with input sell amount and an insufficient balance alert button."
+   "caption": "Cryptocurrency swap form with input sell amount and an insufficient balance alert button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppmxxbfym0y65g32r0-lg-f27e581b.webp",
    "position": 7,
-   "caption": "Token selection modal dialog displaying a search input and a list of available crypto tokens."
+   "caption": "Token selection modal dialog displaying a search input and a list of available crypto tokens.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppwexwnjr5453zf9z7-lg-28102c56.webp",
    "position": 8,
-   "caption": "Swap interface showing a network notification toast in the upper right corner."
+   "caption": "Swap interface showing a network notification toast in the upper right corner.",
+   "types": [
+    "Error"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pph9vrvqwb078vktew-lg-0565c909.webp",
    "position": 9,
-   "caption": "Crypto swap widget with a specified sell amount and a prompt to choose a target token."
+   "caption": "Crypto swap widget with a specified sell amount and a prompt to choose a target token.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppktcx9wxvjpz04zkg-lg-f8c22330.webp",
    "position": 10,
-   "caption": "Select token dialog with skeleton placeholder rows indicating data loading."
+   "caption": "Select token dialog with skeleton placeholder rows indicating data loading.",
+   "types": [
+    "Loading",
+    "Select"
+   ],
+   "elements": [
+    "Skeleton",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppznjtwndjxp5wy2n2-lg-bc5436a3.webp",
    "position": 11,
-   "caption": "Token selection modal showing quick-pick chips, cross-network options, and a token list."
+   "caption": "Token selection modal showing quick-pick chips, cross-network options, and a token list.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": [
+    "Dialog",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppkc6whnrr5cvyy0kw-lg-6bb664d4.webp",
    "position": 12,
-   "caption": "Swap form showing calculated exchange rate between ETH and USDC with a review button."
+   "caption": "Swap form showing calculated exchange rate between ETH and USDC with a review button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppebyykqnqg34hd6h2-lg-0d4c6a41.webp",
    "position": 13,
-   "caption": "Confirmation modal detailing swap amounts, transaction fee, network cost, and a confirm button."
+   "caption": "Confirmation modal detailing swap amounts, transaction fee, network cost, and a confirm button.",
+   "types": [
+    "Confirmation",
+    "Other Action"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppzf2h5fahmj1vq8tk-lg-4e424add.webp",
    "position": 14,
-   "caption": "Swap confirmation dialog displaying token amounts, estimated fees, and a confirmation button."
+   "caption": "Swap confirmation dialog displaying token amounts, estimated fees, and a confirmation button.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog",
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppmqxd1291w1nmdq2b-lg-7f97fac0.webp",
    "position": 15,
-   "caption": "Swap confirmation modal prompting the user to confirm the transaction in their connected wallet."
+   "caption": "Swap confirmation modal prompting the user to confirm the transaction in their connected wallet.",
+   "types": [
+    "Confirmation",
+    "Loading"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp67j5axk5q9newt56-lg-ae0ddf95.webp",
    "position": 16,
-   "caption": "Expanded swap modal showing transaction breakdown details such as exchange rate and slippage."
+   "caption": "Expanded swap modal showing transaction breakdown details such as exchange rate and slippage.",
+   "types": [
+    "Confirmation",
+    "Pricing"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp0c315hrg091mw32n-lg-9e58c713.webp",
    "position": 17,
-   "caption": "Swap confirmation modal with an active wallet menu overlay in the upper corner."
+   "caption": "Swap confirmation modal with an active wallet menu overlay in the upper corner.",
+   "types": [
+    "Action Option",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppg801zgkvg5v0gckk-lg-ce218782.webp",
    "position": 18,
-   "caption": "Token swap form with a pending transaction notification banner in the top right corner."
+   "caption": "Token swap form with a pending transaction notification banner in the top right corner.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppjj0mqrjmwg7ear34-lg-6cbbaa19.webp",
    "position": 19,
-   "caption": "Token swap interface with sell and buy fields and a connected crypto wallet address."
+   "caption": "Token swap interface with sell and buy fields and a connected crypto wallet address.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp7gemc9ybcrc1r0xw-lg-6651d07f.webp",
    "position": 20,
-   "caption": "Cryptocurrency swap form with token selection and an announcement banner for Unichain."
+   "caption": "Cryptocurrency swap form with token selection and an announcement banner for Unichain.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppp3xw7938x0ze22z0-sm-94d241d4.webp",
    "position": 21,
-   "caption": "Modal dialog introducing Unichain features with an illustration and call-to-action button."
+   "caption": "Modal dialog introducing Unichain features with an illustration and call-to-action button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog",
+    "Illustration",
+    "Coach Marks"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppnj0x17n72pfr54xf-sm-2f0fcc69.webp",
    "position": 22,
-   "caption": "Token selection modal dialog with a search input and list of available cryptocurrencies."
+   "caption": "Token selection modal dialog with a search input and list of available cryptocurrencies.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp2xecerkzpbew7fyv-sm-a7ec6c70.webp",
    "position": 23,
-   "caption": "Token picker dialog displaying a popover callout highlighting the option to swap to Unichain."
+   "caption": "Token picker dialog displaying a popover callout highlighting the option to swap to Unichain.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info",
+    "Select"
+   ],
+   "elements": [
+    "Dialog",
+    "Coach Marks"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp17a6mg0hb0hzvdqg-sm-16c929dd.webp",
    "position": 24,
-   "caption": "Token swap widget with ETH and Unichain ETH configured ready for amount entry."
+   "caption": "Token swap widget with ETH and Unichain ETH configured ready for amount entry.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp73hyv1zfs2hsz9c5-sm-59126dd2.webp",
    "position": 25,
-   "caption": "Crypto swap widget calculating a conversion quote for an entered amount of Ethereum."
+   "caption": "Crypto swap widget calculating a conversion quote for an entered amount of Ethereum.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppzxfymh0eexq10357-sm-ab0153f3.webp",
    "position": 26,
-   "caption": "Swap form showing conversion quote and an inactive button due to insufficient balance."
+   "caption": "Swap form showing conversion quote and an inactive button due to insufficient balance.",
+   "types": [
+    "Error"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp7f45395yd5xbn40a-sm-197240fc.webp",
    "position": 27,
-   "caption": "Swap breakdown displaying network cost and routing details with an explanatory popover."
+   "caption": "Swap breakdown displaying network cost and routing details with an explanatory popover.",
+   "types": [],
+   "elements": [
+    "Accordion",
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppep5hzmrry006yetd-sm-284c0378.webp",
    "position": 28,
-   "caption": "Cryptocurrency swap interface displaying input and output token amounts with network cost and routing details."
+   "caption": "Cryptocurrency swap interface displaying input and output token amounts with network cost and routing details.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pptkjnf8ewj3aq4j9c-sm-1017d353.webp",
    "position": 29,
-   "caption": "Swap settings popover menu with options for maximum slippage, transaction deadline, and trade options."
+   "caption": "Swap settings popover menu with options for maximum slippage, transaction deadline, and trade options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp2w49bf2ppj7zhsrj-sm-dd3a6b5b.webp",
    "position": 30,
-   "caption": "Trade options popover displaying a toggle switch to enable default routing."
+   "caption": "Trade options popover displaying a toggle switch to enable default routing.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppp7gpzx556wdzawg0-sm-d88ba635.webp",
    "position": 31,
-   "caption": "Expanded trade options menu with toggle switches for UniswapX and liquidity pool versions."
+   "caption": "Expanded trade options menu with toggle switches for UniswapX and liquidity pool versions.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp95xjdg6zv2rc1wym-sm-8c5eaee0.webp",
    "position": 32,
-   "caption": "Default swap card with empty sell and buy token amount inputs."
+   "caption": "Default swap card with empty sell and buy token amount inputs.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp8gmj9xkage7h6699-sm-93c7725b.webp",
    "position": 33,
-   "caption": "Limit order interface to swap ETH for USDC with target price and expiry options."
+   "caption": "Limit order interface to swap ETH for USDC with target price and expiry options.",
+   "types": [
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppbwchg174c5kbpkmg-sm-1fc4b9df.webp",
    "position": 34,
-   "caption": "Limit order form with updated target price before entering token amounts."
+   "caption": "Limit order form with updated target price before entering token amounts.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp6p4y5rfmnv4gzdzz-sm-6bbb58fb.webp",
    "position": 35,
-   "caption": "Limit order setup with entered ETH and USDC amounts ready for confirmation."
+   "caption": "Limit order setup with entered ETH and USDC amounts ready for confirmation.",
+   "types": [
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp9qpfnd8d0geh130f-sm-e88b57c4.webp",
    "position": 36,
-   "caption": "Order review modal displaying exchange details, fees, and a place order button."
+   "caption": "Order review modal displaying exchange details, fees, and a place order button.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp92pjkb7egkxrccz9-sm-4f4d343c.webp",
    "position": 37,
-   "caption": "Modal prompt asking user to wrap ETH in their wallet to proceed with the limit order."
+   "caption": "Modal prompt asking user to wrap ETH in their wallet to proceed with the limit order.",
+   "types": [
+    "Action Option",
+    "Confirmation",
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppp8gkczckmkt8hrxx-sm-0542f3e7.webp",
    "position": 38,
-   "caption": "Modal showing the progress of wrapping ETH before placing the limit order."
+   "caption": "Modal showing the progress of wrapping ETH before placing the limit order.",
+   "types": [
+    "Loading",
+    "Progress"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppvkpr1bp568tc00wt-sm-555bde02.webp",
    "position": 39,
-   "caption": "Error modal stating limit order failed with an option to try again."
+   "caption": "Error modal stating limit order failed with an option to try again.",
+   "types": [
+    "Error"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppxqmbvykfkke4q214-sm-3a2e0557.webp",
    "position": 40,
-   "caption": "Success modal confirming that the limit order has been submitted."
+   "caption": "Success modal confirming that the limit order has been submitted.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppdshqzsnmae6d68qf-sm-162bd19f.webp",
    "position": 41,
-   "caption": "Limit order form for swapping WETH to USDC with a token approval toast notification."
+   "caption": "Limit order form for swapping WETH to USDC with a token approval toast notification.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppz2zc0eny1gb8a42r-sm-98c5170f.webp",
    "position": 42,
-   "caption": "Limit order swap interface with price inputs, preset chips, and confirmation button."
+   "caption": "Limit order swap interface with price inputs, preset chips, and confirmation button.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Banner",
+    "Chip",
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp4rzv4terc8tmk799-sm-a33bc79f.webp",
    "position": 43,
-   "caption": "Trading interface with a side drawer displaying open limit orders."
+   "caption": "Trading interface with a side drawer displaying open limit orders.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppfdmbay0ep7gksgqq-sm-eac1965c.webp",
    "position": 44,
-   "caption": "Transaction details dialog displaying pending limit order information and cancel button."
+   "caption": "Transaction details dialog displaying pending limit order information and cancel button.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": [
+    "Divider",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppxqgm3h5nbcjmmmad-sm-3d4410d9.webp",
    "position": 45,
-   "caption": "Crypto limit trading form with an open limits sidebar displaying active orders."
+   "caption": "Crypto limit trading form with an open limits sidebar displaying active orders.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp6fb5s2g5xf5fxdkw-sm-12ff612f.webp",
    "position": 46,
-   "caption": "Open limits sidebar with a selected limit order and an active cancel limit button."
+   "caption": "Open limits sidebar with a selected limit order and an active cancel limit button.",
+   "types": [
+    "Cancel"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp72r1j2d3yx5pxvsf-sm-954b2f23.webp",
    "position": 47,
-   "caption": "Confirmation dialog warning about non-refundable network fees before canceling a limit."
+   "caption": "Confirmation dialog warning about non-refundable network fees before canceling a limit.",
+   "types": [
+    "Confirmation",
+    "Cancel"
+   ],
+   "elements": [
+    "Button",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppvm0r62g238g6k70v-sm-2f6354c2.webp",
    "position": 48,
-   "caption": "Loading dialog requesting the user to confirm the transaction in their wallet."
+   "caption": "Loading dialog requesting the user to confirm the transaction in their wallet.",
+   "types": [
+    "Confirmation",
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pphrmw9yxp4jrtwv9t-sm-7a6b2590.webp",
    "position": 49,
-   "caption": "Success modal confirming that the order cancellation has been submitted to the network."
+   "caption": "Success modal confirming that the order cancellation has been submitted to the network.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppgmt4vzydwewsvy6a-sm-8fc26c23.webp",
    "position": 50,
-   "caption": "Send crypto form with amount input, token selector, recipient field, and action button."
+   "caption": "Send crypto form with amount input, token selector, recipient field, and action button.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppdc9tefqbb148he27-sm-69606ea5.webp",
    "position": 51,
-   "caption": "Crypto send form with USDC selected as the sending token."
+   "caption": "Crypto send form with USDC selected as the sending token.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pprgz1esqv7pbanqzn-sm-e7ae9794.webp",
    "position": 52,
-   "caption": "Send crypto form with one dollar entered in USDC and disabled recipient selection button."
+   "caption": "Send crypto form with one dollar entered in USDC and disabled recipient selection button.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp8aqck67ba0mwsp12-sm-560c24d3.webp",
    "position": 53,
-   "caption": "Send crypto form with wallet address input and recipient dropdown suggestion."
+   "caption": "Send crypto form with wallet address input and recipient dropdown suggestion.",
+   "types": [],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppcykcvmjp4wd97hmz-sm-61c292a0.webp",
    "position": 54,
-   "caption": "Send crypto form populated with amount and recipient address, ready to send."
+   "caption": "Send crypto form populated with amount and recipient address, ready to send.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp9ym7c10nadp1zrb7-sm-c164abce.webp",
    "position": 55,
-   "caption": "Warning dialog alerting user about transacting with a new wallet address."
+   "caption": "Warning dialog alerting user about transacting with a new wallet address.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppg6w5r9awhm6a3n3r-sm-4d9d8f84.webp",
    "position": 56,
-   "caption": "Review send dialog showing transaction summary, recipient address, and network cost."
+   "caption": "Review send dialog showing transaction summary, recipient address, and network cost.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppe82y5xn87zkd27j9-sm-ff54dd30.webp",
    "position": 57,
-   "caption": "Send crypto form reset with default inputs for sending USDC."
+   "caption": "Send crypto form reset with default inputs for sending USDC.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppf1rs406a928m96qg-sm-61677f97.webp",
    "position": 58,
-   "caption": "Crypto purchase form with currency input, preset amount chips, and token selection prompt."
+   "caption": "Crypto purchase form with currency input, preset amount chips, and token selection prompt.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pphk1xydkbm7yp71m2-sm-153228a1.webp",
    "position": 59,
-   "caption": "Crypto purchase card with one dollar entered and token selector prompt."
+   "caption": "Crypto purchase card with one dollar entered and token selector prompt.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppr6k2xf9c98e78shb-sm-ffcd5488.webp",
    "position": 60,
-   "caption": "Token selection modal listing available cryptocurrencies with icons."
+   "caption": "Token selection modal listing available cryptocurrencies with icons.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppwvjnq2ghgy2qb23v-sm-bd099113.webp",
    "position": 61,
-   "caption": "Crypto purchase form with amount entered, selected token conversion, and continue button."
+   "caption": "Crypto purchase form with amount entered, selected token conversion, and continue button.",
+   "types": [
+    "Checkout",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp9q9hnf4va2q7jtt3-sm-058071cd.webp",
    "position": 62,
-   "caption": "Modal dialog showing MoonPay payment method options to complete purchase."
+   "caption": "Modal dialog showing MoonPay payment method options to complete purchase.",
+   "types": [
+    "Checkout",
+    "Payment Method"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppdaapwyyn0435v3w9-sm-767aa468.webp",
    "position": 63,
-   "caption": "Token swap widget with sell and buy inputs, and an open navigation menu under Explore."
+   "caption": "Token swap widget with sell and buy inputs, and an open navigation menu under Explore.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pppamwd8k7nqzpghwa-sm-6f3afa68.webp",
    "position": 64,
-   "caption": "Explore overview with TVL and volume charts above a table of top cryptocurrency tokens."
+   "caption": "Explore overview with TVL and volume charts above a table of top cryptocurrency tokens.",
+   "types": [
+    "Browse and Discover",
+    "Charts"
+   ],
+   "elements": [
+    "Tab",
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp3vkgx3qgqs3p1tnd-sm-32a5f10a.webp",
    "position": 65,
-   "caption": "Total value locked chart with tooltip inspection over historical dates and versions."
+   "caption": "Total value locked chart with tooltip inspection over historical dates and versions.",
+   "types": [
+    "Browse and Discover",
+    "Charts"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp3y7qyyn87sjcw3jd-sm-01a6eb09.webp",
    "position": 66,
-   "caption": "Trading volume bar chart with tooltip hover showing protocol version metrics."
+   "caption": "Trading volume bar chart with tooltip hover showing protocol version metrics.",
+   "types": [
+    "Browse and Discover",
+    "Charts"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pptjt073aes66meg6q-sm-8bc6a14b.webp",
    "position": 67,
-   "caption": "Top cryptocurrency tokens ranking table with prices, changes, and mini volume sparklines."
+   "caption": "Top cryptocurrency tokens ranking table with prices, changes, and mini volume sparklines.",
+   "types": [
+    "Browse and Discover",
+    "Charts"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppgpz9njbj28zy9rfj-sm-74817679.webp",
    "position": 68,
-   "caption": "Scrolled token table view displaying lower-ranked tokens with market cap and volume."
+   "caption": "Scrolled token table view displaying lower-ranked tokens with market cap and volume.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppq87a2e7t2cnk15bp-sm-1454df54.webp",
    "position": 69,
-   "caption": "Token list table with an active in-table search field on the top right."
+   "caption": "Token list table with an active in-table search field on the top right.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppgrrg6jynbwphsraq-sm-365566ff.webp",
    "position": 70,
-   "caption": "Search results table filtered by USD tokens showing prices and market volumes."
+   "caption": "Search results table filtered by USD tokens showing prices and market volumes.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp82spr4wrs8gvbxdd-sm-678f1af0.webp",
    "position": 71,
-   "caption": "Token price table with an open network selection dropdown menu."
+   "caption": "Token price table with an open network selection dropdown menu.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppqjjb0qdmwe7p76xh-sm-6e832920.webp",
    "position": 72,
-   "caption": "Skeleton loading table showing error notifications and data availability alerts."
+   "caption": "Skeleton loading table showing error notifications and data availability alerts.",
+   "types": [
+    "Error",
+    "Loading"
+   ],
+   "elements": [
+    "Skeleton"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp6sgx7gt5gf5x63tc-sm-4b23f3e6.webp",
    "position": 73,
-   "caption": "Cryptocurrency tokens list displaying live prices, 24-hour volume, and mini sparkline charts."
+   "caption": "Cryptocurrency tokens list displaying live prices, 24-hour volume, and mini sparkline charts.",
+   "types": [
+    "Browse and Discover",
+    "Charts"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp847edejw4mea8t9j-sm-811ef406.webp",
    "position": 74,
-   "caption": "Live transaction activity feed showing token swaps, values, and wallet addresses."
+   "caption": "Live transaction activity feed showing token swaps, values, and wallet addresses.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp38qne3xfs883dw6e-sm-75aadad3.webp",
    "position": 75,
-   "caption": "Transaction table with a filter dropdown showing checkboxes for swap, add, and remove types."
+   "caption": "Transaction table with a filter dropdown showing checkboxes for swap, add, and remove types.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppw905rvj663m997ne-sm-fba6fc7c.webp",
    "position": 76,
-   "caption": "Protocol TVL and volume charts above an empty transactions table displaying no data found."
+   "caption": "Protocol TVL and volume charts above an empty transactions table displaying no data found.",
+   "types": [
+    "Empty State",
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppy9rw00kd4swspsd2-sm-858a9f04.webp",
    "position": 77,
-   "caption": "Token detail view for Ethereum showing placeholder states and missing chart data message."
+   "caption": "Token detail view for Ethereum showing placeholder states and missing chart data message.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pphky6pjnwdcn7mhd3-sm-1143a3f7.webp",
    "position": 78,
-   "caption": "Ethereum token detail view displaying price chart, market statistics, wallet balance, and swap panel."
+   "caption": "Ethereum token detail view displaying price chart, market statistics, wallet balance, and swap panel.",
+   "types": [
+    "Wallet and Balance",
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Tab"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp56ry4g6df7f2vrr4-sm-13ab1e01.webp",
    "position": 79,
-   "caption": "Lower section of token detail view featuring a table of recent transactions and token description."
+   "caption": "Lower section of token detail view featuring a table of recent transactions and token description.",
+   "types": [],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppz2ekf7sa2xy3je0d-sm-30d7e645.webp",
    "position": 80,
-   "caption": "Token detail view with an open dropdown menu showing share and link copying options."
+   "caption": "Token detail view with an open dropdown menu showing share and link copying options.",
+   "types": [
+    "Share"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp0hadxazd6x85d9tz-sm-e1fa7278.webp",
    "position": 81,
-   "caption": "Token detail view with share menu indicating link has been copied with a checkmark."
+   "caption": "Token detail view with share menu indicating link has been copied with a checkmark.",
+   "types": [
+    "Acknowledgement and Success",
+    "Share"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppj8cjhsx8erp9gm62-sm-63ff3986.webp",
    "position": 82,
-   "caption": "Ethereum token detail view with one-day price timeframe and hovered price point."
+   "caption": "Ethereum token detail view with one-day price timeframe and hovered price point.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppvy0p5pm3p2fmfhwx-sm-8f0ed458.webp",
    "position": 83,
-   "caption": "Ethereum token detail view displaying historical price graph filtered to a one-month timeframe."
+   "caption": "Ethereum token detail view displaying historical price graph filtered to a one-month timeframe.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppaap0wkxs0rv2snk4-sm-8fad0473.webp",
    "position": 84,
-   "caption": "Cryptocurrency detail page with a line chart, stats, swap module, and a chart type selector menu open."
+   "caption": "Cryptocurrency detail page with a line chart, stats, swap module, and a chart type selector menu open.",
+   "types": [
+    "Charts"
+   ],
+   "elements": [
+    "Tooltip",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppmgjav7peattccvk6-sm-14b81079.webp",
    "position": 85,
-   "caption": "Token detail view displaying a candlestick price chart, volume stats, and a token exchange panel."
+   "caption": "Token detail view displaying a candlestick price chart, volume stats, and a token exchange panel.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp2pdbfr5074rqzk01-sm-60e12603.webp",
    "position": 86,
-   "caption": "Token page showing a candlestick chart with OHLC tooltip details on hover and a swap widget on the right."
+   "caption": "Token page showing a candlestick chart with OHLC tooltip details on hover and a swap widget on the right.",
+   "types": [
+    "Charts"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppedqnr48aswnddfph-sm-287bde47.webp",
    "position": 87,
-   "caption": "Token detail screen showing a candlestick chart with time intervals and a swap interface."
+   "caption": "Token detail screen showing a candlestick chart with time intervals and a swap interface.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppxd7nzxf0cham02wr-sm-9b80c486.webp",
    "position": 88,
-   "caption": "Liquidity pool dashboard showing user positions, education cards, and a ranked list of top pools by TVL."
+   "caption": "Liquidity pool dashboard showing user positions, education cards, and a ranked list of top pools by TVL.",
+   "types": [
+    "Browse and Discover",
+    "Dashboard"
+   ],
+   "elements": [
+    "Banner",
+    "Chip",
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppb91sfnvz8rkstz7z-sm-8c8a0f94.webp",
    "position": 89,
-   "caption": "Scrolled list of liquidity pools with rankings, TVL, and APR metrics, alongside an import notice."
+   "caption": "Scrolled list of liquidity pools with rankings, TVL, and APR metrics, alongside an import notice.",
+   "types": [
+    "Browse and Discover",
+    "Dashboard"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pphhb941bfm416gnnn-sm-143717eb.webp",
    "position": 90,
-   "caption": "Liquidity pool position setup showing token pair selection and fee tier configuration."
+   "caption": "Liquidity pool position setup showing token pair selection and fee tier configuration.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp6agbgc4z2ptgsbfh-sm-490256f5.webp",
    "position": 91,
-   "caption": "Token pair selection confirmed with a loading spinner on the continue button."
+   "caption": "Token pair selection confirmed with a loading spinner on the continue button.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppcws933gpzrex9n67-sm-41f09870.webp",
    "position": 92,
-   "caption": "Selected crypto token pair and fee tier ready to proceed to the next step."
+   "caption": "Selected crypto token pair and fee tier ready to proceed to the next step.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppbwc0tmebtysbxmx0-sm-93d8a61a.webp",
    "position": 93,
-   "caption": "Fee tier selection options displayed as a grid of selectable percentage cards."
+   "caption": "Fee tier selection options displayed as a grid of selectable percentage cards.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp6gxgkdx631wne8sg-sm-ed9e7a31.webp",
    "position": 94,
-   "caption": "Price range setup screen showing full range liquidity and a historical price chart."
+   "caption": "Price range setup screen showing full range liquidity and a historical price chart.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppgpz3v9kftpxx2fzm-sm-c7d406c4.webp",
    "position": 95,
-   "caption": "Full price range configuration with active continue button and market chart."
+   "caption": "Full price range configuration with active continue button and market chart.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp6htvqjp7h23ja74x-sm-ba704b60.webp",
    "position": 96,
-   "caption": "Custom price range inputs with plus and minus steppers and concentrated bounds."
+   "caption": "Custom price range inputs with plus and minus steppers and concentrated bounds.",
+   "types": [
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppvvs35rzhbcynznns-sm-67c17baf.webp",
    "position": 97,
-   "caption": "Deposit amount entry fields for each token in the created liquidity position."
+   "caption": "Deposit amount entry fields for each token in the created liquidity position.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp05kbrcj7s6y8rs20-sm-27fea65d.webp",
    "position": 98,
-   "caption": "Multi-step form for creating a liquidity position showing insufficient balance validation."
+   "caption": "Multi-step form for creating a liquidity position showing insufficient balance validation.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppjkjqmerc5d4z8fgf-sm-2d629b18.webp",
    "position": 99,
-   "caption": "Deposit amount inputs with review button ready to proceed with pool creation."
+   "caption": "Deposit amount inputs with review button ready to proceed with pool creation.",
+   "types": [
+    "Progress"
+   ],
+   "elements": [
+    "Button",
+    "Text Field",
+    "Badge",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppq6tszys4efkpze4r-sm-dc14dc46.webp",
    "position": 100,
-   "caption": "Confirmation modal showing deposit summary, price range, and estimated network cost."
+   "caption": "Confirmation modal showing deposit summary, price range, and estimated network cost.",
+   "types": [
+    "Confirmation",
+    "Charts"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pprpq2f4arga281ddz-sm-1ff5a0df.webp",
    "position": 101,
-   "caption": "Transaction confirmation modal with checklist steps waiting for wallet approval."
+   "caption": "Transaction confirmation modal with checklist steps waiting for wallet approval.",
+   "types": [
+    "Verification",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppe7n02mn8s8bd4bdj-sm-a16138dd.webp",
    "position": 102,
-   "caption": "Pool positions page with an open dropdown menu showing status filter checkboxes."
+   "caption": "Pool positions page with an open dropdown menu showing status filter checkboxes.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu",
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppz0hsr147tb7gkv7t-sm-7f01d5e1.webp",
    "position": 103,
-   "caption": "Filter dropdown menu with in-range status selected above a table of top liquidity pools."
+   "caption": "Filter dropdown menu with in-range status selected above a table of top liquidity pools.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppj2tf9xw30cvbtdbt-sm-8c071905.webp",
    "position": 104,
-   "caption": "Ranked list of top liquidity pools filtered by protocol displayed in a data table."
+   "caption": "Ranked list of top liquidity pools filtered by protocol displayed in a data table.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppgph7cwx7t4k0fswg-sm-18611330.webp",
    "position": 105,
-   "caption": "Liquidity pool analytics detail page with volume charts, stats, and transaction history."
+   "caption": "Liquidity pool analytics detail page with volume charts, stats, and transaction history.",
+   "types": [
+    "Charts"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppk0bx4m9gq6nag5gn-sm-129cba23.webp",
    "position": 106,
-   "caption": "Dropdown search bar showing recent searches and popular tokens with current prices."
+   "caption": "Dropdown search bar showing recent searches and popular tokens with current prices.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppj5g1h9k7jv9174ds-sm-d19068b6.webp",
    "position": 107,
-   "caption": "Search field with typed query displaying filtered cryptocurrency token results."
+   "caption": "Search field with typed query displaying filtered cryptocurrency token results.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppyqjd2fha4smbyfzy-sm-8b819c7a.webp",
    "position": 108,
-   "caption": "Token swap widget alongside an account wallet drawer displaying token balances."
+   "caption": "Token swap widget alongside an account wallet drawer displaying token balances.",
+   "types": [
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Accordion",
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppw79cd9f132f0as6m-sm-1c8e6be5.webp",
    "position": 109,
-   "caption": "Account drawer showing empty state for NFTs tab with an Explore NFTs button."
+   "caption": "Account drawer showing empty state for NFTs tab with an Explore NFTs button.",
+   "types": [
+    "Empty State",
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppt3m2j6t8ehp2mh52-sm-11f7f139.webp",
    "position": 110,
-   "caption": "Account drawer displaying transaction activity history with transaction statuses."
+   "caption": "Account drawer displaying transaction activity history with transaction statuses.",
+   "types": [
+    "Wallet and Balance",
+    "Date and Time"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp3wpa0r0cca1wasyg-sm-3d64ee90.webp",
    "position": 111,
-   "caption": "Modal dialog for receiving crypto with wallet address copy option and Coinbase link."
+   "caption": "Modal dialog for receiving crypto with wallet address copy option and Coinbase link.",
+   "types": [
+    "Action Option",
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp4vr9szmsjx1b77v9-sm-c68759af.webp",
    "position": 112,
-   "caption": "Modal instructing to complete transaction with Coinbase in another browser tab."
+   "caption": "Modal instructing to complete transaction with Coinbase in another browser tab.",
+   "types": [
+    "Confirmation",
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppjhswd82nxb9jckgm-sm-ece43624.webp",
    "position": 113,
-   "caption": "Account drawer displaying token holdings with expanded hidden tokens section."
+   "caption": "Account drawer displaying token holdings with expanded hidden tokens section.",
+   "types": [
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Accordion",
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp6tq1c9f3ge7b9ywv-sm-fc005b00.webp",
    "position": 114,
-   "caption": "Settings panel overlay on a crypto swap interface with theme options and preference toggles."
+   "caption": "Settings panel overlay on a crypto swap interface with theme options and preference toggles.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch",
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp3ps0gxcdqxka03hd-sm-49290502.webp",
    "position": 115,
-   "caption": "Settings panel with preference toggles turned off on a crypto swap interface."
+   "caption": "Settings panel with preference toggles turned off on a crypto swap interface.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch",
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppc932pd9r9jxyxd9y-sm-caa065f0.webp",
    "position": 116,
-   "caption": "Dark mode settings drawer with dark theme selected on a crypto swap interface."
+   "caption": "Dark mode settings drawer with dark theme selected on a crypto swap interface.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppp7vc49gdmkspjaqa-sm-68aeb272.webp",
    "position": 117,
-   "caption": "Wallet balance drawer in dark mode displaying tokens, NFTs, and transaction activity."
+   "caption": "Wallet balance drawer in dark mode displaying tokens, NFTs, and transaction activity.",
+   "types": [
+    "Wallet and Balance",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppb5b4mvr9bk569w5f-sm-42e5bd66.webp",
    "position": 118,
-   "caption": "Market analytics dashboard in dark mode showing protocol volume, TVL charts, and top tokens."
+   "caption": "Market analytics dashboard in dark mode showing protocol volume, TVL charts, and top tokens.",
+   "types": [
+    "Charts",
+    "Dashboard",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppfjx336whq6b8ar8q-sm-c8fd067f.webp",
    "position": 119,
-   "caption": "Ethereum token detail page with price chart, market stats, and quick swap widget in dark mode."
+   "caption": "Ethereum token detail page with price chart, market stats, and quick swap widget in dark mode.",
+   "types": [
+    "Charts",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppv4wp98bv084psmg2-sm-f756bba3.webp",
    "position": 120,
-   "caption": "Language selection drawer listing available languages with English selected."
+   "caption": "Language selection drawer listing available languages with English selected.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pps3a4f78mc4fnw2jk-sm-184cac3a.webp",
    "position": 121,
-   "caption": "Language selection drawer with Greek selected, updating the interface language."
+   "caption": "Language selection drawer with Greek selected, updating the interface language.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppydjtn1h6srjb52sw-sm-b8e5cf13.webp",
    "position": 122,
-   "caption": "NFT explore overview featuring a spotlight collection carousel and a trending collections leaderboard table."
+   "caption": "NFT explore overview featuring a spotlight collection carousel and a trending collections leaderboard table.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppz4vyxnqz414j7n2d-sm-66ee400f.webp",
    "position": 123,
-   "caption": "Table of trending NFT collections ranked by trading volume with time range and currency selectors."
+   "caption": "Table of trending NFT collections ranked by trading volume with time range and currency selectors.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover",
+    "Leaderboard"
+   ],
+   "elements": [
+    "Badge",
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp7qc2v8shdsexx09p-sm-803caf50.webp",
    "position": 124,
-   "caption": "NFT collection profile with banner artwork, key statistics, filter controls, and listed item cards."
+   "caption": "NFT collection profile with banner artwork, key statistics, filter controls, and listed item cards.",
+   "types": [
+    "Shop and Storefront",
+    "User / Group Profile",
+    "Browse and Discover",
+    "Dashboard"
+   ],
+   "elements": [
+    "Tab"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp43zyx5ga1et42dk8-sm-4d9ea970.webp",
    "position": 125,
-   "caption": "Grid of listed NFT item cards with individual prices, filter options, and sorting dropdown."
+   "caption": "Grid of listed NFT item cards with individual prices, filter options, and sorting dropdown.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppdy3bgn3cbb4xn9jx-sm-063351c0.webp",
    "position": 126,
-   "caption": "Gallery view of NFT cards displaying token names, illustrations, and asking prices."
+   "caption": "Gallery view of NFT cards displaying token names, illustrations, and asking prices.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppz58rk3zf6xjr7ndp-sm-70dddb98.webp",
    "position": 127,
-   "caption": "NFT collection items in a grid layout with sidebar filters and sort controls."
+   "caption": "NFT collection items in a grid layout with sidebar filters and sort controls.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppqhhsr4fx915e3mkk-sm-0f9b7bd1.webp",
    "position": 128,
-   "caption": "NFT browse view with expanded marketplace checklist and price range slider in the sidebar."
+   "caption": "NFT browse view with expanded marketplace checklist and price range slider in the sidebar.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp313z46dkde699sk2-sm-890c6a3e.webp",
    "position": 129,
-   "caption": "Filtered NFT collection displaying an active marketplace chip tag above the item grid."
+   "caption": "Filtered NFT collection displaying an active marketplace chip tag above the item grid.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppk0653nttfdyegs4v-sm-bcbae5d0.webp",
    "position": 130,
-   "caption": "NFT catalog showing applied marketplace and max price filter chips."
+   "caption": "NFT catalog showing applied marketplace and max price filter chips.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppgkyrhz80eemagw23-sm-fae16040.webp",
    "position": 131,
-   "caption": "NFT collection page with an expanded sorting dropdown menu displaying price and rarity options."
+   "caption": "NFT collection page with an expanded sorting dropdown menu displaying price and rarity options.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppexch27sqgh9ak692-sm-c42288f1.webp",
    "position": 132,
-   "caption": "NFT grid reordered by rarity from rare to common with active filter chips visible."
+   "caption": "NFT grid reordered by rarity from rare to common with active filter chips visible.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Checkbox",
+    "Text Field",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pprx6xwj5mtrj322jd-sm-ebe731b9.webp",
    "position": 133,
-   "caption": "NFT sweep mode showing a quantity slider and an empty side drawer bag."
+   "caption": "NFT sweep mode showing a quantity slider and an empty side drawer bag.",
+   "types": [
+    "Browse and Discover",
+    "Cart and Bag"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp71p1mqq6qryr9s4z-sm-89a87aae.webp",
    "position": 134,
-   "caption": "NFT sweep view with four items selected via slider and displayed in the shopping bag drawer."
+   "caption": "NFT sweep view with four items selected via slider and displayed in the shopping bag drawer.",
+   "types": [
+    "Error",
+    "Checkout",
+    "Shop and Storefront",
+    "Browse and Discover",
+    "Cart and Bag"
+   ],
+   "elements": [
+    "Badge",
+    "Card",
+    "Stacked List",
+    "Drawer",
+    "Grid List"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppnc5ecawabwjkpdq8-sm-1151ee5d.webp",
    "position": 135,
-   "caption": "Grid of pixel art NFT cards with prices, search, and sorting controls."
+   "caption": "Grid of pixel art NFT cards with prices, search, and sorting controls.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppnhnc5qy8sysk7skq-sm-6592f4ef.webp",
    "position": 136,
-   "caption": "NFT collection gallery displaying an Add to bag hover button on an item card."
+   "caption": "NFT collection gallery displaying an Add to bag hover button on an item card.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppma4cp9k5gscpf9nw-sm-221fb212.webp",
    "position": 137,
-   "caption": "NFT product page with pixel artwork, purchase price, Add to Bag action, and activity history."
+   "caption": "NFT product page with pixel artwork, purchase price, Add to Bag action, and activity history.",
+   "types": [],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppwba9w000jqatmp17-sm-5b12f18d.webp",
    "position": 138,
-   "caption": "NFT detail view scrolled down to reveal activity log, description, and contract details."
+   "caption": "NFT detail view scrolled down to reveal activity log, description, and contract details.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": [
+    "Accordion",
+    "Link"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppn8pe6x57r9g019ce-sm-66d10855.webp",
    "position": 139,
-   "caption": "Shopping bag side drawer displaying selected NFT, payment token selector, and pay button."
+   "caption": "Shopping bag side drawer displaying selected NFT, payment token selector, and pay button.",
+   "types": [
+    "Cart and Bag"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp5zedbjq2tqvgffq8-sm-7408b562.webp",
    "position": 140,
-   "caption": "Empty shopping bag side panel with a shopping bag icon illustration."
+   "caption": "Empty shopping bag side panel with a shopping bag icon illustration.",
+   "types": [
+    "Empty State",
+    "Cart and Bag"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppfvza098ws1ag2ab2-sm-48314ca3.webp",
    "position": 141,
-   "caption": "Token swap view with an open wallet side panel showing balances and a disconnect option."
+   "caption": "Token swap view with an open wallet side panel showing balances and a disconnect option.",
+   "types": [
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppwrtx01bgd8dkr027-sm-5368a999.webp",
    "position": 142,
-   "caption": "Swap screen with a wallet connection dialog listing available Web3 wallet providers."
+   "caption": "Swap screen with a wallet connection dialog listing available Web3 wallet providers.",
+   "types": [
+    "Login"
+   ],
+   "elements": []
   }
  ]
 }

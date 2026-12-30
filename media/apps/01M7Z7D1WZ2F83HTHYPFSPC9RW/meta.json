@@ -14,587 +14,1165 @@
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppkg8bsz0av8cryre0-lg-0156958f.webp",
    "position": 1,
-   "caption": "Welcome screen with colorful abstract character blobs and a sign-in button."
+   "caption": "Welcome screen with colorful abstract character blobs and a sign-in button.",
+   "types": [],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppb3j7tdqdkpx9gc64-lg-066127e2.webp",
    "position": 2,
-   "caption": "Web authentication loading page with a progress spinner."
+   "caption": "Web authentication loading page with a progress spinner.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pphbm51gpghdwt9qnb-lg-15bdbb69.webp",
    "position": 3,
-   "caption": "Sign-in screen featuring social authentication buttons and an email address text field."
+   "caption": "Sign-in screen featuring social authentication buttons and an email address text field.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppacp7s7fqfjsmk734-lg-a8389bf3.webp",
    "position": 4,
-   "caption": "Sign-up form with input fields for first name, last name, and email address."
+   "caption": "Sign-up form with input fields for first name, last name, and email address.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppehenner11hxnv50w-lg-988c45bb.webp",
    "position": 5,
-   "caption": "Completed account registration form showing filled name and email fields."
+   "caption": "Completed account registration form showing filled name and email fields.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp2c1hqqqb9q15xcxn-lg-4550da79.webp",
    "position": 6,
-   "caption": "Password creation screen with option to continue with email code."
+   "caption": "Password creation screen with option to continue with email code.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppvxankwnw6fhkqg0w-lg-3ebc7e16.webp",
    "position": 7,
-   "caption": "Password creation screen with masked password entered and a continue button."
+   "caption": "Password creation screen with masked password entered and a continue button.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pprpy83vf8qg05kw2s-lg-02830e37.webp",
    "position": 8,
-   "caption": "Six-digit verification code entry screen with a countdown resend link."
+   "caption": "Six-digit verification code entry screen with a countdown resend link.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppbstzh0g76nrwaz6w-lg-9d5d590f.webp",
    "position": 9,
-   "caption": "Phone number entry form within an in-app browser view."
+   "caption": "Phone number entry form within an in-app browser view.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppf7afheh1c69dghbv-lg-1e3aa423.webp",
    "position": 10,
-   "caption": "Filled phone number entry form with a verification code button."
+   "caption": "Filled phone number entry form with a verification code button.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppzsh68m4k84wdq30a-lg-36e0b664.webp",
    "position": 11,
-   "caption": "Data sharing consent screen with a toggle switch and continue button."
+   "caption": "Data sharing consent screen with a toggle switch and continue button.",
+   "types": [
+    "Account Setup",
+    "Permission"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp5105ppsq75x5q89q-lg-5c129f90.webp",
    "position": 12,
-   "caption": "Account authorization prompt showing selected user profile."
+   "caption": "Account authorization prompt showing selected user profile.",
+   "types": [
+    "Login",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppasx7774azz9q5rz1-lg-291e1d5a.webp",
    "position": 13,
-   "caption": "Success message indicating sign-in completion in browser."
+   "caption": "Success message indicating sign-in completion in browser.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp5p00jhb2jaz16gte-lg-715ff78f.webp",
    "position": 14,
-   "caption": "Subscription requirement screen with a Get Ultra button."
+   "caption": "Subscription requirement screen with a Get Ultra button.",
+   "types": [
+    "Feature Info",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppc18n7xx2hhmc651x-lg-18a536de.webp",
    "position": 15,
-   "caption": "Modal sheet presenting a monthly Ultra plan subscription with feature checklist and pricing."
+   "caption": "Modal sheet presenting a monthly Ultra plan subscription with feature checklist and pricing.",
+   "types": [
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppsssk425vaj519rqa-lg-feb1b280.webp",
    "position": 16,
-   "caption": "Subscription sheet with an active loading indicator inside the purchase button."
+   "caption": "Subscription sheet with an active loading indicator inside the purchase button.",
+   "types": [
+    "Loading",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pperwb1rys4fea9a4z-lg-79a42d77.webp",
    "position": 17,
-   "caption": "Centered loading spinner with status text for bot setup."
+   "caption": "Centered loading spinner with status text for bot setup.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppq24zb1ykfanzp0za-lg-a134ec86.webp",
    "position": 18,
-   "caption": "Onboarding walkthrough slide introducing the bot with a prompt input example and page dots."
+   "caption": "Onboarding walkthrough slide introducing the bot with a prompt input example and page dots.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppazdwzv7c8zssje6h-lg-83128292.webp",
    "position": 19,
-   "caption": "Introductory onboarding screen with a mascot graphic, page dots, and a continue button."
+   "caption": "Introductory onboarding screen with a mascot graphic, page dots, and a continue button.",
+   "types": [
+    "Guided Tour and Tutorial"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp76kz3eqfvt58a6wz-lg-b766c232.webp",
    "position": 20,
-   "caption": "Onboarding intro explaining bot capabilities with an illustration of stacked desktop windows."
+   "caption": "Onboarding intro explaining bot capabilities with an illustration of stacked desktop windows.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Button",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pprzq0x6z34jb0x0s3-sm-25cb07ae.webp",
    "position": 21,
-   "caption": "App selection grid asking which everyday tools are used, with a Skip button."
+   "caption": "App selection grid asking which everyday tools are used, with a Skip button.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp11crc791ak14zth0-sm-ed1422e9.webp",
    "position": 22,
-   "caption": "App selection grid with Google highlighted and an active Continue button."
+   "caption": "App selection grid with Google highlighted and an active Continue button.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pph2qwa0d3zhm4n8q2-sm-6860b036.webp",
    "position": 23,
-   "caption": "Notification permission prompt with a badged app icon illustration and action buttons."
+   "caption": "Notification permission prompt with a badged app icon illustration and action buttons.",
+   "types": [
+    "Permission"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp0xr0cp8hper8mx2z-sm-39434a7d.webp",
    "position": 24,
-   "caption": "Carousel step presenting the Chief of Staff preconfigured bot option."
+   "caption": "Carousel step presenting the Chief of Staff preconfigured bot option.",
+   "types": [
+    "Feature Info",
+    "Select"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppgn6qqy74vv1ee20r-sm-79f9b4e4.webp",
    "position": 25,
-   "caption": "Carousel step showcasing the Signal Monitor preconfigured bot option."
+   "caption": "Carousel step showcasing the Signal Monitor preconfigured bot option.",
+   "types": [
+    "Feature Info",
+    "Select"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppyywjnj7h87zvgx3j-sm-0a8974a8.webp",
    "position": 26,
-   "caption": "Custom bot naming step with an active text field and an on-screen keyboard."
+   "caption": "Custom bot naming step with an active text field and an on-screen keyboard.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pprn5bxx72c190tav6-sm-904186b5.webp",
    "position": 27,
-   "caption": "Bot creation confirmation previewing the named bot with a Create button."
+   "caption": "Bot creation confirmation previewing the named bot with a Create button.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppkajrmfapzf49g8ks-sm-f7e5a410.webp",
    "position": 28,
-   "caption": "Bot creation setup screen featuring an avatar graphic, name, and create button."
+   "caption": "Bot creation setup screen featuring an avatar graphic, name, and create button.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppps2mnmybjcnbn51f-sm-93167bd3.webp",
    "position": 29,
-   "caption": "Initial chat view with an AI assistant prompting for primary work focus."
+   "caption": "Initial chat view with an AI assistant prompting for primary work focus.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppm3tsmptyxemhg18g-sm-0d4f650c.webp",
    "position": 30,
-   "caption": "Empty inbox view displaying a single incoming conversation thread from a bot."
+   "caption": "Empty inbox view displaying a single incoming conversation thread from a bot.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppm992n4sjdvyxc50g-sm-3460f44b.webp",
    "position": 31,
-   "caption": "Home list showing multiple active AI bot conversations with previews and timestamps."
+   "caption": "Home list showing multiple active AI bot conversations with previews and timestamps.",
+   "types": [
+    "Home",
+    "Date and Time"
+   ],
+   "elements": [
+    "Badge",
+    "Card",
+    "Stacked List",
+    "Top Navigation Bar",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppqnra3hfsmbj6m9ap-sm-214fe345.webp",
    "position": 32,
-   "caption": "AI conversation detailing meal prep instructions with attached file and choice buttons."
+   "caption": "AI conversation detailing meal prep instructions with attached file and choice buttons.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pptz0v55s2esxdy4yx-sm-fd9a0262.webp",
    "position": 33,
-   "caption": "AI chat screen prompting for Google Calendar account authorization via an inline card."
+   "caption": "AI chat screen prompting for Google Calendar account authorization via an inline card.",
+   "types": [
+    "Permission"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp66ctgr5z76x6tcrw-sm-ea23ffad.webp",
    "position": 34,
-   "caption": "AI chat interface showing a design screenshot critique and advice from an agent."
+   "caption": "AI chat interface showing a design screenshot critique and advice from an agent.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppdwj732he0sfmy3yn-sm-af68247b.webp",
    "position": 35,
-   "caption": "Conversation with an AI bot showing a prompt input and keyboard."
+   "caption": "Conversation with an AI bot showing a prompt input and keyboard.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pppc18dzf863753vqw-sm-f0eea0ce.webp",
    "position": 36,
-   "caption": "Chat thread showing sent message and loading status icon with keyboard open."
+   "caption": "Chat thread showing sent message and loading status icon with keyboard open.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppg2tt89ne6mfrvxrc-sm-69d9aff3.webp",
    "position": 37,
-   "caption": "Chat thread showing a message bubble and a three-dot typing indicator."
+   "caption": "Chat thread showing a message bubble and a three-dot typing indicator.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp0mds075snprra6zc-sm-38cbbe80.webp",
    "position": 38,
-   "caption": "Chat thread with an open mention popup showing a list of AI agents."
+   "caption": "Chat thread with an open mention popup showing a list of AI agents.",
+   "types": [],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp205rsdz0jap3ea9p-sm-fbadfe25.webp",
    "position": 39,
-   "caption": "Chat interface with a selected agent mention tag in the input field."
+   "caption": "Chat interface with a selected agent mention tag in the input field.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pptm1n8z1fzh844xw5-sm-41f73605.webp",
    "position": 40,
-   "caption": "Chat interface with a mention tag and typed command in the message bar."
+   "caption": "Chat interface with a mention tag and typed command in the message bar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppsg8hr2yqexq9xy2e-sm-87a9050a.webp",
    "position": 41,
-   "caption": "Chat conversation showing agent collaboration response and routine details."
+   "caption": "Chat conversation showing agent collaboration response and routine details.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp2zn88fmkb3q06n2k-sm-2224507f.webp",
    "position": 42,
-   "caption": "AI chat screen showing an attachment menu with options to attach an image, take a photo, or choose a file."
+   "caption": "AI chat screen showing an attachment menu with options to attach an image, take a photo, or choose a file.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp7g4zxc9mtakg39sh-sm-e8938526.webp",
    "position": 43,
-   "caption": "Chat interface with an attached cupcake photo previewed above the text entry field."
+   "caption": "Chat interface with an attached cupcake photo previewed above the text entry field.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp6731q82qhjt7m25p-sm-eae2e8da.webp",
    "position": 44,
-   "caption": "Chat input displaying typed question text alongside an attached image thumbnail."
+   "caption": "Chat input displaying typed question text alongside an attached image thumbnail.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pphfzhgp83xv7z78wc-sm-d9ba4c37.webp",
    "position": 45,
-   "caption": "Conversation thread displaying a sent cupcake photo and recipe request message."
+   "caption": "Conversation thread displaying a sent cupcake photo and recipe request message.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pphv32pnqv80p4vjwj-sm-f83dab71.webp",
    "position": 46,
-   "caption": "Chat screen showing an active audio voice recording with an elapsed timer indicator."
+   "caption": "Chat screen showing an active audio voice recording with an elapsed timer indicator.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp6a48q4h07b4qpqbw-sm-1ec8a70f.webp",
    "position": 47,
-   "caption": "Message context bottom sheet showing quick emoji reactions and message action choices."
+   "caption": "Message context bottom sheet showing quick emoji reactions and message action choices.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp440yfsj28ewc74zh-sm-b6469735.webp",
    "position": 48,
-   "caption": "Full-height emoji picker bottom sheet with a search bar and smileys grid."
+   "caption": "Full-height emoji picker bottom sheet with a search bar and smileys grid.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppzwesvk1hrare35nm-sm-9924b561.webp",
    "position": 49,
-   "caption": "Chat conversation showing a message bubble with an applied banana emoji reaction badge."
+   "caption": "Chat conversation showing a message bubble with an applied banana emoji reaction badge.",
+   "types": [],
+   "elements": [
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppxa1at9w3tba5yk7p-sm-f3a338ec.webp",
    "position": 50,
-   "caption": "Chat view displaying a message about meal prep instructions above an input bar."
+   "caption": "Chat view displaying a message about meal prep instructions above an input bar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pprgpnvjep6sz9k8td-sm-885d0d67.webp",
    "position": 51,
-   "caption": "Chat view with a drafted message in the input text field and an active send button."
+   "caption": "Chat view with a drafted message in the input text field and an active send button.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp9k6c0pw1vntd597w-sm-02dbb290.webp",
    "position": 52,
-   "caption": "Chat conversation displaying a sent user message and an incoming response indicator."
+   "caption": "Chat conversation displaying a sent user message and an incoming response indicator.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppzpdedqcscxexe253-sm-b004c659.webp",
    "position": 53,
-   "caption": "Chat thread showing replied messages and a downloadable markdown attachment."
+   "caption": "Chat thread showing replied messages and a downloadable markdown attachment.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppne5z2xzf1k9bs3bn-sm-2241ec54.webp",
    "position": 54,
-   "caption": "Thread detail view showing replies to a specific message and an input to reply in thread."
+   "caption": "Thread detail view showing replies to a specific message and an input to reply in thread.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp2rz4kvbztcwf0dx2-sm-586f39fa.webp",
    "position": 55,
-   "caption": "Chat view showing message history, a thread reply counter, and an attached file."
+   "caption": "Chat view showing message history, a thread reply counter, and an attached file.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp0vj5vq4qywwxd7sx-sm-2be08161.webp",
    "position": 56,
-   "caption": "Chat view displaying a blue 'NEW' line divider indicating unread messages."
+   "caption": "Chat view displaying a blue 'NEW' line divider indicating unread messages.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppqbhhk4cyz476846z-sm-b58c372d.webp",
    "position": 57,
-   "caption": "Markdown document preview showing a meal prep schedule table in an overlay sheet."
+   "caption": "Markdown document preview showing a meal prep schedule table in an overlay sheet.",
+   "types": [],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppgsyhzzc26px2tc1e-sm-7bfabcb2.webp",
    "position": 58,
-   "caption": "Scrolled markdown document view showing ingredients checklist and food safety notes."
+   "caption": "Scrolled markdown document view showing ingredients checklist and food safety notes.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppscch3ftjx005fnqr-sm-06d4659b.webp",
    "position": 59,
-   "caption": "AI chat conversation with interactive confirmation cards and multiple choice prompt options."
+   "caption": "AI chat conversation with interactive confirmation cards and multiple choice prompt options.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp9d0ttdzwnssnd9pn-sm-6080f7d4.webp",
    "position": 60,
-   "caption": "Chat conversation with Google Calendar connector error card and a retry button."
+   "caption": "Chat conversation with Google Calendar connector error card and a retry button.",
+   "types": [
+    "Error"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp9f1emz031c64hm97-sm-c69aee5c.webp",
    "position": 61,
-   "caption": "Integration details sheet showing Google Calendar connector with a verifying progress button."
+   "caption": "Integration details sheet showing Google Calendar connector with a verifying progress button.",
+   "types": [
+    "Confirmation",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppyxwxq691gfx25ath-sm-2afb08da.webp",
    "position": 62,
-   "caption": "Integration confirmation sheet displaying Google Calendar added successfully."
+   "caption": "Integration confirmation sheet displaying Google Calendar added successfully.",
+   "types": [
+    "Acknowledgement and Success",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppvg8y2xa11avgpzad-sm-39788350.webp",
    "position": 63,
-   "caption": "Full screen image preview with a download button and close action."
+   "caption": "Full screen image preview with a download button and close action.",
+   "types": [],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppjaq0q9qnnhgmxaxb-sm-6c9c4d03.webp",
    "position": 64,
-   "caption": "Full screen image viewer showing a confirmation toast indicating the image was saved."
+   "caption": "Full screen image viewer showing a confirmation toast indicating the image was saved.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppy3rf54xw5mjv0gct-sm-4ec852ae.webp",
    "position": 65,
-   "caption": "AI agent profile customization screen with shape and color pickers for the avatar mark."
+   "caption": "AI agent profile customization screen with shape and color pickers for the avatar mark.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Color Picker"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp7kdwgyhxv57jr55c-sm-d86bc07d.webp",
    "position": 66,
-   "caption": "AI agent settings showing routine list and a notification toggle switch."
+   "caption": "AI agent settings showing routine list and a notification toggle switch.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppftb0dydk3xtra9mv-sm-9ef974ce.webp",
    "position": 67,
-   "caption": "Agent profile with a popover menu offering options to select an image from gallery or generate one."
+   "caption": "Agent profile with a popover menu offering options to select an image from gallery or generate one.",
+   "types": [
+    "My Account and Profile",
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppnssqmkavt2pege9x-sm-c948c591.webp",
    "position": 68,
-   "caption": "AI agent profile screen displaying an uploaded photo avatar and configured weekly routine."
+   "caption": "AI agent profile screen displaying an uploaded photo avatar and configured weekly routine.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppfwxmprjbf6hhr7rc-sm-5e724958.webp",
    "position": 69,
-   "caption": "AI agent profile screen with a selected green geometric mark and custom title."
+   "caption": "AI agent profile screen with a selected green geometric mark and custom title.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Color Picker",
+    "Text Field",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp6ayxk6mv9wdajrxz-sm-63fdcb40.webp",
    "position": 70,
-   "caption": "Inbox list of active AI agent chats with timestamps and preview messages."
+   "caption": "Inbox list of active AI agent chats with timestamps and preview messages.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppmrawhyr278an6rt6-sm-a843dc3e.webp",
    "position": 71,
-   "caption": "Empty instructions form with a text input area for defining agent behavior."
+   "caption": "Empty instructions form with a text input area for defining agent behavior.",
+   "types": [
+    "Edit",
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp87k5qmgdn1ct3y5m-sm-7c101fcd.webp",
    "position": 72,
-   "caption": "Instructions screen with entered prompt text for meal prep and grocery list."
+   "caption": "Instructions screen with entered prompt text for meal prep and grocery list.",
+   "types": [
+    "Edit",
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppsy5hapxtqac1rjvk-sm-1800e217.webp",
    "position": 73,
-   "caption": "Instructions screen showing the saved prompt text for weekly meal prep."
+   "caption": "Instructions screen showing the saved prompt text for weekly meal prep.",
+   "types": [
+    "Edit",
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppm5hsggyec4azxpjj-sm-81fc5b2f.webp",
    "position": 74,
-   "caption": "Chat conversation with an AI agent showing the keyboard open while typing."
+   "caption": "Chat conversation with an AI agent showing the keyboard open while typing.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppsgrk6t3wp5w3z7gc-sm-d210d333.webp",
    "position": 75,
-   "caption": "Chat input showing a completed prompt requesting a weekly meal prep routine."
+   "caption": "Chat input showing a completed prompt requesting a weekly meal prep routine.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp2cn1h821wvxh6gwc-sm-daae16c6.webp",
    "position": 76,
-   "caption": "Chat message thread confirming that a weekly meal prep routine was created."
+   "caption": "Chat message thread confirming that a weekly meal prep routine was created.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppcthysgpk687hx677-sm-814d5643.webp",
    "position": 77,
-   "caption": "AI agent profile with avatar customization options and scheduled routines."
+   "caption": "AI agent profile with avatar customization options and scheduled routines.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Color Picker"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppa5fsgvbbrfpzs784-sm-beb7fb15.webp",
    "position": 78,
-   "caption": "Agent settings page showing an open context menu with Copy ID and Delete agent options."
+   "caption": "Agent settings page showing an open context menu with Copy ID and Delete agent options.",
+   "types": [
+    "Settings and Preferences",
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppv476sa3cswc6edpd-sm-fc1d22c6.webp",
    "position": 79,
-   "caption": "Confirmation alert dialog prompting to permanently delete an agent and its conversation."
+   "caption": "Confirmation alert dialog prompting to permanently delete an agent and its conversation.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppbq6reks8e3dfh4mq-sm-de8a03c7.webp",
    "position": 80,
-   "caption": "Dark loading screen with a spinner indicator and connecting status message."
+   "caption": "Dark loading screen with a spinner indicator and connecting status message.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppf9apecqhbvhr2yk0-sm-b7b00787.webp",
    "position": 81,
-   "caption": "Remote desktop view displaying a desktop background and taskbar."
+   "caption": "Remote desktop view displaying a desktop background and taskbar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp5ekacakqjh5ftszj-sm-4e51edb0.webp",
    "position": 82,
-   "caption": "Remote desktop session displaying a web browser open to Google Search."
+   "caption": "Remote desktop session displaying a web browser open to Google Search.",
+   "types": [
+    "Misc"
+   ],
+   "elements": [
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pphvj5axf55q8093s4-sm-4bf29ba6.webp",
    "position": 83,
-   "caption": "Remote desktop interface with an active on-screen keyboard."
+   "caption": "Remote desktop interface with an active on-screen keyboard.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppqhk5c1s9fwx9va9b-sm-459ea5e9.webp",
    "position": 84,
-   "caption": "Dropdown menu in a remote desktop session with Trackpad mode and Paste options."
+   "caption": "Dropdown menu in a remote desktop session with Trackpad mode and Paste options.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pph3gm69bda0sst0qd-sm-e101b78b.webp",
    "position": 85,
-   "caption": "Context menu showing enabled Trackpad mode, Paste, and Recenter pointer options."
+   "caption": "Context menu showing enabled Trackpad mode, Paste, and Recenter pointer options.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pphs55357fpwzef3cd-sm-2b228170.webp",
    "position": 86,
-   "caption": "Empty search view with an open software keyboard and search input field."
+   "caption": "Empty search view with an open software keyboard and search input field.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppnd36kwv2k4zyzpqn-sm-d8c80aaa.webp",
    "position": 87,
-   "caption": "Search results list matching query with group chats, agents, and messages."
+   "caption": "Search results list matching query with group chats, agents, and messages.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppahbeqz09xmdn5q59-sm-2a69423b.webp",
    "position": 88,
-   "caption": "Search screen with a filter dropdown menu showing message and agent categories."
+   "caption": "Search screen with a filter dropdown menu showing message and agent categories.",
+   "types": [
+    "Filter and Sort",
+    "Search"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp5qjhgw25yp7pdbvn-sm-c6c0d09c.webp",
    "position": 89,
-   "caption": "Filtered search results displaying a single agent matching the query."
+   "caption": "Filtered search results displaying a single agent matching the query.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp7qyrs4qm94c4j62s-sm-84aeb894.webp",
    "position": 90,
-   "caption": "Chat list with an open menu displaying options to add a new bot or group chat."
+   "caption": "Chat list with an open menu displaying options to add a new bot or group chat.",
+   "types": [
+    "Action Option",
+    "Home"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppze8an5cs3q8abt57-sm-fbb606f3.webp",
    "position": 91,
-   "caption": "Bot profile card preview with an illustration, description, and start chat button."
+   "caption": "Bot profile card preview with an illustration, description, and start chat button.",
+   "types": [
+    "Feature Info",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppjv274he2jt3pzz30-sm-9293476b.webp",
    "position": 92,
-   "caption": "Chat conversation with an AI assistant bot with a greeting message and text input."
+   "caption": "Chat conversation with an AI assistant bot with a greeting message and text input.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppdv5tsjvrz1eqpp49-sm-c3827869.webp",
    "position": 93,
-   "caption": "Modal sheet for starting a group chat with a search bar and a list of AI bots."
+   "caption": "Modal sheet for starting a group chat with a search bar and a list of AI bots.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppcfv1b44ga2p2cxy6-sm-1a7c9ad1.webp",
    "position": 94,
-   "caption": "Modal sheet with selected bot chips in the recipient field and remaining bots listed below."
+   "caption": "Modal sheet with selected bot chips in the recipient field and remaining bots listed below.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp6gyef5ym0exw86nq-sm-25f62b69.webp",
    "position": 95,
-   "caption": "Empty group chat view with a message input bar at the bottom and bot names in the header."
+   "caption": "Empty group chat view with a message input bar at the bottom and bot names in the header.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppqq2gje6wembr44sm-sm-97695f0a.webp",
    "position": 96,
-   "caption": "Group chat details showing member bots, instructions, and routines section."
+   "caption": "Group chat details showing member bots, instructions, and routines section.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pppw56zd7z8eynzn74-sm-6d40394e.webp",
    "position": 97,
-   "caption": "Settings modal displaying account profile, plugins, agent toggles, and appearance options."
+   "caption": "Settings modal displaying account profile, plugins, agent toggles, and appearance options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pps4gefrazpfp88n1n-sm-ce8deafd.webp",
    "position": 98,
-   "caption": "Lower section of settings showing appearance, legal links, and app version logo."
+   "caption": "Lower section of settings showing appearance, legal links, and app version logo.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp7pcdfxct8dv1k3hm-sm-8e67d85e.webp",
    "position": 99,
-   "caption": "Account details screen with user info, weekly usage stats, sign out, and delete options."
+   "caption": "Account details screen with user info, weekly usage stats, sign out, and delete options.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppaqvgqgbbz0vmmf6n-sm-4dc8a937.webp",
    "position": 100,
-   "caption": "Sign out confirmation dialog overlaid on top of the account screen."
+   "caption": "Sign out confirmation dialog overlaid on top of the account screen.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppwkm9296hq7kswvnq-sm-f0692d7c.webp",
    "position": 101,
-   "caption": "Plugins directory with a search bar and a list of available AI agent integrations to add."
+   "caption": "Plugins directory with a search bar and a list of available AI agent integrations to add.",
+   "types": [
+    "Settings and Preferences",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Button",
+    "Search Bar",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppj7p71pee26fe302q-sm-ac885f95.webp",
    "position": 102,
-   "caption": "List of installed integrations displaying connected tools like Google Calendar and Gmail."
+   "caption": "List of installed integrations displaying connected tools like Google Calendar and Gmail.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pppeerd2t4hnf1y7cn-sm-bc236f9b.webp",
    "position": 103,
-   "caption": "Settings menu showing agent configuration options, time zone rules, and notification toggle."
+   "caption": "Settings menu showing agent configuration options, time zone rules, and notification toggle.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp9e5teahtfxj3crqw-sm-cc0be33d.webp",
    "position": 104,
-   "caption": "Appearance settings with mode and accent color options in light theme."
+   "caption": "Appearance settings with mode and accent color options in light theme.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppe8r12r2etj9xt9m3-sm-3438c964.webp",
    "position": 105,
-   "caption": "Appearance settings with night mode and blue accent selected in dark theme."
+   "caption": "Appearance settings with night mode and blue accent selected in dark theme.",
+   "types": [
+    "Settings and Preferences",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pph2fcxeq1pny0vzm2-sm-58e3e2fe.webp",
    "position": 106,
-   "caption": "Settings menu with profile details, agent controls, and toggle switches in dark theme."
+   "caption": "Settings menu with profile details, agent controls, and toggle switches in dark theme.",
+   "types": [
+    "Settings and Preferences",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppa5pa1zma6s1ev9jw-sm-9657c55c.webp",
    "position": 107,
-   "caption": "Chat list showing conversations and active AI agents in dark theme."
+   "caption": "Chat list showing conversations and active AI agents in dark theme.",
+   "types": [
+    "Home",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp4c1exnex9tf1bzhz-sm-e48f90bb.webp",
    "position": 108,
-   "caption": "Bot introduction modal highlighting Chief of Staff with a chat button."
+   "caption": "Bot introduction modal highlighting Chief of Staff with a chat button.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp9cf3zbb789e09q2b-sm-dea01417.webp",
    "position": 109,
-   "caption": "AI chatbot conversation screen with message bubbles and input field."
+   "caption": "AI chatbot conversation screen with message bubbles and input field.",
+   "types": [
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp9w5dwrxkdfm9p16v-sm-ba568ab0.webp",
    "position": 110,
-   "caption": "Web login page with social sign-in options and an email address text field."
+   "caption": "Web login page with social sign-in options and an email address text field.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppehkx01vg1g4qbv2t-sm-0551d04b.webp",
    "position": 111,
-   "caption": "Web login page with an email address entered in the input field."
+   "caption": "Web login page with an email address entered in the input field.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp8jj8t78vhfasm4r8-sm-7765fa5d.webp",
    "position": 112,
-   "caption": "Password entry step on a web authentication page with an option for an email code."
+   "caption": "Password entry step on a web authentication page with an option for an email code.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppwevdffxc8td713y4-sm-20743f86.webp",
    "position": 113,
-   "caption": "Cloudflare verification check with a checkbox to verify the user is human."
+   "caption": "Cloudflare verification check with a checkbox to verify the user is human.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppbn1b208eqetn9ct6-sm-1795fff4.webp",
    "position": 114,
-   "caption": "Human verification success screen showing a checkmark on a web authentication page."
+   "caption": "Human verification success screen showing a checkmark on a web authentication page.",
+   "types": [
+    "Verification",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp6gcxje6y10qdjy3a-sm-eb4a3d7b.webp",
    "position": 115,
-   "caption": "Account authorization page prompting to sign in to the app with the selected account."
+   "caption": "Account authorization page prompting to sign in to the app with the selected account.",
+   "types": [
+    "Login",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppqd91vgn94jt00rr5-sm-a0e6e2c8.webp",
    "position": 116,
-   "caption": "Success confirmation message indicating authentication is complete and to return to the app."
+   "caption": "Success confirmation message indicating authentication is complete and to return to the app.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppyvkf791htajxptar-sm-d2c1f826.webp",
    "position": 117,
-   "caption": "App home feed listing active conversations and AI agents with timestamps and search controls."
+   "caption": "App home feed listing active conversations and AI agents with timestamps and search controls.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   }
  ]
 }

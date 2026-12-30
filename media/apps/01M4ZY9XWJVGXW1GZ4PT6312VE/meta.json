@@ -14,792 +14,1538 @@
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppfjrb561rjmkx1hda-lg-274213f4.webp",
    "position": 1,
-   "caption": "Splash screen with app name and publisher text on an off-white background."
+   "caption": "Splash screen with app name and publisher text on an off-white background.",
+   "types": [],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppwrvffxttaw2qaasr-lg-e013a508.webp",
    "position": 2,
-   "caption": "Sign in screen with social login buttons and an email text field below an illustration."
+   "caption": "Sign in screen with social login buttons and an email text field below an illustration.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Button",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppt863ep9yxmj50tnt-lg-de202d65.webp",
    "position": 3,
-   "caption": "Sign in screen focusing on the email text field with an on-screen keyboard open."
+   "caption": "Sign in screen focusing on the email text field with an on-screen keyboard open.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppyh2v4e5gvwbc3j1b-lg-bbbad776.webp",
    "position": 4,
-   "caption": "Email input form with an entered email address and a submit button next to the keyboard."
+   "caption": "Email input form with an entered email address and a submit button next to the keyboard.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp93b58srmcc68acss-lg-25286020.webp",
    "position": 5,
-   "caption": "Email submission screen displaying a loading indicator inside the input field."
+   "caption": "Email submission screen displaying a loading indicator inside the input field.",
+   "types": [
+    "Login",
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppcd453hbb9jqrgh5q-lg-438da5ab.webp",
    "position": 6,
-   "caption": "Verification instruction screen showing an envelope graphic and a numeric keypad."
+   "caption": "Verification instruction screen showing an envelope graphic and a numeric keypad.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppj3ah8e37n0yd3rb6-lg-ac93fa7c.webp",
    "position": 7,
-   "caption": "Verification code input prompt with an empty text field and a numeric keypad."
+   "caption": "Verification code input prompt with an empty text field and a numeric keypad.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppserwfrm0wpq0wz7s-lg-3686fac1.webp",
    "position": 8,
-   "caption": "Verification screen with partially entered one-time password digits in the input box."
+   "caption": "Verification screen with partially entered one-time password digits in the input box.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp3qrb19eymxv6t0eq-lg-f2119b38.webp",
    "position": 9,
-   "caption": "Email verification step displaying an entered code and a spinning indicator."
+   "caption": "Email verification step displaying an entered code and a spinning indicator.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppdsc66cs2srs15bj9-lg-82af2030.webp",
    "position": 10,
-   "caption": "Promotional modal explaining desktop app features with an option to email a link."
+   "caption": "Promotional modal explaining desktop app features with an option to email a link.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppkqq34ge1nq55k4gw-lg-b91de8f9.webp",
    "position": 11,
-   "caption": "Chat home screen with a greeting and an alert banner indicating model unavailability."
+   "caption": "Chat home screen with a greeting and an alert banner indicating model unavailability.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppwbzkqvyt44mbgay2-lg-93f62d11.webp",
    "position": 12,
-   "caption": "Notification permission prompt with preview cards and enable buttons."
+   "caption": "Notification permission prompt with preview cards and enable buttons.",
+   "types": [
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp7n7zhqkjes0efaak-lg-87d041a9.webp",
    "position": 13,
-   "caption": "Chat home view displaying an upgrade banner above the message input."
+   "caption": "Chat home view displaying an upgrade banner above the message input.",
+   "types": [
+    "Empty State",
+    "Home"
+   ],
+   "elements": [
+    "Banner",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppajhd6m14409cctzs-lg-21c7ee78.webp",
    "position": 14,
-   "caption": "Chat home screen with a limit reached notice and an upgrade option."
+   "caption": "Chat home screen with a limit reached notice and an upgrade option.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp26104k378r8qvqkp-lg-67cd1c17.webp",
    "position": 15,
-   "caption": "Subscription paywall presenting billing options and perks for the Pro plan."
+   "caption": "Subscription paywall presenting billing options and perks for the Pro plan.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button",
+    "Tile",
+    "Divider"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppmkdzppq7bpj7vx0r-lg-b5ed3fdb.webp",
    "position": 16,
-   "caption": "Paywall tier selection highlighting Max plan options and tiered usage details."
+   "caption": "Paywall tier selection highlighting Max plan options and tiered usage details.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppaqx3ewsezgp1mw1x-lg-6193e35d.webp",
    "position": 17,
-   "caption": "Text input prompt for an AI assistant with an open on-screen keyboard."
+   "caption": "Text input prompt for an AI assistant with an open on-screen keyboard.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pps1w03xw553x1ddrf-lg-ebb554b0.webp",
    "position": 18,
-   "caption": "Conversation thread with a prompt submitted and a notification prompt banner."
+   "caption": "Conversation thread with a prompt submitted and a notification prompt banner.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppxkbs6kbpvmatjqpc-lg-5f5c9b0c.webp",
    "position": 19,
-   "caption": "AI response streaming meal plan text with a scroll-to-bottom button."
+   "caption": "AI response streaming meal plan text with a scroll-to-bottom button.",
+   "types": [],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppf3tx9cpg50c4rhy7-lg-70dc8fb5.webp",
    "position": 20,
-   "caption": "AI chat view showing the generated meal plan and active voice and text input options."
+   "caption": "AI chat view showing the generated meal plan and active voice and text input options.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppae43vbpvmky7s0sn-sm-85a31b17.webp",
    "position": 21,
-   "caption": "End of AI response with feedback actions, copy button, and disclaimer text."
+   "caption": "End of AI response with feedback actions, copy button, and disclaimer text.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppbctgseb5rnbt7yz8-sm-71978287.webp",
    "position": 22,
-   "caption": "Bottom sheet showing options to add camera, photos, files, or project to the chat."
+   "caption": "Bottom sheet showing options to add camera, photos, files, or project to the chat.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppsd84b039x9py6zzq-sm-2dec7c43.webp",
    "position": 23,
-   "caption": "Full screen overlay showing attachments and tools options for chat."
+   "caption": "Full screen overlay showing attachments and tools options for chat.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppnm00kf5p7hd8g4m6-sm-8d2f4495.webp",
    "position": 24,
-   "caption": "Add to chat modal displaying recent photos carousel, camera option, and tools."
+   "caption": "Add to chat modal displaying recent photos carousel, camera option, and tools.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppy1kfyv2wgdrgmfgd-sm-dc05fa94.webp",
    "position": 25,
-   "caption": "Grid gallery showing photos and videos for asset selection."
+   "caption": "Grid gallery showing photos and videos for asset selection.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp7y4wnekr0056j0g9-sm-1066665d.webp",
    "position": 26,
-   "caption": "Photo picker screen with one image selected and a floating confirmation badge."
+   "caption": "Photo picker screen with one image selected and a floating confirmation badge.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppa6x5qx2qtm28y4c0-sm-c790b089.webp",
    "position": 27,
-   "caption": "Chat input view with attached photo thumbnail and active software keyboard."
+   "caption": "Chat input view with attached photo thumbnail and active software keyboard.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppfsj4g54g9gt9sqzd-sm-c985fae0.webp",
    "position": 28,
-   "caption": "List of projects to add chat to, with search bar and create button."
+   "caption": "List of projects to add chat to, with search bar and create button.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppfgwvt394e214j5k8-sm-0cffc8d7.webp",
    "position": 29,
-   "caption": "Add to chat modal showing 'Meal plan' selected under Add to project."
+   "caption": "Add to chat modal showing 'Meal plan' selected under Add to project.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppsmb4a7n60s4515h2-sm-671863c3.webp",
    "position": 30,
-   "caption": "Options list for tool access settings with radio checkmark."
+   "caption": "Options list for tool access settings with radio checkmark.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pppj6yjyrggjd1pcm7-sm-1b7c2dc2.webp",
    "position": 31,
-   "caption": "Bottom sheet menu for adding media and configuring chat tools."
+   "caption": "Bottom sheet menu for adding media and configuring chat tools.",
+   "types": [
+    "Settings and Preferences",
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppdrz80rsermjmwh2a-sm-1fde353e.webp",
    "position": 32,
-   "caption": "Bottom sheet menu showing web search toggle switched off."
+   "caption": "Bottom sheet menu showing web search toggle switched off.",
+   "types": [
+    "Settings and Preferences",
+    "Action Option"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppewj6rs8kchzvnrrp-sm-5ab5f854.webp",
    "position": 33,
-   "caption": "Connectors screen with a toggle for connector discovery."
+   "caption": "Connectors screen with a toggle for connector discovery.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppq5vwregkh1x1g7ns-sm-4a4ab965.webp",
    "position": 34,
-   "caption": "Connectors management list showing Microsoft 365 available."
+   "caption": "Connectors management list showing Microsoft 365 available.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppym5zy34sd0x3rqhf-sm-7d9df2ba.webp",
    "position": 35,
-   "caption": "Connectors list with Microsoft 365 and an external link button."
+   "caption": "Connectors list with Microsoft 365 and an external link button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppfhxe1hxqmresyybn-sm-8ec1787f.webp",
    "position": 36,
-   "caption": "Directory of available third-party connectors with connect buttons."
+   "caption": "Directory of available third-party connectors with connect buttons.",
+   "types": [
+    "Action Option",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Button",
+    "Card",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppk2tfp7fqdcvzfwrq-sm-4e214849.webp",
    "position": 37,
-   "caption": "Connectors list showing Microsoft 365 status as connected."
+   "caption": "Connectors list showing Microsoft 365 status as connected.",
+   "types": [
+    "Action Option",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pph79xv8etjtcm7qk8-sm-094c1cf4.webp",
    "position": 38,
-   "caption": "Connectors list with an open sort and category dropdown menu overlay."
+   "caption": "Connectors list with an open sort and category dropdown menu overlay.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppengk8tqxnjwh2h92-sm-7507dba4.webp",
    "position": 39,
-   "caption": "List of available app connectors with connect buttons and a bottom search bar."
+   "caption": "List of available app connectors with connect buttons and a bottom search bar.",
+   "types": [
+    "Settings and Preferences",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppt1hyzx62q09t5dss-sm-37b53066.webp",
    "position": 40,
-   "caption": "Connectors management screen showing an active connector with a disconnect button."
+   "caption": "Connectors management screen showing an active connector with a disconnect button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppd6p0mpjpyh16jggd-sm-260784cb.webp",
    "position": 41,
-   "caption": "Confirmation dialog prompt to disconnect Microsoft 365 connector."
+   "caption": "Confirmation dialog prompt to disconnect Microsoft 365 connector.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp027gfkmydq9aaz3q-sm-d4944a9c.webp",
    "position": 42,
-   "caption": "Bottom sheet listing AI models and effort level setting."
+   "caption": "Bottom sheet listing AI models and effort level setting.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppz96m61s6ed2mvnjb-sm-d04d2c0b.webp",
    "position": 43,
-   "caption": "Expanded model selection bottom sheet showing more model options."
+   "caption": "Expanded model selection bottom sheet showing more model options.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pptt5bzy4pacm06b91-sm-9e57f93a.webp",
    "position": 44,
-   "caption": "Model selection sheet with Haiku selected and an extended reasoning toggle."
+   "caption": "Model selection sheet with Haiku selected and an extended reasoning toggle.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppzmdbvsecgxhmftae-sm-6c49cbb3.webp",
    "position": 45,
-   "caption": "Chat home screen with prompt input card, Pro upgrade banner, and Haiku model chip."
+   "caption": "Chat home screen with prompt input card, Pro upgrade banner, and Haiku model chip.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppvrj82jxcjnhg4d4c-sm-9df2f9cd.webp",
    "position": 46,
-   "caption": "Effort level selector bottom sheet with options from Low to Max and a thinking toggle."
+   "caption": "Effort level selector bottom sheet with options from Low to Max and a thinking toggle.",
+   "types": [
+    "Settings and Preferences",
+    "Select",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp96th83hjz5gb96yt-sm-6df0f6d5.webp",
    "position": 47,
-   "caption": "Chat home screen with a bottom input bar showing the selected model and voice mode button."
+   "caption": "Chat home screen with a bottom input bar showing the selected model and voice mode button.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp3ewz786ayd9w0d28-sm-362a9c3d.webp",
    "position": 48,
-   "caption": "Model selection sheet listing additional AI models labeled with Pro badges."
+   "caption": "Model selection sheet listing additional AI models labeled with Pro badges.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp4jmwa8xpzsdnyq2s-sm-263a14b2.webp",
    "position": 49,
-   "caption": "Voice messaging intro sheet highlighting dictation features with an illustrated microphone."
+   "caption": "Voice messaging intro sheet highlighting dictation features with an illustrated microphone.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp204p8ykzknjq5y3r-sm-f9054797.webp",
    "position": 50,
-   "caption": "Voice dictation mode ready to capture speech with a waveform bar and action controls."
+   "caption": "Voice dictation mode ready to capture speech with a waveform bar and action controls.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pprf4cnjbjq0gzvfxq-sm-cad6f0ce.webp",
    "position": 51,
-   "caption": "Live voice transcription view displaying spoken words and an active sound wave visualizer."
+   "caption": "Live voice transcription view displaying spoken words and an active sound wave visualizer.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppbvyr1zbe8qjdz9zt-sm-52e453b7.webp",
    "position": 52,
-   "caption": "Chat input populated with transcribed text ready to send."
+   "caption": "Chat input populated with transcribed text ready to send.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppmcsce7751aky9xzy-sm-d48410ac.webp",
    "position": 53,
-   "caption": "Speech language selection list with English selected by default."
+   "caption": "Speech language selection list with English selected by default.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppns2p9jq5vmc4d7z7-sm-598e9397.webp",
    "position": 54,
-   "caption": "Speech language list with English United Kingdom selected."
+   "caption": "Speech language list with English United Kingdom selected.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp6n0q0bxggp1ane3t-sm-894844ac.webp",
    "position": 55,
-   "caption": "Voice messaging intro screen showing microphone illustration and features."
+   "caption": "Voice messaging intro screen showing microphone illustration and features.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppgpmhfy4jkhkks87v-sm-345685e2.webp",
    "position": 56,
-   "caption": "AI chat conversation showing a message copied toast notification at the top."
+   "caption": "AI chat conversation showing a message copied toast notification at the top.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppyjqxtcrgjq28v5jh-sm-99ea3b09.webp",
    "position": 57,
-   "caption": "Share modal over a chat showing link access set to private."
+   "caption": "Share modal over a chat showing link access set to private.",
+   "types": [
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pprjw0j7746rdjb6rh-sm-7c267615.webp",
    "position": 58,
-   "caption": "Share modal with public link access selected and active share button."
+   "caption": "Share modal with public link access selected and active share button.",
+   "types": [
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp4y53w1sw8b8shg2s-sm-940fff09.webp",
    "position": 59,
-   "caption": "AI chat conversation displaying text-to-speech audio playing controls."
+   "caption": "AI chat conversation displaying text-to-speech audio playing controls.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp1ca4gdxzrd5k47yb-sm-43ad2b1c.webp",
    "position": 60,
-   "caption": "Feedback modal overlay asking what was satisfying about an AI assistant response."
+   "caption": "Feedback modal overlay asking what was satisfying about an AI assistant response.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppz21e1n4czwjz2t0c-sm-8ca36b0a.webp",
    "position": 61,
-   "caption": "Typing a response into the feedback text field with the software keyboard displayed."
+   "caption": "Typing a response into the feedback text field with the software keyboard displayed.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppng8jjz60e3g26k06-sm-89555047.webp",
    "position": 62,
-   "caption": "Chat view showing an AI-generated meal plan response with action buttons and a text input bar."
+   "caption": "Chat view showing an AI-generated meal plan response with action buttons and a text input bar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pprq4hwehhtzr4hqca-sm-103a9d0c.webp",
    "position": 63,
-   "caption": "AI conversation thread with a user prompt and a loading indicator."
+   "caption": "AI conversation thread with a user prompt and a loading indicator.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp36y3kzhkyehs9q0c-sm-96c94e23.webp",
    "position": 64,
-   "caption": "Interactive clarification questionnaire in an AI chat presenting dietary options."
+   "caption": "Interactive clarification questionnaire in an AI chat presenting dietary options.",
+   "types": [
+    "Quiz",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppht29vn1z79dxv0qp-sm-3dfb8888.webp",
    "position": 65,
-   "caption": "Second step of an AI clarifying questionnaire asking about cooking preference."
+   "caption": "Second step of an AI clarifying questionnaire asking about cooking preference.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppk1fmeyga3mqmbjz7-sm-c814f08b.webp",
    "position": 66,
-   "caption": "Custom answer entry for an AI question with keyboard visible."
+   "caption": "Custom answer entry for an AI question with keyboard visible.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppjcm4wcv8n6nn4d0g-sm-47ed1bf5.webp",
    "position": 67,
-   "caption": "AI response generating a tailored meal plan based on answered questions."
+   "caption": "AI response generating a tailored meal plan based on answered questions.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppbsr30905ze72r62q-sm-3f40ea60.webp",
    "position": 68,
-   "caption": "Completed AI chat response with feedback and action icons below."
+   "caption": "Completed AI chat response with feedback and action icons below.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp09kg9swfrzrehy09-sm-9d2d4bb4.webp",
    "position": 69,
-   "caption": "Context menu over a chat showing options to share, add to project, star, rename, and delete."
+   "caption": "Context menu over a chat showing options to share, add to project, star, rename, and delete.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppx0etbncgm6zby3fr-sm-37df5932.webp",
    "position": 70,
-   "caption": "Bottom sheet showing an empty state for adding the chat to a project with a search bar."
+   "caption": "Bottom sheet showing an empty state for adding the chat to a project with a search bar.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppfhpwjyf765gf7yfn-sm-b6974b7c.webp",
    "position": 71,
-   "caption": "Bottom sheet listing available projects to move the current chat into."
+   "caption": "Bottom sheet listing available projects to move the current chat into.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppn93mbtac6aaggd51-sm-8cf5327d.webp",
    "position": 72,
-   "caption": "Chat view with a top banner confirming that the chat was moved to a project."
+   "caption": "Chat view with a top banner confirming that the chat was moved to a project.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp5yfsfzv4sc9m1t9z-sm-59abb562.webp",
    "position": 73,
-   "caption": "Chat conversation screen with a project tag pill visible in the top header."
+   "caption": "Chat conversation screen with a project tag pill visible in the top header.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pph6ef983c1evk6hvp-sm-85174c91.webp",
    "position": 74,
-   "caption": "AI conversation screen showing meal plan text and response controls."
+   "caption": "AI conversation screen showing meal plan text and response controls.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppnhbpjx758p9gxbhs-sm-2bff93c9.webp",
    "position": 75,
-   "caption": "Side drawer navigation showing chats, projects, starred items, and recents."
+   "caption": "Side drawer navigation showing chats, projects, starred items, and recents.",
+   "types": [],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppfba5qyxfyyqh0anq-sm-b12c39f5.webp",
    "position": 76,
-   "caption": "Rename conversation dialog overlaying a chat thread with a text input field and on-screen keyboard."
+   "caption": "Rename conversation dialog overlaying a chat thread with a text input field and on-screen keyboard.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp8aeh5f2bj56ck75y-sm-7cc61d03.webp",
    "position": 77,
-   "caption": "Rename conversation modal dialog with edited title text and active keyboard."
+   "caption": "Rename conversation modal dialog with edited title text and active keyboard.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppehtbr8qw066csvvz-sm-4a5d5350.webp",
    "position": 78,
-   "caption": "Chat view showing an AI-generated meal plan response with feedback icons and input bar."
+   "caption": "Chat view showing an AI-generated meal plan response with feedback icons and input bar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppccp0frsk33s9qq2e-sm-283d7eea.webp",
    "position": 79,
-   "caption": "Confirmation prompt asking to delete conversation overlaying the chat interface."
+   "caption": "Confirmation prompt asking to delete conversation overlaying the chat interface.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppxqrwfegyfvx4r50j-sm-5c1e4452.webp",
    "position": 80,
-   "caption": "Voice chat mode waiting for speech input with bottom microphone and control buttons."
+   "caption": "Voice chat mode waiting for speech input with bottom microphone and control buttons.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppghevtkwckk641kme-sm-b043d55a.webp",
    "position": 81,
-   "caption": "Voice conversation mode displaying real-time transcription of spoken prompt."
+   "caption": "Voice conversation mode displaying real-time transcription of spoken prompt.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppmhqbfaf8npyy94nd-sm-439aa44a.webp",
    "position": 82,
-   "caption": "Voice chat screen showing user prompt bubble and full AI assistant spoken response transcript."
+   "caption": "Voice chat screen showing user prompt bubble and full AI assistant spoken response transcript.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp0yhkjt2ktv2jg622-sm-d76ab4b8.webp",
    "position": 83,
-   "caption": "Spoken AI response transcript displayed on screen with voice control buttons at bottom."
+   "caption": "Spoken AI response transcript displayed on screen with voice control buttons at bottom.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppygaxrkd34nqzqrf8-sm-00bf6548.webp",
    "position": 84,
-   "caption": "Voice settings modal partially sheeted over a chat conversation."
+   "caption": "Voice settings modal partially sheeted over a chat conversation.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppsnjhxre8db7sj994-sm-457cf07b.webp",
    "position": 85,
-   "caption": "Voice settings sheet showing voice options, language, speed, and mode choices."
+   "caption": "Voice settings sheet showing voice options, language, speed, and mode choices.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp9vjqebxfbe801nb4-sm-26a3667f.webp",
    "position": 86,
-   "caption": "Voice settings sheet with Mellow voice selected in the carousel."
+   "caption": "Voice settings sheet with Mellow voice selected in the carousel.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppmdsnrbax9m6shdx4-sm-91b9b743.webp",
    "position": 87,
-   "caption": "Voice settings sheet with an open dropdown menu listing available languages."
+   "caption": "Voice settings sheet with an open dropdown menu listing available languages.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp8zcqvp3bntzsn3e6-sm-44033b0c.webp",
    "position": 88,
-   "caption": "Voice settings sheet showing Buttery voice and English (United Kingdom) selected."
+   "caption": "Voice settings sheet showing Buttery voice and English (United Kingdom) selected.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pppdvesepwhhgg77f4-sm-154ac7a2.webp",
    "position": 89,
-   "caption": "Voice settings sheet with a speed menu open showing Slow, Normal, and Fast."
+   "caption": "Voice settings sheet with a speed menu open showing Slow, Normal, and Fast.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp2qf0wqqv3s93ke09-sm-a9ee2490.webp",
    "position": 90,
-   "caption": "Voice settings sheet with Fast speed selected."
+   "caption": "Voice settings sheet with Fast speed selected.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp2zcfzxh3vda0w4w5-sm-d934845a.webp",
    "position": 91,
-   "caption": "Voice chat settings bottom sheet with persona options, language, speed, and push to talk mode."
+   "caption": "Voice chat settings bottom sheet with persona options, language, speed, and push to talk mode.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppsp9hycvb71mftee3-sm-60dcaded.webp",
    "position": 92,
-   "caption": "Push to talk voice mode with a floating tooltip explaining to hold and speak."
+   "caption": "Push to talk voice mode with a floating tooltip explaining to hold and speak.",
+   "types": [
+    "Guided Tour and Tutorial"
+   ],
+   "elements": [
+    "Tooltip",
+    "Coach Marks"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp9b69xsr1bcy3qavr-sm-29b1532b.webp",
    "position": 93,
-   "caption": "Voice conversation interface ready for push to talk input."
+   "caption": "Voice conversation interface ready for push to talk input.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pprqh2wwesf1y0tmzp-sm-aaed268a.webp",
    "position": 94,
-   "caption": "Active audio recording state with a soundwave button in push to talk mode."
+   "caption": "Active audio recording state with a soundwave button in push to talk mode.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pps7hh18gexmfyawf2-sm-4591780b.webp",
    "position": 95,
-   "caption": "Real-time voice transcription appearing on screen while holding push to talk."
+   "caption": "Real-time voice transcription appearing on screen while holding push to talk.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pphyy45swp0vr6019r-sm-bcdf2e8d.webp",
    "position": 96,
-   "caption": "Conversation view showing user message and assistant reply with push to talk controls."
+   "caption": "Conversation view showing user message and assistant reply with push to talk controls.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp5tby4g74tc881x2c-sm-5b9ebb43.webp",
    "position": 97,
-   "caption": "Voice chat screen showing a muted microphone status and conversational meal plan text."
+   "caption": "Voice chat screen showing a muted microphone status and conversational meal plan text.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppydcqdw5be7d3pxsd-sm-0f6338b6.webp",
    "position": 98,
-   "caption": "Chat log with a top banner indicating the voice chat session has ended."
+   "caption": "Chat log with a top banner indicating the voice chat session has ended.",
+   "types": [],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pptn8yxa22xdhfddnq-sm-21e268d9.webp",
    "position": 99,
-   "caption": "Incognito chat screen explaining privacy settings with a prompt input box at the bottom."
+   "caption": "Incognito chat screen explaining privacy settings with a prompt input box at the bottom.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppk5rmfrakjeqfsxqa-sm-22293558.webp",
    "position": 100,
-   "caption": "Navigation drawer showing links to Chats, Projects, and Artifacts alongside a New chat button."
+   "caption": "Navigation drawer showing links to Chats, Projects, and Artifacts alongside a New chat button.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp5xtakzqk0ct310ck-sm-a9fa1b1d.webp",
    "position": 101,
-   "caption": "Expanded navigation drawer listing starred and recent chat conversations."
+   "caption": "Expanded navigation drawer listing starred and recent chat conversations.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Avatar",
+    "Side Navigation",
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppwbkzt0kkzn8fdh7r-sm-96c69f46.webp",
    "position": 102,
-   "caption": "Empty state screen for chats with an invitation to start a new conversation."
+   "caption": "Empty state screen for chats with an invitation to start a new conversation.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp1rg6rwn666t2qrp7-sm-2e298aab.webp",
    "position": 103,
-   "caption": "List of recent chats sorted by timestamp with a search bar and new chat button."
+   "caption": "List of recent chats sorted by timestamp with a search bar and new chat button.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": [
+    "Search Bar",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppn51kgg61c5m0bck7-sm-a82c29d7.webp",
    "position": 104,
-   "caption": "Search results displaying a matching chat conversation for the query Greeting."
+   "caption": "Search results displaying a matching chat conversation for the query Greeting.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppz1qncwep0g5yn2ae-sm-232d36ab.webp",
    "position": 105,
-   "caption": "Chat list with an open dropdown menu showing filter options for All chats and Starred."
+   "caption": "Chat list with an open dropdown menu showing filter options for All chats and Starred.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppetgsrb7av9n5124b-sm-0cc63bad.webp",
    "position": 106,
-   "caption": "Filtered chat list showing only starred conversations with an active star filter icon."
+   "caption": "Filtered chat list showing only starred conversations with an active star filter icon.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp4da4qkf9ymcd6g00-sm-8dad1969.webp",
    "position": 107,
-   "caption": "Empty projects screen with an illustration placeholder and a new project button."
+   "caption": "Empty projects screen with an illustration placeholder and a new project button.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppknyzmeyfa3tyyb5n-sm-a6b42dc9.webp",
    "position": 108,
-   "caption": "Projects list displaying one created project item and a search bar."
+   "caption": "Projects list displaying one created project item and a search bar.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pphz3jhfpbx2qh95p0-sm-2b9f017e.webp",
    "position": 109,
-   "caption": "Project creation form with input fields for project name and description above a keyboard."
+   "caption": "Project creation form with input fields for project name and description above a keyboard.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pphz69g14hzf4xzv41-sm-e7f6afc7.webp",
    "position": 110,
-   "caption": "Project creation form filled with name and goal details."
+   "caption": "Project creation form filled with name and goal details.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp6tj4xts4vxejx719-sm-b896f371.webp",
    "position": 111,
-   "caption": "Project detail view with an empty chats state and buttons to add files or instructions."
+   "caption": "Project detail view with an empty chats state and buttons to add files or instructions.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppxk2avcp3atz1m2h7-sm-1b5bcc6b.webp",
    "position": 112,
-   "caption": "Project detail page listing an active chat session and action buttons."
+   "caption": "Project detail page listing an active chat session and action buttons.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppcqarr9xjcr8zg34x-sm-73cd19d5.webp",
    "position": 113,
-   "caption": "Empty project files sheet overlaying a project details page with an Add Files button."
+   "caption": "Empty project files sheet overlaying a project details page with an Add Files button.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppgdzj3tbtqvje0dq9-sm-ef09a815.webp",
    "position": 114,
-   "caption": "Project files sheet showing an action menu with Choose File and Add Text options."
+   "caption": "Project files sheet showing an action menu with Choose File and Add Text options.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp17hg4zcq32sqzk1g-sm-85704968.webp",
    "position": 115,
-   "caption": "Project files bottom sheet displaying an uploaded PDF file thumbnail."
+   "caption": "Project files bottom sheet displaying an uploaded PDF file thumbnail.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pppcr2etzx84q9nxg1-sm-ae5b5c3c.webp",
    "position": 116,
-   "caption": "Project details view showing files count, instructions pill, and a New chat button."
+   "caption": "Project details view showing files count, instructions pill, and a New chat button.",
+   "types": [],
+   "elements": [
+    "Button",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppvywcvdqf430g9wv2-sm-cc744830.webp",
    "position": 117,
-   "caption": "Add text form overlay with document title and content input fields."
+   "caption": "Add text form overlay with document title and content input fields.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp9pt7s9spj75n8xvj-sm-64cada0d.webp",
    "position": 118,
-   "caption": "Add text form with title and content entered and virtual keyboard displayed."
+   "caption": "Add text form with title and content entered and virtual keyboard displayed.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppy8svw7vt14w9rwrp-sm-69aeb50a.webp",
    "position": 119,
-   "caption": "Project files sheet displaying an added text document file card."
+   "caption": "Project files sheet displaying an added text document file card.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppb8fmc3hx6rddvdfd-sm-59720d8c.webp",
    "position": 120,
-   "caption": "Custom instructions input sheet with example placeholder text and an on-screen keyboard."
+   "caption": "Custom instructions input sheet with example placeholder text and an on-screen keyboard.",
+   "types": [
+    "Edit",
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppjv416xy5cekcxfha-sm-74966175.webp",
    "position": 121,
-   "caption": "Text entry modal with custom instructions typed into the text field."
+   "caption": "Text entry modal with custom instructions typed into the text field.",
+   "types": [
+    "Edit",
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp2mgmfq07hfsnryhw-sm-0b626a4c.webp",
    "position": 122,
-   "caption": "Empty project details screen showing project instructions and an empty chats state."
+   "caption": "Empty project details screen showing project instructions and an empty chats state.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp5b2fndefb5v3138d-sm-6a1b028a.webp",
    "position": 123,
-   "caption": "Project detail page displaying a starred icon and an existing chat conversation."
+   "caption": "Project detail page displaying a starred icon and an existing chat conversation.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp3m3dsa62fddcmkqc-sm-0d0d789f.webp",
    "position": 124,
-   "caption": "Project options popup menu open with rename, archive, and delete choices."
+   "caption": "Project options popup menu open with rename, archive, and delete choices.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp2fhyagmmq332qyhq-sm-e8f4bd45.webp",
    "position": 125,
-   "caption": "Project detail view showing an archived status badge."
+   "caption": "Project detail view showing an archived status badge.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppegxygrqr32aemczn-sm-ed029e33.webp",
    "position": 126,
-   "caption": "Projects list screen in an empty state with search and new project buttons."
+   "caption": "Projects list screen in an empty state with search and new project buttons.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppn82jm78c7k926qmw-sm-05a8a5c6.webp",
    "position": 127,
-   "caption": "Artifacts list screen displaying an empty state message."
+   "caption": "Artifacts list screen displaying an empty state message.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppxytzgtq47434fq8c-sm-0456ab01.webp",
    "position": 128,
-   "caption": "App settings menu showing account upgrade banner, account preferences, and app options."
+   "caption": "App settings menu showing account upgrade banner, account preferences, and app options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppm2twns1tq594wz5q-sm-018a2a75.webp",
    "position": 129,
-   "caption": "App settings list with haptic feedback toggle, appearance theme selector, and log out button."
+   "caption": "App settings list with haptic feedback toggle, appearance theme selector, and log out button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp5xr9qtgaav81dfkm-sm-72c4e969.webp",
    "position": 130,
-   "caption": "Profile settings with editable full name, nickname, and custom AI prompt instructions."
+   "caption": "Profile settings with editable full name, nickname, and custom AI prompt instructions.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp4txwr7xw7ftp4h01-sm-200e9092.webp",
    "position": 131,
-   "caption": "Profile settings with modified nickname and enabled checkmark button in top navigation bar."
+   "caption": "Profile settings with modified nickname and enabled checkmark button in top navigation bar.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp1v22j5x6jwvbkzg0-sm-2e0efe25.webp",
    "position": 132,
-   "caption": "Profile screen showing updated nickname and disabled save icon after applying changes."
+   "caption": "Profile screen showing updated nickname and disabled save icon after applying changes.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp6c2j25y4qewg24s0-sm-326c3430.webp",
    "position": 133,
-   "caption": "Billing settings displaying the current free plan, upgrade option, and restore purchases button."
+   "caption": "Billing settings displaying the current free plan, upgrade option, and restore purchases button.",
+   "types": [
+    "Billing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp5ns22gqjx2syrpm4-sm-52f6edfc.webp",
    "position": 134,
-   "caption": "Notification settings page with a prompt to open system settings for push notifications."
+   "caption": "Notification settings page with a prompt to open system settings for push notifications.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppvjwahp0f5pwgtr4k-sm-44888ec9.webp",
    "position": 135,
-   "caption": "Privacy settings page with a toggle for model training turned off."
+   "caption": "Privacy settings page with a toggle for model training turned off.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pptg3ffsy07p6se1s7-sm-cb331d58.webp",
    "position": 136,
-   "caption": "Privacy settings page with a toggle for model training turned on."
+   "caption": "Privacy settings page with a toggle for model training turned on.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppwyhys0j4xf5xs80h-sm-f3df0f1a.webp",
    "position": 137,
-   "caption": "List of shared conversation links with a meal plan item under today."
+   "caption": "List of shared conversation links with a meal plan item under today.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppvzwqe5cm3hzgzf4b-sm-a38d23de.webp",
    "position": 138,
-   "caption": "Capabilities settings screen showing toggles for code execution, web search, and memory."
+   "caption": "Capabilities settings screen showing toggles for code execution, web search, and memory.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppy54hdyntw0wx7773-sm-75f2d7ff.webp",
    "position": 139,
-   "caption": "Capabilities settings page displaying memory options and tool access preferences."
+   "caption": "Capabilities settings page displaying memory options and tool access preferences.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppf588hem03wacafb1-sm-b1a37dbb.webp",
    "position": 140,
-   "caption": "Memory summary view detailing work, personal context, and recent interests."
+   "caption": "Memory summary view detailing work, personal context, and recent interests.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppdqf23qar03sjy2n5-sm-0e6cd4cb.webp",
    "position": 141,
-   "caption": "Permissions settings list showing Location, Calendar, and Reminders access options."
+   "caption": "Permissions settings list showing Location, Calendar, and Reminders access options.",
+   "types": [
+    "Settings and Preferences",
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pppvf34j9czsjcd7fm-sm-7da9c674.webp",
    "position": 142,
-   "caption": "Location access settings with options for Never, Ask each time, and Always."
+   "caption": "Location access settings with options for Never, Ask each time, and Always.",
+   "types": [
+    "Settings and Preferences",
+    "Permission"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppjrvnpd21sekr56z5-sm-7f6e66ab.webp",
    "position": 143,
-   "caption": "Location access options list with Never selected via a checkmark."
+   "caption": "Location access options list with Never selected via a checkmark.",
+   "types": [
+    "Settings and Preferences",
+    "Permission"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp63mmb1j78kbkctqr-sm-29b3a4be.webp",
    "position": 144,
-   "caption": "Permissions list showing Location access updated to Never."
+   "caption": "Permissions list showing Location access updated to Never.",
+   "types": [
+    "Settings and Preferences",
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppzgmkcf8864ybh2fq-sm-75d0b265.webp",
    "position": 145,
-   "caption": "App settings menu featuring options for notifications, privacy, app capabilities, and appearance theme."
+   "caption": "App settings menu featuring options for notifications, privacy, app capabilities, and appearance theme.",
+   "types": [
+    "Settings and Preferences",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppww27gn26rbzfkct3-sm-6c0369d0.webp",
    "position": 146,
-   "caption": "Empty AI chat home view with prompt input bar and upgrade banner at the bottom."
+   "caption": "Empty AI chat home view with prompt input bar and upgrade banner at the bottom.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp42reasp03x67pby3-sm-d8e7c312.webp",
    "position": 147,
-   "caption": "Voice recording active state in chat showing an audio waveform bar at the bottom."
+   "caption": "Voice recording active state in chat showing an audio waveform bar at the bottom.",
+   "types": [
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppjzn7mjwf8qmyvmkw-sm-1bb40d0c.webp",
    "position": 148,
-   "caption": "Chat view displaying an AI-generated two-day healthy meal plan with response action icons."
+   "caption": "Chat view displaying an AI-generated two-day healthy meal plan with response action icons.",
+   "types": [
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppd0zt5pnzx9re07rb-sm-bbba6dca.webp",
    "position": 149,
-   "caption": "Side navigation drawer listing navigation links, starred chats, and recent conversations."
+   "caption": "Side navigation drawer listing navigation links, starred chats, and recent conversations.",
+   "types": [
+    "Browse and Discover",
+    "Dark Mode"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppbd0bhjgnnz9tj91n-sm-e5e87964.webp",
    "position": 150,
-   "caption": "Bottom sheet modal for selecting an AI model with descriptions and availability tags."
+   "caption": "Bottom sheet modal for selecting an AI model with descriptions and availability tags.",
+   "types": [
+    "Action Option",
+    "Select",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pptrkqp9ym130q6y9y-sm-d53d9ea4.webp",
    "position": 151,
-   "caption": "Full-screen live voice mode interface prompting the user to start talking."
+   "caption": "Full-screen live voice mode interface prompting the user to start talking.",
+   "types": [
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp9p6cdzwjtphwp85w-sm-d23853c8.webp",
    "position": 152,
-   "caption": "Project details view showing attached files and associated chat sessions."
+   "caption": "Project details view showing attached files and associated chat sessions.",
+   "types": [
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pp3qm7pkn9eyv6yf99-sm-7cdd3e8d.webp",
    "position": 153,
-   "caption": "Settings menu with an open tooltip confirming logout."
+   "caption": "Settings menu with an open tooltip confirming logout.",
+   "types": [
+    "Settings and Preferences",
+    "Confirmation"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pphczqf5t5sx532maj-sm-6ab42738.webp",
    "position": 154,
-   "caption": "Login screen with an empty email input field and an on-screen keyboard."
+   "caption": "Login screen with an empty email input field and an on-screen keyboard.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppwjmrkn4wypfvvtbs-sm-15678b98.webp",
    "position": 155,
-   "caption": "Login screen with an entered email address and a submit button."
+   "caption": "Login screen with an entered email address and a submit button.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppc8yqy8yk5mgwmbvr-sm-c09edbe2.webp",
    "position": 156,
-   "caption": "Verification code input prompt with a numeric keypad."
+   "caption": "Verification code input prompt with a numeric keypad.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/ppr1e7vq5sddvvg117-sm-a7884e7c.webp",
    "position": 157,
-   "caption": "Verification code screen with entered code and a spinner."
+   "caption": "Verification code screen with entered code and a spinner.",
+   "types": [
+    "Verification",
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M4ZY9XWJVGXW1GZ4PT6312VE/pptmggpx7rds5pdqz7-sm-81438912.webp",
    "position": 158,
-   "caption": "AI assistant home screen with a greeting and chat input bar at the bottom."
+   "caption": "AI assistant home screen with a greeting and chat input bar at the bottom.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   }
  ]
 }

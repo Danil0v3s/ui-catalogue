@@ -14,797 +14,1723 @@
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppzjrn7bcdyb3b7trd-lg-624f5b6e.webp",
    "position": 1,
-   "caption": "Music discovery page featuring playlists, new releases, top songs, and a bottom promo banner."
+   "caption": "Music discovery page featuring playlists, new releases, top songs, and a bottom promo banner.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppfqkdyamw7egx4ns7-lg-02f81ad3.webp",
    "position": 2,
-   "caption": "Modal dialog prompting user to enter an email address to sign in or create an account."
+   "caption": "Modal dialog prompting user to enter an email address to sign in or create an account.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppqcvqtk7rc9b65scp-lg-ffad2d3c.webp",
    "position": 3,
-   "caption": "Modal dialog with an email address entered into the input field."
+   "caption": "Modal dialog with an email address entered into the input field.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Button",
+    "Text Field",
+    "Dialog",
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppphab641bymfmk75x-lg-c6f92b6e.webp",
    "position": 4,
-   "caption": "Modal form to create an account with email, password, and name input fields."
+   "caption": "Modal form to create an account with email, password, and name input fields.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppz5zkv3hyhnja3vpv-lg-cd9eede9.webp",
    "position": 5,
-   "caption": "Account creation form filled out with password, first name, and last name."
+   "caption": "Account creation form filled out with password, first name, and last name.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppkp4nhkykq1hvn9am-lg-1ca8580c.webp",
    "position": 6,
-   "caption": "Account creation form showing date of birth, country selector, and terms checkboxes."
+   "caption": "Account creation form showing date of birth, country selector, and terms checkboxes.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Checkbox",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppg0w4324bkxwaj31e-lg-d2aabe02.webp",
    "position": 7,
-   "caption": "Account creation form with date of birth entered and terms and conditions accepted."
+   "caption": "Account creation form with date of birth entered and terms and conditions accepted.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Checkbox",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp7ajhbgmnd29nzzh3-lg-5f20fb27.webp",
    "position": 8,
-   "caption": "Modal dialog prompting for a six-digit verification code sent to an email address."
+   "caption": "Modal dialog prompting for a six-digit verification code sent to an email address.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppq19byz0ayya46njm-lg-21f433b7.webp",
    "position": 9,
-   "caption": "Verification code entry modal displaying six entered digits and a loading spinner."
+   "caption": "Verification code entry modal displaying six entered digits and a loading spinner.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppch4t8h56jk6b1tdb-lg-a81c672d.webp",
    "position": 10,
-   "caption": "Payment method modal with form fields for credit card details and billing address."
+   "caption": "Payment method modal with form fields for credit card details and billing address.",
+   "types": [
+    "Billing",
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppb9r1qajvgafdryjj-lg-1783dbfb.webp",
    "position": 11,
-   "caption": "Modal dialog with credit card and billing address input fields over the web music app."
+   "caption": "Modal dialog with credit card and billing address input fields over the web music app.",
+   "types": [
+    "Billing",
+    "Checkout",
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppjde5bc26zds6hddq-lg-fd53fc80.webp",
    "position": 12,
-   "caption": "Subscription payment dialog scrolled to show billing address and subscription plan preview."
+   "caption": "Subscription payment dialog scrolled to show billing address and subscription plan preview.",
+   "types": [
+    "Billing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppwcxt6dn9cdhzh69k-lg-937d8b8b.webp",
    "position": 13,
-   "caption": "Address autocomplete suggestions displayed beneath the street text field in a payment modal."
+   "caption": "Address autocomplete suggestions displayed beneath the street text field in a payment modal.",
+   "types": [
+    "Billing"
+   ],
+   "elements": [
+    "Dialog",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppjdjzgj4py0hp59ve-lg-73ac7082.webp",
    "position": 14,
-   "caption": "Billing address form with filled street address details inside a confirmation dialog."
+   "caption": "Billing address form with filled street address details inside a confirmation dialog.",
+   "types": [
+    "Billing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp30dvn0q4z93xgvff-lg-d3c1c80a.webp",
    "position": 15,
-   "caption": "Subscription trial details, pricing breakdown, and privacy notice inside an overlay dialog."
+   "caption": "Subscription trial details, pricing breakdown, and privacy notice inside an overlay dialog.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pphvmekjh69xg88whp-lg-20af560f.webp",
    "position": 16,
-   "caption": "Subscription confirmation dialog showing trial terms and a prominent red confirm button."
+   "caption": "Subscription confirmation dialog showing trial terms and a prominent red confirm button.",
+   "types": [
+    "Confirmation",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppm8pks2bd3jdp8grj-lg-e314c0e9.webp",
    "position": 17,
-   "caption": "Success checkmark animation displayed inside the subscription confirmation modal."
+   "caption": "Success checkmark animation displayed inside the subscription confirmation modal.",
+   "types": [
+    "Acknowledgement and Success",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp515nyhczqvtbw61r-lg-8630465b.webp",
    "position": 18,
-   "caption": "Music discovery browse page with top charts, featured albums, song lists, and persistent sidebar."
+   "caption": "Music discovery browse page with top charts, featured albums, song lists, and persistent sidebar.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppq4vwc6300k6gdgvd-lg-6d6ce524.webp",
    "position": 19,
-   "caption": "Music home page with personalized recommendations, recently played playlists, and a bottom playback bar."
+   "caption": "Music home page with personalized recommendations, recently played playlists, and a bottom playback bar.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppbrghqhj2dmh95z62-lg-085a28b5.webp",
    "position": 20,
-   "caption": "New releases page featuring top charts, featured albums, and a list of trending viral hit songs."
+   "caption": "New releases page featuring top charts, featured albums, and a list of trending viral hit songs.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp3gm1wbsk0kr54k8s-sm-44b26525.webp",
    "position": 21,
-   "caption": "Curated playlists carousel featuring Alpha Women and Viral Chart with trending songs list below."
+   "caption": "Curated playlists carousel featuring Alpha Women and Viral Chart with trending songs list below.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppmq61zzs979gxqac9-sm-272c37e7.webp",
    "position": 22,
-   "caption": "Music discovery page displaying Essentials playlists, Daily Top 100 charts, and City Charts."
+   "caption": "Music discovery page displaying Essentials playlists, Daily Top 100 charts, and City Charts.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppj2ewf4d4fvfhek9b-sm-aaf289a8.webp",
    "position": 23,
-   "caption": "Browse page footer section featuring upcoming album releases and navigation tiles for more topics."
+   "caption": "Browse page footer section featuring upcoming album releases and navigation tiles for more topics.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp39nvkedpz2avbk4b-sm-85f9e0a8.webp",
    "position": 24,
-   "caption": "Playlist tracklist table displaying viral hit songs with artist, album, and duration columns."
+   "caption": "Playlist tracklist table displaying viral hit songs with artist, album, and duration columns.",
+   "types": [],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppw3vwrmadhhz6yfhq-sm-6dd0fbdd.webp",
    "position": 25,
-   "caption": "New music page with featured banners, top tracks list, sidebar navigation, and bottom audio player."
+   "caption": "New music page with featured banners, top tracks list, sidebar navigation, and bottom audio player.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppsy9tj6bwzb1j4kby-sm-c24153f5.webp",
    "position": 26,
-   "caption": "Music browse page with an active bottom playback bar playing a selected song."
+   "caption": "Music browse page with an active bottom playback bar playing a selected song.",
+   "types": [
+    "Loading",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppv2wc6pzq66q0rbye-sm-125767b8.webp",
    "position": 27,
-   "caption": "Music browse page with an audio track actively playing and playback controls in the bottom bar."
+   "caption": "Music browse page with an audio track actively playing and playback controls in the bottom bar.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pphw5qhba97krnecht-sm-57adea49.webp",
    "position": 28,
-   "caption": "Music discovery page highlighting a song item with an add button while audio plays in the bottom bar."
+   "caption": "Music discovery page highlighting a song item with an add button while audio plays in the bottom bar.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppr194hmkkd3ht3jrn-sm-69bb7af3.webp",
    "position": 29,
-   "caption": "Music discovery page switching playback to a newly selected track in the bottom player bar."
+   "caption": "Music discovery page switching playback to a newly selected track in the bottom player bar.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppxby5zwpbmbnstbez-sm-ab879171.webp",
    "position": 30,
-   "caption": "Music browse view with the bottom playback bar showing controls and current song progress."
+   "caption": "Music browse view with the bottom playback bar showing controls and current song progress.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp6rbyz2e6am6ytj95-sm-e848987b.webp",
    "position": 31,
-   "caption": "Music browsing screen with playback controls and track progress active in the bottom player bar."
+   "caption": "Music browsing screen with playback controls and track progress active in the bottom player bar.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppb6edh7w18xzq7437-sm-ae47dc17.webp",
    "position": 32,
-   "caption": "Music discovery page with the shuffle mode enabled in the bottom audio player bar."
+   "caption": "Music discovery page with the shuffle mode enabled in the bottom audio player bar.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp14y04mrwnhqztwbk-sm-c9db713c.webp",
    "position": 33,
-   "caption": "Browse music page displaying featured playlists, viral hits, and a bottom playback control bar."
+   "caption": "Browse music page displaying featured playlists, viral hits, and a bottom playback control bar.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppk7kdpe5qmvapzh7w-sm-8c20dc13.webp",
    "position": 34,
-   "caption": "Music discovery feed showing playlists, song rows, and an active mini-player at the bottom."
+   "caption": "Music discovery feed showing playlists, song rows, and an active mini-player at the bottom.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppvde899mfksw16z47-sm-9e22807a.webp",
    "position": 35,
-   "caption": "Full-screen music player showing album artwork, playback controls, and synced lyrics."
+   "caption": "Full-screen music player showing album artwork, playback controls, and synced lyrics.",
+   "types": [],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp9d1d69z91r13rmwy-sm-d11ee8f8.webp",
    "position": 36,
-   "caption": "Now playing screen with favorited song star highlighted, album artwork, and synced lyrics."
+   "caption": "Now playing screen with favorited song star highlighted, album artwork, and synced lyrics.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppkcw67q0dgf1cf3wc-sm-1b884d7f.webp",
    "position": 37,
-   "caption": "Full-screen music player with an open context menu showing options like Add to Library."
+   "caption": "Full-screen music player with an open context menu showing options like Add to Library.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppt1vx8dese1rd2n8g-sm-677dd612.webp",
    "position": 38,
-   "caption": "Full-screen player with open options menu displaying Pin Song and Delete from Library."
+   "caption": "Full-screen player with open options menu displaying Pin Song and Delete from Library.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp4tmt7ex1s0vg5mer-sm-659cebb1.webp",
    "position": 39,
-   "caption": "Now playing view with song lyrics and an open context menu for track options."
+   "caption": "Now playing view with song lyrics and an open context menu for track options.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp2rhbbcv7w0a135p6-sm-43ffcfa7.webp",
    "position": 40,
-   "caption": "Modal dialog to create a new playlist with title and description inputs over the player."
+   "caption": "Modal dialog to create a new playlist with title and description inputs over the player.",
+   "types": [],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppkvj3m5efsg2sb4bm-sm-758969d0.webp",
    "position": 41,
-   "caption": "New playlist modal filled in with a title and description over the active lyrics view."
+   "caption": "New playlist modal filled in with a title and description over the active lyrics view.",
+   "types": [],
+   "elements": [
+    "Button",
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppp8caw2kx4j9r5qrr-sm-48fea9b7.webp",
    "position": 42,
-   "caption": "Completed new playlist dialog with profile visibility checkbox checked."
+   "caption": "Completed new playlist dialog with profile visibility checkbox checked.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppe1he7jy5ht0gg8x1-sm-82e64722.webp",
    "position": 43,
-   "caption": "Full-screen music player view showing real-time synced lyrics and playback controls."
+   "caption": "Full-screen music player view showing real-time synced lyrics and playback controls.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppsjd1882bbwz5mh3f-sm-b45d22a7.webp",
    "position": 44,
-   "caption": "Song credits and details page showing lyrics and performing artists with side navigation."
+   "caption": "Song credits and details page showing lyrics and performing artists with side navigation.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp8nzaqekc1nf4c63k-sm-35effe9c.webp",
    "position": 45,
-   "caption": "Song credits view scrolled to composition, production, engineering, and more releases."
+   "caption": "Song credits view scrolled to composition, production, engineering, and more releases.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pptpbx4xcttacxkn4j-sm-9f47641b.webp",
    "position": 46,
-   "caption": "Full-screen music player centered on album artwork with lyrics hidden."
+   "caption": "Full-screen music player centered on album artwork with lyrics hidden.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp9e24m34ys93p1y60-sm-d85c7912.webp",
    "position": 47,
-   "caption": "Music discovery page with a side drawer displaying live synced lyrics over a blurred background."
+   "caption": "Music discovery page with a side drawer displaying live synced lyrics over a blurred background.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppvmvwzga6vbqvp4zw-sm-29205f4f.webp",
    "position": 48,
-   "caption": "Music browse page showing an open side panel with the upcoming songs queue."
+   "caption": "Music browse page showing an open side panel with the upcoming songs queue.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card",
+    "Stacked List",
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp322h5b9afpm97we1-sm-2ed3349a.webp",
    "position": 49,
-   "caption": "Cleared song queue panel displaying an empty state message on a music platform."
+   "caption": "Cleared song queue panel displaying an empty state message on a music platform.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppyxt7pf0vahd6gsxv-sm-e9fb4534.webp",
    "position": 50,
-   "caption": "Queue side panel showing upcoming tracks and an AutoPlay recommendation section."
+   "caption": "Queue side panel showing upcoming tracks and an AutoPlay recommendation section.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppcdph9wmg3tb2kcsf-sm-3f335a8b.webp",
    "position": 51,
-   "caption": "Music discovery screen with a bottom audio playback bar and volume slider active."
+   "caption": "Music discovery screen with a bottom audio playback bar and volume slider active.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppd8r031r6tcs3esfy-sm-e2145eac.webp",
    "position": 52,
-   "caption": "Audio player bar showing volume increased via the slider on a music discovery page."
+   "caption": "Audio player bar showing volume increased via the slider on a music discovery page.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppeamqzchejtte2t84-sm-0bce90e5.webp",
    "position": 53,
-   "caption": "Audio player bar with the volume slider at low level on a music browse page."
+   "caption": "Audio player bar with the volume slider at low level on a music browse page.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppepdhmnkjw6bmm77f-sm-f18d45ca.webp",
    "position": 54,
-   "caption": "Album page showing artwork, title, release info, play controls, and tracklist."
+   "caption": "Album page showing artwork, title, release info, play controls, and tracklist.",
+   "types": [],
+   "elements": [
+    "Button",
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppfwkz2fczv04h891b-sm-467edcbd.webp",
    "position": 55,
-   "caption": "Lower section of an album page showing remaining tracks, metadata, and related music videos."
+   "caption": "Lower section of an album page showing remaining tracks, metadata, and related music videos.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppb4vkcajkn04hefgn-sm-95313ca3.webp",
    "position": 56,
-   "caption": "Bottom section of an album view featuring sections for music videos, interviews, and radio shows."
+   "caption": "Bottom section of an album view featuring sections for music videos, interviews, and radio shows.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp1fw5ye4d6em4gm4n-sm-42494105.webp",
    "position": 57,
-   "caption": "Modal dialog displaying full editorial album review and notes over the album page."
+   "caption": "Modal dialog displaying full editorial album review and notes over the album page.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppp2jyehjqpnwms6g2-sm-0c7948a7.webp",
    "position": 58,
-   "caption": "Scrolled view of editorial review modal dialog over album details."
+   "caption": "Scrolled view of editorial review modal dialog over album details.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppkfx4m9rpy3kzy6re-sm-a8b5e484.webp",
    "position": 59,
-   "caption": "Album page with browser share sheet menu open showing sharing destinations."
+   "caption": "Album page with browser share sheet menu open showing sharing destinations.",
+   "types": [
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppb8kv59zs4dcfged4-sm-35360160.webp",
    "position": 60,
-   "caption": "Album detail page with open context menu showing options including copy link and add to library."
+   "caption": "Album detail page with open context menu showing options including copy link and add to library.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppg1hr8qw90mht93a4-sm-e593a818.webp",
    "position": 61,
-   "caption": "Album detail page with options menu confirming link has been copied."
+   "caption": "Album detail page with options menu confirming link has been copied.",
+   "types": [
+    "Acknowledgement and Success",
+    "Action Option"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppdxsa20ftw1czaza7-sm-fdf6ddd5.webp",
    "position": 62,
-   "caption": "Artist profile header with latest release, top songs list, and media player bar."
+   "caption": "Artist profile header with latest release, top songs list, and media player bar.",
+   "types": [
+    "User / Group Profile",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppy84eybh2g11pf6xt-sm-22b1e5d8.webp",
    "position": 63,
-   "caption": "Essential albums and album discography grid on an artist profile."
+   "caption": "Essential albums and album discography grid on an artist profile.",
+   "types": [
+    "User / Group Profile",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppw2h1txptdfdtph6c-sm-7a96435f.webp",
    "position": 64,
-   "caption": "Music videos, artist curated playlists, and singles list on an artist page."
+   "caption": "Music videos, artist curated playlists, and singles list on an artist page.",
+   "types": [
+    "User / Group Profile",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pppxg7n4f5njsvt5rh-sm-5927eef1.webp",
    "position": 65,
-   "caption": "Upcoming concert tour dates and related radio episodes on an artist page."
+   "caption": "Upcoming concert tour dates and related radio episodes on an artist page.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppzpkm6hkmba05mdrp-sm-432e40a3.webp",
    "position": 66,
-   "caption": "Artist biography, video interviews, and similar artist recommendations."
+   "caption": "Artist biography, video interviews, and similar artist recommendations.",
+   "types": [
+    "Suggestions and Similar Items",
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppjx6kpk06q1w8zqbq-sm-09925f0d.webp",
    "position": 67,
-   "caption": "Upcoming concert tour dates and venue listings for an artist."
+   "caption": "Upcoming concert tour dates and venue listings for an artist.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppxsayvp4gesj809zz-sm-ca217912.webp",
    "position": 68,
-   "caption": "Two-column list of scheduled arena concert tour dates and locations."
+   "caption": "Two-column list of scheduled arena concert tour dates and locations.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp9qcay5t8f52yj76p-sm-a54a9aca.webp",
    "position": 69,
-   "caption": "Artist page with an open song action menu highlighting options like Suggest Less."
+   "caption": "Artist page with an open song action menu highlighting options like Suggest Less.",
+   "types": [
+    "Action Option",
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pptczq4n6h4hf4pwe2-sm-3c129ff4.webp",
    "position": 70,
-   "caption": "Artist page with an open song menu showing the Undo Suggest Less option."
+   "caption": "Artist page with an open song menu showing the Undo Suggest Less option.",
+   "types": [
+    "Action Option",
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppwsm2e5y8tfxkb66z-sm-1ee2cbad.webp",
    "position": 71,
-   "caption": "Artist profile showing sections for music videos, artist playlists, and singles."
+   "caption": "Artist profile showing sections for music videos, artist playlists, and singles.",
+   "types": [
+    "User / Group Profile",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppmzxvwg7fqk9ypemt-sm-bc5463c2.webp",
    "position": 72,
-   "caption": "Full-screen music video playback with scrub bar, playback controls, and title."
+   "caption": "Full-screen music video playback with scrub bar, playback controls, and title.",
+   "types": [],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppqsj21zfp948efw81-sm-33bbefdc.webp",
    "position": 73,
-   "caption": "Search screen showing recent searches and a colorful grid of browse categories."
+   "caption": "Search screen showing recent searches and a colorful grid of browse categories.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Tile",
+    "Card",
+    "Side Navigation",
+    "Grid List"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppe9trevy0nr1fa9j7-sm-b2dc4abd.webp",
    "position": 74,
-   "caption": "Search view scrolled down to reveal additional colorful genre category tiles."
+   "caption": "Search view scrolled down to reveal additional colorful genre category tiles.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp4kee2tvyvmgtnz8e-sm-32a3856a.webp",
    "position": 75,
-   "caption": "Library search screen showing an empty state prompting to search in library."
+   "caption": "Library search screen showing an empty state prompting to search in library.",
+   "types": [
+    "Empty State",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppt7g6pvpkescjbbnw-sm-e0634d0f.webp",
    "position": 76,
-   "caption": "Search input field with an open dropdown showing live artist and song suggestions over browse categories."
+   "caption": "Search input field with an open dropdown showing live artist and song suggestions over browse categories.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pprh8h571xc05twa97-sm-16d5df4f.webp",
    "position": 77,
-   "caption": "Search results displaying top results, artists, and albums in grouped card sections."
+   "caption": "Search results displaying top results, artists, and albums in grouped card sections.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Card",
+    "Grid List"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppbn4gj7kft2nrjqqs-sm-8ece5224.webp",
    "position": 78,
-   "caption": "Library search view showing matched songs and artists in list format."
+   "caption": "Library search view showing matched songs and artists in list format.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppabg2tb3ydb4da62d-sm-01747a63.webp",
    "position": 79,
-   "caption": "Concerts discovery page with city-based event listings and filter chips."
+   "caption": "Concerts discovery page with city-based event listings and filter chips.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppxpj3x37a8cscfnkd-sm-a8888b1c.webp",
    "position": 80,
-   "caption": "Concerts browsing feed grouped by cities with tour date cards."
+   "caption": "Concerts browsing feed grouped by cities with tour date cards.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppw2f827qv1anrtwqa-sm-76095ee0.webp",
    "position": 81,
-   "caption": "Concert event details page with date, venue location, ticket link, and upcoming shows list."
+   "caption": "Concert event details page with date, venue location, ticket link, and upcoming shows list.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": [
+    "Button",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppy323y0emf73m0rqm-sm-63cbe8b7.webp",
    "position": 82,
-   "caption": "Scrolled view of concert detail page showing ticket booking details, venue, and upcoming tour dates."
+   "caption": "Scrolled view of concert detail page showing ticket booking details, venue, and upcoming tour dates.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppx14zbja1mpq0k7wx-sm-0782f113.webp",
    "position": 83,
-   "caption": "Concerts discovery page with a location input field, filter chips, and a grid of event cards."
+   "caption": "Concerts discovery page with a location input field, filter chips, and a grid of event cards.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp0nw6bcqxg7hehdw2-sm-e5f4cb10.webp",
    "position": 84,
-   "caption": "Location input field showing a dropdown with no cities found for the entered query."
+   "caption": "Location input field showing a dropdown with no cities found for the entered query.",
+   "types": [
+    "Empty State",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp6qcrx01h4tdb0r4c-sm-54320b0b.webp",
    "position": 85,
-   "caption": "Concerts page with an autocomplete dropdown listing matching cities for the search term."
+   "caption": "Concerts page with an autocomplete dropdown listing matching cities for the search term.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppyns5f0p6mc902dp9-sm-750ff803.webp",
    "position": 86,
-   "caption": "Concerts page filtered by location, showing popular events as cards and a weekly schedule list."
+   "caption": "Concerts page filtered by location, showing popular events as cards and a weekly schedule list.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppr6bb9x5qbbyaxwsd-sm-2c4396c4.webp",
    "position": 87,
-   "caption": "Date selection dialog overlaying a concert discovery page with quick filters and a calendar picker."
+   "caption": "Date selection dialog overlaying a concert discovery page with quick filters and a calendar picker.",
+   "types": [
+    "Filter and Sort",
+    "Date and Time"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppbwqszramm51cqxa5-sm-b1f1401f.webp",
    "position": 88,
-   "caption": "Date filter modal switched to July 2026 showing available calendar days."
+   "caption": "Date filter modal switched to July 2026 showing available calendar days.",
+   "types": [
+    "Filter and Sort",
+    "Date and Time"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp238zknzrxt1v6yer-sm-bdf1584d.webp",
    "position": 89,
-   "caption": "Date picker dialog with a multi-day range selected in red across early July."
+   "caption": "Date picker dialog with a multi-day range selected in red across early July.",
+   "types": [
+    "Filter and Sort",
+    "Calendar",
+    "Date and Time"
+   ],
+   "elements": [
+    "Chip",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppqq0vsrn7y3wxeqys-sm-31d5b7c7.webp",
    "position": 90,
-   "caption": "Concert results filtered by selected date range displayed in cards and list rows."
+   "caption": "Concert results filtered by selected date range displayed in cards and list rows.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Card",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppnd20jxj5h1qxtejg-sm-c6d32486.webp",
    "position": 91,
-   "caption": "Open genres dropdown menu over the filtered concerts list."
+   "caption": "Open genres dropdown menu over the filtered concerts list.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppxqeeavr819wnnzfp-sm-815f4b79.webp",
    "position": 92,
-   "caption": "Concerts page filtered by date range and R&B/Soul genre with featured cards and upcoming events."
+   "caption": "Concerts page filtered by date range and R&B/Soul genre with featured cards and upcoming events.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp1ha240fx1nv7frqh-sm-f72f3fee.webp",
    "position": 93,
-   "caption": "Monthly music replay screen with month selector tabs and an in-progress notice."
+   "caption": "Monthly music replay screen with month selector tabs and an in-progress notice.",
+   "types": [
+    "Empty State",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppezbhmfs77dv2tvc9-sm-c54dbe3d.webp",
    "position": 94,
-   "caption": "Monthly music replay overview displaying total minutes listened and cards for top artists."
+   "caption": "Monthly music replay overview displaying total minutes listened and cards for top artists.",
+   "types": [
+    "Dashboard",
+    "Progress"
+   ],
+   "elements": [
+    "Tab",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp93rn8rb0kcahm1d4-sm-dab9abeb.webp",
    "position": 95,
-   "caption": "Music replay view showing top albums and milestone badge cards."
+   "caption": "Music replay view showing top albums and milestone badge cards.",
+   "types": [
+    "Dashboard",
+    "Achievements and Awards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp98ffepfr0ypc51nb-sm-3c980bf4.webp",
    "position": 96,
-   "caption": "Milestones carousel showing circular badges for listening minutes, artists played, and songs played."
+   "caption": "Milestones carousel showing circular badges for listening minutes, artists played, and songs played.",
+   "types": [
+    "Dashboard",
+    "Achievements and Awards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp6b05w1a056d7q75x-sm-35271902.webp",
    "position": 97,
-   "caption": "Annual replay banner card highlighting top songs of the year."
+   "caption": "Annual replay banner card highlighting top songs of the year.",
+   "types": [
+    "Browse and Discover",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppjxwjnx4dcsj08jbs-sm-261fb017.webp",
    "position": 98,
-   "caption": "Grid of milestone badges showing achieved and in-progress listening targets."
+   "caption": "Grid of milestone badges showing achieved and in-progress listening targets.",
+   "types": [
+    "Progress",
+    "Date and Time",
+    "Achievements and Awards"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppsa0cch9g43cg99vs-sm-9e03aebc.webp",
    "position": 99,
-   "caption": "Milestone detail view showcasing a 3D badge for reaching 10,000 minutes listened."
+   "caption": "Milestone detail view showcasing a 3D badge for reaching 10,000 minutes listened.",
+   "types": [
+    "Achievements and Awards"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppn5j0yc7n71bpz25s-sm-e4c724d4.webp",
    "position": 100,
-   "caption": "Promotion screen offering a free trial subscription with a large central music note icon."
+   "caption": "Promotion screen offering a free trial subscription with a large central music note icon.",
+   "types": [
+    "Promotions and Rewards",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppgeaze0pjsgtyxekp-sm-6d2e8d53.webp",
    "position": 101,
-   "caption": "Music home screen featuring curated top picks and recently played stations in card carousels."
+   "caption": "Music home screen featuring curated top picks and recently played stations in card carousels.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppsxe5w8n5e50nr1h8-sm-b6015e01.webp",
    "position": 102,
-   "caption": "Curated music recommendations carousel with playlist cards and artist highlights on the home screen."
+   "caption": "Curated music recommendations carousel with playlist cards and artist highlights on the home screen.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppxp2xcxdg9yvwdzsv-sm-853a2d0c.webp",
    "position": 103,
-   "caption": "Home feed showing recent albums to add to library and a prompt banner to find nearby concerts."
+   "caption": "Home feed showing recent albums to add to library and a prompt banner to find nearby concerts.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Banner",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppjewz091q32krw5ys-sm-ed232a79.webp",
    "position": 104,
-   "caption": "Radio section featuring live radio stations, latest episode cards, and artist takeovers."
+   "caption": "Radio section featuring live radio stations, latest episode cards, and artist takeovers.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp7wn4s9ycca6v855r-sm-026c116a.webp",
    "position": 105,
-   "caption": "Radio genre directory displaying top stations and genre categories in card grids and list items."
+   "caption": "Radio genre directory displaying top stations and genre categories in card grids and list items.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppkz9mngwac1f21vma-sm-5a4c39d4.webp",
    "position": 106,
-   "caption": "Radio station directory featuring live stations, latest episodes, and artist takeovers."
+   "caption": "Radio station directory featuring live stations, latest episodes, and artist takeovers.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppggfpeaxjgdykstm0-sm-51394cea.webp",
    "position": 107,
-   "caption": "Radio page with an active mini player bar playing a live station track."
+   "caption": "Radio page with an active mini player bar playing a live station track.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp5x49s2hagryn8w3c-sm-562d7e29.webp",
    "position": 108,
-   "caption": "Fullscreen audio player displaying album artwork, live broadcast info, and playback controls."
+   "caption": "Fullscreen audio player displaying album artwork, live broadcast info, and playback controls.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppj5ps8nakvxd0rhpq-sm-55ed584e.webp",
    "position": 109,
-   "caption": "Radio station card with an open context menu showing options to view schedule or share."
+   "caption": "Radio station card with an open context menu showing options to view schedule or share.",
+   "types": [
+    "Action Option",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppg1qhzbn5ymrbthes-sm-f522f1ba.webp",
    "position": 110,
-   "caption": "Radio station broadcast schedule displaying upcoming time slots and program information."
+   "caption": "Radio station broadcast schedule displaying upcoming time slots and program information.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp39ep80thgnx4njtq-sm-ac4c0993.webp",
    "position": 111,
-   "caption": "Empty library page prompting the user to browse and add music."
+   "caption": "Empty library page prompting the user to browse and add music.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp6cfzjvrdqabh23cb-sm-569b0a8d.webp",
    "position": 112,
-   "caption": "Music library grid displaying recently added albums and playlists with album cover artwork."
+   "caption": "Music library grid displaying recently added albums and playlists with album cover artwork.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp6tywvskk3q1g8ctf-sm-af0ef321.webp",
    "position": 113,
-   "caption": "Artists library view with an artist list in a side column and Ariana Grande's albums displayed."
+   "caption": "Artists library view with an artist list in a side column and Ariana Grande's albums displayed.",
+   "types": [
+    "Browse and Discover",
+    "Multi-Column Layout"
+   ],
+   "elements": [
+    "Tab",
+    "Side Navigation"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppa1f5g6yxk4w2eyvq-sm-dd5b10f9.webp",
    "position": 114,
-   "caption": "Artists library view showing Olivia Rodrigo selected with her albums displayed on the right."
+   "caption": "Artists library view showing Olivia Rodrigo selected with her albums displayed on the right.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Side Navigation"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppx5cgyq1729x01qtx-sm-52bcbec7.webp",
    "position": 115,
-   "caption": "Albums library view displaying a grid of album cover artwork cards."
+   "caption": "Albums library view displaying a grid of album cover artwork cards.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Grid List"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppsyax9jat5qybv6x0-sm-f56f31dd.webp",
    "position": 116,
-   "caption": "Songs library displaying a tabular list of tracks with title, artist, album, and duration."
+   "caption": "Songs library displaying a tabular list of tracks with title, artist, album, and duration.",
+   "types": [],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppr8d2k1m2jz6f7bfw-sm-5ca9178a.webp",
    "position": 117,
-   "caption": "Songs table view with an open sorting dropdown menu showing title and order options."
+   "caption": "Songs table view with an open sorting dropdown menu showing title and order options.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppphxyz89k1nqj17a1-sm-252dcb7f.webp",
    "position": 118,
-   "caption": "Songs table view sorted in descending alphabetical order starting with letter W."
+   "caption": "Songs table view sorted in descending alphabetical order starting with letter W.",
+   "types": [],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp20pc80x0h8rgz2yd-sm-76561d15.webp",
    "position": 119,
-   "caption": "Library song list displayed in a table with song title, artist, album, and track duration."
+   "caption": "Library song list displayed in a table with song title, artist, album, and track duration.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppm8043vb3jkjenazg-sm-66e491b5.webp",
    "position": 120,
-   "caption": "Context menu open on a song item showing actions including Pin Song and Delete from Library."
+   "caption": "Context menu open on a song item showing actions including Pin Song and Delete from Library.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppcxbjkjrew5hep8vv-sm-163e8b8f.webp",
    "position": 121,
-   "caption": "Song table view with a newly pinned track visible under the Pins section in the sidebar."
+   "caption": "Song table view with a newly pinned track visible under the Pins section in the sidebar.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppzzws13w019chcm5j-sm-9df65be4.webp",
    "position": 122,
-   "caption": "Grid of music video cards with video thumbnails, titles, and artist names."
+   "caption": "Grid of music video cards with video thumbnails, titles, and artist names.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppct74n3zrk9aegsdz-sm-d0aee279.webp",
    "position": 123,
-   "caption": "Empty state screen informing user that personalized mixes will appear once added."
+   "caption": "Empty state screen informing user that personalized mixes will appear once added.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pppv3c2whrcckj4j17-sm-206a0022.webp",
    "position": 124,
-   "caption": "Personalized mix playlists presented in colorful gradient cards across a row."
+   "caption": "Personalized mix playlists presented in colorful gradient cards across a row.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pptjqzzd2rt21f5ktz-sm-f0409e16.webp",
    "position": 125,
-   "caption": "Grid of saved and created playlists with square album artwork tiles."
+   "caption": "Grid of saved and created playlists with square album artwork tiles.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp6mxkv80z19awpq1b-sm-a264c1e6.webp",
    "position": 126,
-   "caption": "Playlist detail page featuring artwork, play action, tracklist table, and suggested songs."
+   "caption": "Playlist detail page featuring artwork, play action, tracklist table, and suggested songs.",
+   "types": [],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp1pb6t68bjve8etv3-sm-bdfd6e39.webp",
    "position": 127,
-   "caption": "Playlist detail page showing tracklist and a suggested songs section with add buttons."
+   "caption": "Playlist detail page showing tracklist and a suggested songs section with add buttons.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppd1gct216jndv2a52-sm-5d14ab4c.webp",
    "position": 128,
-   "caption": "Favorite songs playlist page with track list and playback controls."
+   "caption": "Favorite songs playlist page with track list and playback controls.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppg01htsz9nmmjp80b-sm-bd27033f.webp",
    "position": 129,
-   "caption": "Browse page showing curated music playlists with an edit button on the sidebar library section."
+   "caption": "Browse page showing curated music playlists with an edit button on the sidebar library section.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp2v60wrypggteefz1-sm-ab14b0a9.webp",
    "position": 130,
-   "caption": "Sidebar library customization mode with checkboxes next to library categories."
+   "caption": "Sidebar library customization mode with checkboxes next to library categories.",
+   "types": [
+    "Settings and Preferences",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppy4kcymxc8b4wmksg-sm-6f5b46f6.webp",
    "position": 131,
-   "caption": "Sidebar library editing mode with several menu categories unchecked."
+   "caption": "Sidebar library editing mode with several menu categories unchecked.",
+   "types": [
+    "Settings and Preferences",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppk24dfh5vwfjf7c2p-sm-51506da3.webp",
    "position": 132,
-   "caption": "Browse page with updated sidebar library menu reflecting customized categories."
+   "caption": "Browse page with updated sidebar library menu reflecting customized categories.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppkxecxg9r9dqndnh7-sm-178faccf.webp",
    "position": 133,
-   "caption": "Account popup menu at the bottom of the sidebar with options including Sign Out."
+   "caption": "Account popup menu at the bottom of the sidebar with options including Sign Out.",
+   "types": [
+    "Action Option",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppvbhe7enm48vpjdmz-sm-03767cb5.webp",
    "position": 134,
-   "caption": "Account settings overview showing account summary, payment details, and balance."
+   "caption": "Account settings overview showing account summary, payment details, and balance.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp914p5dmcna5gesxj-sm-2cd5645c.webp",
    "position": 135,
-   "caption": "Account access and parental controls settings with rating restrictions."
+   "caption": "Account access and parental controls settings with rating restrictions.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppyjg0yhxc23refj7c-sm-c3666fbb.webp",
    "position": 136,
-   "caption": "Parental control settings with rating dropdowns for music, TV shows, and movies."
+   "caption": "Parental control settings with rating dropdowns for music, TV shows, and movies.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pps800g4b4yhh8eety-sm-d588050d.webp",
    "position": 137,
-   "caption": "Account settings page scrolled down to show subscription management options."
+   "caption": "Account settings page scrolled down to show subscription management options.",
+   "types": [
+    "Settings and Preferences",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp5pxfv2vs0ktkmr7z-sm-c470cf44.webp",
    "position": 138,
-   "caption": "Connected accounts page displaying an empty state container."
+   "caption": "Connected accounts page displaying an empty state container.",
+   "types": [
+    "Settings and Preferences",
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp77ve6fa9dejr8znr-sm-93932ebf.webp",
    "position": 139,
-   "caption": "Modal dialog prompting the user to set a four-digit passcode for content restrictions."
+   "caption": "Modal dialog prompting the user to set a four-digit passcode for content restrictions.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp781470d6nwbg8hvs-sm-ad935ee3.webp",
    "position": 140,
-   "caption": "Modal dialog with four digits entered into passcode inputs and an enabled continue button."
+   "caption": "Modal dialog with four digits entered into passcode inputs and an enabled continue button.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppyz9jz8sa3hjpxg80-sm-bfeac54b.webp",
    "position": 141,
-   "caption": "Modal dialog prompting the user to re-enter their passcode to confirm it."
+   "caption": "Modal dialog prompting the user to re-enter their passcode to confirm it.",
+   "types": [
+    "Verification",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp6v26g802kbf56bsa-sm-b3d47b05.webp",
    "position": 142,
-   "caption": "Modal dialog showing confirmed passcode digits entered with an enabled continue button."
+   "caption": "Modal dialog showing confirmed passcode digits entered with an enabled continue button.",
+   "types": [
+    "Verification",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp7tzz3ffjzcqjaypy-sm-6b8fd2b9.webp",
    "position": 143,
-   "caption": "Modal dialog prompting for a recovery email address with a text field."
+   "caption": "Modal dialog prompting for a recovery email address with a text field.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppdfvrhzj9zjrh4y9p-sm-c1a35387.webp",
    "position": 144,
-   "caption": "Confirmation dialog with a green checkmark indicating the passcode has been set."
+   "caption": "Confirmation dialog with a green checkmark indicating the passcode has been set.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppevjydhas6wct6m5v-sm-6239e9a2.webp",
    "position": 145,
-   "caption": "Parental controls settings page displaying content restriction toggles and rating dropdowns."
+   "caption": "Parental controls settings page displaying content restriction toggles and rating dropdowns.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppadp82k122qygek6e-sm-e09d2d24.webp",
    "position": 146,
-   "caption": "Subscription details screen with an option to cancel a free trial."
+   "caption": "Subscription details screen with an option to cancel a free trial.",
+   "types": [
+    "Settings and Preferences",
+    "Billing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp3tq99jcgyj0q6s66-sm-63ab47d3.webp",
    "position": 147,
-   "caption": "Cancellation confirmation modal with options to keep or cancel subscription."
+   "caption": "Cancellation confirmation modal with options to keep or cancel subscription.",
+   "types": [
+    "Confirmation",
+    "Cancel"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppj4x65cehx20rgyce-sm-1a448eb8.webp",
    "position": 148,
-   "caption": "Success modal confirming the subscription has been cancelled."
+   "caption": "Success modal confirming the subscription has been cancelled.",
+   "types": [
+    "Acknowledgement and Success",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp5ft2bzzv2qxec5h7-sm-7d60a267.webp",
    "position": 149,
-   "caption": "Account settings showing cancelled subscription state with a promo banner at the bottom."
+   "caption": "Account settings showing cancelled subscription state with a promo banner at the bottom.",
+   "types": [
+    "Settings and Preferences",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp3zbqjwb804cam9rf-sm-c055ab55.webp",
    "position": 150,
-   "caption": "Account settings page displayed in Chinese showing payment and billing details."
+   "caption": "Account settings page displayed in Chinese showing payment and billing details.",
+   "types": [
+    "Settings and Preferences",
+    "Billing"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppz3vr5zcf3k6tyxsv-sm-6138d38f.webp",
    "position": 151,
-   "caption": "Search screen in Chinese displaying recent searches and category browse tiles."
+   "caption": "Search screen in Chinese displaying recent searches and category browse tiles.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp1jm59z27azgnqv1n-sm-88ce3aa9.webp",
    "position": 152,
-   "caption": "Home discovery screen in Chinese with featured playlist cards and recently played stations."
+   "caption": "Home discovery screen in Chinese with featured playlist cards and recently played stations.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp4njfzn7g7hzjz7y0-sm-851c482a.webp",
    "position": 153,
-   "caption": "New releases and trending songs discovery feed in Chinese."
+   "caption": "New releases and trending songs discovery feed in Chinese.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp5bc07q6qtwpaeeh7-sm-990c4a9c.webp",
    "position": 154,
-   "caption": "Modal dialog prompting for an email address to sign in or create an account."
+   "caption": "Modal dialog prompting for an email address to sign in or create an account.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp307vydqk7pmay9s9-sm-38fbbc8b.webp",
    "position": 155,
-   "caption": "Email entry dialog with a filled email address and a continue button."
+   "caption": "Email entry dialog with a filled email address and a continue button.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp7mwb9fp3dcvffahm-sm-8570aae6.webp",
    "position": 156,
-   "caption": "Verification code entry dialog with six input boxes sent to the email address."
+   "caption": "Verification code entry dialog with six input boxes sent to the email address.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppf3069nbqqdkvr533-sm-ff2fcbff.webp",
    "position": 157,
-   "caption": "Password entry dialog displaying prefilled email and password input field."
+   "caption": "Password entry dialog displaying prefilled email and password input field.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/pp0vsvb875bdh8t755-sm-6d0b01ac.webp",
    "position": 158,
-   "caption": "Password entry dialog with masked password entered and submit arrow button."
+   "caption": "Password entry dialog with masked password entered and submit arrow button.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M89ZPMTBVBVWRW9BSE354GEB/ppwpe98xw6k0ex5980-sm-8625e411.webp",
    "position": 159,
-   "caption": "Music browsing page showing featured playlists, trending songs, and library sidebar."
+   "caption": "Music browsing page showing featured playlists, trending songs, and library sidebar.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   }
  ]
 }

@@ -14,632 +14,1328 @@
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppkdar1v2gj0mem8wp-lg-feec2c98.webp",
    "position": 1,
-   "caption": "Green splash with a centered white wordmark logo."
+   "caption": "Green splash with a centered white wordmark logo.",
+   "types": [],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppv3tnt7az25axwc2b-lg-e9a76899.webp",
    "position": 2,
-   "caption": "Phone number entry with country code picker and Apple, Google and Passkey sign-in buttons."
+   "caption": "Phone number entry with country code picker and Apple, Google and Passkey sign-in buttons.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Button",
+    "Text Field",
+    "Divider"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppa4h1rsx2n9b4mssm-lg-95d79db5.webp",
    "position": 3,
-   "caption": "Empty phone number field with country code picker, Continue button and number pad."
+   "caption": "Empty phone number field with country code picker, Continue button and number pad.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppqz7eesy33nzhre41-lg-47019779.webp",
    "position": 4,
-   "caption": "Phone number field filled in with a clear button, Continue button and number pad."
+   "caption": "Phone number field filled in with a clear button, Continue button and number pad.",
+   "types": [
+    "Signup",
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppsqnr83mm8wey6xyq-lg-69b7641a.webp",
    "position": 5,
-   "caption": "SMS code entry with four empty boxes, resend countdown and number pad."
+   "caption": "SMS code entry with four empty boxes, resend countdown and number pad.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppsrcbh0kkk2sd16tv-lg-61a395d6.webp",
    "position": 6,
-   "caption": "SMS code entry with three digits filled, resend countdown and number pad."
+   "caption": "SMS code entry with three digits filled, resend countdown and number pad.",
+   "types": [
+    "Verification",
+    "Timer and Clock"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp6crr66bs0h2sbqqm-lg-afeaffbf.webp",
    "position": 7,
-   "caption": "Map with current location and a sheet offering Rides, a Where to search and a safety tip banner."
+   "caption": "Map with current location and a sheet offering Rides, a Where to search and a safety tip banner.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pppe0n2bchfjyde5e8-lg-b8d6c405.webp",
    "position": 8,
-   "caption": "Home with a Rides card, Where to search field, map toggle and bottom tab bar."
+   "caption": "Home with a Rides card, Where to search field, map toggle and bottom tab bar.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Search Bar",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp4p9ssev848a6ar6s-lg-139a7168.webp",
    "position": 9,
-   "caption": "Route entry with pickup address filled and an empty destination search field above the keyboard."
+   "caption": "Route entry with pickup address filled and an empty destination search field above the keyboard.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp9jtna8fscqvez9s6-lg-3f770e17.webp",
    "position": 10,
-   "caption": "Route builder with home pickup, an added stop and a new destination field, each with remove and drag handles."
+   "caption": "Route builder with home pickup, an added stop and a new destination field, each with remove and drag handles.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp4k9vwftk1c6wd9t6-lg-bafbe296.webp",
    "position": 11,
-   "caption": "Destination search with typed query and a list of place suggestions with category icons."
+   "caption": "Destination search with typed query and a list of place suggestions with category icons.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp306jw8t9pa0b32qr-lg-4e05a573.webp",
    "position": 12,
-   "caption": "Map with a destination pin, the street name, ride price and a confirm destination button."
+   "caption": "Map with a destination pin, the street name, ride price and a confirm destination button.",
+   "types": [
+    "Pricing"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp58t01chtswba84wj-lg-97f2f832.webp",
    "position": 13,
-   "caption": "Route map above a sheet listing ride types with car images, ETAs, discounted prices and a select button."
+   "caption": "Route map above a sheet listing ride types with car images, ETAs, discounted prices and a select button.",
+   "types": [
+    "Pricing",
+    "Promotions and Rewards",
+    "Select"
+   ],
+   "elements": [
+    "Tile",
+    "Banner",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppgggdtrc8n4770exv-lg-abe4fac8.webp",
    "position": 14,
-   "caption": "Ride category list with Recommended, Faster and Cheaper chips, car images, ETAs and discounted fares."
+   "caption": "Ride category list with Recommended, Faster and Cheaper chips, car images, ETAs and discounted fares.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppfczzyt8qp3s6de96-lg-f62e36ec.webp",
    "position": 15,
-   "caption": "Ride options sorted by the Faster chip, listing vehicles with ETAs, seats and discounted prices."
+   "caption": "Ride options sorted by the Faster chip, listing vehicles with ETAs, seats and discounted prices.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": [
+    "Badge",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp462x8sab2vwb3q1n-lg-6933b234.webp",
    "position": 16,
-   "caption": "Pickup point on a street map with driver ETA pin, ride type, price and a confirm order button."
+   "caption": "Pickup point on a street map with driver ETA pin, ride type, price and a confirm order button.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp5vg77zpnyygasq5d-lg-1a06fa9a.webp",
    "position": 17,
-   "caption": "Map with a green pickup pin showing 2 min and an Economy fare panel with a loading order button."
+   "caption": "Map with a green pickup pin showing 2 min and an Economy fare panel with a loading order button.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp1y2n23jgxnq07pd7-lg-dbd9d7a4.webp",
    "position": 18,
-   "caption": "City map with pickup pin and a panel saying driver found, waiting for confirmation, with a cancel option."
+   "caption": "City map with pickup pin and a panel saying driver found, waiting for confirmation, with a cancel option.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp6nr7tbmcq3b2a647-lg-f9e179fa.webp",
    "position": 19,
-   "caption": "Prompt with a 3D illustration of two people asking if the trip is for someone else, with Yes and No buttons."
+   "caption": "Prompt with a 3D illustration of two people asking if the trip is for someone else, with Yes and No buttons.",
+   "types": [
+    "Action Option",
+    "Confirmation"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppqsqqvrnh6y0rpmba-lg-57907c26.webp",
    "position": 20,
-   "caption": "Map tracking the car's route to pickup with a panel showing arrival in 1 min, driver, car and plate."
+   "caption": "Map tracking the car's route to pickup with a panel showing arrival in 1 min, driver, car and plate.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pphktzjjx49v64yqvm-sm-26f75d9f.webp",
    "position": 21,
-   "caption": "Expanded trip panel with driver and car details, a pick-up code news card and the route with an add stop option."
+   "caption": "Expanded trip panel with driver and car details, a pick-up code news card and the route with an add stop option.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp7myy37gbm91zgdzb-sm-c34da0e3.webp",
    "position": 22,
-   "caption": "Trip details scrolled to route, Apple Pay payment method with fare, and options to share, contact or cancel."
+   "caption": "Trip details scrolled to route, Apple Pay payment method with fare, and options to share, contact or cancel.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp2fxdrcbs5ysjp2fh-sm-38a25341.webp",
    "position": 23,
-   "caption": "Map showing the car driving to the destination with driver details, tip and invite a friend buttons."
+   "caption": "Map showing the car driving to the destination with driver details, tip and invite a friend buttons.",
+   "types": [],
+   "elements": [
+    "Badge",
+    "Top Navigation Bar",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp29ghn03r0armvcfz-sm-3c3c95c3.webp",
    "position": 24,
-   "caption": "Driver profile sheet over a map with photo, star rating, chat and call buttons, trust badges and car image."
+   "caption": "Driver profile sheet over a map with photo, star rating, chat and call buttons, trust badges and car image.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppnvz2j6jx9aynr448-sm-4af7b78c.webp",
    "position": 25,
-   "caption": "Expanded driver details with contact buttons, trust badges, car photo and company registration info."
+   "caption": "Expanded driver details with contact buttons, trust badges, car photo and company registration info.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pptdv6yya48f58j7q9-sm-b9cef826.webp",
    "position": 26,
-   "caption": "Empty chat with a driver showing a translation notice, quick reply chips and a message field."
+   "caption": "Empty chat with a driver showing a translation notice, quick reply chips and a message field.",
+   "types": [],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppqvffvaxk3hh1yqf1-sm-1a12ab0e.webp",
    "position": 27,
-   "caption": "Driver chat with a sent message bubble, translation notice and suggested reply chips."
+   "caption": "Driver chat with a sent message bubble, translation notice and suggested reply chips.",
+   "types": [],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppj646q574prhp2j6m-sm-ad8513fd.webp",
    "position": 28,
-   "caption": "Driver chat showing a new incoming reply marked with a divider and suggested reply chips."
+   "caption": "Driver chat showing a new incoming reply marked with a divider and suggested reply chips.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Date and Time"
+   ],
+   "elements": [
+    "Text Field",
+    "Chip",
+    "Divider"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp3kw4025jcse4ecpc-sm-d1695b02.webp",
    "position": 29,
-   "caption": "Ongoing in-app call with the driver showing name, car, plate, timer and speaker, mute, end buttons."
+   "caption": "Ongoing in-app call with the driver showing name, car, plate, timer and speaker, mute, end buttons.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppbf71cxxfqz7cvtrs-sm-d94cd11b.webp",
    "position": 30,
-   "caption": "Call quality rating dialog with five stars over the driver arrived map screen."
+   "caption": "Call quality rating dialog with five stars over the driver arrived map screen.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp72kh9ewfmz77sqgb-sm-ad039f1e.webp",
    "position": 31,
-   "caption": "Safety toolkit sheet over a route map with options to call police, message support and share trip."
+   "caption": "Safety toolkit sheet over a route map with options to call police, message support and share trip.",
+   "types": [
+    "Action Option",
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppermf7qjvp0tfj5vt-sm-95b4c54e.webp",
    "position": 32,
-   "caption": "Support chat form with an empty issue description field and a green send message button."
+   "caption": "Support chat form with an empty issue description field and a green send message button.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppmq9k2kjqapqap55j-sm-fc93c4f2.webp",
    "position": 33,
-   "caption": "Full-page issue description field with typed text, an attachment clip icon and a Done button."
+   "caption": "Full-page issue description field with typed text, an attachment clip icon and a Done button.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppp6wh57wsn7p668dc-sm-cae6db44.webp",
    "position": 34,
-   "caption": "Bottom sheet over a route map offering to share or copy ride details with another person."
+   "caption": "Bottom sheet over a route map offering to share or copy ride details with another person.",
+   "types": [
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppk18xcws8mbzsnvme-sm-c96dc2b1.webp",
    "position": 35,
-   "caption": "Ride cancellation bottom sheet with a 3D driver illustration, cancellation fee and cancel or wait buttons."
+   "caption": "Ride cancellation bottom sheet with a 3D driver illustration, cancellation fee and cancel or wait buttons.",
+   "types": [
+    "Confirmation",
+    "Cancel"
+   ],
+   "elements": [
+    "Divider",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pph9phcawv44pezn1d-sm-d2ecf8d6.webp",
    "position": 36,
-   "caption": "Tip amount entry showing 0 euros, preset tip chips and a numeric keypad."
+   "caption": "Tip amount entry showing 0 euros, preset tip chips and a numeric keypad.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppxt8tebp0d51707yt-sm-93d5c6ae.webp",
    "position": 37,
-   "caption": "Tip amount entry with the 0.4 euro preset chip selected above a numeric keypad."
+   "caption": "Tip amount entry with the 0.4 euro preset chip selected above a numeric keypad.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Text Field",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pph3vh71aras56461k-sm-01a17db9.webp",
    "position": 38,
-   "caption": "Trip map with balloon animation and a toast thanking the rider for a tip above driver and car details."
+   "caption": "Trip map with balloon animation and a toast thanking the rider for a tip above driver and car details.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp4dmwyfbbraejnqb5-sm-a16860b9.webp",
    "position": 39,
-   "caption": "Green invite page with a 3D gift box character, a ride together message and a share code button."
+   "caption": "Green invite page with a 3D gift box character, a ride together message and a share code button.",
+   "types": [
+    "Invite and Refer Friends"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppkdd3az0vf03390ze-sm-648f783d.webp",
    "position": 40,
-   "caption": "Post-ride summary with Apple Pay total, tip notice and an empty five-star rating prompt."
+   "caption": "Post-ride summary with Apple Pay total, tip notice and an empty five-star rating prompt.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppqjkc82cprv5n2d9w-sm-ff6fdd58.webp",
    "position": 41,
-   "caption": "Five-star ride rating with compliment chips for the driver and a Done button."
+   "caption": "Five-star ride rating with compliment chips for the driver and a Done button.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppf2nwkq2bcy9t596c-sm-1c74e686.webp",
    "position": 42,
-   "caption": "Ride rating with five stars and the Great service compliment chip selected."
+   "caption": "Ride rating with five stars and the Great service compliment chip selected.",
+   "types": [
+    "Feedback",
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Chip",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppkhfyzxj1fde11272-sm-dac17732.webp",
    "position": 43,
-   "caption": "Scheduled rides intro with a 3D calendar and clock, three benefit rows and a Reserve button."
+   "caption": "Scheduled rides intro with a 3D calendar and clock, three benefit rows and a Reserve button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppek80taaqekckbt0m-sm-0532dfe0.webp",
    "position": 44,
-   "caption": "Pickup time form with date and time fields for scheduling a ride up to 90 days ahead."
+   "caption": "Pickup time form with date and time fields for scheduling a ride up to 90 days ahead.",
+   "types": [
+    "Set",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppxyr7e2v2r5w6das4-sm-a4c21efa.webp",
    "position": 45,
-   "caption": "Calendar popover over the pickup time form with today's date highlighted in February."
+   "caption": "Calendar popover over the pickup time form with today's date highlighted in February.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppmp83b9t8vajk09af-sm-d2fccdcb.webp",
    "position": 46,
-   "caption": "Calendar popover with 20 February selected as the date for a scheduled ride pickup."
+   "caption": "Calendar popover with 20 February selected as the date for a scheduled ride pickup.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp9gna79q412k95v1s-sm-4c5171b3.webp",
    "position": 47,
-   "caption": "Payment method sheet with Personal and Work tabs, Apple Pay and saved cards over a route map."
+   "caption": "Payment method sheet with Personal and Work tabs, Apple Pay and saved cards over a route map.",
+   "types": [
+    "Payment Method",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pphh68mtcrdg6ekmdn-sm-04f224ef.webp",
    "position": 48,
-   "caption": "Terms of service for scheduled rides, with bulleted rules on fares, waiting time and cancellation."
+   "caption": "Terms of service for scheduled rides, with bulleted rules on fares, waiting time and cancellation.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp2fmbswqx3y3zf7m5-sm-05d57de8.webp",
    "position": 49,
-   "caption": "Home map showing current location with a bottom sheet offering rides and a where-to search field."
+   "caption": "Home map showing current location with a bottom sheet offering rides and a where-to search field.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppztac0v4q7fq6kab3-sm-5fcc6f9f.webp",
    "position": 50,
-   "caption": "Zoomed-out city map with a where-to search field and a recenter location button."
+   "caption": "Zoomed-out city map with a where-to search field and a recenter location button.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp27d0t43sbq1hts7r-sm-9e00f1de.webp",
    "position": 51,
-   "caption": "List of past rides with destinations, dates, fares and a rebook button on each row."
+   "caption": "List of past rides with destinations, dates, fares and a rebook button on each row.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": [
+    "Button",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppfqj74wvbw3332pbv-sm-0302738d.webp",
    "position": 52,
-   "caption": "Past ride details with a route map, pickup and drop-off times, contact driver and help buttons."
+   "caption": "Past ride details with a route map, pickup and drop-off times, contact driver and help buttons.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": [
+    "Button",
+    "Badge",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppgxfzy3wf6bec3hzb-sm-34243fd7.webp",
    "position": 53,
-   "caption": "Scrolled ride details showing route times, action buttons and a payment breakdown with tip and discount."
+   "caption": "Scrolled ride details showing route times, action buttons and a payment breakdown with tip and discount.",
+   "types": [
+    "Billing"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppf11bckvkatb9scxp-sm-cf35bf79.webp",
    "position": 54,
-   "caption": "Ride details with a route map, trip times, help and rebook buttons and the fare total."
+   "caption": "Ride details with a route map, trip times, help and rebook buttons and the fare total.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppe035ypdqppy0ef8b-sm-da72cbdf.webp",
    "position": 55,
-   "caption": "Scrolled ride details showing payment total, Apple Pay method and a get receipt button."
+   "caption": "Scrolled ride details showing payment total, Apple Pay method and a get receipt button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppgsrf3hvcsnyhwasy-sm-5a295280.webp",
    "position": 56,
-   "caption": "Ride detail with a bottom sheet offering options to download or resend the trip receipt."
+   "caption": "Ride detail with a bottom sheet offering options to download or resend the trip receipt.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppk7w6p4xygr8qmyvv-sm-fd2c0d36.webp",
    "position": 57,
-   "caption": "PDF ride invoice preview showing trip fee, VAT and total charged to Apple Pay."
+   "caption": "PDF ride invoice preview showing trip fee, VAT and total charged to Apple Pay.",
+   "types": [
+    "Billing"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppw0yc3fg8mrawcj58-sm-099e8cd7.webp",
    "position": 58,
-   "caption": "Side menu with rider rating and links to payment, promotions, rides, support and a driver promo."
+   "caption": "Side menu with rider rating and links to payment, promotions, rides, support and a driver promo.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Side Navigation",
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppzdp37vf7rz0szcbd-sm-0232ef37.webp",
    "position": 59,
-   "caption": "Rider rating explainer with a car and five-star illustration and how ratings are calculated."
+   "caption": "Rider rating explainer with a car and five-star illustration and how ratings are calculated.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppy0r484cjn7djvvdg-sm-88e96104.webp",
    "position": 60,
-   "caption": "Scrolled rider rating page listing behaviour tips like being respectful and wearing a seatbelt."
+   "caption": "Scrolled rider rating page listing behaviour tips like being respectful and wearing a seatbelt.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppednrvrkes4c088y3-sm-a9521363.webp",
    "position": 61,
-   "caption": "Payment page with in-app balance, transactions link, add card option and work profile setup."
+   "caption": "Payment page with in-app balance, transactions link, add card option and work profile setup.",
+   "types": [
+    "Payment Method",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppk3jprfk4dsg9mprk-sm-5a72c050.webp",
    "position": 62,
-   "caption": "Payment page with a Personal and Work toggle for payment methods and an add card option."
+   "caption": "Payment page with a Personal and Work toggle for payment methods and an add card option.",
+   "types": [
+    "Payment Method",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppznf081q6y3hejmf2-sm-420b771a.webp",
    "position": 63,
-   "caption": "Help article explaining in-app balance, how to top it up and how it applies, with payment logos."
+   "caption": "Help article explaining in-app balance, how to top it up and how it applies, with payment logos.",
+   "types": [
+    "Feature Info",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppz0nmz3qhz5xg1n3y-sm-65cc3132.webp",
    "position": 64,
-   "caption": "Frequently asked questions about balance: negative balance, expiry, withdrawals and currencies."
+   "caption": "Frequently asked questions about balance: negative balance, expiry, withdrawals and currencies.",
+   "types": [
+    "Help and Support",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppx1p4wv3r8fj6c8h8-sm-52b85581.webp",
    "position": 65,
-   "caption": "Balance transactions sheet with a 3D character shrugging over a no transactions yet message."
+   "caption": "Balance transactions sheet with a 3D character shrugging over a no transactions yet message.",
+   "types": [
+    "Empty State",
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pprxfg68v1yv4196y0-sm-e0db9ebc.webp",
    "position": 66,
-   "caption": "New card form with card number, expiry and secure code fields above a numeric keypad."
+   "caption": "New card form with card number, expiry and secure code fields above a numeric keypad.",
+   "types": [
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppq0mh0vgvxhfnsyf5-sm-85f4610d.webp",
    "position": 67,
-   "caption": "Filled new card form with a Visa logo detected and an add card button."
+   "caption": "Filled new card form with a Visa logo detected and an add card button.",
+   "types": [
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppfn03b9048gxwharr-sm-9fb138e9.webp",
    "position": 68,
-   "caption": "Work profile intro with a 3D briefcase and car, a checklist of benefits and a get started button."
+   "caption": "Work profile intro with a 3D briefcase and car, a checklist of benefits and a get started button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp4eszwzb100pn4q72-sm-dbe19979.webp",
    "position": 69,
-   "caption": "Bottom sheet confirming the work profile was created, with a 3D briefcase and a done button."
+   "caption": "Bottom sheet confirming the work profile was created, with a 3D briefcase and a done button.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppd1nqe5ftdrkzaj8m-sm-f0c5fec3.webp",
    "position": 70,
-   "caption": "Work profile settings listing company details, work email, payment method, reports and expense provider."
+   "caption": "Work profile settings listing company details, work email, payment method, reports and expense provider.",
+   "types": [
+    "Account Setup",
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp9vfwfd8fnbd154pb-sm-37d20f75.webp",
    "position": 71,
-   "caption": "Company info form with fields for name, address, VAT and registration number above a keyboard."
+   "caption": "Company info form with fields for name, address, VAT and registration number above a keyboard.",
+   "types": [
+    "Account Setup",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppc1q60jsh73p5a04j-sm-4534da4b.webp",
    "position": 72,
-   "caption": "Filled company info form with the registration number field active and a numeric keyboard open."
+   "caption": "Filled company info form with the registration number field active and a numeric keyboard open.",
+   "types": [
+    "Account Setup",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppq4gv84s1ys68yar7-sm-4e346a26.webp",
    "position": 73,
-   "caption": "Work profile with company, work email, payment and reports rows and a 'Company details updated' toast."
+   "caption": "Work profile with company, work email, payment and reports rows and a 'Company details updated' toast.",
+   "types": [
+    "My Account and Profile",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppat0ypqfjv8ce2pna-sm-795e34fb.webp",
    "position": 74,
-   "caption": "Promotions page with a promo code row, a Cars filter chip and a 10% off ride discount card."
+   "caption": "Promotions page with a promo code row, a Cars filter chip and a 10% off ride discount card.",
+   "types": [
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Card",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppb3chxm0dv8nw6nnq-sm-773b8c6a.webp",
    "position": 75,
-   "caption": "Ride discount details with a 3D car illustration, expiry date, rides left and eligible payment methods."
+   "caption": "Ride discount details with a 3D car illustration, expiry date, rides left and eligible payment methods.",
+   "types": [
+    "Promotions and Rewards",
+    "Date and Time"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp9q61cf9xvz1b786p-sm-4ff32f9a.webp",
    "position": 76,
-   "caption": "Promo code entry field with a note it applies to the next ride, an Apply button and a keyboard."
+   "caption": "Promo code entry field with a note it applies to the next ride, an Apply button and a keyboard.",
+   "types": [
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppz6y178dndm7j4trc-sm-c91cb86c.webp",
    "position": 77,
-   "caption": "Promo code field outlined in red with an 'Invalid promo code' error message and an Apply button."
+   "caption": "Promo code field outlined in red with an 'Invalid promo code' error message and an Apply button.",
+   "types": [
+    "Error",
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pppx18d87pwfhnzxtk-sm-45a097d7.webp",
    "position": 78,
-   "caption": "Help center with an inbox link, recent rides to get help with and a list of support topics."
+   "caption": "Help center with an inbox link, recent rides to get help with and a list of support topics.",
+   "types": [
+    "Help and Support",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppv55aezkk4m2xzp2z-sm-b459145e.webp",
    "position": 79,
-   "caption": "Scrolled help center showing recent rides and support topics for drive, scooters and e-bikes."
+   "caption": "Scrolled help center showing recent rides and support topics for drive, scooters and e-bikes.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp2wxpwca9hct5rx15-sm-5a898592.webp",
    "position": 80,
-   "caption": "Empty support inbox with a chat bubble illustration and a no open conversations message."
+   "caption": "Empty support inbox with a chat bubble illustration and a no open conversations message.",
+   "types": [
+    "Empty State",
+    "Help and Support"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp3gf8vx1rtbdphg5x-sm-2fbe478d.webp",
    "position": 81,
-   "caption": "List of past rides with pickup addresses, dates and fares for choosing a ride to get help with."
+   "caption": "List of past rides with pickup addresses, dates and fares for choosing a ride to get help with.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppv5gp67x44bsaq3x9-sm-83b217ab.webp",
    "position": 82,
-   "caption": "Ride issues list with options like lost item, double charge, poor route and higher price."
+   "caption": "Ride issues list with options like lost item, double charge, poor route and higher price.",
+   "types": [
+    "Help and Support",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppyskfnybzz9gek6me-sm-27bb608d.webp",
    "position": 83,
-   "caption": "Help topic list of how-to articles on reserving, cancelling, tipping and ordering rides."
+   "caption": "Help topic list of how-to articles on reserving, cancelling, tipping and ordering rides.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pptm2fz3bwgds5cgxm-sm-96459cb4.webp",
    "position": 84,
-   "caption": "Help article explaining how to reserve a ride, with text on timing, charges and payment notes."
+   "caption": "Help article explaining how to reserve a ride, with text on timing, charges and payment notes.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppyhfjy5p4e4rwjma0-sm-de87d7ff.webp",
    "position": 85,
-   "caption": "End of a help article asking whether the information solved the issue, with Yes and No buttons."
+   "caption": "End of a help article asking whether the information solved the issue, with Yes and No buttons.",
+   "types": [
+    "Feedback",
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppedkzw62qmb01aqs2-sm-e5dc08b2.webp",
    "position": 86,
-   "caption": "Help article about reserved rides and balance payments with a thumbs-up feedback prompt at the bottom."
+   "caption": "Help article about reserved rides and balance payments with a thumbs-up feedback prompt at the bottom.",
+   "types": [
+    "Acknowledgement and Success",
+    "Feedback",
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppyc4j1fsh6cbnjjwm-sm-41d4c48f.webp",
    "position": 87,
-   "caption": "About page with app version and a list of links to rate the app, careers, legal and privacy."
+   "caption": "About page with app version and a list of links to rate the app, careers, legal and privacy.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pprywxfdqb5pawsdze-sm-9848890b.webp",
    "position": 88,
-   "caption": "Account page with avatar, rating, calendar connect banner, settings rows and saved places."
+   "caption": "Account page with avatar, rating, calendar connect banner, settings rows and saved places.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp3afbapm5ejfb2b22-sm-a383af50.webp",
    "position": 89,
-   "caption": "Scrolled account page with saved places, language, preferences, log out and delete account options."
+   "caption": "Scrolled account page with saved places, language, preferences, log out and delete account options.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppjpwccz0hsj2rk0ka-sm-2394821a.webp",
    "position": 90,
-   "caption": "Personal info page with an add profile photo card and editable name, phone and email rows."
+   "caption": "Personal info page with an add profile photo card and editable name, phone and email rows.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp78m6y70kcz91yb8k-sm-b7bde5f2.webp",
    "position": 91,
-   "caption": "Intro sheet urging a profile photo, with a 3D character holding a phone and a green call-to-action button."
+   "caption": "Intro sheet urging a profile photo, with a 3D character holding a phone and a green call-to-action button.",
+   "types": [
+    "My Account and Profile",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pph65y8spcwq36tnze-sm-e9e64df5.webp",
    "position": 92,
-   "caption": "Second intro step explaining drivers trust riders with photos, showing 3D characters by a car."
+   "caption": "Second intro step explaining drivers trust riders with photos, showing 3D characters by a car.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Progress Indicator",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppr7nx81xe09dar98f-sm-95b41393.webp",
    "position": 93,
-   "caption": "Selfie camera with a circular face frame, lighting tip, shutter, flip-camera and flash controls."
+   "caption": "Selfie camera with a circular face frame, lighting tip, shutter, flip-camera and flash controls.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppy02nah6rjcmcf4h9-sm-8e30c569.webp",
    "position": 94,
-   "caption": "Photo review with circular preview, policy notice, and Apply and Retake photo buttons."
+   "caption": "Photo review with circular preview, policy notice, and Apply and Retake photo buttons.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppkagycqw74am6nacv-sm-cfa64e51.webp",
    "position": 95,
-   "caption": "Photo review with the Apply button showing a spinner while the profile picture uploads."
+   "caption": "Photo review with the Apply button showing a spinner while the profile picture uploads.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppt5z3ncndkypm2fqz-sm-4336b8d8.webp",
    "position": 96,
-   "caption": "Personal info page with name, phone and email rows and an upload-failed toast with a Retry action."
+   "caption": "Personal info page with name, phone and email rows and an upload-failed toast with a Retry action.",
+   "types": [
+    "My Account and Profile",
+    "Error"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppdwp9kjfr3qpr431d-sm-4dfcf170.webp",
    "position": 97,
-   "caption": "Name update form with first and last name fields and a green Save button."
+   "caption": "Name update form with first and last name fields and a green Save button.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp02ms8jraxd3q3ykf-sm-ec63fd66.webp",
    "position": 98,
-   "caption": "Email edit field with a verified badge and the keyboard open."
+   "caption": "Email edit field with a verified badge and the keyboard open.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppeqjrk12h38ee9752-sm-f6d16109.webp",
    "position": 99,
-   "caption": "Trip safety menu listing pick-up code status and trusted contacts options."
+   "caption": "Trip safety menu listing pick-up code status and trusted contacts options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pptkfze3rkky8qtd7e-sm-b1798610.webp",
    "position": 100,
-   "caption": "Pick-up code feature benefits with checkmarks and a toggle to enable it, currently off."
+   "caption": "Pick-up code feature benefits with checkmarks and a toggle to enable it, currently off.",
+   "types": [
+    "Settings and Preferences",
+    "Feature Info"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp3vzaj184bx8kr0bx-sm-c1dfff0f.webp",
    "position": 101,
-   "caption": "Pick-up code settings with code enabled and an extra toggle for night trips only."
+   "caption": "Pick-up code settings with code enabled and an extra toggle for night trips only.",
+   "types": [
+    "Settings and Preferences",
+    "Feature Info"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppmn8krr3f6ef67dg1-sm-f797f437.webp",
    "position": 102,
-   "caption": "Empty trusted contacts page with a 3D island illustration and buttons to add a contact."
+   "caption": "Empty trusted contacts page with a 3D island illustration and buttons to add a contact.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppesvjsnnb68s6h6de-sm-b6f986b5.webp",
    "position": 103,
-   "caption": "Trusted contacts list showing one added contact and a link to add another."
+   "caption": "Trusted contacts list showing one added contact and a link to add another.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppymr6r79k7vc62etj-sm-700b52ac.webp",
    "position": 104,
-   "caption": "Add contact form with name, phone number, relationship, language fields and a submit button."
+   "caption": "Add contact form with name, phone number, relationship, language fields and a submit button.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppb9p2qabxt36yf9b6-sm-8e85ce6e.webp",
    "position": 105,
-   "caption": "Trusted contact detail with initial avatar, edit link, delete icon and coming-soon safety features."
+   "caption": "Trusted contact detail with initial avatar, edit link, delete icon and coming-soon safety features.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppy3d6d6z23bkr52mp-sm-dd1c783c.webp",
    "position": 106,
-   "caption": "Trusted contact details dimmed behind a dialog asking to remove the contact, with Remove and Go back buttons."
+   "caption": "Trusted contact details dimmed behind a dialog asking to remove the contact, with Remove and Go back buttons.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp7xh7zv6p2xn2tkhk-sm-f9fe70c9.webp",
    "position": 107,
-   "caption": "Empty trusted contacts list with a 3D palm tree illustration, an add from contacts button and a removed toast."
+   "caption": "Empty trusted contacts list with a 3D palm tree illustration, an add from contacts button and a removed toast.",
+   "types": [
+    "Acknowledgement and Success",
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp2wmngt8azw858zn7-sm-09a59c16.webp",
    "position": 108,
-   "caption": "Login and security settings with a passkey setup link and Apple, Google and Facebook link options."
+   "caption": "Login and security settings with a passkey setup link and Apple, Google and Facebook link options.",
+   "types": [
+    "Login",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppsz1y0z1h99hhxzyc-sm-21dfff5c.webp",
    "position": 109,
-   "caption": "Passkey intro sheet with a 3D padlock illustration, biometric benefits list and a set up button."
+   "caption": "Passkey intro sheet with a 3D padlock illustration, biometric benefits list and a set up button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pphy1sm8f828drv3vj-sm-203e9051.webp",
    "position": 110,
-   "caption": "System sheet asking to use Face ID to save a passkey in iCloud Keychain over login settings."
+   "caption": "System sheet asking to use Face ID to save a passkey in iCloud Keychain over login settings.",
+   "types": [
+    "Verification",
+    "Permission"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppkneeagazr7mp8wan-sm-98f78318.webp",
    "position": 111,
-   "caption": "Login and security settings with a spinner beside the passkey setup link while it saves."
+   "caption": "Login and security settings with a spinner beside the passkey setup link while it saves.",
+   "types": [
+    "Settings and Preferences",
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppzeafbrgwxb09gfat-sm-c3c2f2b3.webp",
    "position": 112,
-   "caption": "Login and security settings listing a saved device passkey with a delete icon and a new passkey link."
+   "caption": "Login and security settings listing a saved device passkey with a delete icon and a new passkey link.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppvy6tmxcqr469g6gz-sm-abc85689.webp",
    "position": 113,
-   "caption": "Profile page with saved places and a bottom sheet offering to edit or delete the Home location."
+   "caption": "Profile page with saved places and a bottom sheet offering to edit or delete the Home location.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp7vr774q9tkgrbtre-sm-33822dc5.webp",
    "position": 114,
-   "caption": "Address search for the Home saved place with a single result and an open keyboard."
+   "caption": "Address search for the Home saved place with a single result and an open keyboard.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppysv5fzn3n44d140c-sm-8c385f80.webp",
    "position": 115,
-   "caption": "Map with a green pin to set a saved place's pickup spot, an off toggle and a confirm button."
+   "caption": "Map with a green pin to set a saved place's pickup spot, an off toggle and a confirm button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp3fhasz1a0wf84k9s-sm-a0ed0e96.webp",
    "position": 116,
-   "caption": "Map pin location picker with the always-pick-me-up-here toggle on and a confirm location button."
+   "caption": "Map pin location picker with the always-pick-me-up-here toggle on and a confirm location button.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppde1fd9xddpfpggvs-sm-9617d9f0.webp",
    "position": 117,
-   "caption": "Communication preferences list with categories like promotions, products, travelling and offers."
+   "caption": "Communication preferences list with categories like promotions, products, travelling and offers.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp6mwz2zvz6kz839p2-sm-afc654f6.webp",
    "position": 118,
-   "caption": "Promotions and tips settings with email, push and SMS toggles all switched off."
+   "caption": "Promotions and tips settings with email, push and SMS toggles all switched off.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppv8g86fy675rtejjx-sm-e26842fa.webp",
    "position": 119,
-   "caption": "Promotions and tips settings with the email toggle switched on and push and SMS off."
+   "caption": "Promotions and tips settings with the email toggle switched on and push and SMS off.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppnqmy7p6n1mstdz8c-sm-5460bd8b.webp",
    "position": 120,
-   "caption": "Empty calendars page with a 3D illustration of a shrugging traveler and a Connect calendar button."
+   "caption": "Empty calendars page with a 3D illustration of a shrugging traveler and a Connect calendar button.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/pp8b4vbc6fbm14vg48-sm-32536b00.webp",
    "position": 121,
-   "caption": "Calendar sync intro with a 3D car illustration, inactive status tag and a toggle to allow calendar access."
+   "caption": "Calendar sync intro with a 3D car illustration, inactive status tag and a toggle to allow calendar access.",
+   "types": [
+    "Feature Info",
+    "Permission"
+   ],
+   "elements": [
+    "Badge",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppqgheyc1w7rm020vn-sm-72ce0445.webp",
    "position": 122,
-   "caption": "Calendars settings showing connected Apple Calendar and an enabled in-app suggestions toggle."
+   "caption": "Calendars settings showing connected Apple Calendar and an enabled in-app suggestions toggle.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppr544t37mjb8tc1xz-sm-47bd784e.webp",
    "position": 123,
-   "caption": "Delete account page with a checklist of leaving reasons and a red delete account button."
+   "caption": "Delete account page with a checklist of leaving reasons and a red delete account button.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Feedback"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppwzha0ketv32tvdjy-sm-f01b7d83.webp",
    "position": 124,
-   "caption": "Delete account reasons list with the first reason checked and a red delete account button."
+   "caption": "Delete account reasons list with the first reason checked and a red delete account button.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation",
+    "Feedback"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppkkgz392e630n0g70-sm-4b0b1f58.webp",
    "position": 125,
-   "caption": "Log out confirmation dialog with Back and Yes buttons over a dimmed account settings menu."
+   "caption": "Log out confirmation dialog with Back and Yes buttons over a dimmed account settings menu.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M623Y3R1NGNJSX6DSN04K4D9/ppregymn480bcz7n8h-sm-fa815f67.webp",
    "position": 126,
-   "caption": "Phone number sign-in with country code field and Apple, Google and Passkey sign-in options."
+   "caption": "Phone number sign-in with country code field and Apple, Google and Passkey sign-in options.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   }
  ]
 }

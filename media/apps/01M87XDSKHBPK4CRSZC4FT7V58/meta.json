@@ -14,1552 +14,3061 @@
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pphdst08crt8y906dd-lg-2fc3a06e.webp",
    "position": 1,
-   "caption": "Minimal splash screen with a large cropped brand logo at the bottom on a white background."
+   "caption": "Minimal splash screen with a large cropped brand logo at the bottom on a white background.",
+   "types": [],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pphdk4wztmx98kdc3x-lg-213b7673.webp",
    "position": 2,
-   "caption": "Welcome screen with a video background, brand logo, and store selection buttons."
+   "caption": "Welcome screen with a video background, brand logo, and store selection buttons.",
+   "types": [],
+   "elements": [
+    "Button",
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppt08fa4xs09yxxmm6-lg-0216df80.webp",
    "position": 3,
-   "caption": "Cookie consent screen detailing tracking usage with an accept button and progress bar."
+   "caption": "Cookie consent screen detailing tracking usage with an accept button and progress bar.",
+   "types": [
+    "Permission",
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppmze68k9et5pg51ww-lg-947afe47.webp",
    "position": 4,
-   "caption": "Location permission screen explaining in-store event features with a continue button."
+   "caption": "Location permission screen explaining in-store event features with a continue button.",
+   "types": [
+    "Feature Info",
+    "Permission"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppj58ad641wsjzttnp-lg-9f243a1b.webp",
    "position": 5,
-   "caption": "Home screen showing an informational notice about an updated privacy policy."
+   "caption": "Home screen showing an informational notice about an updated privacy policy.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp1svsyxwnmed2dmc7-lg-16934ba4.webp",
    "position": 6,
-   "caption": "Storefront home screen featuring brand typography and a bottom navigation bar."
+   "caption": "Storefront home screen featuring brand typography and a bottom navigation bar.",
+   "types": [
+    "Shop and Storefront",
+    "Home"
+   ],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp3tjfmykpsma7rv9t-lg-1c946585.webp",
    "position": 7,
-   "caption": "Alphabetical list of countries to select store location, with a search bar at the bottom."
+   "caption": "Alphabetical list of countries to select store location, with a search bar at the bottom.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppkyn2wpa763nq7ha0-lg-a799737f.webp",
    "position": 8,
-   "caption": "List of countries scrolled to the letter S to select store location, with a bottom search bar."
+   "caption": "List of countries scrolled to the letter S to select store location, with a bottom search bar.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppwqa833g9tskq0m25-lg-c544a4f2.webp",
    "position": 9,
-   "caption": "Welcome screen displaying a video background with the brand logo, Enter button, and store location button."
+   "caption": "Welcome screen displaying a video background with the brand logo, Enter button, and store location button.",
+   "types": [],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppz6hr63kvy0k4jqyh-lg-b61f6516.webp",
    "position": 10,
-   "caption": "Log in or register page with an email text input and social sign-in buttons."
+   "caption": "Log in or register page with an email text input and social sign-in buttons.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppze2a4cs4bkff042b-lg-63bacd85.webp",
    "position": 11,
-   "caption": "Email address entered on the log in or register page."
+   "caption": "Email address entered on the log in or register page.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp2zb8r5g3fyx0p7ec-lg-38e9f1b0.webp",
    "position": 12,
-   "caption": "Bottom sheet error prompt stating something went wrong over the authentication screen."
+   "caption": "Bottom sheet error prompt stating something went wrong over the authentication screen.",
+   "types": [
+    "Error"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pppf81g330srqc7227-lg-3102b7f8.webp",
    "position": 13,
-   "caption": "Registration form to enter personal details including first and last name."
+   "caption": "Registration form to enter personal details including first and last name.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppgpsyw66v6yeaa18k-lg-0df43091.webp",
    "position": 14,
-   "caption": "Completed registration form with first and last name filled in."
+   "caption": "Completed registration form with first and last name filled in.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp2vhcxr07yvpchjs5-lg-5e9010c5.webp",
    "position": 15,
-   "caption": "Six-digit email verification code entry screen with resend timer and newsletter checkbox."
+   "caption": "Six-digit email verification code entry screen with resend timer and newsletter checkbox.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp869q5dsdcj8z502z-lg-de281eb3.webp",
    "position": 16,
-   "caption": "Filled six-digit verification code with active continue button."
+   "caption": "Filled six-digit verification code with active continue button.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppfbzt8ghafatxtprg-lg-1a36d9bc.webp",
    "position": 17,
-   "caption": "Account menu displaying purchases, exchanges, favorites, settings, and other account options."
+   "caption": "Account menu displaying purchases, exchanges, favorites, settings, and other account options.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp0hpk57cynsnxex63-lg-934e169b.webp",
    "position": 18,
-   "caption": "Fashion editorial feed showing a model in a jacket with brand logo overlay and bottom navigation."
+   "caption": "Fashion editorial feed showing a model in a jacket with brand logo overlay and bottom navigation.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppqgb4qy8w6dzj6j0n-lg-ae04bdb2.webp",
    "position": 19,
-   "caption": "Promotional banner for pre-owned clothing with bold typography and an overhead photo."
+   "caption": "Promotional banner for pre-owned clothing with bold typography and an overhead photo.",
+   "types": [
+    "Promotions and Rewards",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp7wb2s97mdwzyn20c-lg-237b6acb.webp",
    "position": 20,
-   "caption": "Fashion editorial spread with headline typography and a street style model photo."
+   "caption": "Fashion editorial spread with headline typography and a street style model photo.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppwbbr4jmmq5zseze2-sm-45238494.webp",
    "position": 21,
-   "caption": "Minimal text section with newsletter signup, legal links, and bottom navigation."
+   "caption": "Minimal text section with newsletter signup, legal links, and bottom navigation.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppyjh87zdbcz46ar9c-sm-f9f41397.webp",
    "position": 22,
-   "caption": "Menswear editorial display showing a model walking with large brand logo overlay."
+   "caption": "Menswear editorial display showing a model walking with large brand logo overlay.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp248kv6kq7073g0w5-sm-4765032e.webp",
    "position": 23,
-   "caption": "Zara Home editorial feature showing a bed and bookshelf with brand logo overlay."
+   "caption": "Zara Home editorial feature showing a bed and bookshelf with brand logo overlay.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppw8q1e7y8eakmgay7-sm-17e7eff5.webp",
    "position": 24,
-   "caption": "Editorial article header with a title, author credits, and the top of a portrait photo."
+   "caption": "Editorial article header with a title, author credits, and the top of a portrait photo.",
+   "types": [
+    "Browse and Discover",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppxg82evdz95x3h6hq-sm-e3051354.webp",
    "position": 25,
-   "caption": "Editorial article view showing a full-length street style photograph."
+   "caption": "Editorial article view showing a full-length street style photograph.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppvse45w9dj5sa5dd4-sm-c975fef9.webp",
    "position": 26,
-   "caption": "Editorial article text accompanied by shoppable product items and pricing."
+   "caption": "Editorial article text accompanied by shoppable product items and pricing.",
+   "types": [
+    "Shop and Storefront"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp1ecm8drxxd5f3mqz-sm-2e49b7df.webp",
    "position": 27,
-   "caption": "Editorial article layout with a pull quote, lookbook photos, and shoppable clothing items."
+   "caption": "Editorial article layout with a pull quote, lookbook photos, and shoppable clothing items.",
+   "types": [
+    "Shop and Storefront"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppcb5yr0fsdevjm0gt-sm-2863c433.webp",
    "position": 28,
-   "caption": "Article footer showing related stories with photos and links in You May Be Interested In."
+   "caption": "Article footer showing related stories with photos and links in You May Be Interested In.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppgbtx6jpybztqjcsz-sm-acbde9e1.webp",
    "position": 29,
-   "caption": "Newsletter preference form with department and collection checkboxes and a save button."
+   "caption": "Newsletter preference form with department and collection checkboxes and a save button.",
+   "types": [
+    "Settings and Preferences",
+    "Follow and Subscribe"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppgqhrhgke3bj21a3m-sm-cd11b70c.webp",
    "position": 30,
-   "caption": "Newsletter preference list with Woman and Man checkboxes selected above a save button."
+   "caption": "Newsletter preference list with Woman and Man checkboxes selected above a save button.",
+   "types": [
+    "Settings and Preferences",
+    "Follow and Subscribe"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppnrjvknncn0s5868y-sm-f9fd6014.webp",
    "position": 31,
-   "caption": "Newsletter settings screen displaying a confirmation toast notification at the bottom after saving."
+   "caption": "Newsletter settings screen displaying a confirmation toast notification at the bottom after saving.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp9k38z0ktxk6a6a6j-sm-561d697b.webp",
    "position": 32,
-   "caption": "Newsletter settings screen scrolled down to show an unsubscribe button at the bottom."
+   "caption": "Newsletter settings screen scrolled down to show an unsubscribe button at the bottom.",
+   "types": [
+    "Settings and Preferences",
+    "Follow and Subscribe"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp8h3tanmz8qdpyxnk-sm-8fa6baf4.webp",
    "position": 33,
-   "caption": "Category menu for women's department with image previews and numbered sections."
+   "caption": "Category menu for women's department with image previews and numbered sections.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Tab",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp1r8nz33pvf1cmkhw-sm-6cf94393.webp",
    "position": 34,
-   "caption": "Men's department navigation with photo cards for new arrivals and category links."
+   "caption": "Men's department navigation with photo cards for new arrivals and category links.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp6qzrzd9j59k021yr-sm-9d4c4e36.webp",
    "position": 35,
-   "caption": "Men's menu view showing horizontally scrolled featured lookbook cards."
+   "caption": "Men's menu view showing horizontally scrolled featured lookbook cards.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppaese182101qkryjr-sm-752fb4e7.webp",
    "position": 36,
-   "caption": "Scrolled list of men's clothing categories, sale highlights, and accessories."
+   "caption": "Scrolled list of men's clothing categories, sale highlights, and accessories.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppyxsnr7gq4696e2nm-sm-00967c72.webp",
    "position": 37,
-   "caption": "List of collaborations, special editions, pre-owned items, and home collections."
+   "caption": "List of collaborations, special editions, pre-owned items, and home collections.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp6g7ktne2n6nx2d63-sm-b02301a6.webp",
    "position": 38,
-   "caption": "Bottom of the navigation menu displaying corporate and customer utility links."
+   "caption": "Bottom of the navigation menu displaying corporate and customer utility links.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppyh72xe37p8a4ap3c-sm-19907caa.webp",
    "position": 39,
-   "caption": "Kids department menu with age groups, subcategories, and photo thumbnails."
+   "caption": "Kids department menu with age groups, subcategories, and photo thumbnails.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppz09wye4cahxn75qr-sm-fa5abd58.webp",
    "position": 40,
-   "caption": "Expanded girl age group section showing subcategories, costumes, and collections."
+   "caption": "Expanded girl age group section showing subcategories, costumes, and collections.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppypzr424xmzapkapv-sm-4e9aeeab.webp",
    "position": 41,
-   "caption": "Home section menu with featured editorial collections and home decor categories."
+   "caption": "Home section menu with featured editorial collections and home decor categories.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppgkajqadzr811g7dp-sm-1617b8e7.webp",
    "position": 42,
-   "caption": "Home category list showing furniture, bed linens, lighting, and mirrors with photo thumbnails."
+   "caption": "Home category list showing furniture, bed linens, lighting, and mirrors with photo thumbnails.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp78na7sszbp2fz997-sm-e3d49f50.webp",
    "position": 43,
-   "caption": "Department menu displaying editorial photo lookbook and category links for women and men."
+   "caption": "Department menu displaying editorial photo lookbook and category links for women and men.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp3y38dphsr9hd97e8-sm-54678e91.webp",
    "position": 44,
-   "caption": "Travel mode editorial page featuring city guides and photography of New York."
+   "caption": "Travel mode editorial page featuring city guides and photography of New York.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp89ykfrpg8w5pakam-sm-d1223ada.webp",
    "position": 45,
-   "caption": "Editorial lookbook feed showcasing apparel pieces from the new collection."
+   "caption": "Editorial lookbook feed showcasing apparel pieces from the new collection.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppmc3ktr3eec8dnwzm-sm-8350383e.webp",
    "position": 46,
-   "caption": "Dual-column photography grid featuring models wearing outfits from the collection."
+   "caption": "Dual-column photography grid featuring models wearing outfits from the collection.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pptxrp4j0qkbr3fj1z-sm-afd27a13.webp",
    "position": 47,
-   "caption": "Seasonal collection feed displaying labeled editorial photos and bottom tab bar."
+   "caption": "Seasonal collection feed displaying labeled editorial photos and bottom tab bar.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp42f1fmfmaeggaz1h-sm-3dda6feb.webp",
    "position": 48,
-   "caption": "Two-column grid of labeled fashion collection photos above bottom navigation."
+   "caption": "Two-column grid of labeled fashion collection photos above bottom navigation.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppp8bnbms6de920a6s-sm-bd9e3051.webp",
    "position": 49,
-   "caption": "Product collection view displaying jeans in various colors on models."
+   "caption": "Product collection view displaying jeans in various colors on models.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppf7q5t5km7farw5xt-sm-39c379c3.webp",
    "position": 50,
-   "caption": "Sale feed showcasing a knit jumper with original price, discount, and sale price."
+   "caption": "Sale feed showcasing a knit jumper with original price, discount, and sale price.",
+   "types": [
+    "Promotions and Rewards",
+    "Shop and Storefront"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppdqca8xtqcb2tpbdy-sm-adf83337.webp",
    "position": 51,
-   "caption": "Sale catalog listing multiple denim pants with discount tags and color swatches."
+   "caption": "Sale catalog listing multiple denim pants with discount tags and color swatches.",
+   "types": [
+    "Promotions and Rewards",
+    "Shop and Storefront"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppkjsnq1qmajft76ap-sm-d725ecd1.webp",
    "position": 52,
-   "caption": "Dual-column sale catalog showing discounted jackets with prices and color options."
+   "caption": "Dual-column sale catalog showing discounted jackets with prices and color options.",
+   "types": [
+    "Promotions and Rewards",
+    "Shop and Storefront"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppv8ay9nm2stpc8rzr-sm-a5528724.webp",
    "position": 53,
-   "caption": "Product page for a sleeveless top with sale pricing and an add to cart button."
+   "caption": "Product page for a sleeveless top with sale pricing and an add to cart button.",
+   "types": [],
+   "elements": [
+    "Button",
+    "Badge",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppv9hf72b4b19kvwgd-sm-65445726.webp",
    "position": 54,
-   "caption": "Perfume product page with fragrance notes and a notify me button."
+   "caption": "Perfume product page with fragrance notes and a notify me button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppkfka5pg11208qgga-sm-cdfb4681.webp",
    "position": 55,
-   "caption": "Product description tab showing garment details and a model photo."
+   "caption": "Product description tab showing garment details and a model photo.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppv51z1b2081ds0mct-sm-0266a13c.webp",
    "position": 56,
-   "caption": "Color selection tab on a product page displaying available color variants."
+   "caption": "Color selection tab on a product page displaying available color variants.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp6mk3q0gg07et178n-sm-03712c97.webp",
    "position": 57,
-   "caption": "Color selection tab showing the white and navy tank top variant."
+   "caption": "Color selection tab showing the white and navy tank top variant.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppvfy67c0cjyf6b9v5-sm-726e2387.webp",
    "position": 58,
-   "caption": "Product contents tab displaying composition and care details."
+   "caption": "Product contents tab displaying composition and care details.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp5dkcky0nsxa9zms8-sm-dcb02231.webp",
    "position": 59,
-   "caption": "Product measurements tab showing a sizing chart table and unit toggle."
+   "caption": "Product measurements tab showing a sizing chart table and unit toggle.",
+   "types": [],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppd9wtjpq2dzg4pe0z-sm-866c2327.webp",
    "position": 60,
-   "caption": "Product detail section with expandable shipping and store availability options."
+   "caption": "Product detail section with expandable shipping and store availability options.",
+   "types": [],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppf4tgk7fn3gxdny86-sm-8c049e39.webp",
    "position": 61,
-   "caption": "Shipping, exchanges, and returns details on a product page with an Add button."
+   "caption": "Shipping, exchanges, and returns details on a product page with an Add button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp5x2m8pm8zxs9ehng-sm-37b6914b.webp",
    "position": 62,
-   "caption": "Product detail section showing return policies and recommended items to complete the look."
+   "caption": "Product detail section showing return policies and recommended items to complete the look.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppw89eq4129af3hy92-sm-74b20ae8.webp",
    "position": 63,
-   "caption": "In-store availability size selection and product recommendations on an item detail page."
+   "caption": "In-store availability size selection and product recommendations on an item detail page.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppkqvj361yxk87nsmj-sm-0ae66867.webp",
    "position": 64,
-   "caption": "Grid of recommended clothing items with prices and quick add buttons."
+   "caption": "Grid of recommended clothing items with prices and quick add buttons.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Pricing"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppmxfb673dqrkyvr3t-sm-0efa10cf.webp",
    "position": 65,
-   "caption": "Size selection options with availability notes overlaid on the product image."
+   "caption": "Size selection options with availability notes overlaid on the product image.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pph7n3gh3ntknv18g0-sm-35c4a8e4.webp",
    "position": 66,
-   "caption": "Product detail page with an Adding status indicator on the purchase button."
+   "caption": "Product detail page with an Adding status indicator on the purchase button.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppwvx6yj36mv1dxhb8-sm-c5b8a8c9.webp",
    "position": 67,
-   "caption": "Confirmation sheet showing an item added to cart alongside related product recommendations."
+   "caption": "Confirmation sheet showing an item added to cart alongside related product recommendations.",
+   "types": [
+    "Confirmation",
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppc67j7dc9qd4kwfr4-sm-c00a1631.webp",
    "position": 68,
-   "caption": "Shopping bag screen showing item quantity, pricing total, and checkout continue button."
+   "caption": "Shopping bag screen showing item quantity, pricing total, and checkout continue button.",
+   "types": [
+    "Cart and Bag"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppfa47gd7c19kzj6e4-sm-ab1f2b7a.webp",
    "position": 69,
-   "caption": "Profile setup form with name input, category selection, and birth year picker for size recommendations."
+   "caption": "Profile setup form with name input, category selection, and birth year picker for size recommendations.",
+   "types": [
+    "Account Setup",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp6hbhhvsvb855nnka-sm-b32d2d6b.webp",
    "position": 70,
-   "caption": "Size recommendation profile setup with entered name, preferred section, and birth year picker."
+   "caption": "Size recommendation profile setup with entered name, preferred section, and birth year picker.",
+   "types": [
+    "Account Setup",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppdds63ar0e7qyc4sw-sm-e4a6e9b6.webp",
    "position": 71,
-   "caption": "Size recommendation profile form with completed name and selected birth year."
+   "caption": "Size recommendation profile form with completed name and selected birth year.",
+   "types": [
+    "Account Setup",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppcf77vxjchhx48vxq-sm-50b4bc3d.webp",
    "position": 72,
-   "caption": "Height and weight picker screen for size recommendations with unit switchers."
+   "caption": "Height and weight picker screen for size recommendations with unit switchers.",
+   "types": [
+    "Account Setup",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppc8rd0w4yx895xpzx-sm-9f45c028.webp",
    "position": 73,
-   "caption": "Height and weight selection in centimeters and kilograms with wheel pickers."
+   "caption": "Height and weight selection in centimeters and kilograms with wheel pickers.",
+   "types": [
+    "Account Setup",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppztptxy7vrb1bfnrj-sm-724a03e3.webp",
    "position": 74,
-   "caption": "Fit preference selection screen with a horizontal slider between fitted, regular, and loose."
+   "caption": "Fit preference selection screen with a horizontal slider between fitted, regular, and loose.",
+   "types": [
+    "Select",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppqzft8a5j7p17r523-sm-5cbf9e5e.webp",
    "position": 75,
-   "caption": "Body measurement inputs for hip and waist circumference with unit selection."
+   "caption": "Body measurement inputs for hip and waist circumference with unit selection.",
+   "types": [
+    "Account Setup",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppjyv0yna2bndm9gm2-sm-34ce8956.webp",
    "position": 76,
-   "caption": "Measurement screen with selected hip and waist dimensions and a see recommendation button."
+   "caption": "Measurement screen with selected hip and waist dimensions and a see recommendation button.",
+   "types": [
+    "Account Setup",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp61mnh1cn0wvvra3s-sm-324a9184.webp",
    "position": 77,
-   "caption": "Out-of-stock size notice for a selected item with a confirmation toast that a size profile was created."
+   "caption": "Out-of-stock size notice for a selected item with a confirmation toast that a size profile was created.",
+   "types": [
+    "Acknowledgement and Success",
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppqzvrzrxhtf3drn59-sm-c80c87f1.webp",
    "position": 78,
-   "caption": "Recommended size selection for a product with a button to add to bag and an option to edit profile."
+   "caption": "Recommended size selection for a product with a button to add to bag and an option to edit profile.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp9gx3zvwydfcgadwj-sm-7f77c84a.webp",
    "position": 79,
-   "caption": "Body measurement instructions explaining how to measure waist and hips with line illustrations."
+   "caption": "Body measurement instructions explaining how to measure waist and hips with line illustrations.",
+   "types": [
+    "Feature Info",
+    "Help and Support"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppjy9zr18pecpzhy1r-sm-261490fb.webp",
    "position": 80,
-   "caption": "Shipping address entry form with name and location text fields."
+   "caption": "Shipping address entry form with name and location text fields.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pprgzaw6zfff55j39t-sm-2a46917f.webp",
    "position": 81,
-   "caption": "Address search field with Google autocomplete suggestions and keyboard visible."
+   "caption": "Address search field with Google autocomplete suggestions and keyboard visible.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp02tps04jvmwjk3ta-sm-f41b14f3.webp",
    "position": 82,
-   "caption": "Address form filled with street, city, state, and zip code details."
+   "caption": "Address form filled with street, city, state, and zip code details.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppf8w8321qpbmpy7x4-sm-6ba94cb6.webp",
    "position": 83,
-   "caption": "Address details with phone number input and save button."
+   "caption": "Address details with phone number input and save button.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp6k5fx5k5ef71sjkq-sm-bf2e8a39.webp",
    "position": 84,
-   "caption": "Address confirmation prompt displaying formatted delivery address with action buttons."
+   "caption": "Address confirmation prompt displaying formatted delivery address with action buttons.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppjadbr58v4cjjd1y8-sm-ea895276.webp",
    "position": 85,
-   "caption": "Delivery method options for shipping address, store pickup, or delivery point."
+   "caption": "Delivery method options for shipping address, store pickup, or delivery point.",
+   "types": [
+    "Checkout",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp1pc9zz6y1p4t28bb-sm-856c12e2.webp",
    "position": 86,
-   "caption": "Store search screen listing nearby store locations and distances."
+   "caption": "Store search screen listing nearby store locations and distances.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp3jjqhqakrym9c0mm-sm-0aab9e52.webp",
    "position": 87,
-   "caption": "Delivery selection screen showing selected store pickup option and free shipping."
+   "caption": "Delivery selection screen showing selected store pickup option and free shipping.",
+   "types": [
+    "Checkout",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp9ms5nfmy81a9drx1-sm-7a479142.webp",
    "position": 88,
-   "caption": "Delivery summary showing store pickup details, estimated date, and a continue button."
+   "caption": "Delivery summary showing store pickup details, estimated date, and a continue button.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp3k1vq0eecy6qxtka-sm-5607662d.webp",
    "position": 89,
-   "caption": "Payment method selection grid with options for credit card, PayPal, Apple Pay, and Klarna."
+   "caption": "Payment method selection grid with options for credit card, PayPal, Apple Pay, and Klarna.",
+   "types": [
+    "Checkout",
+    "Payment Method",
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp0q2ak5jk51zgysvd-sm-bf1fdcc1.webp",
    "position": 90,
-   "caption": "Payment details form with empty fields for credit card number, expiration date, and CVV."
+   "caption": "Payment details form with empty fields for credit card number, expiration date, and CVV.",
+   "types": [
+    "Checkout",
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp2866k0aew0xm4cjd-sm-8dd9b0c5.webp",
    "position": 91,
-   "caption": "Completed payment details form with card information entered and a finalize payment button."
+   "caption": "Completed payment details form with card information entered and a finalize payment button.",
+   "types": [
+    "Checkout",
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pps8r874rgc7t1yfmz-sm-7d0e6a24.webp",
    "position": 92,
-   "caption": "Checkout screen displaying payment details along with an itemized price breakdown."
+   "caption": "Checkout screen displaying payment details along with an itemized price breakdown.",
+   "types": [
+    "Checkout",
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp233tb8kp60h3y30q-sm-ea54ca95.webp",
    "position": 93,
-   "caption": "Loading dialog stating payment is processing over a dimmed checkout screen."
+   "caption": "Loading dialog stating payment is processing over a dimmed checkout screen.",
+   "types": [
+    "Loading",
+    "Checkout"
+   ],
+   "elements": [
+    "Loading Indicator",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pppeprt02rezk7jv1n-sm-0cb469b6.webp",
    "position": 94,
-   "caption": "Order confirmation screen with a dialog asking whether to save payment information."
+   "caption": "Order confirmation screen with a dialog asking whether to save payment information.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppm9h3j82c62c3ras9-sm-e7d165ee.webp",
    "position": 95,
-   "caption": "Order confirmation details displaying the order number, delivery date, and product suggestions."
+   "caption": "Order confirmation details displaying the order number, delivery date, and product suggestions.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppehantc1m2te8anxy-sm-15b0355a.webp",
    "position": 96,
-   "caption": "Order confirmation with delivery details, estimated arrival date, and recommended items."
+   "caption": "Order confirmation with delivery details, estimated arrival date, and recommended items.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pptvyqwxn9q73jc3sd-sm-7e9f04fa.webp",
    "position": 97,
-   "caption": "Full-screen fashion lookbook photo view with thumbnail selector and profile shortcut."
+   "caption": "Full-screen fashion lookbook photo view with thumbnail selector and profile shortcut.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp1b1s457dbh01e8t2-sm-37e5273d.webp",
    "position": 98,
-   "caption": "Zoomed product photo view showing outfit details with thumbnail previews."
+   "caption": "Zoomed product photo view showing outfit details with thumbnail previews.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppsgk1gza6b6t6pmaz-sm-89428732.webp",
    "position": 99,
-   "caption": "Perfume product page with fragrance image, price per volume, and a coming soon notification link."
+   "caption": "Perfume product page with fragrance image, price per volume, and a coming soon notification link.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppr0g9mr2ytzb15733-sm-dcddc479.webp",
    "position": 100,
-   "caption": "Restock alert subscription form asking for an email address to notify when available."
+   "caption": "Restock alert subscription form asking for an email address to notify when available.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pphger51nn31k7apd9-sm-8720562b.webp",
    "position": 101,
-   "caption": "Confirmation of back-in-stock alert subscription with similar perfume recommendations."
+   "caption": "Confirmation of back-in-stock alert subscription with similar perfume recommendations.",
+   "types": [
+    "Acknowledgement and Success",
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppqyjqzc89sq8s4v4k-sm-59a92ea5.webp",
    "position": 102,
-   "caption": "Product composition and recycled material information with an Add button and price."
+   "caption": "Product composition and recycled material information with an Add button and price.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp7rny44h16f04sw8h-sm-c2bff2e9.webp",
    "position": 103,
-   "caption": "Garment care instructions and washing symbols with an Add to bag button."
+   "caption": "Garment care instructions and washing symbols with an Add to bag button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppy4k5kzss2ryxjwjw-sm-d19eb4f7.webp",
    "position": 104,
-   "caption": "Garment origin details and full-length model photo with an Add button."
+   "caption": "Garment origin details and full-length model photo with an Add button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppdwe70gfz661yam7j-sm-ccbb44e0.webp",
    "position": 105,
-   "caption": "Size selection options and action button to check in-store stock availability, with recommendations below."
+   "caption": "Size selection options and action button to check in-store stock availability, with recommendations below.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppjjqc91f1e3h84xv2-sm-8f82583c.webp",
    "position": 106,
-   "caption": "Store availability search entry with prompt and button to enable device geopositioning."
+   "caption": "Store availability search entry with prompt and button to enable device geopositioning.",
+   "types": [
+    "Permission"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp2afeq6v27zfrhp6m-sm-486ac29b.webp",
    "position": 107,
-   "caption": "Zip code entry with autocomplete location suggestions and keyboard visible."
+   "caption": "Zip code entry with autocomplete location suggestions and keyboard visible.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppne5xc5p7s9tteqb6-sm-08919d9d.webp",
    "position": 108,
-   "caption": "Empty state notice indicating no stock available in stores near the searched location."
+   "caption": "Empty state notice indicating no stock available in stores near the searched location.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppt8aeap0aqfanw5vp-sm-8e3126a9.webp",
    "position": 109,
-   "caption": "List of nearby stores with available inventory and options to find the item in store."
+   "caption": "List of nearby stores with available inventory and options to find the item in store.",
+   "types": [
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp2dyz03k0qsh9w41s-sm-59634b21.webp",
    "position": 110,
-   "caption": "Store item location details featuring floor level and an interactive indoor store map."
+   "caption": "Store item location details featuring floor level and an interactive indoor store map.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp2gfhxjp8gdcg8f6f-sm-8fa53830.webp",
    "position": 111,
-   "caption": "Indoor floor plan map accompanied by an explanatory icon legend below."
+   "caption": "Indoor floor plan map accompanied by an explanatory icon legend below.",
+   "types": [],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppj5qy09k94gmgat4x-sm-df0abe46.webp",
    "position": 112,
-   "caption": "Detailed store legend list indicating icons for pick-up point, escalators, fitting rooms, and checkout."
+   "caption": "Detailed store legend list indicating icons for pick-up point, escalators, fitting rooms, and checkout.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp18qr9abj01zx7jxz-sm-3d5f4cb0.webp",
    "position": 113,
-   "caption": "Product detail page for perfume with photo, price, add to cart button, and thumbnail gallery."
+   "caption": "Product detail page for perfume with photo, price, add to cart button, and thumbnail gallery.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppa18sxs3ykeq127mh-sm-b1848dbc.webp",
    "position": 114,
-   "caption": "Product page showing a confirmation banner at the bottom confirming item saved to list."
+   "caption": "Product page showing a confirmation banner at the bottom confirming item saved to list.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppv682vyw7qh7gn5fv-sm-39d2bb2d.webp",
    "position": 115,
-   "caption": "Fashion catalog with category tabs and a large single-item photo view."
+   "caption": "Fashion catalog with category tabs and a large single-item photo view.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp12z0eyhcepfy4n11-sm-ba68cc3b.webp",
    "position": 116,
-   "caption": "Collection feed displaying mixed layout grid of clothing items with prices."
+   "caption": "Collection feed displaying mixed layout grid of clothing items with prices.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppb8tf6z38nk4k80b4-sm-7edae95f.webp",
    "position": 117,
-   "caption": "Product browsing feed showing two columns of dresses with item names and prices."
+   "caption": "Product browsing feed showing two columns of dresses with item names and prices.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp2r5ev0dz5v2j7ymj-sm-504fb3fa.webp",
    "position": 118,
-   "caption": "Category view displaying a single large product photo with category navigation tabs."
+   "caption": "Category view displaying a single large product photo with category navigation tabs.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppq0e9vt92epaw0qh9-sm-ad3e23c1.webp",
    "position": 119,
-   "caption": "Jackets category page with a two-column grid layout of model photos and prices."
+   "caption": "Jackets category page with a two-column grid layout of model photos and prices.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppv636a6bdr3ke6fys-sm-e7333dd5.webp",
    "position": 120,
-   "caption": "Jackets category page displayed in a three-column compact grid layout."
+   "caption": "Jackets category page displayed in a three-column compact grid layout.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppspjr2xfd0n67rwz2-sm-8d2be575.webp",
    "position": 121,
-   "caption": "Product catalog grid displaying women's fashion items with view toggle and filters button."
+   "caption": "Product catalog grid displaying women's fashion items with view toggle and filters button.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pprph15mmd8qp158q0-sm-b65503fe.webp",
    "position": 122,
-   "caption": "Filter overlay showing color swatches and size options for shopping products."
+   "caption": "Filter overlay showing color swatches and size options for shopping products.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Color Picker"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppf4k9tmcnjmccqbwk-sm-eb919359.webp",
    "position": 123,
-   "caption": "Filter overlay displaying size list, price range slider, and collection categories."
+   "caption": "Filter overlay displaying size list, price range slider, and collection categories.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppmrm8n7nc0hddvp86-sm-1a91f5f6.webp",
    "position": 124,
-   "caption": "Filter overlay with an adjusted price slider and one active filter applied."
+   "caption": "Filter overlay with an adjusted price slider and one active filter applied.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppmhacj68x89fbgt1r-sm-f6ff759c.webp",
    "position": 125,
-   "caption": "Filtered product catalog grid displaying perfume bottles with prices and bookmark icons."
+   "caption": "Filtered product catalog grid displaying perfume bottles with prices and bookmark icons.",
+   "types": [
+    "Pricing",
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pprjm3r69hq0h3t1t6-sm-2ef3f9db.webp",
    "position": 126,
-   "caption": "Collection catalog view featuring a seated model wearing a dark coat with navigation tabs."
+   "caption": "Collection catalog view featuring a seated model wearing a dark coat with navigation tabs.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppdry69spjw45pbp11-sm-d25c782a.webp",
    "position": 127,
-   "caption": "Editorial page introducing the 90's Archive collection with a street style photo."
+   "caption": "Editorial page introducing the 90's Archive collection with a street style photo.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppj2zgchp1w2815r6q-sm-31113f7a.webp",
    "position": 128,
-   "caption": "Editorial lookbook displaying a black and white portrait of a model in a leather jacket."
+   "caption": "Editorial lookbook displaying a black and white portrait of a model in a leather jacket.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppkj8bj4pzwfkae4rw-sm-a1e7aacb.webp",
    "position": 129,
-   "caption": "Archive collection introduction with text description and a jacket photo on a black background."
+   "caption": "Archive collection introduction with text description and a jacket photo on a black background.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp08b8g42ccccjmdka-sm-0d7bddf4.webp",
    "position": 130,
-   "caption": "Lookbook outfit breakdown for Look 02 featuring garment details and a full-length photo."
+   "caption": "Lookbook outfit breakdown for Look 02 featuring garment details and a full-length photo.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppe09gaqs6k49x0w3a-sm-2c724518.webp",
    "position": 131,
-   "caption": "Editorial catalog view displaying Look 03 styling details alongside multi-angle outfit photos."
+   "caption": "Editorial catalog view displaying Look 03 styling details alongside multi-angle outfit photos.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppdgvemzj99wz7gdy8-sm-b44de713.webp",
    "position": 132,
-   "caption": "Athletics landing page featuring campaign imagery, category navigation, and sport sections."
+   "caption": "Athletics landing page featuring campaign imagery, category navigation, and sport sections.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppvf4er34q15c6fjfz-sm-16206602.webp",
    "position": 133,
-   "caption": "Grid of sport categories featuring photo cards and view collection buttons."
+   "caption": "Grid of sport categories featuring photo cards and view collection buttons.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Tile",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppxj1bxcx9k5kerfs5-sm-870cf1b1.webp",
    "position": 134,
-   "caption": "New arrivals product feed displaying technical garments with prices and color swatches."
+   "caption": "New arrivals product feed displaying technical garments with prices and color swatches.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp0aymp8k7852v3f1w-sm-35cc9964.webp",
    "position": 135,
-   "caption": "Editorial campaign feature with full-width photography and collection links."
+   "caption": "Editorial campaign feature with full-width photography and collection links.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pph5zv8qj96m2n63pr-sm-efdf078b.webp",
    "position": 136,
-   "caption": "Lookbook catalog displaying numbered outfit photos in a two-column grid."
+   "caption": "Lookbook catalog displaying numbered outfit photos in a two-column grid.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppqm2kqn7erv1ng6j2-sm-55a35076.webp",
    "position": 137,
-   "caption": "Fashion lookbook grid featuring model outfits and collection branding."
+   "caption": "Fashion lookbook grid featuring model outfits and collection branding.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppeg1815j3azcap6jm-sm-7c908387.webp",
    "position": 138,
-   "caption": "Collaboration announcement screen with custom typography and a photo header."
+   "caption": "Collaboration announcement screen with custom typography and a photo header.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppr1fcf5pe5xrspg72-sm-39fc9701.webp",
    "position": 139,
-   "caption": "Editorial article detailing campaign credits and a photo portrait."
+   "caption": "Editorial article detailing campaign credits and a photo portrait.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppc6yb0ye6dnahat8b-sm-03fe83fa.webp",
    "position": 140,
-   "caption": "Editorial lookbook article with a full-body model photo by the ocean."
+   "caption": "Editorial lookbook article with a full-body model photo by the ocean.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppytm956wmm44bfssy-sm-5960f72e.webp",
    "position": 141,
-   "caption": "Biography page featuring a framed polaroid photo and artist info."
+   "caption": "Biography page featuring a framed polaroid photo and artist info.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppc0adybfs555d9wtr-sm-a3a3c97f.webp",
    "position": 142,
-   "caption": "Product category index overlaid on a full-length model photo."
+   "caption": "Product category index overlaid on a full-length model photo.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Tab"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp6znfbve5562swkqq-sm-8685ac96.webp",
    "position": 143,
-   "caption": "Product collection catalog with two-column apparel grid and filter chips."
+   "caption": "Product collection catalog with two-column apparel grid and filter chips.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp8zdm4q5qz0tfwhgv-sm-326afd8e.webp",
    "position": 144,
-   "caption": "Lookbook screen showing a two-column photo gallery of styled outfits."
+   "caption": "Lookbook screen showing a two-column photo gallery of styled outfits.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppk1tdqthse2c3zmbg-sm-5befb2ce.webp",
    "position": 145,
-   "caption": "Video player screen featuring a campaign short film with credits."
+   "caption": "Video player screen featuring a campaign short film with credits.",
+   "types": [],
+   "elements": [
+    "Animation and Video"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp9mjmgx8ys5hg47sv-sm-cd26f70b.webp",
    "position": 146,
-   "caption": "Editorial credits and technical data list for a fashion collaboration film."
+   "caption": "Editorial credits and technical data list for a fashion collaboration film.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppwnv0yq2qb07tzy30-sm-1d0e7716.webp",
    "position": 147,
-   "caption": "Editorial text section with a small polaroid photo overlay."
+   "caption": "Editorial text section with a small polaroid photo overlay.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp1efb9h48pbnnz5ts-sm-2155e370.webp",
    "position": 148,
-   "caption": "Campaign photo gallery featuring editorial model shots outdoors."
+   "caption": "Campaign photo gallery featuring editorial model shots outdoors.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppj9azprbnmc1hn61g-sm-6a68caa2.webp",
    "position": 149,
-   "caption": "Numbered lookbook gallery with full-width model photos."
+   "caption": "Numbered lookbook gallery with full-width model photos.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppkm6xvkdszr1g50mx-sm-de3ab88a.webp",
    "position": 150,
-   "caption": "Two-column list of countries and available store locations."
+   "caption": "Two-column list of countries and available store locations.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppe28483b3eg2kz3js-sm-6e35a700.webp",
    "position": 151,
-   "caption": "Interactive map with custom branded pins across the United States."
+   "caption": "Interactive map with custom branded pins across the United States.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppd6p652cye850emyy-sm-81162436.webp",
    "position": 152,
-   "caption": "Zoomed-in street map displaying a store location pin."
+   "caption": "Zoomed-in street map displaying a store location pin.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp5hera09n0rbcxhp9-sm-ac75e18b.webp",
    "position": 153,
-   "caption": "Event detail page for a pop-up store with background architecture photo."
+   "caption": "Event detail page for a pop-up store with background architecture photo.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppra458qev0cycna3d-sm-596e9ce3.webp",
    "position": 154,
-   "caption": "Collection lookbook featuring a full-body model photo above shoppable garment thumbnails with prices."
+   "caption": "Collection lookbook featuring a full-body model photo above shoppable garment thumbnails with prices.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppknc498wcdd1mk10t-sm-552f7998.webp",
    "position": 155,
-   "caption": "Collection lookbook with model photo and horizontally scrolled accessory and shirt items."
+   "caption": "Collection lookbook with model photo and horizontally scrolled accessory and shirt items.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp1ant6472284gcb59-sm-795013ce.webp",
    "position": 156,
-   "caption": "Campaign video player screen with description and production credits below the video frame."
+   "caption": "Campaign video player screen with description and production credits below the video frame.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppdvexm4sgcfszaanb-sm-1cfaa544.webp",
    "position": 157,
-   "caption": "Gift card promotional landing screen with full illustration background and purchase action button."
+   "caption": "Gift card promotional landing screen with full illustration background and purchase action button.",
+   "types": [
+    "Feature Info",
+    "Shop and Storefront"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp7aqzwvtwy84kyzqa-sm-139507a2.webp",
    "position": 158,
-   "caption": "Gift card information screen showing validity details and an illustration below carousel indicators."
+   "caption": "Gift card information screen showing validity details and an illustration below carousel indicators.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pprpxbj0562g72wb2j-sm-1482075b.webp",
    "position": 159,
-   "caption": "Gift card frequently asked questions list with expandable accordion items."
+   "caption": "Gift card frequently asked questions list with expandable accordion items.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp4p884z6ww6j07tax-sm-77944caf.webp",
    "position": 160,
-   "caption": "Gift card FAQ screen with an expanded accordion item revealing answer text."
+   "caption": "Gift card FAQ screen with an expanded accordion item revealing answer text.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppm3bdc0wjhmek5qgq-sm-74c6f025.webp",
    "position": 161,
-   "caption": "Gift card balance check form with card number, CVV fields, and captcha verification."
+   "caption": "Gift card balance check form with card number, CVV fields, and captcha verification.",
+   "types": [
+    "Verification",
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppxyeykm0q1w2fktw4-sm-ebd3f6bb.webp",
    "position": 162,
-   "caption": "Product details page for a digital gift card displaying a large illustration and shipping options."
+   "caption": "Product details page for a digital gift card displaying a large illustration and shipping options.",
+   "types": [],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp80mrpgq96x3w9728-sm-30abb73d.webp",
    "position": 163,
-   "caption": "Gift card configuration page with an amount slider, shipping methods, and card designs."
+   "caption": "Gift card configuration page with an amount slider, shipping methods, and card designs.",
+   "types": [
+    "Set"
+   ],
+   "elements": [
+    "Button",
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppzdhzj171efws0dxz-sm-cf3f7bfb.webp",
    "position": 164,
-   "caption": "Gift card configuration page with the amount slider set to 25 dollars."
+   "caption": "Gift card configuration page with the amount slider set to 25 dollars.",
+   "types": [
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppdhwn0cs4hxqc5nqp-sm-f1f50ff0.webp",
    "position": 165,
-   "caption": "Gift card page showing seasonal design choices with an add button."
+   "caption": "Gift card page showing seasonal design choices with an add button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp342s878w9ypx16pc-sm-d15002b3.webp",
    "position": 166,
-   "caption": "Email delivery form for a gift card with recipient info, custom message, and date options."
+   "caption": "Email delivery form for a gift card with recipient info, custom message, and date options.",
+   "types": [
+    "Other Action",
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppzt670xmg4e0y98hw-sm-1ad4c7d3.webp",
    "position": 167,
-   "caption": "Email delivery form with an autofilled recipient email and an add button."
+   "caption": "Email delivery form with an autofilled recipient email and an add button.",
+   "types": [
+    "Other Action",
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppedp80p6fckg87prt-sm-18a0d5e2.webp",
    "position": 168,
-   "caption": "Confirmation prompt dialog asking the user to confirm the recipient email address."
+   "caption": "Confirmation prompt dialog asking the user to confirm the recipient email address.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Button",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp0b3dz9223pafnddx-sm-dbe68982.webp",
    "position": 169,
-   "caption": "Gift card page with a toast banner confirming the item was added to the shopping bag."
+   "caption": "Gift card page with a toast banner confirming the item was added to the shopping bag.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppe01xpwb6am1mtkz5-sm-3c4aba6b.webp",
    "position": 170,
-   "caption": "Shopping bag with an email gift card and a rustic sleeveless top, showing total and continue button."
+   "caption": "Shopping bag with an email gift card and a rustic sleeveless top, showing total and continue button.",
+   "types": [
+    "Cart and Bag"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pphjfn2726cd000ezb-sm-c64d55a6.webp",
    "position": 171,
-   "caption": "Store search screen prompting to activate localization services to view stores nearby."
+   "caption": "Store search screen prompting to activate localization services to view stores nearby.",
+   "types": [
+    "Permission",
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp58pd43sz2m8e4v7w-sm-696c9d11.webp",
    "position": 172,
-   "caption": "Store locator results list showing nearby locations, distance, departments, and opening status."
+   "caption": "Store locator results list showing nearby locations, distance, departments, and opening status.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppr609bkyax2qvpvt5-sm-7cd8d869.webp",
    "position": 173,
-   "caption": "Store locator search results showing nearby locations with hours and open or closed status."
+   "caption": "Store locator search results showing nearby locations with hours and open or closed status.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppvjy1f5yw7a7kkcsr-sm-5ba6cb8a.webp",
    "position": 174,
-   "caption": "Map view showing nearby store location pin in San Jose area."
+   "caption": "Map view showing nearby store location pin in San Jose area.",
+   "types": [
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pps4j8adtdp3a8rspb-sm-320c7f8c.webp",
    "position": 175,
-   "caption": "Store detail page under departments tab with options to quick pick-up for woman and man."
+   "caption": "Store detail page under departments tab with options to quick pick-up for woman and man.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp6t65arkg0smjaetp-sm-3cc8efb0.webp",
    "position": 176,
-   "caption": "Store detail screen displaying available services such as automatic Wi-Fi connection."
+   "caption": "Store detail screen displaying available services such as automatic Wi-Fi connection.",
+   "types": [
+    "Feature Info",
+    "Shop and Storefront"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppe45ypgyt3wj6hxaa-sm-9a51a406.webp",
    "position": 177,
-   "caption": "Store detail tab showing an empty state for items available in this store."
+   "caption": "Store detail tab showing an empty state for items available in this store.",
+   "types": [
+    "Empty State",
+    "Shop and Storefront"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppqhtye2xyp4hhcc6c-sm-8f91f0fb.webp",
    "position": 178,
-   "caption": "Store Wi-Fi network setup screen with details and an unchecked terms agreement checkbox."
+   "caption": "Store Wi-Fi network setup screen with details and an unchecked terms agreement checkbox.",
+   "types": [
+    "Confirmation",
+    "Feature Info"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppre08mb58mzh51r5k-sm-d1b5aab9.webp",
    "position": 179,
-   "caption": "Store Wi-Fi setup screen showing a checked terms agreement box and an active save button."
+   "caption": "Store Wi-Fi setup screen showing a checked terms agreement box and an active save button.",
+   "types": [
+    "Confirmation",
+    "Feature Info"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppktdp4g4ksw8g7tj1-sm-64075074.webp",
    "position": 180,
-   "caption": "Success screen confirming the store Wi-Fi network has been added successfully."
+   "caption": "Success screen confirming the store Wi-Fi network has been added successfully.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppy6eafbep8g9vrsv0-sm-d5663861.webp",
    "position": 181,
-   "caption": "Editorial splash cover for Join Life sustainability campaign with fabric imagery."
+   "caption": "Editorial splash cover for Join Life sustainability campaign with fabric imagery.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppysqcx4b8anexaqas-sm-d7b94162.webp",
    "position": 182,
-   "caption": "Join Life landing view with horizontal navigation subheadings and header text."
+   "caption": "Join Life landing view with horizontal navigation subheadings and header text.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pppap9nh4wj3wbnzba-sm-e8cadf74.webp",
    "position": 183,
-   "caption": "Sustainability manifesto article with bold typography and a scientific imagery figure."
+   "caption": "Sustainability manifesto article with bold typography and a scientific imagery figure.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppk129fbfha9x4cdsx-sm-3c63080a.webp",
    "position": 184,
-   "caption": "Article text explaining holistic sustainable approaches across the value chain."
+   "caption": "Article text explaining holistic sustainable approaches across the value chain.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppjjay1xmtqyd0rgj2-sm-56ad734e.webp",
    "position": 185,
-   "caption": "Commitments section overview with annual report link and figure illustration."
+   "caption": "Commitments section overview with annual report link and figure illustration.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppq2yt9jbdskd63npj-sm-e5c83b0f.webp",
    "position": 186,
-   "caption": "Detailed list of environmental commitments categorized by target years 2025 and 2030."
+   "caption": "Detailed list of environmental commitments categorized by target years 2025 and 2030.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp4wq3cff31k8r4v27-sm-d83a94d8.webp",
    "position": 187,
-   "caption": "Travel guide article introduction with headline, author credits, and city photography."
+   "caption": "Travel guide article introduction with headline, author credits, and city photography.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppc7pvk5zf4z2mxh8f-sm-1a9b4068.webp",
    "position": 188,
-   "caption": "Article section describing an art museum with photo carousel and address details."
+   "caption": "Article section describing an art museum with photo carousel and address details.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppp8bqfazh05c8naea-sm-6dc9cb03.webp",
    "position": 189,
-   "caption": "Carousel slide showing museum architecture photo with place description and address."
+   "caption": "Carousel slide showing museum architecture photo with place description and address.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppexpmr75a9q67kaqf-sm-b788f040.webp",
    "position": 190,
-   "caption": "Store locations list with a guide map banner and view map button."
+   "caption": "Store locations list with a guide map banner and view map button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppc0jb2s5tgv66tjdz-sm-a092c05d.webp",
    "position": 191,
-   "caption": "Share overlay showing article preview thumbnail, breadcrumbs, and share button."
+   "caption": "Share overlay showing article preview thumbnail, breadcrumbs, and share button.",
+   "types": [
+    "Action Option",
+    "Share"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppxdq8060xtyrkf49r-sm-09bcf629.webp",
    "position": 192,
-   "caption": "About page for Travel Mode with overview text and a view more button."
+   "caption": "About page for Travel Mode with overview text and a view more button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp9a4gb2wjf6x2k19x-sm-2d9f7add.webp",
    "position": 193,
-   "caption": "Travel Mode feature info screen showing full-bleed photo and descriptive copy."
+   "caption": "Travel Mode feature info screen showing full-bleed photo and descriptive copy.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppmdf5a1hyg2nnxwnx-sm-fd0e1ada.webp",
    "position": 194,
-   "caption": "Travel guide carousel displaying the United States with full-bleed imagery."
+   "caption": "Travel guide carousel displaying the United States with full-bleed imagery.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppphmvnsn7mqz0rm2s-sm-bda37194.webp",
    "position": 195,
-   "caption": "Travel guide carousel featuring Brazil with city imagery."
+   "caption": "Travel guide carousel featuring Brazil with city imagery.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp2bk6d07e275d33xe-sm-8aec52d8.webp",
    "position": 196,
-   "caption": "Bottom sheet listing selectable countries for travel guides."
+   "caption": "Bottom sheet listing selectable countries for travel guides.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp9a8vjfvs39m2btmc-sm-78a46fb1.webp",
    "position": 197,
-   "caption": "Filtered travel guides list showing Tokyo and Kyoto city cards."
+   "caption": "Filtered travel guides list showing Tokyo and Kyoto city cards.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppsxcshfzr4db8htrc-sm-aaf2520b.webp",
    "position": 198,
-   "caption": "Brand home screen featuring an editorial fashion photo and navigation links."
+   "caption": "Brand home screen featuring an editorial fashion photo and navigation links.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppr31szjbqa7638h64-sm-856174c3.webp",
    "position": 199,
-   "caption": "Search landing screen with category tabs, search input prompt, and recommended products."
+   "caption": "Search landing screen with category tabs, search input prompt, and recommended products.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppr33y0av8zg78mbwr-sm-9e5c5ff6.webp",
    "position": 200,
-   "caption": "Active search input screen with software keyboard and input mode selectors."
+   "caption": "Active search input screen with software keyboard and input mode selectors.",
+   "types": [
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp43ed1zk3mj265fcf-sm-82818400.webp",
    "position": 201,
-   "caption": "Search suggestions dropdown list for entered query with on-screen keyboard."
+   "caption": "Search suggestions dropdown list for entered query with on-screen keyboard.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppmpd1hvn2hhkgxx7z-sm-b570b436.webp",
    "position": 202,
-   "caption": "Search results grid displaying apparel items for women with prices and filter controls."
+   "caption": "Search results grid displaying apparel items for women with prices and filter controls.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp8jxg9wjmzvra7y5h-sm-2b1aaac1.webp",
    "position": 203,
-   "caption": "Kids category search results grid showing graphic tees with age filter chips."
+   "caption": "Kids category search results grid showing graphic tees with age filter chips.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppdgfdee22d03ycgb6-sm-96149b59.webp",
    "position": 204,
-   "caption": "Search screen with category tabs, an open keyboard, and input mode options."
+   "caption": "Search screen with category tabs, an open keyboard, and input mode options.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pph7efseqkfc4qkaj2-sm-49faafbb.webp",
    "position": 205,
-   "caption": "Voice search prompt listening for user speech with a keyboard below."
+   "caption": "Voice search prompt listening for user speech with a keyboard below.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppn25zks6spfa28wyt-sm-19e7102f.webp",
    "position": 206,
-   "caption": "Voice search screen displaying the transcribed text query for t-shirt."
+   "caption": "Voice search screen displaying the transcribed text query for t-shirt.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppzprqwtyb7x9s5kta-sm-52bb5dd8.webp",
    "position": 207,
-   "caption": "Search results page displaying clothing items in a two-column grid with filters."
+   "caption": "Search results page displaying clothing items in a two-column grid with filters.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppy5x3xbs28xqd54et-sm-9036a856.webp",
    "position": 208,
-   "caption": "Barcode and QR code scanner camera viewfinder with instructions."
+   "caption": "Barcode and QR code scanner camera viewfinder with instructions.",
+   "types": [
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp6k9cas5d295kr645-sm-b95dffeb.webp",
    "position": 209,
-   "caption": "Error alert dialog appearing over the barcode scanner camera view."
+   "caption": "Error alert dialog appearing over the barcode scanner camera view.",
+   "types": [
+    "Error"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppkb0bx56epj4p1dg4-sm-c4f7b61b.webp",
    "position": 210,
-   "caption": "Product detail page featuring a full-length model photo, title, price, and add button."
+   "caption": "Product detail page featuring a full-length model photo, title, price, and add button.",
+   "types": [
+    "Shop and Storefront"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pppr9cjbtsyw1yhers-sm-68d4024f.webp",
    "position": 211,
-   "caption": "Barcode manual entry view with mode tabs and a barcode graphic."
+   "caption": "Barcode manual entry view with mode tabs and a barcode graphic.",
+   "types": [
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppsnxhw4tdfy1kpxc7-sm-414eef7e.webp",
    "position": 212,
-   "caption": "Barcode number input screen displaying entered numerical digits below the barcode graphic."
+   "caption": "Barcode number input screen displaying entered numerical digits below the barcode graphic.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp2k6nn3zx4bmz1vy9-sm-fe7a9e47.webp",
    "position": 213,
-   "caption": "Barcode lookup error state displaying an invalid code warning message."
+   "caption": "Barcode lookup error state displaying an invalid code warning message.",
+   "types": [
+    "Error"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppg98je9237q8jgtg7-sm-e183fe97.webp",
    "position": 214,
-   "caption": "Empty state screen for recent scans indicating no items scanned yet."
+   "caption": "Empty state screen for recent scans indicating no items scanned yet.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppknse3y81vysxqvdh-sm-57b6a7e6.webp",
    "position": 215,
-   "caption": "Recent scans list displaying a previously scanned clothing item with image and reference number."
+   "caption": "Recent scans list displaying a previously scanned clothing item with image and reference number.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppcaxa2wzk07cz2nk5-sm-f9fc6762.webp",
    "position": 216,
-   "caption": "Search screen with category tabs, search input prompt, suggested items, and system keyboard."
+   "caption": "Search screen with category tabs, search input prompt, suggested items, and system keyboard.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppmm8f00panx4nmhw9-sm-9dce0adb.webp",
    "position": 217,
-   "caption": "Image cropping and selection screen for visual search with bounding box over a product photo."
+   "caption": "Image cropping and selection screen for visual search with bounding box over a product photo.",
+   "types": [
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp2x84xfx80za3524j-sm-a205d87f.webp",
    "position": 218,
-   "caption": "Visual search results grid displaying matched shoes and apparel items."
+   "caption": "Visual search results grid displaying matched shoes and apparel items.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp9zr0bzm52h7fxvp1-sm-bf1d1211.webp",
    "position": 219,
-   "caption": "Scanner ready state prompting the user to start detecting NaviLens codes."
+   "caption": "Scanner ready state prompting the user to start detecting NaviLens codes.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppgycednbmxrr1hzr0-sm-902fe58b.webp",
    "position": 220,
-   "caption": "Camera viewfinder screen with a top search input and scanning instructions."
+   "caption": "Camera viewfinder screen with a top search input and scanning instructions.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pph89t9gdxq9r05p40-sm-96ca515f.webp",
    "position": 221,
-   "caption": "Scanner viewfinder showing a detected code indicator and a bottom hang tag prompt."
+   "caption": "Scanner viewfinder showing a detected code indicator and a bottom hang tag prompt.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppg17869er853vww3g-sm-469eb190.webp",
    "position": 222,
-   "caption": "Scanner overlay message informing that the label belongs to another brand."
+   "caption": "Scanner overlay message informing that the label belongs to another brand.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppvwpj4wb44xe09b1t-sm-1da6cbb7.webp",
    "position": 223,
-   "caption": "Scanner overlay showing recognized product summary with price, size, and action chips."
+   "caption": "Scanner overlay showing recognized product summary with price, size, and action chips.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pppesnv5b1r897jb0j-sm-457e37d6.webp",
    "position": 224,
-   "caption": "Product details page with garment photo, description, specs, and a buy button."
+   "caption": "Product details page with garment photo, description, specs, and a buy button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppj6e5j6k7cj00dawe-sm-2c085377.webp",
    "position": 225,
-   "caption": "Product specification details displaying composition, care instructions, and origin."
+   "caption": "Product specification details displaying composition, care instructions, and origin.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pptpk8jz0f4jj8pv6v-sm-ef229b32.webp",
    "position": 226,
-   "caption": "Numbered list of account sections including purchases, favorites, and settings."
+   "caption": "Numbered list of account sections including purchases, favorites, and settings.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp6z5psk2afx25zk5q-sm-fc630ab8.webp",
    "position": 227,
-   "caption": "Account dashboard with an active order delivery tracker above the navigation menu."
+   "caption": "Account dashboard with an active order delivery tracker above the navigation menu.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppv5897h6xqt1ek70q-sm-ecc20143.webp",
    "position": 228,
-   "caption": "Account page displaying favorite items preview above the main menu options."
+   "caption": "Account page displaying favorite items preview above the main menu options.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": [
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pphydjvxw17d0p6nkt-sm-27443bcc.webp",
    "position": 229,
-   "caption": "Online order history showing an estimated delivery date and item thumbnail."
+   "caption": "Online order history showing an estimated delivery date and item thumbnail.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp74gkx0yey8awqfe4-sm-c3e8b877.webp",
    "position": 230,
-   "caption": "Order history screen displaying a cancelled purchase and item thumbnail."
+   "caption": "Order history screen displaying a cancelled purchase and item thumbnail.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pprfbqcr46rzrea0hy-sm-94eb6fb1.webp",
    "position": 231,
-   "caption": "In-store purchases tab with QR code instructions and an add receipt button."
+   "caption": "In-store purchases tab with QR code instructions and an add receipt button.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppy6aj0qrgh3cgvs66-sm-307e875b.webp",
    "position": 232,
-   "caption": "Order details with delivery status, ordered items, shipping and payment expandable sections, and cancel button."
+   "caption": "Order details with delivery status, ordered items, shipping and payment expandable sections, and cancel button.",
+   "types": [
+    "Cancel",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppm3ph51c1p3kw44dc-sm-eb31d792.webp",
    "position": 233,
-   "caption": "Order details screen with the shipping address and store pickup details expanded."
+   "caption": "Order details screen with the shipping address and store pickup details expanded.",
+   "types": [],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppq652q7b4d20crhmn-sm-995fe97c.webp",
    "position": 234,
-   "caption": "Order details screen showing expanded shipping address and payment method details."
+   "caption": "Order details screen showing expanded shipping address and payment method details.",
+   "types": [],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp8v7h7f3tksmdc6rj-sm-9f9e576e.webp",
    "position": 235,
-   "caption": "Confirmation dialog asking to confirm order cancellation over the dimmed order details."
+   "caption": "Confirmation dialog asking to confirm order cancellation over the dimmed order details.",
+   "types": [
+    "Confirmation",
+    "Cancel"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppx7cm1q7y8twghgjn-sm-fc9d640e.webp",
    "position": 236,
-   "caption": "Order details screen with a bottom toast notification confirming successful cancellation."
+   "caption": "Order details screen with a bottom toast notification confirming successful cancellation.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppeejr2rtrsdbkh3xk-sm-a43aeaf7.webp",
    "position": 237,
-   "caption": "Canceled order summary showing item information, address, and cost totals."
+   "caption": "Canceled order summary showing item information, address, and cost totals.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pphhywahy43rzag5gq-sm-13a0b661.webp",
    "position": 238,
-   "caption": "Account details menu with links to personal info, addresses, measurements, and log out button."
+   "caption": "Account details menu with links to personal info, addresses, measurements, and log out button.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppa9a88fpa2pzswg9g-sm-cf4ba519.webp",
    "position": 239,
-   "caption": "Profile settings list displaying navigation items for personal data, addresses, and payment methods."
+   "caption": "Profile settings list displaying navigation items for personal data, addresses, and payment methods.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp9nec193kkhypgct8-sm-f76a0ae2.webp",
    "position": 240,
-   "caption": "Account details page with a prompt banner to verify the phone number."
+   "caption": "Account details page with a prompt banner to verify the phone number.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp8jf0pnwbz39r9932-sm-efba58b1.webp",
    "position": 241,
-   "caption": "Phone verification screen with instructions to request a security code."
+   "caption": "Phone verification screen with instructions to request a security code.",
+   "types": [
+    "Verification"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppb8sq49nkjjsweezg-sm-7e9ee221.webp",
    "position": 242,
-   "caption": "Verification code entry screen with an empty text field and countdown timer."
+   "caption": "Verification code entry screen with an empty text field and countdown timer.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp5h84jvy41wd73sn1-sm-cf466152.webp",
    "position": 243,
-   "caption": "Verification code entry screen with a six-digit code entered into the field."
+   "caption": "Verification code entry screen with a six-digit code entered into the field.",
+   "types": [
+    "Verification",
+    "Timer and Clock"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp0ry9bk0chfgwey4e-sm-62cabe67.webp",
    "position": 244,
-   "caption": "Account details page displaying a bottom toast confirming phone verification."
+   "caption": "Account details page displaying a bottom toast confirming phone verification.",
+   "types": [
+    "My Account and Profile",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppgj6cfmp7rpw65zvy-sm-81b091f6.webp",
    "position": 245,
-   "caption": "Account details page showing personal information and verified phone number."
+   "caption": "Account details page showing personal information and verified phone number.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pppa710m0p1ydrxtzp-sm-632a290a.webp",
    "position": 246,
-   "caption": "User profile screen with links to addresses, email, password, and log out options."
+   "caption": "User profile screen with links to addresses, email, password, and log out options.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp41k2axna8vvkyfa8-sm-3544bba7.webp",
    "position": 247,
-   "caption": "Change password form with input fields for current and new password."
+   "caption": "Change password form with input fields for current and new password.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppjparzfrdbakwp6qn-sm-c5947519.webp",
    "position": 248,
-   "caption": "Password update form with character and complexity requirement instructions."
+   "caption": "Password update form with character and complexity requirement instructions.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppsf7m94gcj5s3gbvt-sm-c78fbe76.webp",
    "position": 249,
-   "caption": "Account profile view with a bottom banner confirming password updated."
+   "caption": "Account profile view with a bottom banner confirming password updated.",
+   "types": [
+    "My Account and Profile",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp5sarxtpn7fyze5xe-sm-8ec0dba0.webp",
    "position": 250,
-   "caption": "Saved shipping and billing addresses list with an option to add a new address."
+   "caption": "Saved shipping and billing addresses list with an option to add a new address.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppg45vmp6rf60ty4ec-sm-7a6f683e.webp",
    "position": 251,
-   "caption": "Measurement profiles list for sizing recommendations with option to add a new profile."
+   "caption": "Measurement profiles list for sizing recommendations with option to add a new profile.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppm929rxxcncbw19e5-sm-308da9d2.webp",
    "position": 252,
-   "caption": "Saved payment methods showing a blue Visa credit card and an add button."
+   "caption": "Saved payment methods showing a blue Visa credit card and an add button.",
+   "types": [
+    "Payment Method"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppzsdphmyeb3zg2x8a-sm-cc53ae22.webp",
    "position": 253,
-   "caption": "Payment method details in an open bottom sheet with a remove button."
+   "caption": "Payment method details in an open bottom sheet with a remove button.",
+   "types": [
+    "Payment Method",
+    "Delete"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppb1d5az8h4jtr3xae-sm-50067659.webp",
    "position": 254,
-   "caption": "Confirmation dialog asking to confirm removing the payment method."
+   "caption": "Confirmation dialog asking to confirm removing the payment method.",
+   "types": [
+    "Confirmation",
+    "Payment Method"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp477pwen08mnkb9gc-sm-4f4fb50f.webp",
    "position": 255,
-   "caption": "Empty payment methods state with a confirmation toast saying payment method removed."
+   "caption": "Empty payment methods state with a confirmation toast saying payment method removed.",
+   "types": [
+    "Empty State",
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pptwx325kyf5b0q69p-sm-2ae3bb3c.webp",
    "position": 256,
-   "caption": "Confirmation dialog over account settings asking to confirm logging out."
+   "caption": "Confirmation dialog over account settings asking to confirm logging out.",
+   "types": [
+    "My Account and Profile",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppa75pzv7cskgpk09j-sm-6106a764.webp",
    "position": 257,
-   "caption": "Home screen featuring editorial fashion photography with a prominent logo and tab bar."
+   "caption": "Home screen featuring editorial fashion photography with a prominent logo and tab bar.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp55ecgqepbsvq6yaw-sm-2df7cee0.webp",
    "position": 258,
-   "caption": "Account deletion warning with information about loss of access and a continue button."
+   "caption": "Account deletion warning with information about loss of access and a continue button.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppbrpx4pdkxmvbs9vd-sm-78344eff.webp",
    "position": 259,
-   "caption": "Account deletion confirmation form requesting email and password."
+   "caption": "Account deletion confirmation form requesting email and password.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pptsk2tx17mnf5by1v-sm-24eb4cde.webp",
    "position": 260,
-   "caption": "Account deletion confirmation form with email prefilled and password input field."
+   "caption": "Account deletion confirmation form with email prefilled and password input field.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppfvk06axjqsycm160-sm-bc31766a.webp",
    "position": 261,
-   "caption": "Modal dialog confirming that the account deletion request has been received."
+   "caption": "Modal dialog confirming that the account deletion request has been received.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pprywh21bc27h98thy-sm-3934fea7.webp",
    "position": 262,
-   "caption": "Store home screen showcasing fashion collection with large editorial photography."
+   "caption": "Store home screen showcasing fashion collection with large editorial photography.",
+   "types": [
+    "Shop and Storefront",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppzk8f04ncjk29habc-sm-c4d7d811.webp",
    "position": 263,
-   "caption": "Account menu displaying purchases, notifications, profile, and settings options."
+   "caption": "Account menu displaying purchases, notifications, profile, and settings options.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppf7dchgve1wej7vvk-sm-ca696147.webp",
    "position": 264,
-   "caption": "Notifications list with an unread notification and a mark all as read button."
+   "caption": "Notifications list with an unread notification and a mark all as read button.",
+   "types": [
+    "Notifications",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pptg8de39a8d6g2te3-sm-d3e7f92f.webp",
    "position": 265,
-   "caption": "Notifications list showing read notification item with an accompanying thumbnail."
+   "caption": "Notifications list showing read notification item with an accompanying thumbnail.",
+   "types": [
+    "Notifications"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppt0vyaqh1dtqffjy0-sm-a266c79c.webp",
    "position": 266,
-   "caption": "Account menu listing QR, purchases, notifications, payment methods, profile, settings, favorites, and help."
+   "caption": "Account menu listing QR, purchases, notifications, payment methods, profile, settings, favorites, and help.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppedqr3wwn0r3e9bv1-sm-7d9a6977.webp",
    "position": 267,
-   "caption": "Full page display of a personal QR code for order pickup with terms and conditions link."
+   "caption": "Full page display of a personal QR code for order pickup with terms and conditions link.",
+   "types": [
+    "Misc"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppmknp5qxmz03m2qx0-sm-14eb4aa9.webp",
    "position": 268,
-   "caption": "Help center landing page with a search prompt and frequently asked question topics."
+   "caption": "Help center landing page with a search prompt and frequently asked question topics.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppzr8pdw98mhmxwk3w-sm-bef78f71.webp",
    "position": 269,
-   "caption": "Help article on return instructions with an article outline and section links."
+   "caption": "Help article on return instructions with an article outline and section links.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pppkn8tbnqqjrvmc5k-sm-5a0cd4f8.webp",
    "position": 270,
-   "caption": "Detailed text guide detailing conditions and timelines for returning items in-store or online."
+   "caption": "Detailed text guide detailing conditions and timelines for returning items in-store or online.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp492qkm0p5j98x7jh-sm-978fe7f7.webp",
    "position": 271,
-   "caption": "FAQ list with expandable questions about return packaging and drop-off instructions."
+   "caption": "FAQ list with expandable questions about return packaging and drop-off instructions.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppmnzn0j3m87p1101d-sm-aa1f1788.webp",
    "position": 272,
-   "caption": "Empty shopping bag screen showing recommended items to add below."
+   "caption": "Empty shopping bag screen showing recommended items to add below.",
+   "types": [
+    "Empty State",
+    "Cart and Bag"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp608bj1df1vefjbs7-sm-f2aa6e2c.webp",
    "position": 273,
-   "caption": "Shopping bag with added items, pricing breakdown, and a continue button."
+   "caption": "Shopping bag with added items, pricing breakdown, and a continue button.",
+   "types": [
+    "Cart and Bag"
+   ],
+   "elements": [
+    "Card",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppw8wwhwrh495jyvvd-sm-bafffd59.webp",
    "position": 274,
-   "caption": "Saved favorites list displaying clothing items in a grid with add buttons."
+   "caption": "Saved favorites list displaying clothing items in a grid with add buttons.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp5zcwdxh26c030d1n-sm-62396924.webp",
    "position": 275,
-   "caption": "Empty state screen for the pre-owned basket tab."
+   "caption": "Empty state screen for the pre-owned basket tab.",
+   "types": [
+    "Empty State",
+    "Cart and Bag"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppryjqvqeznggkzp1x-sm-108f7446.webp",
    "position": 276,
-   "caption": "Shopping bag with an item, store pickup banner, and recommended perfumes."
+   "caption": "Shopping bag with an item, store pickup banner, and recommended perfumes.",
+   "types": [
+    "Cart and Bag"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp546h4sqssn3fmpwe-sm-d3fd1f8a.webp",
    "position": 277,
-   "caption": "Shopping bag item swiped left showing save and delete action options."
+   "caption": "Shopping bag item swiped left showing save and delete action options.",
+   "types": [
+    "Action Option",
+    "Delete",
+    "Cart and Bag"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppybntaejr41phhcqm-sm-3ed65133.webp",
    "position": 278,
-   "caption": "Empty cart screen showing an undo toast notification after item deletion."
+   "caption": "Empty cart screen showing an undo toast notification after item deletion.",
+   "types": [
+    "Acknowledgement and Success",
+    "Empty State",
+    "Cart and Bag"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp4aw3ccw1rm7k31tp-sm-4c435a2f.webp",
    "position": 279,
-   "caption": "Empty shopping bag screen showing recommended fragrance products below."
+   "caption": "Empty shopping bag screen showing recommended fragrance products below.",
+   "types": [
+    "Empty State",
+    "Cart and Bag"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppt3h0y07kydfzv7av-sm-27b73d6f.webp",
    "position": 280,
-   "caption": "Gift options screen with choices for a gift receipt and a gift box."
+   "caption": "Gift options screen with choices for a gift receipt and a gift box.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp2qn0ccnq0nvekhtc-sm-0a688f55.webp",
    "position": 281,
-   "caption": "Gift order overview showing an added gift receipt and gift box with a preview photo."
+   "caption": "Gift order overview showing an added gift receipt and gift box with a preview photo.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp62hw4ta31xp6a3ky-sm-957f522d.webp",
    "position": 282,
-   "caption": "Gift receipt form with input fields for sender name and gift message."
+   "caption": "Gift receipt form with input fields for sender name and gift message.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppnkxjvzyqckhn7jeq-sm-acb22c00.webp",
    "position": 283,
-   "caption": "Completed gift receipt form displaying filled sender name and message fields."
+   "caption": "Completed gift receipt form displaying filled sender name and message fields.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppjayw939cvbnpveer-sm-9017b2a4.webp",
    "position": 284,
-   "caption": "Gift options menu displaying configured sender details and a gift box option."
+   "caption": "Gift options menu displaying configured sender details and a gift box option.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pphx61wbh9ab5bwfy8-sm-f5c0b661.webp",
    "position": 285,
-   "caption": "White gift box preview with category choices and an Add button."
+   "caption": "White gift box preview with category choices and an Add button.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppwfewvyexk0a0vtaw-sm-cb1fc3db.webp",
    "position": 286,
-   "caption": "Yellow printed gift box option with color swatches and an Add button."
+   "caption": "Yellow printed gift box option with color swatches and an Add button.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppee6wb114myfndfjm-sm-f20e6338.webp",
    "position": 287,
-   "caption": "Blue and orange patterned gift box option with color selector and an Add button."
+   "caption": "Blue and orange patterned gift box option with color selector and an Add button.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp7cwy9ykgxpehz1aj-sm-73dc8bf4.webp",
    "position": 288,
-   "caption": "Shiny metallic gift box option with category options and an Add button."
+   "caption": "Shiny metallic gift box option with category options and an Add button.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppfpx6e6pc7vwagz16-sm-30678fc6.webp",
    "position": 289,
-   "caption": "Connecting status screen with loading dots for virtual assistant chat."
+   "caption": "Connecting status screen with loading dots for virtual assistant chat.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppga7v5ks6t892276n-sm-1e6afd98.webp",
    "position": 290,
-   "caption": "Virtual assistant greeting bubble with text entry field and open keyboard."
+   "caption": "Virtual assistant greeting bubble with text entry field and open keyboard.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp7bg3fqmfaqk5vm50-sm-2506a9ae.webp",
    "position": 291,
-   "caption": "Sent user inquiry in virtual assistant chat with active numeric keyboard."
+   "caption": "Sent user inquiry in virtual assistant chat with active numeric keyboard.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pptbsv3fdc0txn8rb6-sm-d3f773cf.webp",
    "position": 292,
-   "caption": "Virtual assistant reply about store pickup with typing indicator and keyboard."
+   "caption": "Virtual assistant reply about store pickup with typing indicator and keyboard.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pppzpzd7d1qxcv1p3b-sm-ae4649d0.webp",
    "position": 293,
-   "caption": "Confirmation alert asking to end the chat displayed over an AI assistant conversation."
+   "caption": "Confirmation alert asking to end the chat displayed over an AI assistant conversation.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppjtgd355h8d7qpp51-sm-cf77ee3b.webp",
    "position": 294,
-   "caption": "Shopping bag with an added perfume, store pickup banner, and recommended items carousel."
+   "caption": "Shopping bag with an added perfume, store pickup banner, and recommended items carousel.",
+   "types": [
+    "Cart and Bag"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppqgkswgx5kb8sewvn-sm-ddef3a48.webp",
    "position": 295,
-   "caption": "Saved favorites list showing a perfume item with an option to create a list."
+   "caption": "Saved favorites list showing a perfume item with an option to create a list.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppabg4dkzh72qf5h5k-sm-be2834e4.webp",
    "position": 296,
-   "caption": "Create list form with an empty name text field and an onscreen keyboard."
+   "caption": "Create list form with an empty name text field and an onscreen keyboard.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp2av8a6nrmq4qn3t9-sm-15366bc3.webp",
    "position": 297,
-   "caption": "Create list form with a filled list name and keyboard visible."
+   "caption": "Create list form with a filled list name and keyboard visible.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppsc0x81pn4b21rkkz-sm-c75dd1e3.webp",
    "position": 298,
-   "caption": "Empty state of a newly created favorites list with a bottom toast notification."
+   "caption": "Empty state of a newly created favorites list with a bottom toast notification.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppps2rk509rys15xt6-sm-dd4f4d44.webp",
    "position": 299,
-   "caption": "List settings form with name text field, privacy selection, and save button."
+   "caption": "List settings form with name text field, privacy selection, and save button.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppya715vfgsyspe85p-sm-e8dc76b6.webp",
    "position": 300,
-   "caption": "List settings form displaying a bottom picker wheel to select list privacy as Private."
+   "caption": "List settings form displaying a bottom picker wheel to select list privacy as Private.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp3bqvd8t7taba9svh-sm-d749f5e2.webp",
    "position": 301,
-   "caption": "List settings form displaying a bottom picker wheel with Public selected."
+   "caption": "List settings form displaying a bottom picker wheel with Public selected.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pptyvfc571kgx2413p-sm-d4a1fada.webp",
    "position": 302,
-   "caption": "Empty favorites list with icon and message indicating no items saved."
+   "caption": "Empty favorites list with icon and message indicating no items saved.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppzwx6gjc9jn91rtsg-sm-04d37460.webp",
    "position": 303,
-   "caption": "App settings menu showing options for newsletter, correspondence language, and privacy."
+   "caption": "App settings menu showing options for newsletter, correspondence language, and privacy.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppqq4r7vx0g573ds1t-sm-1fa1d1dc.webp",
    "position": 304,
-   "caption": "Newsletter preference screen with all department checkboxes selected."
+   "caption": "Newsletter preference screen with all department checkboxes selected.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppt7eeccgy1srqdqct-sm-9aac8e18.webp",
    "position": 305,
-   "caption": "Newsletter settings with Woman and Man departments checked and others unchecked."
+   "caption": "Newsletter settings with Woman and Man departments checked and others unchecked.",
+   "types": [
+    "Settings and Preferences",
+    "Follow and Subscribe"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/pp7k3pk4ac20x1nmhd-sm-9bd6f7f4.webp",
    "position": 306,
-   "caption": "Newsletter settings screen showing a bottom toast confirming settings were saved."
+   "caption": "Newsletter settings screen showing a bottom toast confirming settings were saved.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppqkb1dbf2pa8nnd50-sm-ec481e6e.webp",
    "position": 307,
-   "caption": "Account landing page featuring an editorial campaign photo with options to register or log in."
+   "caption": "Account landing page featuring an editorial campaign photo with options to register or log in.",
+   "types": [
+    "Login",
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppp234rq1avrfaa21f-sm-64cee54b.webp",
    "position": 308,
-   "caption": "Consent prompt asking to accept privacy policies and purchase conditions before proceeding."
+   "caption": "Consent prompt asking to accept privacy policies and purchase conditions before proceeding.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppfmj9npqbbeczxavg-sm-60bd62a4.webp",
    "position": 309,
-   "caption": "In-app browser displaying a brand login page with empty email and password input fields."
+   "caption": "In-app browser displaying a brand login page with empty email and password input fields.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M87XDSKHBPK4CRSZC4FT7V58/ppf1hwm0q3g85dn9xs-sm-772c8be9.webp",
    "position": 310,
-   "caption": "In-app browser showing the login form filled with an email address and masked password."
+   "caption": "In-app browser showing the login form filled with an email address and masked password.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   }
  ]
 }

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="436" viewBox="0 0 680 436" role="img" aria-label="Search quality before and after">
+<style>
+  .t1{font:600 16px system-ui,-apple-system,sans-serif;fill:#191919}
+  .t2,.t{font:13px system-ui,-apple-system,sans-serif;fill:#191919}
+  .h{font:600 13px system-ui,-apple-system,sans-serif;fill:#191919}
+  .v{font:600 12px system-ui,-apple-system,sans-serif;fill:#191919}
+  .s{font:12px system-ui,-apple-system,sans-serif;fill:#666666}
+  .g{stroke:#e5e5e5;stroke-width:1}
+  .c{stroke:#a3a3a3;stroke-width:2}
+  .b{fill:#84b9f3;stroke:#ffffff;stroke-width:2}
+  .a{fill:#1b64be;stroke:#ffffff;stroke-width:2}
+  @media (prefers-color-scheme: dark){
+    .t1,.t2,.t,.h,.v{fill:#efefef} .s{fill:#9c9c9c} .g{stroke:#333333} .c{stroke:#6b6b6b}
+    .b{fill:#1757ac;stroke:#0d1117} .a{fill:#6aabf1;stroke:#0d1117}
+  }
+</style>
+<line class="g" x1="568.0" y1="328" x2="568.0" y2="388"/>
+<line class="g" x1="485.0" y1="328" x2="485.0" y2="388"/>
+<line class="g" x1="402.0" y1="328" x2="402.0" y2="388"/>
+<line class="g" x1="319.0" y1="328" x2="319.0" y2="388"/>
+<line class="g" x1="236.0" y1="328" x2="236.0" y2="388"/>
+<line class="g" x1="568.0" y1="112" x2="568.0" y2="292"/>
+<line class="g" x1="485.0" y1="112" x2="485.0" y2="292"/>
+<line class="g" x1="402.0" y1="112" x2="402.0" y2="292"/>
+<line class="g" x1="319.0" y1="112" x2="319.0" y2="292"/>
+<line class="g" x1="236.0" y1="112" x2="236.0" y2="292"/>
+<text class="t1" x="16" y="26">Search quality, before and after</text>
+<text class="t2" x="16" y="46">Before (8cafbdf) → After (this version), scored on the same queries and judges</text>
+<circle class="b" cx="22" cy="66" r="6"/><text class="t2" x="34" y="70">Before (8cafbdf)</text>
+<circle class="a" cx="167.2" cy="66" r="6"/><text class="t2" x="179.2" y="70">After (this version)</text>
+<text class="h" x="16" y="102">Precision of the top 5 results (P@5), by kind of query</text>
+<text class="t" x="16" y="131.0">All queries (71)</text>
+<line class="c" x1="508.1" y1="127.0" x2="554.0" y2="127.0"/>
+<circle class="b" cx="508.1" cy="127.0" r="6"/><circle class="a" cx="554.0" cy="127.0" r="6"/>
+<text class="s" text-anchor="end" x="497.1" y="131.0">82%</text>
+<text class="v" x="565.0" y="131.0">96%</text>
+<text class="t" x="16" y="161.0">Keywords (34)</text>
+<line class="c" x1="564.1" y1="157.0" x2="564.1" y2="157.0"/>
+<circle class="b" cx="564.1" cy="157.0" r="6"/><circle class="a" cx="564.1" cy="157.0" r="6"/>
+<text class="v" x="575.1" y="161.0">99% <tspan class="s">(was 99%)</tspan></text>
+<text class="t" x="16" y="191.0">Full sentences (22)</text>
+<line class="c" x1="441.2" y1="187.0" x2="531.8" y2="187.0"/>
+<circle class="b" cx="441.2" cy="187.0" r="6"/><circle class="a" cx="531.8" cy="187.0" r="6"/>
+<text class="s" text-anchor="end" x="430.2" y="191.0">62%</text>
+<text class="v" x="542.8" y="191.0">89%</text>
+<text class="t" x="16" y="221.0">Different words (2fa, sign in) (11)</text>
+<line class="c" x1="489.5" y1="217.0" x2="568.0" y2="217.0"/>
+<circle class="b" cx="489.5" cy="217.0" r="6"/><circle class="a" cx="568.0" cy="217.0" r="6"/>
+<text class="s" text-anchor="end" x="478.5" y="221.0">76%</text>
+<text class="v" x="579.0" y="221.0">100%</text>
+<text class="t" x="16" y="251.0">App name in the query (4)</text>
+<line class="c" x1="451.8" y1="247.0" x2="551.4" y2="247.0"/>
+<circle class="b" cx="451.8" cy="247.0" r="6"/><circle class="a" cx="551.4" cy="247.0" r="6"/>
+<text class="s" text-anchor="end" x="440.8" y="251.0">65%</text>
+<text class="v" x="562.4" y="251.0">95%</text>
+<text class="t" x="16" y="281.0">Held-out set* (23)</text>
+<line class="c" x1="530.5" y1="277.0" x2="562.2" y2="277.0"/>
+<circle class="b" cx="530.5" cy="277.0" r="6"/><circle class="a" cx="562.2" cy="277.0" r="6"/>
+<text class="s" text-anchor="end" x="519.5" y="281.0">89%</text>
+<text class="v" x="573.2" y="281.0">98%</text>
+<text class="h" x="16" y="318">Flows: 34 real flows of Duolingo (web), best result (before: top screen + next 8)</text>
+<text class="t" x="16" y="347.0">Overlap with the real flow</text>
+<line class="c" x1="327.5" y1="343.0" x2="382.6" y2="343.0"/>
+<circle class="b" cx="327.5" cy="343.0" r="6"/><circle class="a" cx="382.6" cy="343.0" r="6"/>
+<text class="s" text-anchor="end" x="316.5" y="347.0">28%</text>
+<text class="v" x="393.6" y="347.0">44%</text>
+<text class="t" x="16" y="377.0">Flows found (overlap ≥ 50%)</text>
+<line class="c" x1="294.6" y1="373.0" x2="382.5" y2="373.0"/>
+<circle class="b" cx="294.6" cy="373.0" r="6"/><circle class="a" cx="382.5" cy="373.0" r="6"/>
+<text class="s" text-anchor="end" x="283.6" y="377.0">18%</text>
+<text class="v" x="393.5" y="377.0">44%</text>
+<text class="s" text-anchor="middle" x="236.0" y="404">0%</text>
+<text class="s" text-anchor="middle" x="319.0" y="404">25%</text>
+<text class="s" text-anchor="middle" x="402.0" y="404">50%</text>
+<text class="s" text-anchor="middle" x="485.0" y="404">75%</text>
+<text class="s" text-anchor="middle" x="568.0" y="404">100%</text>
+<text class="s" x="16" y="422">Each query has a relevance rule (mcp/eval.py). *Seen twice while tuning. Flow truth: one app.</text>
+</svg>

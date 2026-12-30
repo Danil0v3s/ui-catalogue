@@ -1,0 +1,647 @@
+{
+ "app": "Duolingo",
+ "platform": "web",
+ "flows": [
+  {
+   "name": "Onboarding",
+   "positions": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "name": "Completing a quiz",
+   "positions": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+   ]
+  },
+  {
+   "name": "Review a lesson",
+   "positions": [
+    27,
+    38
+   ]
+  },
+  {
+   "name": "Creating a profile",
+   "positions": [
+    37,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45
+   ]
+  },
+  {
+   "name": "Learn",
+   "positions": [
+    45,
+    46,
+    47
+   ]
+  },
+  {
+   "name": "Completing a lesson",
+   "positions": [
+    45,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    46
+   ]
+  },
+  {
+   "name": "Reporting a question",
+   "positions": [
+    51,
+    65,
+    66,
+    67
+   ]
+  },
+  {
+   "name": "Guidebook",
+   "positions": [
+    68,
+    69,
+    70
+   ]
+  },
+  {
+   "name": "Section detail",
+   "positions": [
+    45,
+    71,
+    72,
+    73
+   ]
+  },
+  {
+   "name": "Completing a legend challenge",
+   "positions": [
+    72,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85
+   ]
+  },
+  {
+   "name": "Maintaining streak",
+   "positions": [
+    45,
+    86,
+    87,
+    88,
+    89,
+    90
+   ]
+  },
+  {
+   "name": "Starting a free trial",
+   "positions": [
+    68,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100
+   ]
+  },
+  {
+   "name": "Letters",
+   "positions": [
+    45,
+    101
+   ]
+  },
+  {
+   "name": "Completing a lesson (letters)",
+   "positions": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117
+   ]
+  },
+  {
+   "name": "Leaderboards",
+   "positions": [
+    45,
+    118,
+    119
+   ]
+  },
+  {
+   "name": "Setting a status",
+   "positions": [
+    119,
+    120
+   ]
+  },
+  {
+   "name": "Quests",
+   "positions": [
+    45,
+    121,
+    122,
+    123
+   ]
+  },
+  {
+   "name": "Shop",
+   "positions": [
+    45,
+    124,
+    125
+   ]
+  },
+  {
+   "name": "Refilling hearts",
+   "positions": [
+    124,
+    126
+   ]
+  },
+  {
+   "name": "Profile",
+   "positions": [
+    45,
+    127,
+    128,
+    129,
+    130,
+    131
+   ]
+  },
+  {
+   "name": "Editing an avatar",
+   "positions": [
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142
+   ]
+  },
+  {
+   "name": "Searching for friends",
+   "positions": [
+    129,
+    143,
+    144
+   ]
+  },
+  {
+   "name": "User profile",
+   "positions": [
+    144,
+    145,
+    146
+   ]
+  },
+  {
+   "name": "Following a user",
+   "positions": [
+    145,
+    147
+   ]
+  },
+  {
+   "name": "Reporting a user",
+   "positions": [
+    147,
+    148,
+    149,
+    150,
+    151
+   ]
+  },
+  {
+   "name": "Blocking a user",
+   "positions": [
+    151,
+    152,
+    153
+   ]
+  },
+  {
+   "name": "Copying an invitation link",
+   "positions": [
+    129,
+    154,
+    155
+   ]
+  },
+  {
+   "name": "Following list",
+   "positions": [
+    130,
+    156
+   ]
+  },
+  {
+   "name": "Reacting to a post",
+   "positions": [
+    130,
+    157,
+    158
+   ]
+  },
+  {
+   "name": "Friend updates",
+   "positions": [
+    158,
+    159
+   ]
+  },
+  {
+   "name": "Add score to LinkedIn",
+   "positions": [
+    158,
+    160
+   ]
+  },
+  {
+   "name": "Removing a friend suggestion",
+   "positions": [
+    131,
+    161,
+    162
+   ]
+  },
+  {
+   "name": "Starting Duoliongo English Test",
+   "positions": [
+    100,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172
+   ]
+  },
+  {
+   "name": "Purchase a test",
+   "positions": [
+    169,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179
+   ]
+  },
+  {
+   "name": "Submit a coupon code",
+   "positions": [
+    178,
+    180,
+    181,
+    182
+   ]
+  },
+  {
+   "name": "Completing a practice test",
+   "positions": [
+    170,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193
+   ]
+  },
+  {
+   "name": "View the format",
+   "positions": [
+    171,
+    194
+   ]
+  },
+  {
+   "name": "Searching institutions",
+   "positions": [
+    172,
+    195,
+    196
+   ]
+  },
+  {
+   "name": "Cart",
+   "positions": [
+    169,
+    197
+   ]
+  },
+  {
+   "name": "Changing language",
+   "positions": [
+    169,
+    198,
+    199,
+    200,
+    201,
+    202
+   ]
+  },
+  {
+   "name": "Logging out",
+   "positions": [
+    45,
+    203,
+    1
+   ]
+  },
+  {
+   "name": "Completing a chess lesson",
+   "positions": [
+    100,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213
+   ]
+  },
+  {
+   "name": "Inviting a friend",
+   "positions": [
+    212,
+    214,
+    215
+   ]
+  },
+  {
+   "name": "Playing with a friend",
+   "positions": [
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221
+   ]
+  },
+  {
+   "name": "Adding a course",
+   "positions": [
+    45,
+    222,
+    223,
+    224,
+    225,
+    226
+   ]
+  },
+  {
+   "name": "Streak",
+   "positions": [
+    45,
+    227,
+    228,
+    229
+   ]
+  },
+  {
+   "name": "Nudging a friend",
+   "positions": [
+    228,
+    230,
+    231
+   ]
+  },
+  {
+   "name": "Settings",
+   "positions": [
+    203,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239
+   ]
+  },
+  {
+   "name": "Updating lesson experience",
+   "positions": [
+    232,
+    240
+   ]
+  },
+  {
+   "name": "Switching to dark mode",
+   "positions": [
+    241,
+    242,
+    243,
+    244,
+    245,
+    246
+   ]
+  },
+  {
+   "name": "Updating a username",
+   "positions": [
+    233,
+    247,
+    248
+   ]
+  },
+  {
+   "name": "Exporting personal data",
+   "positions": [
+    233,
+    249,
+    250,
+    251
+   ]
+  },
+  {
+   "name": "Erasing personal data",
+   "positions": [
+    250,
+    252,
+    253
+   ]
+  },
+  {
+   "name": "Updating notification settings",
+   "positions": [
+    234,
+    254
+   ]
+  },
+  {
+   "name": "Deleting a course",
+   "positions": [
+    235,
+    255,
+    256
+   ]
+  },
+  {
+   "name": "Connecting to Google account",
+   "positions": [
+    237,
+    257
+   ]
+  },
+  {
+   "name": "Turning off unlimited hearts",
+   "positions": [
+    238,
+    258
+   ]
+  },
+  {
+   "name": "Canceling a plan",
+   "positions": [
+    239,
+    259,
+    260,
+    261,
+    262,
+    263
+   ]
+  },
+  {
+   "name": "Updating payment method",
+   "positions": [
+    239,
+    264,
+    265,
+    266
+   ]
+  },
+  {
+   "name": "Logging in",
+   "positions": [
+    1,
+    267,
+    268,
+    269,
+    203
+   ]
+  },
+  {
+   "name": "Resetting a password",
+   "positions": [
+    268,
+    270,
+    271,
+    272,
+    273,
+    274,
+    275,
+    276
+   ]
+  }
+ ]
+}

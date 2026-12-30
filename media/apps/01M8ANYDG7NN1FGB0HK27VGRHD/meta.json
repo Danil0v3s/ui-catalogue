@@ -14,1407 +14,3012 @@
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppp3pz2pj42092x48z-lg-60636247.webp",
    "position": 1,
-   "caption": "Product landing page featuring a headline, call-to-action button, and sample form preview."
+   "caption": "Product landing page featuring a headline, call-to-action button, and sample form preview.",
+   "types": [
+    "Feature Info",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp07b87emxymdn55v0-lg-16bef6e7.webp",
    "position": 2,
-   "caption": "Account registration page with social sign-in options and an email input field."
+   "caption": "Account registration page with social sign-in options and an email input field.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppy5bvjp29qpz1kecp-lg-c441e3cc.webp",
    "position": 3,
-   "caption": "Registration form with an email address entered in the input field."
+   "caption": "Registration form with an email address entered in the input field.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field",
+    "Divider",
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppk6413258pfn0y7q2-lg-f5ede6bd.webp",
    "position": 4,
-   "caption": "Sign-up step showing an empty verification code input field."
+   "caption": "Sign-up step showing an empty verification code input field.",
+   "types": [
+    "Signup",
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp0v5jfgyd39ykvxjr-lg-eef8a034.webp",
    "position": 5,
-   "caption": "Sign-up step with a six-digit verification code entered."
+   "caption": "Sign-up step with a six-digit verification code entered.",
+   "types": [
+    "Signup",
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppfs4sbczj4fy4n7kd-lg-a14ab59e.webp",
    "position": 6,
-   "caption": "Profile setup form with empty inputs for first name, last name, and password."
+   "caption": "Profile setup form with empty inputs for first name, last name, and password.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppfgfmp9ms8g1bka4x-lg-bbafc1d8.webp",
    "position": 7,
-   "caption": "Profile setup form with user name and password entered."
+   "caption": "Profile setup form with user name and password entered.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppm078wb5szzze930b-lg-c0f22c2f.webp",
    "position": 8,
-   "caption": "Welcome questionnaire with dropdown menus for job role and discovery source."
+   "caption": "Welcome questionnaire with dropdown menus for job role and discovery source.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pppb20ckezjmxbz06x-lg-6be39dbd.webp",
    "position": 9,
-   "caption": "Role selection dropdown menu during onboarding questionnaire."
+   "caption": "Role selection dropdown menu during onboarding questionnaire.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppvm6hccmdr2aa6sga-lg-8f78acfe.webp",
    "position": 10,
-   "caption": "Onboarding questionnaire asking about work type, role, and referral source."
+   "caption": "Onboarding questionnaire asking about work type, role, and referral source.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppt685efxr5nb88yg3-lg-c4a18349.webp",
    "position": 11,
-   "caption": "Completed onboarding questionnaire with answers selected before continuing."
+   "caption": "Completed onboarding questionnaire with answers selected before continuing.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppdmb5r80vefk3hktp-lg-dacc02d7.webp",
    "position": 12,
-   "caption": "Empty home dashboard with an illustration and button to create the first form."
+   "caption": "Empty home dashboard with an illustration and button to create the first form.",
+   "types": [
+    "Empty State",
+    "Home"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp48kmmjsreygsxwsh-lg-73e27376.webp",
    "position": 13,
-   "caption": "Home dashboard listing created forms with submission counts and statuses."
+   "caption": "Home dashboard listing created forms with submission counts and statuses.",
+   "types": [
+    "Home",
+    "Dashboard",
+    "Date and Time"
+   ],
+   "elements": [
+    "Stacked List",
+    "Top Navigation Bar",
+    "Side Navigation"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppdf68f0cw0kgsym4g-lg-ba9f1ab2.webp",
    "position": 14,
-   "caption": "Empty state illustration on a dashboard with an invitation to create a form."
+   "caption": "Empty state illustration on a dashboard with an invitation to create a form.",
+   "types": [
+    "Empty State",
+    "Home"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppt23ghkqfz98rgchy-lg-443ca33c.webp",
    "position": 15,
-   "caption": "Forms dashboard showing existing draft forms with an option to create a workspace."
+   "caption": "Forms dashboard showing existing draft forms with an option to create a workspace.",
+   "types": [
+    "Home",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppjj40w5gr20zbd54d-lg-a61d27c8.webp",
    "position": 16,
-   "caption": "Modal dialog prompt to enter a name for creating a new workspace."
+   "caption": "Modal dialog prompt to enter a name for creating a new workspace.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppcq7fq1nz61ne8nsh-lg-9dd44660.webp",
    "position": 17,
-   "caption": "New workspace modal with the workspace title entered into the text field."
+   "caption": "New workspace modal with the workspace title entered into the text field.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppvwbzf0dzytt5v9jm-lg-f4203eb7.webp",
    "position": 18,
-   "caption": "Home dashboard displaying multiple workspaces including the newly created section."
+   "caption": "Home dashboard displaying multiple workspaces including the newly created section.",
+   "types": [
+    "Home",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppq1qmm5rhy33wqda4-lg-76421130.webp",
    "position": 19,
-   "caption": "Reordering forms in a workspace list by dragging an item upward."
+   "caption": "Reordering forms in a workspace list by dragging an item upward.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppjpb1859v1wnys2rz-lg-790357c8.webp",
    "position": 20,
-   "caption": "Workspace form list showing updated order after repositioning."
+   "caption": "Workspace form list showing updated order after repositioning.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pprv5epnwxv4nx3hqx-sm-ac084834.webp",
    "position": 21,
-   "caption": "Form dashboard listing workspace forms under sections with a left navigation sidebar."
+   "caption": "Form dashboard listing workspace forms under sections with a left navigation sidebar.",
+   "types": [
+    "Empty State",
+    "Home",
+    "Dashboard"
+   ],
+   "elements": [
+    "Divider",
+    "Stacked List",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppqwa3x19b2qj72dwt-sm-817573f0.webp",
    "position": 22,
-   "caption": "Workspace forms dashboard with quick action buttons displayed on hover over a form item."
+   "caption": "Workspace forms dashboard with quick action buttons displayed on hover over a form item.",
+   "types": [
+    "Action Option",
+    "Home",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppdktjpwkk0wgtbdc6-sm-2718d358.webp",
    "position": 23,
-   "caption": "Form item context menu showing options to edit, rename, copy link, move, duplicate, and delete."
+   "caption": "Form item context menu showing options to edit, rename, copy link, move, duplicate, and delete.",
+   "types": [
+    "Action Option",
+    "Home"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppfedzh9jgbzqx0sxk-sm-b2e20841.webp",
    "position": 24,
-   "caption": "Move to workspace dialog modal with an unselected dropdown menu over a dimmed background."
+   "caption": "Move to workspace dialog modal with an unselected dropdown menu over a dimmed background.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp9mvet5qn2fp1h3km-sm-8d87f11c.webp",
    "position": 25,
-   "caption": "Move to workspace dialog modal with a chosen target workspace and a complete button."
+   "caption": "Move to workspace dialog modal with a chosen target workspace and a complete button.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppjk80e3vbfpz96brd-sm-7dd14fcf.webp",
    "position": 26,
-   "caption": "Dashboard displaying the form relocated under the second workspace section."
+   "caption": "Dashboard displaying the form relocated under the second workspace section.",
+   "types": [
+    "Home",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp48z9gwnc7vn9qqza-sm-4d874ba7.webp",
    "position": 27,
-   "caption": "Forms list displaying a newly duplicated form copy with a draft tag."
+   "caption": "Forms list displaying a newly duplicated form copy with a draft tag.",
+   "types": [
+    "Home",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppwckcfft3afqr0eaz-sm-e6046de6.webp",
    "position": 28,
-   "caption": "Workspace overview after removing a form, showing an empty state under the bottom workspace."
+   "caption": "Workspace overview after removing a form, showing an empty state under the bottom workspace.",
+   "types": [
+    "Empty State",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp60n5hsm9ykt0m3bn-sm-c40034fe.webp",
    "position": 29,
-   "caption": "Blank form canvas with options to start from scratch, generate with AI, or pick a template."
+   "caption": "Blank form canvas with options to start from scratch, generate with AI, or pick a template.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppbathg9j3ad8s1sjf-sm-3d07b8ea.webp",
    "position": 30,
-   "caption": "Form editor displaying the newly entered title Merch Pre-Order Form."
+   "caption": "Form editor displaying the newly entered title Merch Pre-Order Form.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppw91v8ky67dm2qc11-sm-0b5a59f1.webp",
    "position": 31,
-   "caption": "Form builder with a clothing rack cover image, logo, and text fields for customer details."
+   "caption": "Form builder with a clothing rack cover image, logo, and text fields for customer details.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pppc1ep497rytmdvjt-sm-854f5279.webp",
    "position": 32,
-   "caption": "Form editor with quantity input, delivery and payment method options, order notes, and a submit button."
+   "caption": "Form editor with quantity input, delivery and payment method options, order notes, and a submit button.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppedzqzm4zzm5r4ddw-sm-2a69e91e.webp",
    "position": 33,
-   "caption": "Blank form editor canvas with an open AI assistant chat widget in the bottom right corner."
+   "caption": "Blank form editor canvas with an open AI assistant chat widget in the bottom right corner.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppmhvf24jq8enetyf9-sm-258e456c.webp",
    "position": 34,
-   "caption": "Form editor with custom form requirements entered into the AI prompt input field."
+   "caption": "Form editor with custom form requirements entered into the AI prompt input field.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp5y6emqcqxnwz7fyk-sm-22430166.webp",
    "position": 35,
-   "caption": "Form builder with an AI assistant panel displaying a generation progress status indicator."
+   "caption": "Form builder with an AI assistant panel displaying a generation progress status indicator.",
+   "types": [
+    "Loading"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppky75fvk9nypz3ga1-sm-9ddf44fb.webp",
    "position": 36,
-   "caption": "Form editor displaying generated input blocks next to an AI chat panel confirming creation."
+   "caption": "Form editor displaying generated input blocks next to an AI chat panel confirming creation.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp42vye9ypr3w6m5rp-sm-ec0085a5.webp",
    "position": 37,
-   "caption": "Form editor showing generated quantity, delivery, payment, and notes fields ready to edit."
+   "caption": "Form editor showing generated quantity, delivery, payment, and notes fields ready to edit.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppzj9gern85wbm50e0-sm-3975f2f5.webp",
    "position": 38,
-   "caption": "Form settings modal open over the form editor, showing general options and an AI prompt window."
+   "caption": "Form settings modal open over the form editor, showing general options and an AI prompt window.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pptavfqgmgk08syp58-sm-04fcf71e.webp",
    "position": 39,
-   "caption": "Form settings modal with redirect on completion toggled on, displaying a URL input field."
+   "caption": "Form settings modal with redirect on completion toggled on, displaying a URL input field.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppad1f5jm3m0d8wzea-sm-c62b5a9c.webp",
    "position": 40,
-   "caption": "Form settings modal with a focused URL input field under redirect on completion."
+   "caption": "Form settings modal with a focused URL input field under redirect on completion.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pprv9sk5f31hd7rtte-sm-a4917672.webp",
    "position": 41,
-   "caption": "Form settings modal after saving changes, showing configured redirect settings."
+   "caption": "Form settings modal after saving changes, showing configured redirect settings.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppmqq0v97ev02g46yd-sm-999162e2.webp",
    "position": 42,
-   "caption": "Blank form document editor with starter links, templates option, and workspace sidebar navigation."
+   "caption": "Blank form document editor with starter links, templates option, and workspace sidebar navigation.",
+   "types": [
+    "Empty State",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp1pmngqbrx47tzhgd-sm-96fcf18c.webp",
    "position": 43,
-   "caption": "Template gallery dialog showcasing form and survey templates with category filter chips."
+   "caption": "Template gallery dialog showcasing form and survey templates with category filter chips.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card",
+    "Chip",
+    "Dialog",
+    "Link",
+    "Grid List"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppvenwwfv58k72n70x-sm-3b05dfea.webp",
    "position": 44,
-   "caption": "Template picker modal filtered by the Creators category displaying a grid of template cards."
+   "caption": "Template picker modal filtered by the Creators category displaying a grid of template cards.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Chip",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppatn77fx8jy42hsrk-sm-931be39f.webp",
    "position": 45,
-   "caption": "Scrolled view of template options in a modal dialog showing diverse form layouts."
+   "caption": "Scrolled view of template options in a modal dialog showing diverse form layouts.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppj4g8j7dxc9j1h2dh-sm-23cb786f.webp",
    "position": 46,
-   "caption": "Loading spinner inside an open modal window while loading template contents."
+   "caption": "Loading spinner inside an open modal window while loading template contents.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pprjyh5f8nwxnj5jxe-sm-b7161f99.webp",
    "position": 47,
-   "caption": "Template preview modal displaying a simple checkout form with a button to use the template."
+   "caption": "Template preview modal displaying a simple checkout form with a button to use the template.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp9sgtenecnka64d9z-sm-a24bdb32.webp",
    "position": 48,
-   "caption": "Form editor loaded with the chosen preset template showing conditional logic and calculation rules."
+   "caption": "Form editor loaded with the chosen preset template showing conditional logic and calculation rules.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp7f3n34087d8e79b4-sm-176e70a1.webp",
    "position": 49,
-   "caption": "Modal dialog offering form builder integrations and document file formats to import from."
+   "caption": "Modal dialog offering form builder integrations and document file formats to import from.",
+   "types": [
+    "Action Option",
+    "Import and Export"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppsgc8jcfd9yb0rg1e-sm-e84f1b75.webp",
    "position": 50,
-   "caption": "File upload drop zone modal prompting to choose or drag a file to import forms."
+   "caption": "File upload drop zone modal prompting to choose or drag a file to import forms.",
+   "types": [
+    "Import and Export"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp4tvk4ys0dm8ktac0-sm-ca71d556.webp",
    "position": 51,
-   "caption": "File upload modal showing a selected questionnaire document ready to be imported."
+   "caption": "File upload modal showing a selected questionnaire document ready to be imported.",
+   "types": [
+    "Import and Export"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pptby4gctb0vf4369r-sm-f4a1826e.webp",
    "position": 52,
-   "caption": "Form editor displaying an imported feedback questionnaire draft with editable input fields."
+   "caption": "Form editor displaying an imported feedback questionnaire draft with editable input fields.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pptjmk0s8f797bpsvt-sm-2797c343.webp",
    "position": 53,
-   "caption": "Form builder editor with title input, block prompt, submit button, and a collapsible sidebar."
+   "caption": "Form builder editor with title input, block prompt, submit button, and a collapsible sidebar.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppsv7n4s1f8qf0scrg-sm-3308823a.webp",
    "position": 54,
-   "caption": "Form editor displaying a default placeholder logo above the form title."
+   "caption": "Form editor displaying a default placeholder logo above the form title.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp09xqzhwv31kav6w2-sm-6a07aba8.webp",
    "position": 55,
-   "caption": "Modal dialog for uploading a logo with drag-and-drop file upload area and tab options."
+   "caption": "Modal dialog for uploading a logo with drag-and-drop file upload area and tab options.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp2j82q3pja5tp35hc-sm-67d86125.webp",
    "position": 56,
-   "caption": "Upload modal dialog displaying a loading spinner with uploading status text."
+   "caption": "Upload modal dialog displaying a loading spinner with uploading status text.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppjxkce0rnxqexp4v3-sm-c91b1c25.webp",
    "position": 57,
-   "caption": "Form editor showing the uploaded custom logo in the form header."
+   "caption": "Form editor showing the uploaded custom logo in the form header.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppa9g984k9yxf69f7s-sm-2506bf64.webp",
    "position": 58,
-   "caption": "Form editor canvas with title, logo icon, submit button, and a solid pastel cover banner."
+   "caption": "Form editor canvas with title, logo icon, submit button, and a solid pastel cover banner.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppnvcr0pbwjbsw30n6-sm-7d3141a6.webp",
    "position": 59,
-   "caption": "Form header showing hover action buttons to change cover or reposition the banner."
+   "caption": "Form header showing hover action buttons to change cover or reposition the banner.",
+   "types": [
+    "Action Option",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppqcjvvr5b8eyz77x3-sm-738139b5.webp",
    "position": 60,
-   "caption": "Dialog modal for selecting a form cover with color swatch presets and upload tabs."
+   "caption": "Dialog modal for selecting a form cover with color swatch presets and upload tabs.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": [
+    "Color Picker",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppfesrqdfz8wa2yd9w-sm-d683ad8e.webp",
    "position": 61,
-   "caption": "Unsplash image picker modal featuring a search bar and a grid of stock photos."
+   "caption": "Unsplash image picker modal featuring a search bar and a grid of stock photos.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pph8nyydz88j2c3dsm-sm-b3f71071.webp",
    "position": 62,
-   "caption": "Unsplash image picker modal displaying search results for merchandise photos."
+   "caption": "Unsplash image picker modal displaying search results for merchandise photos.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppyabyv4gkx8a4r860-sm-530922f0.webp",
    "position": 63,
-   "caption": "Form editor displaying the newly applied photographic cover banner with action buttons."
+   "caption": "Form editor displaying the newly applied photographic cover banner with action buttons.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppkf0waa8q6syqv9gc-sm-fa7f177c.webp",
    "position": 64,
-   "caption": "Form editor in cover repositioning mode with an instructional tooltip to drag the image."
+   "caption": "Form editor in cover repositioning mode with an instructional tooltip to drag the image.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp2mpzfdgtpnr7x576-sm-144955a1.webp",
    "position": 65,
-   "caption": "Form cover image repositioning view with options to save position or cancel."
+   "caption": "Form cover image repositioning view with options to save position or cancel.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppcn7ga3bngzzjswrx-sm-4ef808ac.webp",
    "position": 66,
-   "caption": "Form editor displaying a customized header cover image, form title, and submit button with a sidebar menu."
+   "caption": "Form editor displaying a customized header cover image, form title, and submit button with a sidebar menu.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppcsyv85jyrptbbbhv-sm-1dcf039e.webp",
    "position": 67,
-   "caption": "Form editor canvas with page title and options to add a logo, cover, and content blocks."
+   "caption": "Form editor canvas with page title and options to add a logo, cover, and content blocks.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppa2mpgq9fkkrcw39a-sm-c461264a.webp",
    "position": 68,
-   "caption": "Form customization sidebar with an open theme dropdown menu showing light, dark, and custom options."
+   "caption": "Form customization sidebar with an open theme dropdown menu showing light, dark, and custom options.",
+   "types": [
+    "Edit",
+    "Set"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppecsqrdqk8psnvgrr-sm-e2e83a7d.webp",
    "position": 69,
-   "caption": "Custom theme settings drawer with controls for font, colors, inputs, and layout sizing."
+   "caption": "Custom theme settings drawer with controls for font, colors, inputs, and layout sizing.",
+   "types": [
+    "Edit",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp3vkaapd6r11nban5-sm-42512341.webp",
    "position": 70,
-   "caption": "Form builder previewing updated Poppins font with theme customization controls open on the right."
+   "caption": "Form builder previewing updated Poppins font with theme customization controls open on the right.",
+   "types": [
+    "Edit",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pptx4sf4ff620s651j-sm-a1a36dca.webp",
    "position": 71,
-   "caption": "Open color picker popover adjusting button background color in the form customization panel."
+   "caption": "Open color picker popover adjusting button background color in the form customization panel.",
+   "types": [
+    "Edit",
+    "Set"
+   ],
+   "elements": [
+    "Color Picker"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppgaa7m56dpgtavmw2-sm-1bc1ec0b.webp",
    "position": 72,
-   "caption": "Form canvas displaying applied background and button colors with the customization sidebar open."
+   "caption": "Form canvas displaying applied background and button colors with the customization sidebar open.",
+   "types": [
+    "Edit",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp0wzgqnaa6gp1qgxk-sm-73e26b9f.webp",
    "position": 73,
-   "caption": "Form editor with an uploaded cover photo, logo, and advanced layout customization settings."
+   "caption": "Form editor with an uploaded cover photo, logo, and advanced layout customization settings.",
+   "types": [
+    "Edit",
+    "Set"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppqymnn76g6qas4t9g-sm-39c45ba8.webp",
    "position": 74,
-   "caption": "Form editor canvas displaying the header cover image, brand logo, and submit button."
+   "caption": "Form editor canvas displaying the header cover image, brand logo, and submit button.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppzhkbhy220e63mbgj-sm-3030cd0c.webp",
    "position": 75,
-   "caption": "Form builder canvas showing a pre-order form with a cover photo, title, and block prompt."
+   "caption": "Form builder canvas showing a pre-order form with a cover photo, title, and block prompt.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppd0ey5x1wjtpr1f8g-sm-ff51ba7b.webp",
    "position": 76,
-   "caption": "Form builder canvas with descriptive text typed beneath the pre-order form title."
+   "caption": "Form builder canvas with descriptive text typed beneath the pre-order form title.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppx6gpbs8c6n52chs9-sm-a88ebe80.webp",
    "position": 77,
-   "caption": "Form editor with selected text and a floating rich text formatting toolbar."
+   "caption": "Form editor with selected text and a floating rich text formatting toolbar.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pphf8wen8qchh8nht7-sm-76f48a12.webp",
    "position": 78,
-   "caption": "Form editor showing selected text and an inline text formatting toolbar."
+   "caption": "Form editor showing selected text and an inline text formatting toolbar.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppgypvqt7x5w7dhkrt-sm-9f447a6e.webp",
    "position": 79,
-   "caption": "Form editor displaying an open color picker popover with swatches and hex input."
+   "caption": "Form editor displaying an open color picker popover with swatches and hex input.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Color Picker",
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppq6chmrykd7znz6rx-sm-825790ae.webp",
    "position": 80,
-   "caption": "Form editor with a blue color selected in the color picker popover to style text."
+   "caption": "Form editor with a blue color selected in the color picker popover to style text.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Color Picker",
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppqdwm7t26p76d3pwx-sm-77529f60.webp",
    "position": 81,
-   "caption": "Form builder canvas displaying updated blue text in the form description."
+   "caption": "Form builder canvas displaying updated blue text in the form description.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppzmh51z6y4nc5eax8-sm-c12e4866.webp",
    "position": 82,
-   "caption": "Modal overlay over a form editor listing question and input block types to insert."
+   "caption": "Modal overlay over a form editor listing question and input block types to insert.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppbctwd6qfwec74wpp-sm-a843d185.webp",
    "position": 83,
-   "caption": "Question block insertion modal showing short answer details and an insert button."
+   "caption": "Question block insertion modal showing short answer details and an insert button.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Tab",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp0gfs8hcgmgvp67se-sm-e93f87d9.webp",
    "position": 84,
-   "caption": "Form editor canvas with an empty short answer input question block added."
+   "caption": "Form editor canvas with an empty short answer input question block added.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pph6j2r30tkyh7cw8v-sm-90853f11.webp",
    "position": 85,
-   "caption": "Form builder editor with full name question label entered above a text field."
+   "caption": "Form builder editor with full name question label entered above a text field.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppdy5ferxyr3xy5zpb-sm-80ff0163.webp",
    "position": 86,
-   "caption": "Question settings popover menu showing toggle options for a short answer field."
+   "caption": "Question settings popover menu showing toggle options for a short answer field.",
+   "types": [
+    "Action Option",
+    "Edit"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp38366m4ybx7vyeaq-sm-361e83fc.webp",
    "position": 87,
-   "caption": "Question settings menu with max characters toggled on and an empty number input."
+   "caption": "Question settings menu with max characters toggled on and an empty number input.",
+   "types": [
+    "Action Option",
+    "Edit"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppp50nqyj9ewwspm2a-sm-6007398f.webp",
    "position": 88,
-   "caption": "Question settings popover with fifty entered into the max characters limit field."
+   "caption": "Question settings popover with fifty entered into the max characters limit field.",
+   "types": [
+    "Action Option",
+    "Edit",
+    "Set"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pph138kx0zh6x0yeb3-sm-283caf92.webp",
    "position": 89,
-   "caption": "Form builder canvas with a cover photo, title, input field, and prompt to insert blocks."
+   "caption": "Form builder canvas with a cover photo, title, input field, and prompt to insert blocks.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppzndtdmpx0g3dy3dd-sm-d174ca39.webp",
    "position": 90,
-   "caption": "Dropdown menu displaying available question types to insert into a form builder."
+   "caption": "Dropdown menu displaying available question types to insert into a form builder.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppzf40ddng15m6mrt3-sm-61b837ee.webp",
    "position": 91,
-   "caption": "Form builder with an inserted multiple choice question block showing placeholder text."
+   "caption": "Form builder with an inserted multiple choice question block showing placeholder text.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp3770k51ph82y291g-sm-5b2e2430.webp",
    "position": 92,
-   "caption": "Form editor with a multiple choice question titled Shipping and default first option."
+   "caption": "Form editor with a multiple choice question titled Shipping and default first option.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppvrf4qy7520z47hbe-sm-ee919180.webp",
    "position": 93,
-   "caption": "Form editor with the first choice labeled US and an add option prompt."
+   "caption": "Form editor with the first choice labeled US and an add option prompt.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppmq39teax32f07y7g-sm-82185d40.webp",
    "position": 94,
-   "caption": "Form editor displaying multiple choice options for US and International."
+   "caption": "Form editor displaying multiple choice options for US and International.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp2bd4yg5qhfvnqxsj-sm-9d50b7df.webp",
    "position": 95,
-   "caption": "Form editor showing a settings menu for a multiple-choice question block."
+   "caption": "Form editor showing a settings menu for a multiple-choice question block.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp9kwmvvkakqj30rpa-sm-0f224a79.webp",
    "position": 96,
-   "caption": "Form editor with an open dropdown menu to select a badge style for multiple-choice options."
+   "caption": "Form editor with an open dropdown menu to select a badge style for multiple-choice options.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pprjj5pb8w0avsyc4c-sm-f87c582c.webp",
    "position": 97,
-   "caption": "Form editor displaying updated question settings with option badges turned off."
+   "caption": "Form editor displaying updated question settings with option badges turned off.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp1ps5g07pvm2fqak4-sm-6baa7d01.webp",
    "position": 98,
-   "caption": "Form canvas displaying a pre-order form with multiple-choice options."
+   "caption": "Form canvas displaying a pre-order form with multiple-choice options.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp7p4vdx2pb3gx5tqe-sm-ac3dbff8.webp",
    "position": 99,
-   "caption": "Form builder canvas with a conditional logic block added below a multiple choice question."
+   "caption": "Form builder canvas with a conditional logic block added below a multiple choice question.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppce7q3b8g3zn7q41v-sm-07a5b4e8.webp",
    "position": 100,
-   "caption": "Option dropdown menu expanded within a conditional logic rule builder."
+   "caption": "Option dropdown menu expanded within a conditional logic rule builder.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppwt397q9247y0qdbj-sm-b58ea255.webp",
    "position": 101,
-   "caption": "Dropdown menu in conditional logic rule with an option highlighted and selected."
+   "caption": "Dropdown menu in conditional logic rule with an option highlighted and selected.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp20gpa48gxzj8g1ab-sm-7ada0989.webp",
    "position": 102,
-   "caption": "Conditional logic rule configured with a condition and ready for an action selection."
+   "caption": "Conditional logic rule configured with a condition and ready for an action selection.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp5v8m43v4gxhs517f-sm-dab28d55.webp",
    "position": 103,
-   "caption": "Completed conditional logic rule setting an action to hide the submit button."
+   "caption": "Completed conditional logic rule setting an action to hide the submit button.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp13dd9cc5xr1pa7zd-sm-131aad2a.webp",
    "position": 104,
-   "caption": "Bulk insert options modal overlay with an empty text area in a form builder."
+   "caption": "Bulk insert options modal overlay with an empty text area in a form builder.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppxe1q78xka4nd4yn9-sm-6b278f4d.webp",
    "position": 105,
-   "caption": "Bulk insert modal dialog with entered country names ready to be inserted as options."
+   "caption": "Bulk insert modal dialog with entered country names ready to be inserted as options.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp7wv80akcyyz1htb4-sm-95ba8ecc.webp",
    "position": 106,
-   "caption": "Form builder canvas displaying updated multiple choice options added in bulk."
+   "caption": "Form builder canvas displaying updated multiple choice options added in bulk.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppawamzcz0aqq693sx-sm-6714c296.webp",
    "position": 107,
-   "caption": "Form builder canvas with a sidebar, form fields, and an empty question block with a checkbox."
+   "caption": "Form builder canvas with a sidebar, form fields, and an empty question block with a checkbox.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp1wwt9yqk7sxw4699-sm-ae571b72.webp",
    "position": 108,
-   "caption": "Form builder editing a checkbox question titled Freebies option with one item added."
+   "caption": "Form builder editing a checkbox question titled Freebies option with one item added.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp6s6ny6j6ntf415p4-sm-268f4660.webp",
    "position": 109,
-   "caption": "Form editor with three checkbox options configured under the Freebies option section."
+   "caption": "Form editor with three checkbox options configured under the Freebies option section.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppezf6qvwhcp70g25q-sm-2d1f479a.webp",
    "position": 110,
-   "caption": "Form builder showing a tooltip for folding blocks beside a question heading."
+   "caption": "Form builder showing a tooltip for folding blocks beside a question heading.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pppv0hdt8ztndrfv0q-sm-9962cd2a.webp",
    "position": 111,
-   "caption": "Form builder showing a collapsed block containing three items under Freebies option."
+   "caption": "Form builder showing a collapsed block containing three items under Freebies option.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp785rw8zeydtt63r0-sm-dd13f86e.webp",
    "position": 112,
-   "caption": "Form editor view showing several questions, file upload, and a date picker field."
+   "caption": "Form editor view showing several questions, file upload, and a date picker field.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppr4ybjwk3p23cj34e-sm-9da1ce08.webp",
    "position": 113,
-   "caption": "Field settings menu popover open for configuring date picker options."
+   "caption": "Field settings menu popover open for configuring date picker options.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppq88jhaz8tbp5hthc-sm-42710a6f.webp",
    "position": 114,
-   "caption": "Dropdown menu displaying options to disable specific days in the date picker."
+   "caption": "Dropdown menu displaying options to disable specific days in the date picker.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp4vm5dn8hffyhpbmn-sm-db84eb34.webp",
    "position": 115,
-   "caption": "Dropdown menu with Saturdays and Sundays selected to be disabled."
+   "caption": "Dropdown menu with Saturdays and Sundays selected to be disabled.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppmvv00wgd9expk18j-sm-d39c03bf.webp",
    "position": 116,
-   "caption": "Calendar popover displayed for selecting an allowed date range in the form field."
+   "caption": "Calendar popover displayed for selecting an allowed date range in the form field.",
+   "types": [
+    "Settings and Preferences",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppaxqkbf7d9p72wmyg-sm-3cdb0f00.webp",
    "position": 117,
-   "caption": "Calendar date picker showing an active range selection across December dates."
+   "caption": "Calendar date picker showing an active range selection across December dates.",
+   "types": [
+    "Settings and Preferences",
+    "Calendar",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppa5ztbnwpnb27jf5p-sm-83bb79e7.webp",
    "position": 118,
-   "caption": "Field settings popover showing applied date restrictions and range limits."
+   "caption": "Field settings popover showing applied date restrictions and range limits.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp1kvbj3age8t2zavv-sm-b73d8f5f.webp",
    "position": 119,
-   "caption": "Modal overlay presenting the Wallet Connect block with a description, preview, and insert button."
+   "caption": "Modal overlay presenting the Wallet Connect block with a description, preview, and insert button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppfmnxghe71mz9cpsr-sm-e09042eb.webp",
    "position": 120,
-   "caption": "Form editor canvas displaying questions, payment block, signature, and an added wallet connect field."
+   "caption": "Form editor canvas displaying questions, payment block, signature, and an added wallet connect field.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppc224m5cwdmgsb0nh-sm-49c70b1b.webp",
    "position": 121,
-   "caption": "Connect wallet modal dialog listing WalletConnect, MetaMask, Trust Wallet, and all wallets option."
+   "caption": "Connect wallet modal dialog listing WalletConnect, MetaMask, Trust Wallet, and all wallets option.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pph8258h5k4r3vag8v-sm-ff1be2ff.webp",
    "position": 122,
-   "caption": "All Wallets dialog overlay displaying skeleton loader placeholders while fetching wallet providers."
+   "caption": "All Wallets dialog overlay displaying skeleton loader placeholders while fetching wallet providers.",
+   "types": [
+    "Loading",
+    "Select"
+   ],
+   "elements": [
+    "Skeleton",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp37zm26bearnj12w6-sm-73629866.webp",
    "position": 123,
-   "caption": "All Wallets dialog presenting a searchable grid of supported crypto wallet apps."
+   "caption": "All Wallets dialog presenting a searchable grid of supported crypto wallet apps.",
+   "types": [
+    "Browse and Discover",
+    "Select"
+   ],
+   "elements": [
+    "Tile",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp5dw8m7tr6zkeejxz-sm-c7fd49b1.webp",
    "position": 124,
-   "caption": "WalletConnect dialog showing a QR code to scan with a mobile phone and a copy link button."
+   "caption": "WalletConnect dialog showing a QR code to scan with a mobile phone and a copy link button.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppmk52v1x7w2y64knb-sm-1ca9e14f.webp",
    "position": 125,
-   "caption": "WalletConnect QR code dialog with a Link copied confirmation badge displayed at the top."
+   "caption": "WalletConnect QR code dialog with a Link copied confirmation badge displayed at the top.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp26yc9w7c1qa2a6gg-sm-4bffdab7.webp",
    "position": 126,
-   "caption": "Block picker modal to insert input fields and layout options on a form canvas."
+   "caption": "Block picker modal to insert input fields and layout options on a form canvas.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppy3b5x349yfy8ndsp-sm-f72a383c.webp",
    "position": 127,
-   "caption": "Block preview modal showing details for adding a new multi-step form page."
+   "caption": "Block preview modal showing details for adding a new multi-step form page.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppf97g7xp3d61bm98g-sm-8002f3de.webp",
    "position": 128,
-   "caption": "Form builder canvas with a newly inserted page divider separating form blocks."
+   "caption": "Form builder canvas with a newly inserted page divider separating form blocks.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp2v91zqqpzv2dj2fq-sm-c7d12316.webp",
    "position": 129,
-   "caption": "Form editor with an inline text input field to name the newly added page."
+   "caption": "Form editor with an inline text input field to name the newly added page.",
+   "types": [
+    "Edit",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppm9gxp1jsgc3yej0g-sm-8bffdf83.webp",
    "position": 130,
-   "caption": "Form editor with an entered title in the inline text field and an apply button."
+   "caption": "Form editor with an entered title in the inline text field and an apply button.",
+   "types": [
+    "Edit",
+    "Set"
+   ],
+   "elements": [
+    "Popover"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppnd2mna64k1ppeyta-sm-c218d431.webp",
    "position": 131,
-   "caption": "Form builder canvas showing the confirmed custom title on the new page break."
+   "caption": "Form builder canvas showing the confirmed custom title on the new page break.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppt48bn00tweby2gq2-sm-3d9bac84.webp",
    "position": 132,
-   "caption": "Modal displaying form block options with the Image embed block selected."
+   "caption": "Modal displaying form block options with the Image embed block selected.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppc7b47khe7ygcp4xb-sm-0b1e8458.webp",
    "position": 133,
-   "caption": "Upload modal with options to choose a file, insert a link, or search Unsplash."
+   "caption": "Upload modal with options to choose a file, insert a link, or search Unsplash.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp70hgcy5enz7ahkbv-sm-e5d6acd3.webp",
    "position": 134,
-   "caption": "Form editor canvas displaying an inserted image block."
+   "caption": "Form editor canvas displaying an inserted image block.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppm3k2n81mb8a7ame1-sm-0d279e95.webp",
    "position": 135,
-   "caption": "Block selection modal highlighting the Video embed block option."
+   "caption": "Block selection modal highlighting the Video embed block option.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppd0wvge9ysw20bb1s-sm-a621cbd6.webp",
    "position": 136,
-   "caption": "Modal dialog with an input field to paste a video link."
+   "caption": "Modal dialog with an input field to paste a video link.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppcnvr4059jsqqhw8r-sm-e072bb85.webp",
    "position": 137,
-   "caption": "Modal dialog with a YouTube link pasted into the input field."
+   "caption": "Modal dialog with a YouTube link pasted into the input field.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppx63vg058dywghjfj-sm-61938c41.webp",
    "position": 138,
-   "caption": "Form editor canvas displaying an embedded YouTube video player."
+   "caption": "Form editor canvas displaying an embedded YouTube video player.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppm74advs0sec56m8n-sm-5b8a9ed0.webp",
    "position": 139,
-   "caption": "Form editor displaying embedded media, calculation fields, and navigation sidebar."
+   "caption": "Form editor displaying embedded media, calculation fields, and navigation sidebar.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp0s0dqn4h8dmm8w6t-sm-abe76445.webp",
    "position": 140,
-   "caption": "Form editor with hover controls active on a media block."
+   "caption": "Form editor with hover controls active on a media block.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppacac4vtqg2ypzvm3-sm-6da86805.webp",
    "position": 141,
-   "caption": "Dragging a media block downwards across other form inputs to change order."
+   "caption": "Dragging a media block downwards across other form inputs to change order.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppnn1k0hs4nmscsfge-sm-417fe1b9.webp",
    "position": 142,
-   "caption": "Form editor with drop line indicating new placement for the dragged block."
+   "caption": "Form editor with drop line indicating new placement for the dragged block.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp2ggz1f1xk7r8y6de-sm-d12f02ab.webp",
    "position": 143,
-   "caption": "Form editor displaying the media block positioned below the number input."
+   "caption": "Form editor displaying the media block positioned below the number input.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp10zbmg7vp59qb7bc-sm-672c21e1.webp",
    "position": 144,
-   "caption": "Context menu open on a form block showing delete, duplicate, and hide options."
+   "caption": "Context menu open on a form block showing delete, duplicate, and hide options.",
+   "types": [
+    "Action Option",
+    "Edit"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp6xbcwagft6xh9f8w-sm-6a5e0320.webp",
    "position": 145,
-   "caption": "Form editor showing a duplicated media player block stacked below the original."
+   "caption": "Form editor showing a duplicated media player block stacked below the original.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppa46vjdf22bg21h57-sm-c1776534.webp",
    "position": 146,
-   "caption": "Form editor showing a hidden block rendered with reduced opacity."
+   "caption": "Form editor showing a hidden block rendered with reduced opacity.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp2j4mymcvh9v7pdby-sm-2a42559d.webp",
    "position": 147,
-   "caption": "Form builder canvas with an embedded video block, input fields, and sidebar navigation."
+   "caption": "Form builder canvas with an embedded video block, input fields, and sidebar navigation.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppjn9b7bv0f8w4g73c-sm-7a0a26f0.webp",
    "position": 148,
-   "caption": "Form editor screen with header cover photo, title, input fields, and conditional logic."
+   "caption": "Form editor screen with header cover photo, title, input fields, and conditional logic.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppxm525zdnw3m2r9bj-sm-b941bcd2.webp",
    "position": 149,
-   "caption": "Form general settings page with language selector and feature configuration toggles."
+   "caption": "Form general settings page with language selector and feature configuration toggles.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppza1qemx1wxm7943t-sm-91369a64.webp",
    "position": 150,
-   "caption": "Form access settings view with toggles for password protection and submission limits."
+   "caption": "Form access settings view with toggles for password protection and submission limits.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pphhtpy84acc3jwaz0-sm-5de125cc.webp",
    "position": 151,
-   "caption": "Form settings page with an expanded language selection dropdown menu."
+   "caption": "Form settings page with an expanded language selection dropdown menu.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp31c8nf2neaefk3yk-sm-d0ed8afe.webp",
    "position": 152,
-   "caption": "Form settings page with Chinese selected and an active Save changes button."
+   "caption": "Form settings page with Chinese selected and an active Save changes button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp70qknwr5d63sk4y6-sm-4a0fb4f2.webp",
    "position": 153,
-   "caption": "Form settings page showing updated language setting with Save changes button disabled."
+   "caption": "Form settings page showing updated language setting with Save changes button disabled.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pprpzn4p8vh24r8wq7-sm-882010c6.webp",
    "position": 154,
-   "caption": "Form preview displaying order fields and a next button translated into Chinese."
+   "caption": "Form preview displaying order fields and a next button translated into Chinese.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppemgrb2dbgh6ckr91-sm-404c3805.webp",
    "position": 155,
-   "caption": "Form preview displaying inline validation error messages in Chinese below empty fields."
+   "caption": "Form preview displaying inline validation error messages in Chinese below empty fields.",
+   "types": [
+    "Error"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppthm7jj0h47d5zj1e-sm-d83c223c.webp",
    "position": 156,
-   "caption": "Form settings page with the progress bar toggle enabled and an active Save changes button."
+   "caption": "Form settings page with the progress bar toggle enabled and an active Save changes button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp1n3ze7h42qr9pkk1-sm-687f7853.webp",
    "position": 157,
-   "caption": "Form settings page showing progress bar option enabled with Save changes button disabled."
+   "caption": "Form settings page showing progress bar option enabled with Save changes button disabled.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppwh6r3nfyv7yt9er6-sm-00b146c1.webp",
    "position": 158,
-   "caption": "Form settings page with the password protection toggle enabled and an empty password input field."
+   "caption": "Form settings page with the password protection toggle enabled and an empty password input field.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppkv5ke9awzyxvpfed-sm-2b2d8cde.webp",
    "position": 159,
-   "caption": "Form settings screen displaying an entered password and an active Save changes button."
+   "caption": "Form settings screen displaying an entered password and an active Save changes button.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp0mrjp7b712twjp46-sm-7a63e200.webp",
    "position": 160,
-   "caption": "Form settings page showing saved password protection settings with a disabled Save changes button."
+   "caption": "Form settings page showing saved password protection settings with a disabled Save changes button.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppgzyad686s76we6et-sm-36f3aab3.webp",
    "position": 161,
-   "caption": "Form access settings with toggle enabled to close form on a scheduled date."
+   "caption": "Form access settings with toggle enabled to close form on a scheduled date.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppwswpzeavc1n776hq-sm-24667a4e.webp",
    "position": 162,
-   "caption": "Form access settings showing entered timezone and scheduled close date."
+   "caption": "Form access settings showing entered timezone and scheduled close date.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppjsen18nj66xt7qmc-sm-0cc7162c.webp",
    "position": 163,
-   "caption": "Form scheduling settings with an open time picker selector."
+   "caption": "Form scheduling settings with an open time picker selector.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppvdgs7vc1079xy250-sm-39321d3c.webp",
    "position": 164,
-   "caption": "Form scheduling settings with selected closing hour and minutes in the dropdown."
+   "caption": "Form scheduling settings with selected closing hour and minutes in the dropdown.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppvxmdp3tprm7463az-sm-dd12e3a3.webp",
    "position": 165,
-   "caption": "Form access settings with scheduled close date and time filled in, ready to save."
+   "caption": "Form access settings with scheduled close date and time filled in, ready to save.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pph8hcrbyxphnekk4k-sm-ed726021.webp",
    "position": 166,
-   "caption": "Form access settings after saving the scheduled close date and time."
+   "caption": "Form access settings after saving the scheduled close date and time.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppagdhe180nvp16gw3-sm-562b7e00.webp",
    "position": 167,
-   "caption": "Form settings with options to schedule closing date, set submission limits, and add a closed message."
+   "caption": "Form settings with options to schedule closing date, set submission limits, and add a closed message.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppt744gg6hykpbsg9s-sm-7b42e5f2.webp",
    "position": 168,
-   "caption": "Form settings with custom title and description filled in for the closed form message."
+   "caption": "Form settings with custom title and description filled in for the closed form message.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppzgemzvjw6h1raasq-sm-32535b94.webp",
    "position": 169,
-   "caption": "Form settings showing closed form message details alongside form behavior toggle options."
+   "caption": "Form settings showing closed form message details alongside form behavior toggle options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppw4j1rbzmkn5tzmq8-sm-8956122a.webp",
    "position": 170,
-   "caption": "Form settings with saved adjustments and a disabled save changes button."
+   "caption": "Form settings with saved adjustments and a disabled save changes button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppme1ae6te8t4nfvyz-sm-6bc40336.webp",
    "position": 171,
-   "caption": "Form analytics dashboard showing answer metrics, a donut chart, and response breakdowns."
+   "caption": "Form analytics dashboard showing answer metrics, a donut chart, and response breakdowns.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Card",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppa2072a1d02pw27wm-sm-5ee488f5.webp",
    "position": 172,
-   "caption": "Form submissions list displaying responses in a table with respondent names, emails, and dates."
+   "caption": "Form submissions list displaying responses in a table with respondent names, emails, and dates.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppetrx3sm73v256x19-sm-07eee6e5.webp",
    "position": 173,
-   "caption": "Form sharing page with a copyable URL link, social preview box, and embed options."
+   "caption": "Form sharing page with a copyable URL link, social preview box, and embed options.",
+   "types": [
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppb6w636d78mzerbdh-sm-2b7fb9fa.webp",
    "position": 174,
-   "caption": "Integrations directory displaying connectable apps and services in a grid layout."
+   "caption": "Integrations directory displaying connectable apps and services in a grid layout.",
+   "types": [
+    "Settings and Preferences",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppv50n3r8txymz9rvb-sm-7b496547.webp",
    "position": 175,
-   "caption": "Form settings page with language selection and toggle switches for branding and redirects."
+   "caption": "Form settings page with language selection and toggle switches for branding and redirects.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch",
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppbp9nn9r06z9ny044-sm-8bdadb8c.webp",
    "position": 176,
-   "caption": "Form visit analytics dashboard displaying response numbers, bar charts, and traffic sources."
+   "caption": "Form visit analytics dashboard displaying response numbers, bar charts, and traffic sources.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp9bjjcej6bv4mjdgs-sm-9813e4f2.webp",
    "position": 177,
-   "caption": "Form visits chart showing a data point tooltip with timestamp and visit counts."
+   "caption": "Form visits chart showing a data point tooltip with timestamp and visit counts.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp0hhc26zm3b901msg-sm-b3989fe8.webp",
    "position": 178,
-   "caption": "Drop-offs analytics page featuring a Pro upgrade prompt overlay with blurred background metrics."
+   "caption": "Drop-offs analytics page featuring a Pro upgrade prompt overlay with blurred background metrics.",
+   "types": [
+    "Subscription and Paywall",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppqf8z4zn7j4v84s4t-sm-6a6ed846.webp",
    "position": 179,
-   "caption": "Form insights dashboard with metrics, answer charts, and an open time range dropdown menu."
+   "caption": "Form insights dashboard with metrics, answer charts, and an open time range dropdown menu.",
+   "types": [
+    "Filter and Sort",
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp5e0zj8sr8tfjb71q-sm-9a8d2d18.webp",
    "position": 180,
-   "caption": "Form insights page showing empty data states after applying a time filter."
+   "caption": "Form insights page showing empty data states after applying a time filter.",
+   "types": [
+    "Empty State",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppm2fndghsptjqqjgv-sm-771ae89b.webp",
    "position": 181,
-   "caption": "Table view of form submissions with participant names, emails, and delivery addresses."
+   "caption": "Table view of form submissions with participant names, emails, and delivery addresses.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp0ybpc4vb1s4wcxdc-sm-113d9394.webp",
    "position": 182,
-   "caption": "Submissions table scrolled horizontally to display uploaded files, signatures, and ratings."
+   "caption": "Submissions table scrolled horizontally to display uploaded files, signatures, and ratings.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": [
+    "Tab",
+    "Badge",
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppd1h1r79a1agqsxrq-sm-7ab3730a.webp",
    "position": 183,
-   "caption": "Minimal loading screen with a spinner indicating CSV file generation in progress."
+   "caption": "Minimal loading screen with a spinner indicating CSV file generation in progress.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppvf33sebat39w8ft6-sm-f54a7235.webp",
    "position": 184,
-   "caption": "Completion confirmation screen indicating the download has finished."
+   "caption": "Completion confirmation screen indicating the download has finished.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppbnzwvg62tbw8ystt-sm-dbd6a034.webp",
    "position": 185,
-   "caption": "Form sharing settings page with shareable URL input and website embed options."
+   "caption": "Form sharing settings page with shareable URL input and website embed options.",
+   "types": [
+    "Share"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppvxep00mzm7djpzbq-sm-7136eef8.webp",
    "position": 186,
-   "caption": "Form share page showing the link copied confirmation button state."
+   "caption": "Form share page showing the link copied confirmation button state.",
+   "types": [
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp5g2pab2zb8dj9yta-sm-064c6807.webp",
    "position": 187,
-   "caption": "Form embed configuration sidebar with options alongside a live preview of the popup modal."
+   "caption": "Form embed configuration sidebar with options alongside a live preview of the popup modal.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppxn1rgkjft3d6d97n-sm-7d757d17.webp",
    "position": 188,
-   "caption": "Embed options sidebar alongside HTML code snippets and instructions for adding a popup to a website."
+   "caption": "Embed options sidebar alongside HTML code snippets and instructions for adding a popup to a website.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppwenrr79nnmdkz8dd-sm-8fc0ac89.webp",
    "position": 189,
-   "caption": "JavaScript embed documentation with expanded code snippet accordion next to popup configuration settings."
+   "caption": "JavaScript embed documentation with expanded code snippet accordion next to popup configuration settings.",
+   "types": [],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pps04ve40aw9jm3j9j-sm-456e118f.webp",
    "position": 190,
-   "caption": "JavaScript embed code block showing an active copy button next to popup options settings."
+   "caption": "JavaScript embed code block showing an active copy button next to popup options settings.",
+   "types": [],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp5c65af346byw4vry-sm-6499c5fe.webp",
    "position": 191,
-   "caption": "JavaScript code snippet showing a checkmark confirmation icon after copying the embed code to clipboard."
+   "caption": "JavaScript code snippet showing a checkmark confirmation icon after copying the embed code to clipboard.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp43d8ckhgg8h22mcy-sm-f6e418b8.webp",
    "position": 192,
-   "caption": "Published form page with sharing link, website embed formats, and a template creation option."
+   "caption": "Published form page with sharing link, website embed formats, and a template creation option.",
+   "types": [
+    "Acknowledgement and Success",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp9rran4k9x354ve7g-sm-66a69197.webp",
    "position": 193,
-   "caption": "Create a template modal with empty fields for name, privacy, category, and description."
+   "caption": "Create a template modal with empty fields for name, privacy, category, and description.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppc53yyccj4vcmt6fg-sm-138c11ae.webp",
    "position": 194,
-   "caption": "Create a template modal populated with name, category, screenshot preview, and description."
+   "caption": "Create a template modal populated with name, category, screenshot preview, and description.",
+   "types": [],
+   "elements": [
+    "Text Field",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppbjnbz0rhe7cr9fn1-sm-edd14da5.webp",
    "position": 195,
-   "caption": "Share page updated with a template preview card and options to copy link, edit, or delete."
+   "caption": "Share page updated with a template preview card and options to copy link, edit, or delete.",
+   "types": [
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp5y3ejt8djezzmqrh-sm-459bc97f.webp",
    "position": 196,
-   "caption": "Form integrations directory listing third-party services like Google Sheets, Notion, and Airtable."
+   "caption": "Form integrations directory listing third-party services like Google Sheets, Notion, and Airtable.",
+   "types": [
+    "Settings and Preferences",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card",
+    "Avatar",
+    "Grid List"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp8pd3g5ttth6a0hg6-sm-56bc896e.webp",
    "position": 197,
-   "caption": "Google Sheets integration setup modal prompting the user to authenticate with Google."
+   "caption": "Google Sheets integration setup modal prompting the user to authenticate with Google.",
+   "types": [
+    "Action Option",
+    "Feature Info"
+   ],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppj991x4ty8s6bs0ky-sm-218e3929.webp",
    "position": 198,
-   "caption": "Google Sheets integration configuration form with connection name and spreadsheet link inputs."
+   "caption": "Google Sheets integration configuration form with connection name and spreadsheet link inputs.",
+   "types": [
+    "Account Setup",
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppaq2jf027aqgg3zqy-sm-57602221.webp",
    "position": 199,
-   "caption": "Filled Google Sheets integration configuration form with connection name entered."
+   "caption": "Filled Google Sheets integration configuration form with connection name entered.",
+   "types": [
+    "Account Setup",
+    "Set"
+   ],
+   "elements": [
+    "Text Field",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppmte42n6znqfyc36y-sm-6f17b46e.webp",
    "position": 200,
-   "caption": "Form integrations page showing an active Google Sheets connection in the My Connections section."
+   "caption": "Form integrations page showing an active Google Sheets connection in the My Connections section.",
+   "types": [
+    "Settings and Preferences",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pphft0qn43xybq85wf-sm-c6a4a6e5.webp",
    "position": 201,
-   "caption": "Password entry form to access a protected page."
+   "caption": "Password entry form to access a protected page.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppxp87g1h17q2ta6x2-sm-ae87745f.webp",
    "position": 202,
-   "caption": "Password input with masked characters entered on a protected page."
+   "caption": "Password input with masked characters entered on a protected page.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppw9vb0d693av6tv9m-sm-27a86f57.webp",
    "position": 203,
-   "caption": "Pre-order form with contact fields and shipping option selection."
+   "caption": "Pre-order form with contact fields and shipping option selection.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp8zrm3bev7cfs06h1-sm-22930b5a.webp",
    "position": 204,
-   "caption": "Order form showing shipping address field after selecting US delivery."
+   "caption": "Order form showing shipping address field after selecting US delivery.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pprg7h9zw6kjyq9q68-sm-870491f3.webp",
    "position": 205,
-   "caption": "Order form showing pick up preference fields after selecting pick up option."
+   "caption": "Order form showing pick up preference fields after selecting pick up option.",
+   "types": [
+    "Checkout",
+    "Date and Time"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppk5pw0dy8w4d3cg42-sm-c045961b.webp",
    "position": 206,
-   "caption": "Order form displaying an open calendar date picker for scheduling pick up."
+   "caption": "Order form displaying an open calendar date picker for scheduling pick up.",
+   "types": [
+    "Checkout",
+    "Calendar"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppqv307hjd21269z38-sm-76bed8e1.webp",
    "position": 207,
-   "caption": "Order form displaying selected pick up date in the input field."
+   "caption": "Order form displaying selected pick up date in the input field.",
+   "types": [
+    "Checkout",
+    "Date and Time"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppx585528y8k32n0rh-sm-387d7fc3.webp",
    "position": 208,
-   "caption": "Order form with an open time picker popover for selecting pick up hour and minutes."
+   "caption": "Order form with an open time picker popover for selecting pick up hour and minutes.",
+   "types": [
+    "Checkout",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppan52thrrj351g6j1-sm-971f917a.webp",
    "position": 209,
-   "caption": "Merch pre-order form with contact fields, shipping options, and pick-up scheduling inputs."
+   "caption": "Merch pre-order form with contact fields, shipping options, and pick-up scheduling inputs.",
+   "types": [
+    "Checkout",
+    "Other Action"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp6sytnhrnb7rqxtz3-sm-ca170dea.webp",
    "position": 210,
-   "caption": "Form step offering freebie options with unselected checkboxes below a branded header banner."
+   "caption": "Form step offering freebie options with unselected checkboxes below a branded header banner.",
+   "types": [
+    "Quiz",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pph75pv19hns5x3ymf-sm-79f9f20e.webp",
    "position": 211,
-   "caption": "Freebie options checklist with badge and sticker selections marked as checked."
+   "caption": "Freebie options checklist with badge and sticker selections marked as checked.",
+   "types": [
+    "Quiz",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pprahe6t74thvz3dg0-sm-e81d614b.webp",
    "position": 212,
-   "caption": "Merch order table with quantity radio buttons, payment method dropdown, file upload, and signature box."
+   "caption": "Merch order table with quantity radio buttons, payment method dropdown, file upload, and signature box.",
+   "types": [
+    "Checkout",
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppprqaqwyg2tpqsxz4-sm-be5097c1.webp",
    "position": 213,
-   "caption": "Merchandise selection matrix with selected quantities, calculated total, and payment method selected."
+   "caption": "Merchandise selection matrix with selected quantities, calculated total, and payment method selected.",
+   "types": [
+    "Checkout",
+    "Payment Method"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppgaa38bpb0zf5bhr2-sm-3187a8d9.webp",
    "position": 214,
-   "caption": "Proof of payment section showing an uploaded PDF receipt alongside an empty signature input area."
+   "caption": "Proof of payment section showing an uploaded PDF receipt alongside an empty signature input area.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppgsm62zb8zy965038-sm-54668ae5.webp",
    "position": 215,
-   "caption": "Signature capture box completed with a handwritten digital signature and an option to clear."
+   "caption": "Signature capture box completed with a handwritten digital signature and an option to clear.",
+   "types": [
+    "Checkout",
+    "Draw and Annotate"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppcd3z5vf6435md2c8-sm-4c1982ae.webp",
    "position": 216,
-   "caption": "Feedback section featuring rankable merch preferences, a star rating scale, and an NPS recommendation score."
+   "caption": "Feedback section featuring rankable merch preferences, a star rating scale, and an NPS recommendation score.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppc77973tzf0d4c3v9-sm-cd3ef55c.webp",
    "position": 217,
-   "caption": "Survey form with ranking items, star rating, and a recommendation scale."
+   "caption": "Survey form with ranking items, star rating, and a recommendation scale.",
+   "types": [
+    "Feedback",
+    "Quiz"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppb8p23qhrd9x5wkyw-sm-2c00e515.webp",
    "position": 218,
-   "caption": "Survey form showing ranked preferences, star rating, and recommendation score."
+   "caption": "Survey form showing ranked preferences, star rating, and recommendation score.",
+   "types": [
+    "Feedback",
+    "Quiz"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppdgm10774911zvyck-sm-610f9189.webp",
    "position": 219,
-   "caption": "Survey form with ranking complete, four-star rating selected, and recommendation score."
+   "caption": "Survey form with ranking complete, four-star rating selected, and recommendation score.",
+   "types": [
+    "Feedback",
+    "Quiz"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppv314wymgm6czkxzt-sm-536ef4f0.webp",
    "position": 220,
-   "caption": "Survey form with ranking, star rating, and recommendation score 4 selected."
+   "caption": "Survey form with ranking, star rating, and recommendation score 4 selected.",
+   "types": [
+    "Feedback",
+    "Quiz"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppanr7csm1m72yd1vq-sm-ee4ca334.webp",
    "position": 221,
-   "caption": "Form page with embedded YouTube video and Spotify audio player above a submit button."
+   "caption": "Form page with embedded YouTube video and Spotify audio player above a submit button.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppavwhvvqg730pedte-sm-c87b6ad0.webp",
    "position": 222,
-   "caption": "Submission confirmation page with a checkmark icon thanking the respondent."
+   "caption": "Submission confirmation page with a checkmark icon thanking the respondent.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppmtmqxkpvxqgnfw1m-sm-607713b1.webp",
    "position": 223,
-   "caption": "Command palette search overlay with quick navigation and help links over the dashboard."
+   "caption": "Command palette search overlay with quick navigation and help links over the dashboard.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pppseha7jftf05azz2-sm-c34c4bc6.webp",
    "position": 224,
-   "caption": "Command palette search results for query 'order' showing forms, workspaces, and help articles."
+   "caption": "Command palette search results for query 'order' showing forms, workspaces, and help articles.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp1jzpt9xvg135q3x0-sm-9862557a.webp",
    "position": 225,
-   "caption": "Modal dialog with a workspace selector and email input to invite team members."
+   "caption": "Modal dialog with a workspace selector and email input to invite team members.",
+   "types": [
+    "Invite Teammates"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp3fy4cfv98kzkm8x2-sm-76284213.webp",
    "position": 226,
-   "caption": "Modal dialog listing organization members and pending invitations."
+   "caption": "Modal dialog listing organization members and pending invitations.",
+   "types": [
+    "Settings and Preferences",
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Stacked List",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppdq6gncfk5gqkwy0z-sm-4e8040b8.webp",
    "position": 227,
-   "caption": "Modal dialog displaying members grouped under workspaces."
+   "caption": "Modal dialog displaying members grouped under workspaces.",
+   "types": [
+    "Settings and Preferences",
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppy9e0fg6jggrej9jz-sm-04897328.webp",
    "position": 228,
-   "caption": "Modal dialog with a workspace selected and an email address filled in."
+   "caption": "Modal dialog with a workspace selected and an email address filled in.",
+   "types": [
+    "Invite Teammates"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp9ae5nad2r3c5w2mb-sm-0770cf58.webp",
    "position": 229,
-   "caption": "Workspace members modal displaying a newly invited member with pending status."
+   "caption": "Workspace members modal displaying a newly invited member with pending status.",
+   "types": [
+    "Settings and Preferences",
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp3qfw62dq74qrvgmw-sm-b8239221.webp",
    "position": 230,
-   "caption": "Organization members list showing updated roles after an ownership transfer."
+   "caption": "Organization members list showing updated roles after an ownership transfer.",
+   "types": [
+    "Settings and Preferences",
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp0abxwb3k7625g31x-sm-ac76769b.webp",
    "position": 231,
-   "caption": "Workspace members modal displaying a tooltip to cancel a pending invitation."
+   "caption": "Workspace members modal displaying a tooltip to cancel a pending invitation.",
+   "types": [
+    "Settings and Preferences",
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Dialog",
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp29cscsbk3gdvsvqc-sm-b619a4a3.webp",
    "position": 232,
-   "caption": "Workspace members list reflecting the removal of a canceled invitation."
+   "caption": "Workspace members list reflecting the removal of a canceled invitation.",
+   "types": [
+    "Settings and Preferences",
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp0mhdyv4ajbjpbx4f-sm-38af5f44.webp",
    "position": 233,
-   "caption": "Empty state for custom domains with an Add domain button and Pro badge."
+   "caption": "Empty state for custom domains with an Add domain button and Pro badge.",
+   "types": [
+    "Settings and Preferences",
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppj4d6s58pmbggka9x-sm-85aa5d0b.webp",
    "position": 234,
-   "caption": "Custom domains list view showing DNS records verification status and an Add domain button."
+   "caption": "Custom domains list view showing DNS records verification status and an Add domain button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppwmchbzpc4gf0pzaj-sm-8bf5dbaf.webp",
    "position": 235,
-   "caption": "Modal dialog for adding a custom domain with an input field and a continue button."
+   "caption": "Modal dialog for adding a custom domain with an input field and a continue button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppk2xbges2rb5kcdb7-sm-651af1fc.webp",
    "position": 236,
-   "caption": "Add domain modal dialog with a focused text entry field over a dimmed workspace."
+   "caption": "Add domain modal dialog with a focused text entry field over a dimmed workspace.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppe44rjd4vzezwdxet-sm-1b983c38.webp",
    "position": 237,
-   "caption": "Domain settings tab with URL mapping configuration and social sharing metadata fields."
+   "caption": "Domain settings tab with URL mapping configuration and social sharing metadata fields.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp9ewr4w26f33pan18-sm-4f71c501.webp",
    "position": 238,
-   "caption": "DNS configuration tab detailing CNAME setup instructions and SSL certificate info."
+   "caption": "DNS configuration tab detailing CNAME setup instructions and SSL certificate info.",
+   "types": [
+    "Settings and Preferences",
+    "Feature Info"
+   ],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppdg09p2pvgpfqnm3p-sm-7309425c.webp",
    "position": 239,
-   "caption": "Troubleshooting tab listing common DNS issues and guidance for domain resolution."
+   "caption": "Troubleshooting tab listing common DNS issues and guidance for domain resolution.",
+   "types": [
+    "Settings and Preferences",
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pppp1mpxktjt4jfcph-sm-c062e7c8.webp",
    "position": 240,
-   "caption": "Domain settings with an open dropdown to select a form for custom URL mapping."
+   "caption": "Domain settings with an open dropdown to select a form for custom URL mapping.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppprzy17r3sztjbnzc-sm-c759aecb.webp",
    "position": 241,
-   "caption": "Custom URL mapping settings with a selected form and URL path text field."
+   "caption": "Custom URL mapping settings with a selected form and URL path text field.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppa164pjmwraansd8m-sm-328c357b.webp",
    "position": 242,
-   "caption": "Domain configuration page for mapping forms and editing metadata."
+   "caption": "Domain configuration page for mapping forms and editing metadata.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppyj7ghbex4p3wh86z-sm-75c35934.webp",
    "position": 243,
-   "caption": "Domain metadata configuration form with title, description, and social sharing settings."
+   "caption": "Domain metadata configuration form with title, description, and social sharing settings.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppdy2sqays3cpvqka7-sm-70901ba0.webp",
    "position": 244,
-   "caption": "Domain settings showing an uploaded social share preview image."
+   "caption": "Domain settings showing an uploaded social share preview image.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppwa65tw6mzj5stkv9-sm-adef481a.webp",
    "position": 245,
-   "caption": "Domain settings page displaying the uploaded social share image preview."
+   "caption": "Domain settings page displaying the uploaded social share image preview.",
+   "types": [
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp7f4fvyt8m77gff4w-sm-223375fb.webp",
    "position": 246,
-   "caption": "Account settings with profile details, email, password, and two-factor authentication options."
+   "caption": "Account settings with profile details, email, password, and two-factor authentication options.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppm9zf5g4kpbke4rqk-sm-3db23251.webp",
    "position": 247,
-   "caption": "Account billing settings displaying active subscription plan and management actions."
+   "caption": "Account billing settings displaying active subscription plan and management actions.",
+   "types": [
+    "Settings and Preferences",
+    "Billing"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppnt5f2f9d8stvv42s-sm-d9f082c7.webp",
    "position": 248,
-   "caption": "Account settings page with photo upload, name fields, email, password, and two-factor authentication."
+   "caption": "Account settings page with photo upload, name fields, email, password, and two-factor authentication.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp79tgv8tefavakgew-sm-4992225c.webp",
    "position": 249,
-   "caption": "Account settings page displaying personal details, email, password management, and security options."
+   "caption": "Account settings page displaying personal details, email, password management, and security options.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppj5z93z3ybpne3v03-sm-7b91cf10.webp",
    "position": 250,
-   "caption": "Account settings page showing input fields for user profile information and two-factor authentication."
+   "caption": "Account settings page showing input fields for user profile information and two-factor authentication.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pph041531r7xz3x29z-sm-62f8e3ca.webp",
    "position": 251,
-   "caption": "Account profile settings screen with name fields, change email and password actions, and 2FA status."
+   "caption": "Account profile settings screen with name fields, change email and password actions, and 2FA status.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp48ywkd2eh44skm7d-sm-29842494.webp",
    "position": 252,
-   "caption": "Account settings section showing two-factor authentication disabled with a setup button."
+   "caption": "Account settings section showing two-factor authentication disabled with a setup button.",
+   "types": [
+    "Verification",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pph2kns76nfqq450ab-sm-7d1bb8d8.webp",
    "position": 253,
-   "caption": "Two-factor authentication setup with a QR code, code input field, and password field."
+   "caption": "Two-factor authentication setup with a QR code, code input field, and password field.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppvmhd803bpe2e60c7-sm-08734176.webp",
    "position": 254,
-   "caption": "Two-factor authentication form with verification code and password entered."
+   "caption": "Two-factor authentication form with verification code and password entered.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pphbcjf2xcajzn3b5y-sm-23369acb.webp",
    "position": 255,
-   "caption": "Two-factor authentication confirmation displaying recovery backup codes in a grid."
+   "caption": "Two-factor authentication confirmation displaying recovery backup codes in a grid.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppqr058ft07na6tntb-sm-9d98f377.webp",
    "position": 256,
-   "caption": "Account settings showing two-factor authentication enabled with options to disable or regenerate."
+   "caption": "Account settings showing two-factor authentication enabled with options to disable or regenerate.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp2axj6eygsw9dr2ty-sm-60fe5f69.webp",
    "position": 257,
-   "caption": "Confirmation dialog modal prompting for a password and acknowledgment to delete account."
+   "caption": "Confirmation dialog modal prompting for a password and acknowledgment to delete account.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pphmdsxtfqs951dy1m-sm-7e159325.webp",
    "position": 258,
-   "caption": "Account deletion modal with password entered and the confirmation checkbox selected."
+   "caption": "Account deletion modal with password entered and the confirmation checkbox selected.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppagp280h2wzv3mz0d-sm-f6299223.webp",
    "position": 259,
-   "caption": "Account deletion confirmation screen with an exit feedback text field."
+   "caption": "Account deletion confirmation screen with an exit feedback text field.",
+   "types": [
+    "Acknowledgement and Success",
+    "Feedback"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp3jt91mdbwzj6nrv0-sm-2c0be7a2.webp",
    "position": 260,
-   "caption": "Account deletion feedback form with an open text area and a submit button."
+   "caption": "Account deletion feedback form with an open text area and a submit button.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Feedback"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppnv7ysq75rakv55av-sm-de0a3d86.webp",
    "position": 261,
-   "caption": "Thank you confirmation message acknowledging received feedback after account deletion."
+   "caption": "Thank you confirmation message acknowledging received feedback after account deletion.",
+   "types": [
+    "Acknowledgement and Success",
+    "Feedback"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pprs1tfjymajb0nzz8-sm-f90fb01e.webp",
    "position": 262,
-   "caption": "Billing settings view showing active subscription details, cancellation date, and management options."
+   "caption": "Billing settings view showing active subscription details, cancellation date, and management options.",
+   "types": [
+    "Settings and Preferences",
+    "Billing"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp2414nr4g9wrj3g9k-sm-f87d5d5d.webp",
    "position": 263,
-   "caption": "Upgrade pricing page comparing Pro and Business plans with monthly and annual billing toggles."
+   "caption": "Upgrade pricing page comparing Pro and Business plans with monthly and annual billing toggles.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Button",
+    "Card",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp3c5ckhqw0npbe9z5-sm-e7051559.webp",
    "position": 264,
-   "caption": "Detailed feature list comparing Pro and Business tier features side-by-side."
+   "caption": "Detailed feature list comparing Pro and Business tier features side-by-side.",
+   "types": [
+    "Feature Info",
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp48a10aezm78j02ay-sm-dcc5a157.webp",
    "position": 265,
-   "caption": "Post-upgrade welcome screen with an illustration and a single-choice question on why the user upgraded."
+   "caption": "Post-upgrade welcome screen with an illustration and a single-choice question on why the user upgraded.",
+   "types": [
+    "Acknowledgement and Success",
+    "Feedback"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppwgw4z5emvmwss0ky-sm-a36191ef.webp",
    "position": 266,
-   "caption": "Post-upgrade survey with Team collaboration selected and an active submit button."
+   "caption": "Post-upgrade survey with Team collaboration selected and an active submit button.",
+   "types": [
+    "Acknowledgement and Success",
+    "Feedback"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppbw3h0xsvrxd1brc1-sm-0020394a.webp",
    "position": 267,
-   "caption": "Side drawer displaying product release notes and feature updates next to a dimmed workspace view."
+   "caption": "Side drawer displaying product release notes and feature updates next to a dimmed workspace view.",
+   "types": [
+    "Feature Info",
+    "Date and Time"
+   ],
+   "elements": [
+    "Badge",
+    "Banner",
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp8nvm2cqq6ax2b7c3-sm-79416e17.webp",
    "position": 268,
-   "caption": "Empty trash modal dialog overlaid on the workspace home view."
+   "caption": "Empty trash modal dialog overlaid on the workspace home view.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppze93jz8n0mh5b2w4-sm-518eca79.webp",
    "position": 269,
-   "caption": "Trash dialog displaying deleted forms with restore actions over the dashboard."
+   "caption": "Trash dialog displaying deleted forms with restore actions over the dashboard.",
+   "types": [],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppvjqz7yg6rma0y6rg-sm-7c2f8c90.webp",
    "position": 270,
-   "caption": "Workspace dashboard displaying an open user profile dropdown menu."
+   "caption": "Workspace dashboard displaying an open user profile dropdown menu.",
+   "types": [
+    "Home",
+    "Dashboard"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppaj2y6qt17c2mysz5-sm-318bad58.webp",
    "position": 271,
-   "caption": "Marketing landing page promoting a form builder with an interactive form sample."
+   "caption": "Marketing landing page promoting a form builder with an interactive form sample.",
+   "types": [
+    "Feature Info",
+    "Home"
+   ],
+   "elements": [
+    "Top Navigation Bar",
+    "Illustration",
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppsq8cy2kmszyq8ckp-sm-73c5c28d.webp",
    "position": 272,
-   "caption": "Login form with social login options, email and password fields, and a continue button."
+   "caption": "Login form with social login options, email and password fields, and a continue button.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp2kb1m9nh3903phnq-sm-81d1fc56.webp",
    "position": 273,
-   "caption": "Completed login form with filled email and masked password fields."
+   "caption": "Completed login form with filled email and masked password fields.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppzx1p3zet8h6kp7xg-sm-3cf66f8a.webp",
    "position": 274,
-   "caption": "Login screen displaying an incorrect email or password error message."
+   "caption": "Login screen displaying an incorrect email or password error message.",
+   "types": [
+    "Login",
+    "Error"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppwweqvr12w25aqk8a-sm-232d6a22.webp",
    "position": 275,
-   "caption": "Login form showing an authentication error message while updating the password field."
+   "caption": "Login form showing an authentication error message while updating the password field.",
+   "types": [
+    "Login",
+    "Error"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppwx703kw7smg5t94b-sm-0191d9de.webp",
    "position": 276,
-   "caption": "Two-factor authentication screen with an input field for a security code."
+   "caption": "Two-factor authentication screen with an input field for a security code.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppbgdfcs8k70crztte-sm-45a26710.webp",
    "position": 277,
-   "caption": "Two-factor authentication screen with a six-digit verification code entered."
+   "caption": "Two-factor authentication screen with a six-digit verification code entered.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppkhwn5e46q3ywj4pn-sm-aeabf3d3.webp",
    "position": 278,
-   "caption": "Password reset form with an email input field and a send button."
+   "caption": "Password reset form with an email input field and a send button.",
+   "types": [
+    "Forgot Password"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppt59h2c7wcawysn6w-sm-58db4b68.webp",
    "position": 279,
-   "caption": "Password reset form with an entered email address and a send button."
+   "caption": "Password reset form with an entered email address and a send button.",
+   "types": [
+    "Forgot Password"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp50mnemt70kpwh067-sm-491ca3f3.webp",
    "position": 280,
-   "caption": "Password reset form with fields for verification code, new password, and confirmation."
+   "caption": "Password reset form with fields for verification code, new password, and confirmation.",
+   "types": [
+    "Verification",
+    "Forgot Password"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppqg8hxxd434fyntnh-sm-1e86a68f.webp",
    "position": 281,
-   "caption": "Filled password reset form with verification code and masked new password fields."
+   "caption": "Filled password reset form with verification code and masked new password fields.",
+   "types": [
+    "Verification",
+    "Forgot Password"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   }
  ]
 }

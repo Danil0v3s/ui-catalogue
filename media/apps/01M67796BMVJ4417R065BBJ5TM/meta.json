@@ -14,1532 +14,3150 @@
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppvv26e5z9yw7gjrcz-lg-f44c5353.webp",
    "position": 1,
-   "caption": "App launch screen featuring the centered logo on a dark green background."
+   "caption": "App launch screen featuring the centered logo on a dark green background.",
+   "types": [],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppaxfrpsn7ky7h3wp4-lg-1e70bc1c.webp",
    "position": 2,
-   "caption": "Account registration screen with input fields for display name, email, password, and social login options."
+   "caption": "Account registration screen with input fields for display name, email, password, and social login options.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppqqr5vd16exnse5t4-lg-8af42e13.webp",
    "position": 3,
-   "caption": "Account registration screen with filled credentials and social login options."
+   "caption": "Account registration screen with filled credentials and social login options.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp7rds6t3r1vw9yxdv-lg-3fd19514.webp",
    "position": 4,
-   "caption": "Registration form with filled inputs, checked terms agreement, and social signup options."
+   "caption": "Registration form with filled inputs, checked terms agreement, and social signup options.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppvvardfc7zz4hjwj0-lg-9648e729.webp",
    "position": 5,
-   "caption": "Notification permission prompt and save password sheet displayed over a dim background."
+   "caption": "Notification permission prompt and save password sheet displayed over a dim background.",
+   "types": [
+    "Permission"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp3sw8nkz7xw1vshpk-lg-aac10aaf.webp",
    "position": 6,
-   "caption": "Birth date entry screen featuring a scrollable date picker wheel."
+   "caption": "Birth date entry screen featuring a scrollable date picker wheel.",
+   "types": [
+    "Account Setup",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppzebj0wj6afve6p0w-lg-e2d11971.webp",
    "position": 7,
-   "caption": "Birth date selection screen with the date set to February 7, 1997 and an active continue button."
+   "caption": "Birth date selection screen with the date set to February 7, 1997 and an active continue button.",
+   "types": [
+    "Account Setup",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp9yep4jrhv2h5rh80-lg-724a6e12.webp",
    "position": 8,
-   "caption": "Confirmation dialog asking to verify the selected birth date with Yes and No buttons."
+   "caption": "Confirmation dialog asking to verify the selected birth date with Yes and No buttons.",
+   "types": [
+    "Verification",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppym78jc01x47dw3hd-lg-d037d487.webp",
    "position": 9,
-   "caption": "Interest selection with illustrated cards for books, TV shows, or both."
+   "caption": "Interest selection with illustrated cards for books, TV shows, or both.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp6tf9d83n63yqfev3-lg-7d3eb0d8.webp",
    "position": 10,
-   "caption": "Onboarding step to choose initial focus with three illustrated options."
+   "caption": "Onboarding step to choose initial focus with three illustrated options.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppx5kgn113sd06h2ds-lg-c28cfc62.webp",
    "position": 11,
-   "caption": "Reader profile preview screen highlighting reading statistics and streaks."
+   "caption": "Reader profile preview screen highlighting reading statistics and streaks.",
+   "types": [
+    "Account Setup",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppqqct6cx71pd3v5a9-lg-07454ab7.webp",
    "position": 12,
-   "caption": "Reading goal setup with an empty input field to enter the number of books."
+   "caption": "Reading goal setup with an empty input field to enter the number of books.",
+   "types": [
+    "Account Setup",
+    "Goal and Task"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp3sbhczht8fp9qq9p-lg-18d17f3f.webp",
    "position": 13,
-   "caption": "Reading goal screen showing ten books entered into the input field."
+   "caption": "Reading goal screen showing ten books entered into the input field.",
+   "types": [
+    "Account Setup",
+    "Goal and Task",
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp8r6epr81jnktds6t-lg-4312980f.webp",
    "position": 14,
-   "caption": "Dark confirmation screen displaying a loading spinner and goal set message."
+   "caption": "Dark confirmation screen displaying a loading spinner and goal set message.",
+   "types": [
+    "Acknowledgement and Success",
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp5wjc29kvf85c5jp2-lg-5fb37f80.webp",
    "position": 15,
-   "caption": "Data transfer screen with options to import reading history from Goodreads or Kindle."
+   "caption": "Data transfer screen with options to import reading history from Goodreads or Kindle.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppq1crahb4sy6x6a19-lg-4205e2c5.webp",
    "position": 16,
-   "caption": "Book genre preference screen featuring fiction and nonfiction tags."
+   "caption": "Book genre preference screen featuring fiction and nonfiction tags.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp443a22z38ge0h7av-lg-335f435a.webp",
    "position": 17,
-   "caption": "Genre selection grid with selectable category chips for fiction and nonfiction reading preferences."
+   "caption": "Genre selection grid with selectable category chips for fiction and nonfiction reading preferences.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppcbxgkz2g8zdnrq9p-lg-c782fafe.webp",
    "position": 18,
-   "caption": "Favorite books prompt with a search input field for titles or authors."
+   "caption": "Favorite books prompt with a search input field for titles or authors.",
+   "types": [
+    "Account Setup",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp874t3yydp2bhcm09-lg-9cbe5eb9.webp",
    "position": 19,
-   "caption": "Search overlay displaying a grid of popular book covers with a search input and skip button."
+   "caption": "Search overlay displaying a grid of popular book covers with a search input and skip button.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp24zkc3kmp3ths21z-lg-5749b196.webp",
    "position": 20,
-   "caption": "Search results list displaying book titles and author names matching an author query."
+   "caption": "Search results list displaying book titles and author names matching an author query.",
+   "types": [
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppw46p59rtnq3w7d36-sm-ac932923.webp",
    "position": 21,
-   "caption": "Book detail sheet showing cover, rating, genre tags, synopsis, and an Add to List action button."
+   "caption": "Book detail sheet showing cover, rating, genre tags, synopsis, and an Add to List action button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp3jznpt8rd151tfm4-sm-4d6c082a.webp",
    "position": 22,
-   "caption": "Selected favorite book card with an option to add another book and a Next button."
+   "caption": "Selected favorite book card with an option to add another book and a Next button.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp7vn64g5ngjx8ngs7-sm-f22a414b.webp",
    "position": 23,
-   "caption": "Loading progress screen with a spinner and a card indicating books being added to a list."
+   "caption": "Loading progress screen with a spinner and a card indicating books being added to a list.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppf89b67nm50prsv80-sm-507e952f.webp",
    "position": 24,
-   "caption": "Confirmation screen with an illustration thanking the user and stating recommendations are ready."
+   "caption": "Confirmation screen with an illustration thanking the user and stating recommendations are ready.",
+   "types": [
+    "Acknowledgement and Success",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppcdejkmqsnhgn1veg-sm-497f5aea.webp",
    "position": 25,
-   "caption": "Introduction screen for TV recommendations with an illustration of friends watching a screen."
+   "caption": "Introduction screen for TV recommendations with an illustration of friends watching a screen.",
+   "types": [
+    "Account Setup",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppsqdcyswgbcdbq56e-sm-6c898e92.webp",
    "position": 26,
-   "caption": "TV show genre selection step with unselected category chips and a disabled next button."
+   "caption": "TV show genre selection step with unselected category chips and a disabled next button.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp263cdwj0fx2x02qq-sm-0edeef53.webp",
    "position": 27,
-   "caption": "TV show genre selection with multiple categories highlighted in green and an active next button."
+   "caption": "TV show genre selection with multiple categories highlighted in green and an active next button.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppaq1rb5fme1gm3bq4-sm-d6056177.webp",
    "position": 28,
-   "caption": "Prompt asking what the user is watching right now, with a search input field."
+   "caption": "Prompt asking what the user is watching right now, with a search input field.",
+   "types": [
+    "Account Setup",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppz5mcdndsvmb6j9pd-sm-2d2f7ec9.webp",
    "position": 29,
-   "caption": "Bottom sheet modal showing a grid of popular TV show posters with a search bar."
+   "caption": "Bottom sheet modal showing a grid of popular TV show posters with a search bar.",
+   "types": [
+    "Browse and Discover",
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppqyvqgekvdw854gnt-sm-1661152a.webp",
    "position": 30,
-   "caption": "Screen displaying an added TV show card with options to add another series or continue."
+   "caption": "Screen displaying an added TV show card with options to add another series or continue.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppw784rgsswkv2mfmn-sm-11cc19aa.webp",
    "position": 31,
-   "caption": "Prompt asking the user to import their Netflix watch list with confirmation and skip options."
+   "caption": "Prompt asking the user to import their Netflix watch list with confirmation and skip options.",
+   "types": [
+    "Account Setup",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppq6sfykcack02yjdh-sm-36281724.webp",
    "position": 32,
-   "caption": "Home feed featuring a reading streak widget and an onboarding checklist card."
+   "caption": "Home feed featuring a reading streak widget and an onboarding checklist card.",
+   "types": [
+    "Account Setup",
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp1x33b24zambpfved-sm-7e74d3e6.webp",
    "position": 33,
-   "caption": "Social reading feed with daily reading tracker and user book review."
+   "caption": "Social reading feed with daily reading tracker and user book review.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Goal and Task",
+    "Home",
+    "Progress",
+    "Social Feed"
+   ],
+   "elements": [
+    "Progress Indicator",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp83r69xndqckc8hqn-sm-e237602e.webp",
    "position": 34,
-   "caption": "Feed post featuring curated Valentine's Day romance book recommendations with photos."
+   "caption": "Feed post featuring curated Valentine's Day romance book recommendations with photos.",
+   "types": [
+    "Home",
+    "Social Feed"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppy2tdtm4hzg14ke9q-sm-708cb85b.webp",
    "position": 35,
-   "caption": "Feed card prompting user to sync phone contacts to discover friends."
+   "caption": "Feed card prompting user to sync phone contacts to discover friends.",
+   "types": [
+    "Home",
+    "Invite and Refer Friends"
+   ],
+   "elements": [
+    "Banner",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppyn2g638wvyjtp390-sm-440b8a25.webp",
    "position": 36,
-   "caption": "Home feed carousel featuring free ebook giveaways with club entry buttons."
+   "caption": "Home feed carousel featuring free ebook giveaways with club entry buttons.",
+   "types": [
+    "Promotions and Rewards",
+    "Home"
+   ],
+   "elements": [
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppc10gszvpy8vmk9b2-sm-65afa05e.webp",
    "position": 37,
-   "caption": "Scrolled carousel of free ebook giveaways showing participant count and time left."
+   "caption": "Scrolled carousel of free ebook giveaways showing participant count and time left.",
+   "types": [
+    "Promotions and Rewards",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppcqzqc9dvekt3a608-sm-628a0ea6.webp",
    "position": 38,
-   "caption": "Feed post announcing a 100-copy ebook giveaway with club instructions."
+   "caption": "Feed post announcing a 100-copy ebook giveaway with club instructions.",
+   "types": [
+    "Home",
+    "Social Feed"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp1zj2vqvace3ddhx0-sm-35c42a4e.webp",
    "position": 39,
-   "caption": "Post composition screen with text entry area, audience selector, tag options, and keyboard."
+   "caption": "Post composition screen with text entry area, audience selector, tag options, and keyboard.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppax162r1w9v37x84n-sm-7a2e51fb.webp",
    "position": 40,
-   "caption": "Action sheet modal for selecting post audience with options for everyone, readers, and TV viewers."
+   "caption": "Action sheet modal for selecting post audience with options for everyone, readers, and TV viewers.",
+   "types": [
+    "Action Option",
+    "Select",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppmvs9sp2jxhky7qdw-sm-c6fd4d65.webp",
    "position": 41,
-   "caption": "New post creation screen with audience updated to readers and tag chips above keyboard."
+   "caption": "New post creation screen with audience updated to readers and tag chips above keyboard.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppkwq9v54gjcbpmea0-sm-7698be7d.webp",
    "position": 42,
-   "caption": "Book search modal displaying a search bar and a grid of popular book cover thumbnails."
+   "caption": "Book search modal displaying a search bar and a grid of popular book cover thumbnails.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pprseg712jzb305b8w-sm-8842ab62.webp",
    "position": 43,
-   "caption": "Search input for books showing query results with covers, titles, and authors."
+   "caption": "Search input for books showing query results with covers, titles, and authors.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppwxkmrepcnmf2x63w-sm-0dba5be9.webp",
    "position": 44,
-   "caption": "Compose post view displaying an attached book card with title, author, and remove button."
+   "caption": "Compose post view displaying an attached book card with title, author, and remove button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp6bh1r54156tcdwr5-sm-6fd628d0.webp",
    "position": 45,
-   "caption": "Quote card editor with green background, book details, text entry prompt, and scan action."
+   "caption": "Quote card editor with green background, book details, text entry prompt, and scan action.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pppr9cd5q9vabjs4w0-sm-5a8d1be8.webp",
    "position": 46,
-   "caption": "Quote creator screen with live camera text scanner overlay at the bottom."
+   "caption": "Quote creator screen with live camera text scanner overlay at the bottom.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppd8ajx70c5kh48vgb-sm-bf0e934a.webp",
    "position": 47,
-   "caption": "Book quote editor with text entry keyboard, book citation, and scan button."
+   "caption": "Book quote editor with text entry keyboard, book citation, and scan button.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppbkyacbj4bh179vza-sm-9da65f8c.webp",
    "position": 48,
-   "caption": "Background color selection palette beneath a customizable book quote card."
+   "caption": "Background color selection palette beneath a customizable book quote card.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Color Picker"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppzw77n2kxh6w9jes1-sm-a3661945.webp",
    "position": 49,
-   "caption": "Quote card preview with blue background selected from the color palette."
+   "caption": "Quote card preview with blue background selected from the color palette.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": [
+    "Color Picker"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppzspqj8ne2g0f7rr9-sm-81340ef4.webp",
    "position": 50,
-   "caption": "New post creation screen with attached quote card, text area, and keyboard."
+   "caption": "New post creation screen with attached quote card, text area, and keyboard.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppjcwtgqyckr2szbj1-sm-60d5e2fe.webp",
    "position": 51,
-   "caption": "Post draft with custom caption, attached quote card, and tagged book reference."
+   "caption": "Post draft with custom caption, attached quote card, and tagged book reference.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppkd35452s14rnrsxg-sm-6f02966a.webp",
    "position": 52,
-   "caption": "Community feed displaying a 'Post shared' banner overlay at the top."
+   "caption": "Community feed displaying a 'Post shared' banner overlay at the top.",
+   "types": [
+    "Acknowledgement and Success",
+    "Home",
+    "Social Feed"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppd7x8s4d0hxdpzftj-sm-90d876b8.webp",
    "position": 53,
-   "caption": "Home feed with a daily reading check-in card asking if the user read today."
+   "caption": "Home feed with a daily reading check-in card asking if the user read today.",
+   "types": [
+    "Home",
+    "Progress"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp98hbhy6aq26vty1d-sm-c5fcf079.webp",
    "position": 54,
-   "caption": "Home feed showing an updated reading streak card with an option to track progress."
+   "caption": "Home feed showing an updated reading streak card with an option to track progress.",
+   "types": [
+    "Home",
+    "Progress"
+   ],
+   "elements": [
+    "Accordion",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppnjaab1hxx93c85y6-sm-2dff8a7e.webp",
    "position": 55,
-   "caption": "Reading progress form expanded within a home feed card to input reading completion."
+   "caption": "Reading progress form expanded within a home feed card to input reading completion.",
+   "types": [
+    "Home",
+    "Progress"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp5zedy3e9fqet4zw5-sm-3a83e3c4.webp",
    "position": 56,
-   "caption": "Dropdown menu to choose between logging progress by pages or percentage."
+   "caption": "Dropdown menu to choose between logging progress by pages or percentage.",
+   "types": [
+    "Home",
+    "Progress"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppjc94mwtayta6d5gx-sm-b29f005e.webp",
    "position": 57,
-   "caption": "Reading tracker card configured to track progress by page count."
+   "caption": "Reading tracker card configured to track progress by page count.",
+   "types": [
+    "Home",
+    "Progress"
+   ],
+   "elements": [
+    "Accordion",
+    "Text Field",
+    "Divider"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppwsd4xmjam1qysjy1-sm-42e8cf56.webp",
    "position": 58,
-   "caption": "Numeric keypad displayed for entering the number of pages read."
+   "caption": "Numeric keypad displayed for entering the number of pages read.",
+   "types": [
+    "Home",
+    "Progress"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppa0jf3bfz1gc2m2sz-sm-058bb765.webp",
    "position": 59,
-   "caption": "Home feed showing the updated reading card with percentage progress displayed on the book."
+   "caption": "Home feed showing the updated reading card with percentage progress displayed on the book.",
+   "types": [
+    "Home",
+    "Progress"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppsfew8vkj6ee69740-sm-4975f06d.webp",
    "position": 60,
-   "caption": "Bottom sheet over the home feed with options to edit streak log, view history, or install widget."
+   "caption": "Bottom sheet over the home feed with options to edit streak log, view history, or install widget.",
+   "types": [
+    "Action Option",
+    "Achievements and Awards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp5kzafjak4x78y6r8-sm-0f9d6508.webp",
    "position": 61,
-   "caption": "Streak log list displaying daily reading streak statuses by date."
+   "caption": "Streak log list displaying daily reading streak statuses by date.",
+   "types": [
+    "Progress",
+    "Date and Time",
+    "Achievements and Awards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp5zekkfsvzt096pr5-sm-f0a6a40e.webp",
    "position": 62,
-   "caption": "Date-specific reading log screen showing a marked book with options to add more, clear all, or save."
+   "caption": "Date-specific reading log screen showing a marked book with options to add more, clear all, or save.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppbp1pbbzt08s47vaw-sm-e38cf8fe.webp",
    "position": 63,
-   "caption": "Reading log screen with unselected book and an active Save button."
+   "caption": "Reading log screen with unselected book and an active Save button.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppmjgxynj099c16ad5-sm-2dc76d7b.webp",
    "position": 64,
-   "caption": "Updated streak log list reflecting the removed reading streak for a selected date."
+   "caption": "Updated streak log list reflecting the removed reading streak for a selected date.",
+   "types": [
+    "Progress",
+    "Achievements and Awards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppmsn35h07mtgy5cvc-sm-66c56692.webp",
    "position": 65,
-   "caption": "Home feed with an open dropdown menu to switch between feeds like Books, TV shows, and Friends."
+   "caption": "Home feed with an open dropdown menu to switch between feeds like Books, TV shows, and Friends.",
+   "types": [
+    "Home",
+    "Social Feed"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp0nk9mz0qhdveq7nk-sm-063ae0e4.webp",
    "position": 66,
-   "caption": "TV shows feed displaying reading streak status and recommended TV series."
+   "caption": "TV shows feed displaying reading streak status and recommended TV series.",
+   "types": [
+    "Browse and Discover",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppg5mncs0t08jwswsx-sm-9610dd64.webp",
    "position": 67,
-   "caption": "Community feed showing a user post about a TV show with discussion and reactions."
+   "caption": "Community feed showing a user post about a TV show with discussion and reactions.",
+   "types": [
+    "Social Feed"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppx89jc3sjtmdqdps6-sm-3b84b8cc.webp",
    "position": 68,
-   "caption": "User discovery screen with a search bar and suggested profile cards."
+   "caption": "User discovery screen with a search bar and suggested profile cards.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp78ycyz8sv91c7qw2-sm-a7e06b4e.webp",
    "position": 69,
-   "caption": "User search results displaying a single matched user profile row."
+   "caption": "User search results displaying a single matched user profile row.",
+   "types": [
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppsw5mk4ysp1vdbg6v-sm-b27fa5c1.webp",
    "position": 70,
-   "caption": "User profile screen showing reading stats, goals, and a follow button."
+   "caption": "User profile screen showing reading stats, goals, and a follow button.",
+   "types": [
+    "User / Group Profile",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp9vztdbg6bmvsv18d-sm-11ce9440.webp",
    "position": 71,
-   "caption": "Referral invite sheet offering credits with share and copy link options."
+   "caption": "Referral invite sheet offering credits with share and copy link options.",
+   "types": [
+    "Promotions and Rewards",
+    "Wallet and Balance",
+    "Invite and Refer Friends"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppea0nfj4rhhq727ej-sm-206666e2.webp",
    "position": 72,
-   "caption": "Referral sheet with a toast banner confirming the invite link was copied."
+   "caption": "Referral sheet with a toast banner confirming the invite link was copied.",
+   "types": [
+    "Acknowledgement and Success",
+    "Invite and Refer Friends"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp9hajt7qnsnpzwxdc-sm-a759f300.webp",
    "position": 73,
-   "caption": "User profile displaying reading stats with the following state active."
+   "caption": "User profile displaying reading stats with the following state active.",
+   "types": [
+    "User / Group Profile",
+    "Dashboard",
+    "Progress",
+    "Follow and Subscribe"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pphwqc2sxazffewmwt-sm-cef0d178.webp",
    "position": 74,
-   "caption": "Empty state illustration on the followers tab indicating no followers yet."
+   "caption": "Empty state illustration on the followers tab indicating no followers yet.",
+   "types": [
+    "Empty State",
+    "Followers and Following"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp3cmp47gccynjfy5y-sm-bddb82a6.webp",
    "position": 75,
-   "caption": "Followers list showing user profiles with individual follow buttons."
+   "caption": "Followers list showing user profiles with individual follow buttons.",
+   "types": [
+    "Followers and Following"
+   ],
+   "elements": [
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pppc1vrz2ershznj8y-sm-3f26d037.webp",
    "position": 76,
-   "caption": "Action sheet with options to share, report, or block displayed over a user profile."
+   "caption": "Action sheet with options to share, report, or block displayed over a user profile.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppskaw8kzkpjddftjn-sm-090e4707.webp",
    "position": 77,
-   "caption": "Confirmation dialog explaining the consequences of blocking a user before confirming."
+   "caption": "Confirmation dialog explaining the consequences of blocking a user before confirming.",
+   "types": [
+    "Confirmation",
+    "Ban and Block"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppq6pxyva41dw4pb3h-sm-76dbd6b6.webp",
    "position": 78,
-   "caption": "Toast message displayed at the top confirming the user has been blocked."
+   "caption": "Toast message displayed at the top confirming the user has been blocked.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppmr558cgvttdp038m-sm-57ec0ff3.webp",
    "position": 79,
-   "caption": "List of recent notifications showing new followers, post likes, and bookshelf additions."
+   "caption": "List of recent notifications showing new followers, post likes, and bookshelf additions.",
+   "types": [
+    "Notifications",
+    "Date and Time"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppwdrnqxgj1vj9cs9d-sm-94ba5ab2.webp",
    "position": 80,
-   "caption": "Direct messages inbox with a recent conversation thread and a floating action button to compose."
+   "caption": "Direct messages inbox with a recent conversation thread and a floating action button to compose.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppdaeknp5g5w8e9q7z-sm-aee98447.webp",
    "position": 81,
-   "caption": "New message modal with a recipient search bar and suggested user list."
+   "caption": "New message modal with a recipient search bar and suggested user list.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pphasxvsregxcdqbme-sm-da382d45.webp",
    "position": 82,
-   "caption": "New message screen showing a selected contact in the recipient field."
+   "caption": "New message screen showing a selected contact in the recipient field.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppsv0009wenp8mxg09-sm-61801a2f.webp",
    "position": 83,
-   "caption": "Empty direct message thread with an illustration prompting the user to send the first message."
+   "caption": "Empty direct message thread with an illustration prompting the user to send the first message.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppnaf0a4j7ve3mn0kn-sm-3ffe8187.webp",
    "position": 84,
-   "caption": "Chat conversation screen with active keyboard typing a text message."
+   "caption": "Chat conversation screen with active keyboard typing a text message.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp0yjqe6r9vnxp8h6r-sm-89d35746.webp",
    "position": 85,
-   "caption": "Photo library picker displaying a grid of images to select for attachment."
+   "caption": "Photo library picker displaying a grid of images to select for attachment.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp57my0h93vb62c1ds-sm-cd9878ea.webp",
    "position": 86,
-   "caption": "Chat composer with draft text, an attached photo preview, and open keyboard."
+   "caption": "Chat composer with draft text, an attached photo preview, and open keyboard.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppkaabxv9kk7rp58ch-sm-e742a75a.webp",
    "position": 87,
-   "caption": "Chat thread displaying a sent message with an attached photo and reaction prompt."
+   "caption": "Chat thread displaying a sent message with an attached photo and reaction prompt.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppdtpgd3cbmn66j3k2-sm-3e6ceb5e.webp",
    "position": 88,
-   "caption": "Chat view with an open bottom sheet displaying options to view members or delete the chat."
+   "caption": "Chat view with an open bottom sheet displaying options to view members or delete the chat.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp9ws1ah7g5hsxjb61-sm-c36df314.webp",
    "position": 89,
-   "caption": "Empty messages screen with an illustration and prompt to message friends or start a group chat."
+   "caption": "Empty messages screen with an illustration and prompt to message friends or start a group chat.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppv2f1f9638jpgfmc6-sm-ec7ee516.webp",
    "position": 90,
-   "caption": "Book review post on a feed with an open bottom sheet showing report and mute options."
+   "caption": "Book review post on a feed with an open bottom sheet showing report and mute options.",
+   "types": [
+    "Action Option",
+    "Social Feed"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppsja5tdb6j2hq2nrj-sm-3438e62b.webp",
    "position": 91,
-   "caption": "Confirmation dialog overlay asking to confirm muting activity about a specific book."
+   "caption": "Confirmation dialog overlay asking to confirm muting activity about a specific book.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppajwebbrf5rskead0-sm-a8af97d0.webp",
    "position": 92,
-   "caption": "Home feed displaying a dark toast banner at the top confirming the book was muted."
+   "caption": "Home feed displaying a dark toast banner at the top confirming the book was muted.",
+   "types": [
+    "Acknowledgement and Success",
+    "Home",
+    "Social Feed"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp0c9b4x49rp0sv04v-sm-3b44ce76.webp",
    "position": 93,
-   "caption": "Clubs discovery tab with category chips and club suggestion cards showing member counts."
+   "caption": "Clubs discovery tab with category chips and club suggestion cards showing member counts.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Tab",
+    "Card",
+    "Chip",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppcfz1tzdg3002qggy-sm-6791bd56.webp",
    "position": 94,
-   "caption": "Club recommendations carousel showcasing book clubs with cover photos and post activity."
+   "caption": "Club recommendations carousel showcasing book clubs with cover photos and post activity.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp0fbs277gv0qtafh5-sm-aa80da1c.webp",
    "position": 95,
-   "caption": "Genre-specific book club cards and quick-navigation tiles to browse by genre or book."
+   "caption": "Genre-specific book club cards and quick-navigation tiles to browse by genre or book.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp0qs9xknntcjsq0te-sm-94160a61.webp",
    "position": 96,
-   "caption": "Book club creation form with cover image upload, color swatches, and club detail inputs."
+   "caption": "Book club creation form with cover image upload, color swatches, and club detail inputs.",
+   "types": [],
+   "elements": [
+    "Color Picker",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp5d28spnk166qn09w-sm-540f2a72.webp",
    "position": 97,
-   "caption": "Club creation form with an open bottom sheet offering an option to add a cover image."
+   "caption": "Club creation form with an open bottom sheet offering an option to add a cover image.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pprkz2bpk5rcmhcdsc-sm-de3e5f90.webp",
    "position": 98,
-   "caption": "Club setup page showing a chosen masthead photo, color theme selector, and detail fields."
+   "caption": "Club setup page showing a chosen masthead photo, color theme selector, and detail fields.",
+   "types": [],
+   "elements": [
+    "Color Picker"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp5nfp1sma4ysk66pr-sm-680913a1.webp",
    "position": 99,
-   "caption": "Text input sheet with character count and an on-screen keyboard to edit the club name."
+   "caption": "Text input sheet with character count and an on-screen keyboard to edit the club name.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppfw45v0msabteqr4s-sm-93113201.webp",
    "position": 100,
-   "caption": "Club name input filled in with text, character count counter, and an active Done button."
+   "caption": "Club name input filled in with text, character count counter, and an active Done button.",
+   "types": [
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp96v34hrebfz8q7g5-sm-cce5d86c.webp",
    "position": 101,
-   "caption": "Club details screen with filled name, description, privacy toggle switch, and a continue button."
+   "caption": "Club details screen with filled name, description, privacy toggle switch, and a continue button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp1z1jx8gy153n90dg-sm-f17f446b.webp",
    "position": 102,
-   "caption": "Bottom sheet listing book genres with unchecked checkboxes, clear all, and apply buttons."
+   "caption": "Bottom sheet listing book genres with unchecked checkboxes, clear all, and apply buttons.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pphw6ae7wem7tx3g1w-sm-dba985b2.webp",
    "position": 103,
-   "caption": "Genre selection bottom sheet showing selected checkboxes and an active Apply button."
+   "caption": "Genre selection bottom sheet showing selected checkboxes and an active Apply button.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppyrcvbg3ex5fbbtt4-sm-e0577f98.webp",
    "position": 104,
-   "caption": "Club creation form with color theme options, text details, genre, language, and privacy settings."
+   "caption": "Club creation form with color theme options, text details, genre, language, and privacy settings.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp4svwbkddg52efej3-sm-6d493de0.webp",
    "position": 105,
-   "caption": "Confirmation dialog explaining the rules and visibility of making a club public."
+   "caption": "Confirmation dialog explaining the rules and visibility of making a club public.",
+   "types": [
+    "Action Option",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp3mysznwxsk6s45qa-sm-9d6a6938.webp",
    "position": 106,
-   "caption": "Club creation form with details filled in and the public club toggle enabled."
+   "caption": "Club creation form with details filled in and the public club toggle enabled.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppyar6r4xvf2570bck-sm-ff73f00c.webp",
    "position": 107,
-   "caption": "Loading screen with an abstract illustration indicating that the new club is being built."
+   "caption": "Loading screen with an abstract illustration indicating that the new club is being built.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppx4b6nnfsjr7vmpaa-sm-d3641f7e.webp",
    "position": 108,
-   "caption": "Invite members screen with a shareable club link and multiple moderator information."
+   "caption": "Invite members screen with a shareable club link and multiple moderator information.",
+   "types": [
+    "Invite and Refer Friends",
+    "Share"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppx189g3hrcc8hqvh9-sm-156d86d7.webp",
    "position": 109,
-   "caption": "Notification permission prompt modal asking the user to stay updated on club threads."
+   "caption": "Notification permission prompt modal asking the user to stay updated on club threads.",
+   "types": [
+    "Permission",
+    "Notifications"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppq7c9vhs5fhazw6tg-sm-999a0c34.webp",
    "position": 110,
-   "caption": "Book club profile page showing the name, description, moderator, and discussion section."
+   "caption": "Book club profile page showing the name, description, moderator, and discussion section.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppzc8eetzk1q1q3seh-sm-ca98e6af.webp",
    "position": 111,
-   "caption": "Category selection list for a new club, offering Books and TV Shows."
+   "caption": "Category selection list for a new club, offering Books and TV Shows.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppvmkbvz6q1ymbp7rz-sm-16cc2b28.webp",
    "position": 112,
-   "caption": "Search screen for books with an active search bar, onscreen keyboard, and book cover grid."
+   "caption": "Search screen for books with an active search bar, onscreen keyboard, and book cover grid.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppbzkysvyqgjymca30-sm-d4dfb2dd.webp",
    "position": 113,
-   "caption": "Book details page showing cover art, rating, Add to Club button, and synopsis tabs."
+   "caption": "Book details page showing cover art, rating, Add to Club button, and synopsis tabs.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppbgkkw8bqn9benmw0-sm-638d3f1e.webp",
    "position": 114,
-   "caption": "Confirmation dialog asking to add the selected book to the club."
+   "caption": "Confirmation dialog asking to add the selected book to the club.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppn01avamm5hp8p84k-sm-b8bfb9e2.webp",
    "position": 115,
-   "caption": "Book details screen with a top notification toast confirming a successful update."
+   "caption": "Book details screen with a top notification toast confirming a successful update.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp8bj4a24374f97nv6-sm-0e3fde8f.webp",
    "position": 116,
-   "caption": "Dialog prompting to make an announcement to club members about the next book."
+   "caption": "Dialog prompting to make an announcement to club members about the next book.",
+   "types": [
+    "Action Option",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppzy229gd41avb1ky7-sm-1c701e3d.webp",
    "position": 117,
-   "caption": "Book club dashboard showing the club name, description, currently reading book, and lobby chat."
+   "caption": "Book club dashboard showing the club name, description, currently reading book, and lobby chat.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp44hn4s809zq2b54s-sm-7ff84aef.webp",
    "position": 118,
-   "caption": "Search clubs page with a search text bar and an illustration prompting club discovery."
+   "caption": "Search clubs page with a search text bar and an illustration prompting club discovery.",
+   "types": [
+    "Empty State",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppa89wxsbhhy783f1a-sm-8540eedd.webp",
    "position": 119,
-   "caption": "Search results page displaying a grid of book club cards matching a search query."
+   "caption": "Search results page displaying a grid of book club cards matching a search query.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp3cczdknyb2tfwfe8-sm-d4f46e31.webp",
    "position": 120,
-   "caption": "Empty state for joined clubs featuring an illustration, descriptive copy, and a create button."
+   "caption": "Empty state for joined clubs featuring an illustration, descriptive copy, and a create button.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp6xzq3k6bwvq5fp32-sm-0b5bcb7e.webp",
    "position": 121,
-   "caption": "List of joined book clubs showing club cards, recent activity, and a create club button."
+   "caption": "List of joined book clubs showing club cards, recent activity, and a create club button.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppjz5p0ea0jhk19yag-sm-7b679d5e.webp",
    "position": 122,
-   "caption": "Fiction genres filter sheet with checkboxes for selecting club categories."
+   "caption": "Fiction genres filter sheet with checkboxes for selecting club categories.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppt9av5fc67crckxbf-sm-03c6d597.webp",
    "position": 123,
-   "caption": "Fiction genres filter sheet with multiple items checked and an active Apply button."
+   "caption": "Fiction genres filter sheet with multiple items checked and an active Apply button.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppj6b1hmcxcfqf3dmt-sm-533110c0.webp",
    "position": 124,
-   "caption": "Clubs directory featuring a grid of club cards and category filter chips."
+   "caption": "Clubs directory featuring a grid of club cards and category filter chips.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppyc061mf9b2mrrr48-sm-b9860e94.webp",
    "position": 125,
-   "caption": "Clubs discovery feed showing horizontal filter chips for genres, languages, and sort."
+   "caption": "Clubs discovery feed showing horizontal filter chips for genres, languages, and sort.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pphwzgm1zd9mv9akrd-sm-88922e27.webp",
    "position": 126,
-   "caption": "Sort by bottom sheet with radio button options over a dimmed clubs feed."
+   "caption": "Sort by bottom sheet with radio button options over a dimmed clubs feed.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp4xwvjkvm8tt6swk3-sm-017d737d.webp",
    "position": 127,
-   "caption": "Clubs discovery screen with reordered club cards according to applied sort settings."
+   "caption": "Clubs discovery screen with reordered club cards according to applied sort settings.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp0j0pyvdfbgbg6f8d-sm-0ca5ff16.webp",
    "position": 128,
-   "caption": "Book club overview with header artwork, moderator details, currently reading book, and tabs."
+   "caption": "Book club overview with header artwork, moderator details, currently reading book, and tabs.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": [
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppsxqz1jmpv4jg5waa-sm-a4d01726.webp",
    "position": 129,
-   "caption": "Discussion tab in a book club showing club lobby, kickoff, and chapter discussion topics."
+   "caption": "Discussion tab in a book club showing club lobby, kickoff, and chapter discussion topics.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp2mtpb3f795ad1917-sm-1973f7b9.webp",
    "position": 130,
-   "caption": "List of chapter discussion threads with post counts and read buttons for each chapter."
+   "caption": "List of chapter discussion threads with post counts and read buttons for each chapter.",
+   "types": [],
+   "elements": [
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppgrzy956abvmfg8qs-sm-4d9aa169.webp",
    "position": 131,
-   "caption": "Book club schedule displaying reading milestones with target dates on a timeline."
+   "caption": "Book club schedule displaying reading milestones with target dates on a timeline.",
+   "types": [
+    "Progress",
+    "Date and Time"
+   ],
+   "elements": [
+    "Badge",
+    "Card",
+    "Progress Indicator",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pprxhs4ck8rvjhkezd-sm-d05587a9.webp",
    "position": 132,
-   "caption": "Club resources tab displaying a link to chapter discussion prompts."
+   "caption": "Club resources tab displaying a link to chapter discussion prompts.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppwr4hpfjqakatv890-sm-8109ed00.webp",
    "position": 133,
-   "caption": "Club screen with a success toast notification confirming the user has joined the club."
+   "caption": "Club screen with a success toast notification confirming the user has joined the club.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppxf6eh07r87gyhxjp-sm-5a263206.webp",
    "position": 134,
-   "caption": "Book club detail view for a member showing currently reading book and access to ebook."
+   "caption": "Book club detail view for a member showing currently reading book and access to ebook.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppevn014g3emkyngqk-sm-65be4bff.webp",
    "position": 135,
-   "caption": "Invite friends modal with search bar, suggested users list, and sharing options at the bottom."
+   "caption": "Invite friends modal with search bar, suggested users list, and sharing options at the bottom.",
+   "types": [
+    "Invite and Refer Friends",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppd9xwr75qw0mvytcv-sm-11d8895b.webp",
    "position": 136,
-   "caption": "Invite friends modal with one contact selected from the suggested list."
+   "caption": "Invite friends modal with one contact selected from the suggested list.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Invite Teammates",
+    "Invite and Refer Friends",
+    "Select"
+   ],
+   "elements": [
+    "Button",
+    "Checkbox",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppkwgt8jfnzvm5pnpv-sm-4794d8f9.webp",
    "position": 137,
-   "caption": "Direct message thread with an empty state prompt and a pasted club link in the message input field."
+   "caption": "Direct message thread with an empty state prompt and a pasted club link in the message input field.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppapst2ex26v67s156-sm-d279dfbd.webp",
    "position": 138,
-   "caption": "Direct message conversation displaying a rich link preview card for a shared club."
+   "caption": "Direct message conversation displaying a rich link preview card for a shared club.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp7fcrwz72y07e579z-sm-1696bd02.webp",
    "position": 139,
-   "caption": "Club settings screen showing notification toggles and a leave club button."
+   "caption": "Club settings screen showing notification toggles and a leave club button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppk9dq7b7nex3jy2ct-sm-ebd5b579.webp",
    "position": 140,
-   "caption": "Confirmation dialog prompting the user to confirm leaving a club."
+   "caption": "Confirmation dialog prompting the user to confirm leaving a club.",
+   "types": [
+    "Action Option",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppasyhz19cjszebb2q-sm-076f6757.webp",
    "position": 141,
-   "caption": "Clubs discovery tab featuring curated categories and recommended book clubs."
+   "caption": "Clubs discovery tab featuring curated categories and recommended book clubs.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppt7x9y1fbzs0v94w1-sm-d570594a.webp",
    "position": 142,
-   "caption": "Grid of past book discussions with cover art cards."
+   "caption": "Grid of past book discussions with cover art cards.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppannx1nxzmj98cf0k-sm-96921169.webp",
    "position": 143,
-   "caption": "Book download progress screen displaying a centered loading spinner."
+   "caption": "Book download progress screen displaying a centered loading spinner.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp8pzvcyre3wz7885a-sm-90058704.webp",
    "position": 144,
-   "caption": "Opening title page of an ebook showing the book title and author."
+   "caption": "Opening title page of an ebook showing the book title and author.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppjaxwjjdjk3f5x775-sm-c0bfdc20.webp",
    "position": 145,
-   "caption": "Club discussion room feed displaying member messages, replies, and an input composer."
+   "caption": "Club discussion room feed displaying member messages, replies, and an input composer.",
+   "types": [],
+   "elements": [
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppdhs9fw4d9dq7bxqp-sm-c5adf449.webp",
    "position": 146,
-   "caption": "Feature info popup explaining rating and review tools in the book club."
+   "caption": "Feature info popup explaining rating and review tools in the book club.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppgfg56rhrpjep056s-sm-7dde7f1b.webp",
    "position": 147,
-   "caption": "Feature info popup highlighting chat tools available for club readers."
+   "caption": "Feature info popup highlighting chat tools available for club readers.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp00znynkcrc8ft46c-sm-0ba0e598.webp",
    "position": 148,
-   "caption": "Club discussion room with an open emoji reaction menu over a selected message."
+   "caption": "Club discussion room with an open emoji reaction menu over a selected message.",
+   "types": [
+    "Action Option",
+    "Like and Upvote"
+   ],
+   "elements": [
+    "Tooltip",
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp45bmy1g51tb1sxzs-sm-11d25675.webp",
    "position": 149,
-   "caption": "Club discussion feed showing an emoji reaction count applied to a message."
+   "caption": "Club discussion feed showing an emoji reaction count applied to a message.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppphb0yake2fpbk2p9-sm-5b407737.webp",
    "position": 150,
-   "caption": "Discussion thread in a book club with an open virtual keyboard."
+   "caption": "Discussion thread in a book club with an open virtual keyboard.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppnsvq01146943cf81-sm-25b75571.webp",
    "position": 151,
-   "caption": "Typing a message in a club discussion thread with an active send button."
+   "caption": "Typing a message in a club discussion thread with an active send button.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppy1qre2v9ahpcchjy-sm-eac94db3.webp",
    "position": 152,
-   "caption": "Discussion thread showing a newly posted comment."
+   "caption": "Discussion thread showing a newly posted comment.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppwwvsmdy1m3gzryr8-sm-aaebdf2c.webp",
    "position": 153,
-   "caption": "Action sheet with an option to remove a posted comment."
+   "caption": "Action sheet with an option to remove a posted comment.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp9m2ja1gmvvc8kq0g-sm-b218f4b4.webp",
    "position": 154,
-   "caption": "Confirmation dialog asking to permanently remove a comment."
+   "caption": "Confirmation dialog asking to permanently remove a comment.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppcdn9vbckahs9zcxc-sm-69f87036.webp",
    "position": 155,
-   "caption": "Discussion thread after successfully removing the comment."
+   "caption": "Discussion thread after successfully removing the comment.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppf7mr4x2zd5tgr61y-sm-ab1ff660.webp",
    "position": 156,
-   "caption": "Ebook reader screen showing book text with annotations and reading progress."
+   "caption": "Ebook reader screen showing book text with annotations and reading progress.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp64kvpfwqm8svybcv-sm-c56dfd68.webp",
    "position": 157,
-   "caption": "Ebook reader interface with top menu controls for display, contents, and notes."
+   "caption": "Ebook reader interface with top menu controls for display, contents, and notes.",
+   "types": [],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppsn402p083tqa13sf-sm-1d9a3867.webp",
    "position": 158,
-   "caption": "Reading mode selection sheet with options to read alone or with a book club."
+   "caption": "Reading mode selection sheet with options to read alone or with a book club.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppca8m011n164w68tx-sm-82223be9.webp",
    "position": 159,
-   "caption": "Reading mode selection sheet with solo reading selected via radio button."
+   "caption": "Reading mode selection sheet with solo reading selected via radio button.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp8gv9vbpeystdctvy-sm-943d5bcb.webp",
    "position": 160,
-   "caption": "Ebook reader screen displaying chapter text and an overlay navigation menu."
+   "caption": "Ebook reader screen displaying chapter text and an overlay navigation menu.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppyvngjmd04yq6ej0y-sm-7e492719.webp",
    "position": 161,
-   "caption": "Ebook display settings bottom sheet with theme, font, size slider, and reading toggles."
+   "caption": "Ebook display settings bottom sheet with theme, font, size slider, and reading toggles.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp5p49d3e308y48m9v-sm-bf56f1b7.webp",
    "position": 162,
-   "caption": "Dark-themed display settings bottom sheet for an ebook reader with font and layout options."
+   "caption": "Dark-themed display settings bottom sheet for an ebook reader with font and layout options.",
+   "types": [
+    "Settings and Preferences",
+    "Dark Mode"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp95a2ct4cn5cqz31b-sm-d9604fc0.webp",
    "position": 163,
-   "caption": "Ebook display settings bottom sheet with Raleway font selected."
+   "caption": "Ebook display settings bottom sheet with Raleway font selected.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppg41n5ddj5js3aby4-sm-3ac3f800.webp",
    "position": 164,
-   "caption": "Ebook reader settings sheet showing vertical scrolling toggle enabled."
+   "caption": "Ebook reader settings sheet showing vertical scrolling toggle enabled.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppehn2j0swpznevtkw-sm-adba407c.webp",
    "position": 165,
-   "caption": "Full-screen ebook reader view showing chapter text and remaining page count."
+   "caption": "Full-screen ebook reader view showing chapter text and remaining page count.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp23ja5tvc70h2qyeq-sm-0a957d0c.webp",
    "position": 166,
-   "caption": "Ebook table of contents displaying chapters in a list with navigation tabs at the top."
+   "caption": "Ebook table of contents displaying chapters in a list with navigation tabs at the top.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pprnsgcfbf526p6dnm-sm-6d4f51a6.webp",
    "position": 167,
-   "caption": "Empty state for ebook highlights explaining how to save and share passages."
+   "caption": "Empty state for ebook highlights explaining how to save and share passages.",
+   "types": [
+    "Empty State",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppah0stf8vj8bp6evv-sm-9f24b800.webp",
    "position": 168,
-   "caption": "List of saved highlights from an ebook with bottom action buttons."
+   "caption": "List of saved highlights from an ebook with bottom action buttons.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp6d9ssgpxr85v691v-sm-9d128d78.webp",
    "position": 169,
-   "caption": "List of personal notes and book passages with bottom action buttons."
+   "caption": "List of personal notes and book passages with bottom action buttons.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppe3x2ahgt2n17jb1m-sm-80d89015.webp",
    "position": 170,
-   "caption": "List of colored bookmark tabs marking specific passages in an ebook."
+   "caption": "List of colored bookmark tabs marking specific passages in an ebook.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp718ec9gjhn5fjbv8-sm-d33c3238.webp",
    "position": 171,
-   "caption": "Bottom sheet showing highlight details and an option to add a comment on an ebook page."
+   "caption": "Bottom sheet showing highlight details and an option to add a comment on an ebook page.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppc0cxjvqr4fs0c92h-sm-5b4291ba.webp",
    "position": 172,
-   "caption": "Comment composer with an open virtual keyboard replying to a book highlight."
+   "caption": "Comment composer with an open virtual keyboard replying to a book highlight.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppmycn1v8aeyah093w-sm-9ef63c97.webp",
    "position": 173,
-   "caption": "Comment input view with typed text ready to send over a highlighted quote."
+   "caption": "Comment input view with typed text ready to send over a highlighted quote.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp8tt2n8byg6rrgj6d-sm-06f7d8ff.webp",
    "position": 174,
-   "caption": "Discussion thread displaying a book highlight and posted user replies."
+   "caption": "Discussion thread displaying a book highlight and posted user replies.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppn5z8ykgbc4vba2zx-sm-4ad1c591.webp",
    "position": 175,
-   "caption": "Ebook reading page with selected text and a floating contextual menu."
+   "caption": "Ebook reading page with selected text and a floating contextual menu.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppaattswjp7zjm5hzj-sm-0f3b6cf9.webp",
    "position": 176,
-   "caption": "Selected ebook text showing extended context actions including note and share."
+   "caption": "Selected ebook text showing extended context actions including note and share.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppt4ygv8mjvjm7n5sz-sm-d79063a6.webp",
    "position": 177,
-   "caption": "Emoji reaction picker popup floating above highlighted text in an ebook."
+   "caption": "Emoji reaction picker popup floating above highlighted text in an ebook.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppp5pw1mvth2j119nh-sm-c14aca49.webp",
    "position": 178,
-   "caption": "Ebook chapter page with an inline emoji reaction badge displayed in the margin."
+   "caption": "Ebook chapter page with an inline emoji reaction badge displayed in the margin.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp912wmrpe93a9tthz-sm-fbe18cc8.webp",
    "position": 179,
-   "caption": "E-reader page with selected text and a floating annotation menu of colored tab options."
+   "caption": "E-reader page with selected text and a floating annotation menu of colored tab options.",
+   "types": [
+    "Draw and Annotate"
+   ],
+   "elements": [
+    "Color Picker",
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp8gc7f03h66kxqps8-sm-c68420ea.webp",
    "position": 180,
-   "caption": "E-reader page showing a colored tab marker saved in the right margin alongside text."
+   "caption": "E-reader page showing a colored tab marker saved in the right margin alongside text.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppxv18xc72pnk90gwb-sm-515fbb17.webp",
    "position": 181,
-   "caption": "E-reader page displaying a passage highlighted in yellow."
+   "caption": "E-reader page displaying a passage highlighted in yellow.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppqbgkrbat79hj9ee9-sm-c08b2146.webp",
    "position": 182,
-   "caption": "E-reader view with a floating highlight action menu above an open commenter bottom sheet."
+   "caption": "E-reader view with a floating highlight action menu above an open commenter bottom sheet.",
+   "types": [
+    "Action Option",
+    "Draw and Annotate"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp8atd4zg7rhpv2n5v-sm-0f2210b1.webp",
    "position": 183,
-   "caption": "E-reader view showing a color selection menu to change a highlight color."
+   "caption": "E-reader view showing a color selection menu to change a highlight color.",
+   "types": [
+    "Action Option",
+    "Draw and Annotate"
+   ],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppzmjxq1rfpjrv7hn2-sm-5f153f46.webp",
    "position": 184,
-   "caption": "E-reader page displaying a passage updated with a green highlight."
+   "caption": "E-reader page displaying a passage updated with a green highlight.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppmay9t3j741c2c39v-sm-c73d87ae.webp",
    "position": 185,
-   "caption": "Text note creation sheet with selected book excerpt and on-screen keyboard."
+   "caption": "Text note creation sheet with selected book excerpt and on-screen keyboard.",
+   "types": [
+    "Draw and Annotate"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp9eqevx149apw3htz-sm-25973f22.webp",
    "position": 186,
-   "caption": "Text field with a typed note for a book excerpt and on-screen keyboard."
+   "caption": "Text field with a typed note for a book excerpt and on-screen keyboard.",
+   "types": [
+    "Draw and Annotate"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppg16qpwkpdvygpf2m-sm-1eec2926.webp",
    "position": 187,
-   "caption": "E-reader view displaying a book chapter with underlined text and page count."
+   "caption": "E-reader view displaying a book chapter with underlined text and page count.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppb5x73qk02jkdgg4h-sm-8feb4c8b.webp",
    "position": 188,
-   "caption": "Dictionary modal defining a selected word with thesaurus entry and external search options."
+   "caption": "Dictionary modal defining a selected word with thesaurus entry and external search options.",
+   "types": [
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppq0xwws5s1sxd2ene-sm-0002f57f.webp",
    "position": 189,
-   "caption": "Club discussion prompts document with chapter questions for a book."
+   "caption": "Club discussion prompts document with chapter questions for a book.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp88sk17bdr2v439yh-sm-9d549663.webp",
    "position": 190,
-   "caption": "Book discovery feed featuring a search bar, AI assistant prompt, and promotional cards."
+   "caption": "Book discovery feed featuring a search bar, AI assistant prompt, and promotional cards.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppbjd3r1zx9w4hh3pr-sm-a7ff6ee2.webp",
    "position": 191,
-   "caption": "Explore feed highlighting an ebook giveaway club entry and new release books."
+   "caption": "Explore feed highlighting an ebook giveaway club entry and new release books.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp9zwx04vj9w37qx01-sm-194c2fd9.webp",
    "position": 192,
-   "caption": "Book exploration page showcasing new releases and a Black Romance curated collection."
+   "caption": "Book exploration page showcasing new releases and a Black Romance curated collection.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp3mhnz7y2jn5rpbph-sm-96dc622d.webp",
    "position": 193,
-   "caption": "Explore feed featuring a mood quiz recommendation card and popular genre categories."
+   "caption": "Explore feed featuring a mood quiz recommendation card and popular genre categories.",
+   "types": [
+    "Browse and Discover",
+    "Quiz"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppfs6qk170rxk85310-sm-23904ef2.webp",
    "position": 194,
-   "caption": "Explore feed showing genre category tiles and an introduction to reading list recommendations."
+   "caption": "Explore feed showing genre category tiles and an introduction to reading list recommendations.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppqqg4mp6e9pwjwgp2-sm-ca54e747.webp",
    "position": 195,
-   "caption": "Book recommendation card stack with quick actions to skip, mark want to read, or mark finished."
+   "caption": "Book recommendation card stack with quick actions to skip, mark want to read, or mark finished.",
+   "types": [
+    "Feature Info",
+    "Suggestions and Similar Items",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppcqzayejpazwa8z3w-sm-4a0ccf74.webp",
    "position": 196,
-   "caption": "Curated book feed showcasing books with active community discussions and shared annotations."
+   "caption": "Curated book feed showcasing books with active community discussions and shared annotations.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppd6r56tcvrbxtxe6t-sm-138cc588.webp",
    "position": 197,
-   "caption": "Book search screen with a search bar, promotional banner, and grid of featured book covers."
+   "caption": "Book search screen with a search bar, promotional banner, and grid of featured book covers.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppfttj4mqrw5dfdetx-sm-df87f489.webp",
    "position": 198,
-   "caption": "Search results list displaying Haruki Murakami books with cover thumbnails and titles."
+   "caption": "Search results list displaying Haruki Murakami books with cover thumbnails and titles.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppaxdb7kd1bmhjbd57-sm-9fca523d.webp",
    "position": 199,
-   "caption": "Book details page showing cover artwork, rating, category chips, action buttons, and synopsis."
+   "caption": "Book details page showing cover artwork, rating, category chips, action buttons, and synopsis.",
+   "types": [
+    "Pricing"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppw1283e44bnkx88qe-sm-1dc03b42.webp",
    "position": 200,
-   "caption": "Book overview page with ratings tags, spoiler warnings, metadata, and a grid of related books by the author."
+   "caption": "Book overview page with ratings tags, spoiler warnings, metadata, and a grid of related books by the author.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppj9fmn70n45pbs6j5-sm-070dffd1.webp",
    "position": 201,
-   "caption": "Book ratings breakdown with score distribution, emotional reaction chips, and character descriptors."
+   "caption": "Book ratings breakdown with score distribution, emotional reaction chips, and character descriptors.",
+   "types": [],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp2zey9zka2kysaxg1-sm-b95d8022.webp",
    "position": 202,
-   "caption": "Feed of user book reviews with star ratings, text feedback, tag chips, and like and comment counts."
+   "caption": "Feed of user book reviews with star ratings, text feedback, tag chips, and like and comment counts.",
+   "types": [
+    "Social Feed"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppeckbggycc42ayrg9-sm-375882fc.webp",
    "position": 203,
-   "caption": "Community posts feed for a book showing an image post, user caption, and action buttons."
+   "caption": "Community posts feed for a book showing an image post, user caption, and action buttons.",
+   "types": [
+    "Social Feed"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppe9ef6xnym836kebr-sm-6f0f8197.webp",
    "position": 204,
-   "caption": "Grid of similar book recommendations showing book cover art."
+   "caption": "Grid of similar book recommendations showing book cover art.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppr9wq14d23j4b0sm3-sm-2c8d00ed.webp",
    "position": 205,
-   "caption": "List of book club cards reading a selected title, with member count, activity, and a create button."
+   "caption": "List of book club cards reading a selected title, with member count, activity, and a create button.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp620v5a71b72gfwr3-sm-7742344d.webp",
    "position": 206,
-   "caption": "Book action sheet with options to add to library or share, overlaying the book details page."
+   "caption": "Book action sheet with options to add to library or share, overlaying the book details page.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp8m153ar7ax0qwmxh-sm-18b703d5.webp",
    "position": 207,
-   "caption": "Reading status selection screen with radio options and a button to create a custom list."
+   "caption": "Reading status selection screen with radio options and a button to create a custom list.",
+   "types": [
+    "Select",
+    "Set"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp4216mb1nza7trfq7-sm-e31efbc1.webp",
    "position": 208,
-   "caption": "Reading status options showing Currently Reading selected with a top Save button."
+   "caption": "Reading status options showing Currently Reading selected with a top Save button.",
+   "types": [
+    "Select",
+    "Set"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp84shhdctth174r2c-sm-38d6d901.webp",
    "position": 209,
-   "caption": "Book details view displaying cover, current reading status, sample button, and synopsis."
+   "caption": "Book details view displaying cover, current reading status, sample button, and synopsis.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppdjw8z7mxaz309syh-sm-7ce10c19.webp",
    "position": 210,
-   "caption": "Form to create a new list with fields for list name, description, and a privacy toggle."
+   "caption": "Form to create a new list with fields for list name, description, and a privacy toggle.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp9p941tygy7atbwfe-sm-ed362f71.webp",
    "position": 211,
-   "caption": "Form to create a new list with filled-in title and description fields."
+   "caption": "Form to create a new list with filled-in title and description fields.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pphghf52raw02y3gt6-sm-d85987da.webp",
    "position": 212,
-   "caption": "New list creation form with filled details and an enabled toggle to make the list private."
+   "caption": "New list creation form with filled details and an enabled toggle to make the list private.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppebpmaay21zczp6c7-sm-70e820cd.webp",
    "position": 213,
-   "caption": "Bottom sheet to set reading status and choose custom lists for a book."
+   "caption": "Bottom sheet to set reading status and choose custom lists for a book.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppwfcc05qjjtn83rh3-sm-68a8832d.webp",
    "position": 214,
-   "caption": "Book details page showing a toast notification that lists were updated."
+   "caption": "Book details page showing a toast notification that lists were updated.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppxv083tnnsexwxsqe-sm-246e1024.webp",
    "position": 215,
-   "caption": "Star rating prompt asking for an overall book score with an unselected five-star scale."
+   "caption": "Star rating prompt asking for an overall book score with an unselected five-star scale.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp04ypvgs3ecxa2p4v-sm-3fa470ad.webp",
    "position": 216,
-   "caption": "Overall rating screen displaying a selected score of 4.75 stars with an active Next button."
+   "caption": "Overall rating screen displaying a selected score of 4.75 stars with an active Next button.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppnr9w1bgztay32qgc-sm-dbf37f34.webp",
    "position": 217,
-   "caption": "Sentiment prompt with an empty placeholder and a horizontal slider to choose an emotion."
+   "caption": "Sentiment prompt with an empty placeholder and a horizontal slider to choose an emotion.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp4f6r8tf76qbe56yc-sm-d3dc2ba1.webp",
    "position": 218,
-   "caption": "Mood rating screen showing a joyful smiling emoji selected using a horizontal slider."
+   "caption": "Mood rating screen showing a joyful smiling emoji selected using a horizontal slider.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppzacpg7v9v8mzas5w-sm-e46f9317.webp",
    "position": 219,
-   "caption": "Book descriptor step with category tabs, unrated stars, and a cloud of descriptive tag chips."
+   "caption": "Book descriptor step with category tabs, unrated stars, and a cloud of descriptive tag chips.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppkvfj478b73wdmdwa-sm-eb1311e2.webp",
    "position": 220,
-   "caption": "Character evaluation screen with four stars rated and selected green descriptor chips."
+   "caption": "Character evaluation screen with four stars rated and selected green descriptor chips.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppcw95pfx5f418tx46-sm-cf251e65.webp",
    "position": 221,
-   "caption": "Empty text input screen prompting the user to share optional written thoughts on the book."
+   "caption": "Empty text input screen prompting the user to share optional written thoughts on the book.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppp5fty8qkvtsk2qs0-sm-dab9d41c.webp",
    "position": 222,
-   "caption": "Review entry screen with entered text, a spoiler warning chip, and an open iOS keyboard."
+   "caption": "Review entry screen with entered text, a spoiler warning chip, and an open iOS keyboard.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp96sddzcwsjhzvatg-sm-b7d345bf.webp",
    "position": 223,
-   "caption": "Book review input screen with a spoiler toggle and a publish button."
+   "caption": "Book review input screen with a spoiler toggle and a publish button.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pprspakf0fr4n7v564-sm-7f4b251d.webp",
    "position": 224,
-   "caption": "Confirmation dialog prompting to confirm publishing a review."
+   "caption": "Confirmation dialog prompting to confirm publishing a review.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp5rg9934dc0whaphh-sm-c89188d1.webp",
    "position": 225,
-   "caption": "Book details view with a toast confirmation indicating a review was shared."
+   "caption": "Book details view with a toast confirmation indicating a review was shared.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppjq1kjy66ragqv91a-sm-9a402917.webp",
    "position": 226,
-   "caption": "Bottom sheet listing retailer purchase options and affiliate links for a book."
+   "caption": "Bottom sheet listing retailer purchase options and affiliate links for a book.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp9j51djcb5hcwtafw-sm-6e3bf8db.webp",
    "position": 227,
-   "caption": "TV show discovery page featuring a search bar and curated show carousels."
+   "caption": "TV show discovery page featuring a search bar and curated show carousels.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp9tv5717f4cgd04z4-sm-fde7c5e3.webp",
    "position": 228,
-   "caption": "Category carousels for dystopian shows and classic sitcoms."
+   "caption": "Category carousels for dystopian shows and classic sitcoms.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppqhpwpqw0gsdt1ry4-sm-4f3df8d2.webp",
    "position": 229,
-   "caption": "TV show profile page with poster art, genres, watch buttons, and an overview."
+   "caption": "TV show profile page with poster art, genres, watch buttons, and an overview.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp4nkr2varvk77n3tc-sm-31b563b7.webp",
    "position": 230,
-   "caption": "Video player interface playing a show trailer with playback controls."
+   "caption": "Video player interface playing a show trailer with playback controls.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppyd7zamnbspw9qata-sm-27203d1b.webp",
    "position": 231,
-   "caption": "Modal instructions explaining how to enter an ebook giveaway by joining a club and commenting."
+   "caption": "Modal instructions explaining how to enter an ebook giveaway by joining a club and commenting.",
+   "types": [
+    "Feature Info",
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppmf014dzj1the39mz-sm-1c45d51f.webp",
    "position": 232,
-   "caption": "Club discussion kickoff room with community comments and a message input field."
+   "caption": "Club discussion kickoff room with community comments and a message input field.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppcfr257zmhczvnz06-sm-37f641c0.webp",
    "position": 233,
-   "caption": "Chat input field with keyboard open to post a message in the kickoff room."
+   "caption": "Chat input field with keyboard open to post a message in the kickoff room.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp946r8cynxxtff655-sm-ec3355cd.webp",
    "position": 234,
-   "caption": "Confirmation toast banner showing successful entry into the giveaway above the chat room."
+   "caption": "Confirmation toast banner showing successful entry into the giveaway above the chat room.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppjfgkv3c7a84x21ev-sm-9a70677e.webp",
    "position": 235,
-   "caption": "Book club overview page with giveaway book details, moderator profiles, and club tabs."
+   "caption": "Book club overview page with giveaway book details, moderator profiles, and club tabs.",
+   "types": [
+    "User / Group Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppjzdqec7vetj6tefj-sm-4da922e1.webp",
    "position": 236,
-   "caption": "Mood selection question with mood tag chips and a disabled Next button."
+   "caption": "Mood selection question with mood tag chips and a disabled Next button.",
+   "types": [
+    "Quiz",
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppf4es7bejehjmpvbk-sm-22b9fcb1.webp",
    "position": 237,
-   "caption": "Mood tags selected with an active Next button."
+   "caption": "Mood tags selected with an active Next button.",
+   "types": [
+    "Quiz",
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppcpcs4y4s5cvfej0b-sm-099f4f77.webp",
    "position": 238,
-   "caption": "Loading state searching for books that match the selected mood."
+   "caption": "Loading state searching for books that match the selected mood.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppm9a68nhakj5vqe36-sm-70c9411d.webp",
    "position": 239,
-   "caption": "Book recommendation card with interested and not interested rating buttons."
+   "caption": "Book recommendation card with interested and not interested rating buttons.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Quiz"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pphhcxny0bsq8h976r-sm-8ed6dda7.webp",
    "position": 240,
-   "caption": "Suggested book card with details and thumbs up or down reaction buttons."
+   "caption": "Suggested book card with details and thumbs up or down reaction buttons.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Quiz",
+    "Select"
+   ],
+   "elements": [
+    "Button",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp7md1khpdzkw8hc7h-sm-aeb4f870.webp",
    "position": 241,
-   "caption": "End of recommendation cards with an option to see more and a save button."
+   "caption": "End of recommendation cards with an option to see more and a save button.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Quiz"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppwhdpp0c9xm2640re-sm-33527779.webp",
    "position": 242,
-   "caption": "Library view displaying reading lists like Want to Read, Currently Reading, and Finished."
+   "caption": "Library view displaying reading lists like Want to Read, Currently Reading, and Finished.",
+   "types": [],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp8z9t6bkq4f8ztn0k-sm-29070ff1.webp",
    "position": 243,
-   "caption": "Library watch lists tab showing Want to Watch, Currently Watching, and Watched TV show collections."
+   "caption": "Library watch lists tab showing Want to Watch, Currently Watching, and Watched TV show collections.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppnk3nr5dw72wckcgd-sm-11565097.webp",
    "position": 244,
-   "caption": "Grid of saved ebooks showing sample book covers and reading progress percentages."
+   "caption": "Grid of saved ebooks showing sample book covers and reading progress percentages.",
+   "types": [
+    "Progress"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppykwz1ys3jm4gnprv-sm-6ad6975a.webp",
    "position": 245,
-   "caption": "Empty state for ebooks tab with an illustration of a person reading."
+   "caption": "Empty state for ebooks tab with an illustration of a person reading.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppdx16c8zcgnaamghp-sm-c50d31af.webp",
    "position": 246,
-   "caption": "Loading splash screen with a blue cartoon bird wearing glasses against a solid blue background."
+   "caption": "Loading splash screen with a blue cartoon bird wearing glasses against a solid blue background.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pphegtv26gvdgzc8b1-sm-4d1ff4b4.webp",
    "position": 247,
-   "caption": "Chat conversation screen with an AI curator introducing itself and showing starter prompt suggestions."
+   "caption": "Chat conversation screen with an AI curator introducing itself and showing starter prompt suggestions.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppbtw4azc6hmwxtxnr-sm-03cf4b05.webp",
    "position": 248,
-   "caption": "Chat screen with an animated bird mascot overlay showing in a bottom card while loading responses."
+   "caption": "Chat screen with an animated bird mascot overlay showing in a bottom card while loading responses.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppwvhwdv07xtmdf0xq-sm-eabebc7f.webp",
    "position": 249,
-   "caption": "AI chat results showing a horizontal carousel of recommended book cards with summaries and action buttons."
+   "caption": "AI chat results showing a horizontal carousel of recommended book cards with summaries and action buttons.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppm8np5ctx95q53q4m-sm-dd1a30be.webp",
    "position": 250,
-   "caption": "Chat view displaying carousel cards for book recommendations with title details and a Next button."
+   "caption": "Chat view displaying carousel cards for book recommendations with title details and a Next button.",
+   "types": [
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp1bgsx6y7h98pfw6p-sm-5e4e58cd.webp",
    "position": 251,
-   "caption": "Finished reading list showing book covers, authors, read dates, and filter controls."
+   "caption": "Finished reading list showing book covers, authors, read dates, and filter controls.",
+   "types": [
+    "Browse and Discover",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppj8yrnx86vn7c9zs9-sm-6427bda0.webp",
    "position": 252,
-   "caption": "Bottom sheet modal showing action options for a selected book including status, dates, and list management."
+   "caption": "Bottom sheet modal showing action options for a selected book including status, dates, and list management.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppe1vaywfkhxgj49m7-sm-dd4250ef.webp",
    "position": 253,
-   "caption": "Form to select a reading start date using date format pills and a wheel picker."
+   "caption": "Form to select a reading start date using date format pills and a wheel picker.",
+   "types": [
+    "Set",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppc9d6nswfsz4e5q4h-sm-c02c6a1e.webp",
    "position": 254,
-   "caption": "Form to set a finished date for a book with format toggles and a scroll wheel."
+   "caption": "Form to set a finished date for a book with format toggles and a scroll wheel.",
+   "types": [
+    "Set",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pph0jv3hkc79we327x-sm-e2128aff.webp",
    "position": 255,
-   "caption": "Finished book collection list with book covers, titles, reading dates, and an Add book button."
+   "caption": "Finished book collection list with book covers, titles, reading dates, and an Add book button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppwznrx4c2wvv24sc1-sm-2717a29c.webp",
    "position": 256,
-   "caption": "Finished books list displaying 6 items with filter options and a floating Add book button."
+   "caption": "Finished books list displaying 6 items with filter options and a floating Add book button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppwpc6jd5vfeshafas-sm-8b85f580.webp",
    "position": 257,
-   "caption": "User profile with a reading goal card, profile banner, and category tabs."
+   "caption": "User profile with a reading goal card, profile banner, and category tabs.",
+   "types": [
+    "My Account and Profile",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppaqw1kc1a9vxrv6z2-sm-d8af11a3.webp",
    "position": 258,
-   "caption": "Reading statistics overview featuring a goal summary card and monthly completed books log."
+   "caption": "Reading statistics overview featuring a goal summary card and monthly completed books log.",
+   "types": [
+    "Dashboard",
+    "Progress"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppmk8thtycmymknmvv-sm-0532b1a9.webp",
    "position": 259,
-   "caption": "Finished books progress chart and reading streak section with month selectors."
+   "caption": "Finished books progress chart and reading streak section with month selectors.",
+   "types": [
+    "Charts",
+    "Progress"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp83qdbbvkkd0whj9f-sm-8ea5d3a5.webp",
    "position": 260,
-   "caption": "Monthly calendar grid tracking daily reading activity and active streaks."
+   "caption": "Monthly calendar grid tracking daily reading activity and active streaks.",
+   "types": [
+    "Charts",
+    "Dashboard",
+    "Progress",
+    "Calendar"
+   ],
+   "elements": [
+    "Tab"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppwa5r50km51qa0750-sm-4f27d49c.webp",
    "position": 261,
-   "caption": "Reading analytics with a genre breakdown donut chart and rating distribution graph."
+   "caption": "Reading analytics with a genre breakdown donut chart and rating distribution graph.",
+   "types": [
+    "Charts",
+    "Progress"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppe3jt9bxr83ymz0vy-sm-0130c1d4.webp",
    "position": 262,
-   "caption": "Average rating chart and most read authors informational section."
+   "caption": "Average rating chart and most read authors informational section.",
+   "types": [
+    "Charts",
+    "Progress"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp9qgmm8ghgrx1g0t9-sm-4d8c554b.webp",
    "position": 263,
-   "caption": "Profile lists tab with reading status collections including Want to Read and Finished."
+   "caption": "Profile lists tab with reading status collections including Want to Read and Finished.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp0wpq0hq7bgekqfn6-sm-f22c29ac.webp",
    "position": 264,
-   "caption": "User profile clubs tab displaying joined book clubs in a two-column card grid."
+   "caption": "User profile clubs tab displaying joined book clubs in a two-column card grid.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppz1y1wzwamcxwbthk-sm-a3f88f20.webp",
    "position": 265,
-   "caption": "User profile reviews tab featuring book ratings and reviews in cards."
+   "caption": "User profile reviews tab featuring book ratings and reviews in cards.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppnpdjxz8t63br90r7-sm-012d68bd.webp",
    "position": 266,
-   "caption": "User profile posts tab showing a shared book quote card."
+   "caption": "User profile posts tab showing a shared book quote card.",
+   "types": [
+    "My Account and Profile",
+    "Social Feed"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pprpcy4swbsgdrstsz-sm-996058ac.webp",
    "position": 267,
-   "caption": "User profile likes tab displaying a feed of liked community posts."
+   "caption": "User profile likes tab displaying a feed of liked community posts.",
+   "types": [
+    "My Account and Profile",
+    "Social Feed"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppp71v9dbyx2s574yt-sm-804362b4.webp",
    "position": 268,
-   "caption": "Edit profile form with fields for display name, pronouns, bio, and social links."
+   "caption": "Edit profile form with fields for display name, pronouns, bio, and social links.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp8qjv9rdjnjg344xc-sm-c92c6fd2.webp",
    "position": 269,
-   "caption": "Photo cropping tool showing a portrait photo with crop overlay guidelines."
+   "caption": "Photo cropping tool showing a portrait photo with crop overlay guidelines.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppy0g9rbkkpxj8crwf-sm-9982e33d.webp",
    "position": 270,
-   "caption": "Edit profile screen showing an updated avatar photo and profile text input fields."
+   "caption": "Edit profile screen showing an updated avatar photo and profile text input fields.",
+   "types": [
+    "My Account and Profile",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppxsp1xezhgd750c37-sm-7aed9f02.webp",
    "position": 271,
-   "caption": "Edit profile form filled in with pronouns, bio, and social handles."
+   "caption": "Edit profile form filled in with pronouns, bio, and social handles.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp1vppr9qefcz4sxs0-sm-4f4783fe.webp",
    "position": 272,
-   "caption": "User profile screen with a toast notification confirming profile update."
+   "caption": "User profile screen with a toast notification confirming profile update.",
+   "types": [
+    "My Account and Profile",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp0txqrsfd2gd7r7wn-sm-1011312f.webp",
    "position": 273,
-   "caption": "User profile screen displaying avatar, bio, reading goal stats card, and tabs."
+   "caption": "User profile screen displaying avatar, bio, reading goal stats card, and tabs.",
+   "types": [
+    "My Account and Profile",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppm3ztaj8atxh4mkaz-sm-25d70edf.webp",
    "position": 274,
-   "caption": "Minimal loading state with a multi-colored spinning fan graphic centered on a plain white screen."
+   "caption": "Minimal loading state with a multi-colored spinning fan graphic centered on a plain white screen.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp8jf6tnpptfbj3r3m-sm-346f6911.webp",
    "position": 275,
-   "caption": "Book and TV show selection page with a search bar and a grid of book covers above a disabled submit button."
+   "caption": "Book and TV show selection page with a search bar and a grid of book covers above a disabled submit button.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppk7rdp8seywp6pxzg-sm-9d71b190.webp",
    "position": 276,
-   "caption": "Book selection screen with multiple books checked and an active create shelfie button at the bottom."
+   "caption": "Book selection screen with multiple books checked and an active create shelfie button at the bottom.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Checkbox",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppc2mrxv0gtahtzxh1-sm-a5d5e316.webp",
    "position": 277,
-   "caption": "Generated virtual bookshelf preview featuring curated books and decor, with download and customize buttons."
+   "caption": "Generated virtual bookshelf preview featuring curated books and decor, with download and customize buttons.",
+   "types": [],
+   "elements": [
+    "Tooltip"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppy9qs5h7e6x43vn46-sm-ade287fc.webp",
    "position": 278,
-   "caption": "Shelfie customization view with a bottom sheet displaying typography style choices for the title text."
+   "caption": "Shelfie customization view with a bottom sheet displaying typography style choices for the title text.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pppvmbdkw97gd7t0d4-sm-77c1185b.webp",
    "position": 279,
-   "caption": "Shelfie editor bottom sheet showing a selected cursive font style option for the shelf title."
+   "caption": "Shelfie editor bottom sheet showing a selected cursive font style option for the shelf title.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp2c09sp5asn4hpx3s-sm-5516e368.webp",
    "position": 280,
-   "caption": "Shelf customization options in a bottom sheet displaying wooden shelf material variants to select."
+   "caption": "Shelf customization options in a bottom sheet displaying wooden shelf material variants to select.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppxa4a3jhnvtyb4q00-sm-f530b6b5.webp",
    "position": 281,
-   "caption": "Shelfie editor preview showing darker wood shelves selected from the bottom sheet options."
+   "caption": "Shelfie editor preview showing darker wood shelves selected from the bottom sheet options.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp8bgspjw9qs5rh8f5-sm-2c4a9898.webp",
    "position": 282,
-   "caption": "Virtual bookshelf customization screen with a wallpaper selection sheet at the bottom."
+   "caption": "Virtual bookshelf customization screen with a wallpaper selection sheet at the bottom.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppy87x8q4ffk7nnf0q-sm-68b6b7c8.webp",
    "position": 283,
-   "caption": "Expanded wallpaper picker showing a grid of gradient and photographic background tiles."
+   "caption": "Expanded wallpaper picker showing a grid of gradient and photographic background tiles.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppd9ey6zy0wsjr08td-sm-91185ed1.webp",
    "position": 284,
-   "caption": "Completed virtual bookshelf graphic with a download button over a cloudy night sky background."
+   "caption": "Completed virtual bookshelf graphic with a download button over a cloudy night sky background.",
+   "types": [
+    "Share"
+   ],
+   "elements": [
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppn0tnfazefn7sfhf7-sm-7cf19e59.webp",
    "position": 285,
-   "caption": "Social export screen displaying a shelfie card with sharing options for Stories, TikTok, and download."
+   "caption": "Social export screen displaying a shelfie card with sharing options for Stories, TikTok, and download.",
+   "types": [
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppv18w8smp9b1p3e67-sm-ab194d6b.webp",
    "position": 286,
-   "caption": "Settings menu listing notifications, feed preferences, friend invites, and data import options."
+   "caption": "Settings menu listing notifications, feed preferences, friend invites, and data import options.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppxxyhvft4z5z0r8mw-sm-b6465c16.webp",
    "position": 287,
-   "caption": "Lower section of settings showing reading habit links, support topics, delete account, and log out."
+   "caption": "Lower section of settings showing reading habit links, support topics, delete account, and log out.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp670nc2vtwkhr0dab-sm-426db31e.webp",
    "position": 288,
-   "caption": "Notification settings page with toggle switches for club activities, direct messaging, and reminders."
+   "caption": "Notification settings page with toggle switches for club activities, direct messaging, and reminders.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp9smdawq67hj321s1-sm-f3fc99a2.webp",
    "position": 289,
-   "caption": "Notification settings page with all club activity toggle switches switched on."
+   "caption": "Notification settings page with all club activity toggle switches switched on.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppm51bvhy7kv6e3n9c-sm-855398f5.webp",
    "position": 290,
-   "caption": "Reading goal duration selector with an hours and minutes wheel picker."
+   "caption": "Reading goal duration selector with an hours and minutes wheel picker.",
+   "types": [
+    "Goal and Task",
+    "Set",
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp99bwnvg74yh3566z-sm-62f32042.webp",
    "position": 291,
-   "caption": "Reading reminder time picker with hour, minute, and AM or PM selectors."
+   "caption": "Reading reminder time picker with hour, minute, and AM or PM selectors.",
+   "types": [
+    "Set",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppj8e2gqv6gkm3pq41-sm-fa2b6a08.webp",
    "position": 292,
-   "caption": "Settings menu displaying a confirmation banner for updated reading goals."
+   "caption": "Settings menu displaying a confirmation banner for updated reading goals.",
+   "types": [
+    "Settings and Preferences",
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp5dbbgs568rvjrhw6-sm-223e1262.webp",
    "position": 293,
-   "caption": "Bug reporting message form with attachment and send options."
+   "caption": "Bug reporting message form with attachment and send options.",
+   "types": [
+    "Feedback",
+    "Help and Support",
+    "Flag and Report"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppbd6vdxkpas0yzbky-sm-b8c4dc7c.webp",
    "position": 294,
-   "caption": "Message confirmation screen informing about support reply times."
+   "caption": "Message confirmation screen informing about support reply times.",
+   "types": [
+    "Acknowledgement and Success",
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppkq38vex7pa032y9j-sm-0a4e93eb.webp",
    "position": 295,
-   "caption": "Help center FAQs view with search bar and answer cards."
+   "caption": "Help center FAQs view with search bar and answer cards.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": [
+    "Search Bar",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppv0tx5hpk1z9yrdap-sm-7f36f7fe.webp",
    "position": 296,
-   "caption": "Ask support tab showing an email contact card option."
+   "caption": "Ask support tab showing an email contact card option.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppw8d388ejfra43jjs-sm-82967370.webp",
    "position": 297,
-   "caption": "Subscription paywall promoting membership perks with a flower illustration."
+   "caption": "Subscription paywall promoting membership perks with a flower illustration.",
+   "types": [
+    "Feature Info",
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppb4s4dmes9vk8019p-sm-d789516b.webp",
    "position": 298,
-   "caption": "Confirmation dialog for deleting an account with options to remove imported data or cancel."
+   "caption": "Confirmation dialog for deleting an account with options to remove imported data or cancel.",
+   "types": [
+    "Delete and Deactivate Account",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppwtm0fy6wyk97j1qq-sm-505e0be4.webp",
    "position": 299,
-   "caption": "Account registration form with name, email, password fields and social sign-in buttons."
+   "caption": "Account registration form with name, email, password fields and social sign-in buttons.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pptwsdcsps41xdrx29-sm-21ad2512.webp",
    "position": 300,
-   "caption": "Sign-up screen showing input fields for display name, email, and password."
+   "caption": "Sign-up screen showing input fields for display name, email, and password.",
+   "types": [
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp9n35y3afx11qzt20-sm-e82f232b.webp",
    "position": 301,
-   "caption": "Login form with email and password fields alongside alternative social login options."
+   "caption": "Login form with email and password fields alongside alternative social login options.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pprnr4pap553ypfgg0-sm-c8f05262.webp",
    "position": 302,
-   "caption": "Login screen with email entered and password field ready for submission."
+   "caption": "Login screen with email entered and password field ready for submission.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppw2xd9jym8b4hje43-sm-8927b4a0.webp",
    "position": 303,
-   "caption": "Social home feed displaying a reading habit prompt, book reviews, and discovery cards."
+   "caption": "Social home feed displaying a reading habit prompt, book reviews, and discovery cards.",
+   "types": [
+    "Home",
+    "Social Feed"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pps2y1ne5gk4m9vcmv-sm-6a792fe8.webp",
    "position": 304,
-   "caption": "Password reset form with an empty email input and a disabled submit button."
+   "caption": "Password reset form with an empty email input and a disabled submit button.",
+   "types": [
+    "Forgot Password"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/pp9zy43bt0mtjzzt87-sm-96ae3745.webp",
    "position": 305,
-   "caption": "Password reset form with an email entered and an active send reset email button."
+   "caption": "Password reset form with an email entered and an active send reset email button.",
+   "types": [
+    "Forgot Password"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M67796BMVJ4417R065BBJ5TM/ppj92ehy7f5sf54ndm-sm-1cf1a3b5.webp",
    "position": 306,
-   "caption": "Login screen with email and password inputs, along with social login options."
+   "caption": "Login screen with email and password inputs, along with social login options.",
+   "types": [
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   }
  ]
 }

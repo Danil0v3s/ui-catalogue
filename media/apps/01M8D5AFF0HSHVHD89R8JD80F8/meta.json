@@ -14,1202 +14,2581 @@
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp3yrs6cejw3t2vkq9-lg-64c1634d.webp",
    "position": 1,
-   "caption": "App launch screen displaying the central brand logo on a plain white background."
+   "caption": "App launch screen displaying the central brand logo on a plain white background.",
+   "types": [],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppkkam2p7ww7hbrdrs-lg-10d353c0.webp",
    "position": 2,
-   "caption": "Welcome screen featuring a photo carousel with options to sign in, register, or continue as a guest."
+   "caption": "Welcome screen featuring a photo carousel with options to sign in, register, or continue as a guest.",
+   "types": [],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp2amzm2rdtfc1k0e1-lg-75b98ed0.webp",
    "position": 3,
-   "caption": "Intro screen slide showing delivery options with sign-in and guest buttons."
+   "caption": "Intro screen slide showing delivery options with sign-in and guest buttons.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppg7t5vnnsjmjbw8r0-lg-a543bf8b.webp",
    "position": 4,
-   "caption": "Phone number input screen with a numeric keypad and country code field."
+   "caption": "Phone number input screen with a numeric keypad and country code field.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp55jgbrnbff274trw-lg-38717be7.webp",
    "position": 5,
-   "caption": "Mobile number entry form displaying an error message for an invalid number."
+   "caption": "Mobile number entry form displaying an error message for an invalid number.",
+   "types": [
+    "Signup",
+    "Login",
+    "Error"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp30gxca207rszqv1b-lg-a3b4c97c.webp",
    "position": 6,
-   "caption": "Phone number entry form with a completed number and active continue button."
+   "caption": "Phone number entry form with a completed number and active continue button.",
+   "types": [
+    "Signup",
+    "Verification",
+    "Login"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppern2nk489f2gme0h-lg-5e02ed6f.webp",
    "position": 7,
-   "caption": "Verification screen with empty input boxes for entering a one-time SMS code."
+   "caption": "Verification screen with empty input boxes for entering a one-time SMS code.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppapj80nb5hy41tn22-lg-2a4c706e.webp",
    "position": 8,
-   "caption": "Account verification screen with a six-digit code filled into the input boxes."
+   "caption": "Account verification screen with a six-digit code filled into the input boxes.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppnn8nsepher4kfr77-lg-ffad0b3d.webp",
    "position": 9,
-   "caption": "Email address input field with an opt-in checkbox for promotional emails."
+   "caption": "Email address input field with an opt-in checkbox for promotional emails.",
+   "types": [
+    "Account Setup",
+    "Signup",
+    "Progress"
+   ],
+   "elements": [
+    "Text Field",
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp97pt6ga2ejkfxhrr-lg-718c6659.webp",
    "position": 10,
-   "caption": "Filled email input with promotional opt-in checkbox and a continue button."
+   "caption": "Filled email input with promotional opt-in checkbox and a continue button.",
+   "types": [
+    "Account Setup",
+    "Signup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppefvsfdfbf2mrwrds-lg-197fc71f.webp",
    "position": 11,
-   "caption": "Form fields for entering first and last name during onboarding."
+   "caption": "Form fields for entering first and last name during onboarding.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppnygm8z04q2qxep75-lg-95b94cec.webp",
    "position": 12,
-   "caption": "Completed name entry form with a continue button."
+   "caption": "Completed name entry form with a continue button.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp98qgqqgc90n29g9m-lg-945a30e0.webp",
    "position": 13,
-   "caption": "Country selection with radio buttons and a zip code entry field."
+   "caption": "Country selection with radio buttons and a zip code entry field.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": [
+    "Radio Button",
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp9g0xsyycrs60xnfh-lg-14c30625.webp",
    "position": 14,
-   "caption": "Location permission prompt featuring an isometric smartphone and map pin illustration."
+   "caption": "Location permission prompt featuring an isometric smartphone and map pin illustration.",
+   "types": [
+    "Feature Info",
+    "Permission"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppgyj7fta5ft3wpcvp-lg-77e763f9.webp",
    "position": 15,
-   "caption": "Gold Pass subscription paywall offering a 30-day free trial with Apple Pay checkout."
+   "caption": "Gold Pass subscription paywall offering a 30-day free trial with Apple Pay checkout.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppp32t6extec70z9y6-lg-af36b939.webp",
    "position": 16,
-   "caption": "App home dashboard displaying rewards points, perks, and bottom navigation."
+   "caption": "App home dashboard displaying rewards points, perks, and bottom navigation.",
+   "types": [
+    "Home",
+    "Dashboard"
+   ],
+   "elements": [
+    "Banner",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppmz4knf8bzxsw4sfy-lg-fdb310a2.webp",
    "position": 17,
-   "caption": "Home screen showing loyalty points, wallet balance, membership perks, and promo banners."
+   "caption": "Home screen showing loyalty points, wallet balance, membership perks, and promo banners.",
+   "types": [
+    "Promotions and Rewards",
+    "Home",
+    "Progress"
+   ],
+   "elements": [
+    "Card",
+    "Progress Indicator",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pprnw7smsf92rmkeyw-lg-c4264790.webp",
    "position": 18,
-   "caption": "Home feed with mobile checkout promo card, age verification banner, and game sweepstakes card."
+   "caption": "Home feed with mobile checkout promo card, age verification banner, and game sweepstakes card.",
+   "types": [
+    "Promotions and Rewards",
+    "Home"
+   ],
+   "elements": [
+    "Banner",
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppwvagtyk15pbb3wmv-lg-8b6de5e8.webp",
    "position": 19,
-   "caption": "Home feed showing wallet savings benefit card and sweepstakes banner."
+   "caption": "Home feed showing wallet savings benefit card and sweepstakes banner.",
+   "types": [
+    "Promotions and Rewards",
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppya4yf84bby9x3hr6-lg-7c73670b.webp",
    "position": 20,
-   "caption": "Home feed displaying menu promo, festival sweepstakes card, and military community banner."
+   "caption": "Home feed displaying menu promo, festival sweepstakes card, and military community banner.",
+   "types": [
+    "Promotions and Rewards",
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp1ekh3fp7w71d7m19-sm-af571411.webp",
    "position": 21,
-   "caption": "Home feed showing delivery options, SMS notification signup, and payment acceptance info."
+   "caption": "Home feed showing delivery options, SMS notification signup, and payment acceptance info.",
+   "types": [
+    "Home"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp72avvmam3d4pwnrj-sm-3796fe33.webp",
    "position": 22,
-   "caption": "Modal displaying loyalty member barcode, Apple Wallet shortcut, points total, and balance."
+   "caption": "Modal displaying loyalty member barcode, Apple Wallet shortcut, points total, and balance.",
+   "types": [
+    "Promotions and Rewards",
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Banner",
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp69ma7nwa1z04tg6w-sm-fa5fcf45.webp",
    "position": 23,
-   "caption": "Introduction overlay for the digital wallet highlighting benefits, offers, and a get started button."
+   "caption": "Introduction overlay for the digital wallet highlighting benefits, offers, and a get started button.",
+   "types": [
+    "Feature Info",
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp5hjztjnvcm7h8vfb-sm-8cd7d523.webp",
    "position": 24,
-   "caption": "Wallet management menu with options to load via payment method, cash, or gift card."
+   "caption": "Wallet management menu with options to load via payment method, cash, or gift card.",
+   "types": [
+    "Action Option",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppeqkhc5aqk44vfcs6-sm-a425b0a8.webp",
    "position": 25,
-   "caption": "Wallet dashboard displaying current balance, default payment toggle, and funding options."
+   "caption": "Wallet dashboard displaying current balance, default payment toggle, and funding options.",
+   "types": [
+    "Settings and Preferences",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppmr3ddrk8eaq0v1fp-sm-2ba0cbc3.webp",
    "position": 26,
-   "caption": "Preset amount selection grid and payment method picker for loading funds into the wallet."
+   "caption": "Preset amount selection grid and payment method picker for loading funds into the wallet.",
+   "types": [
+    "Payment Method"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppbgw8cff21hfhmcpv-sm-2cacd19a.webp",
    "position": 27,
-   "caption": "Bottom sheet modal for entering a custom deposit amount using a numeric keypad."
+   "caption": "Bottom sheet modal for entering a custom deposit amount using a numeric keypad.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pprn7k1fq42fd463k4-sm-3208214a.webp",
    "position": 28,
-   "caption": "Custom amount entry sheet with one dollar entered and an enabled Add button."
+   "caption": "Custom amount entry sheet with one dollar entered and an enabled Add button.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppkq2yt1xbbtzbzy7d-sm-560387a6.webp",
    "position": 29,
-   "caption": "Funding screen showing a selected custom amount of one dollar ready to load with Apple Pay."
+   "caption": "Funding screen showing a selected custom amount of one dollar ready to load with Apple Pay.",
+   "types": [
+    "Payment Method"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp4apsnc80we55dr7c-sm-2ef503ff.webp",
    "position": 30,
-   "caption": "Wallet management screen showing updated balance with a confirmation toast at the bottom."
+   "caption": "Wallet management screen showing updated balance with a confirmation toast at the bottom.",
+   "types": [
+    "Acknowledgement and Success",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppx09daeth503ev8ef-sm-0429a3a6.webp",
    "position": 31,
-   "caption": "Gift card number entry field with an option to scan using the camera."
+   "caption": "Gift card number entry field with an option to scan using the camera.",
+   "types": [
+    "Promotions and Rewards",
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Text Field",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp2zx77xgb3p1pfrf3-sm-84f71733.webp",
    "position": 32,
-   "caption": "Camera viewfinder interface with framing guides to scan a gift card automatically."
+   "caption": "Camera viewfinder interface with framing guides to scan a gift card automatically.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppq2ez4ewd85t8hzdg-sm-f5e46d8b.webp",
    "position": 33,
-   "caption": "Modal prompt introducing wallet auto-reload with a smartphone graphic and call-to-action buttons."
+   "caption": "Modal prompt introducing wallet auto-reload with a smartphone graphic and call-to-action buttons.",
+   "types": [
+    "Action Option",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppaer2ggrdmanppdq7-sm-b4fe04bd.webp",
    "position": 34,
-   "caption": "Auto-reload settings screen with an inactive toggle switch."
+   "caption": "Auto-reload settings screen with an inactive toggle switch.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppsn2qjdr17yd29n9q-sm-0dc5d18a.webp",
    "position": 35,
-   "caption": "Auto-reload options screen with fields for minimum balance, reload amount, and payment method."
+   "caption": "Auto-reload options screen with fields for minimum balance, reload amount, and payment method.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp6w0703akf5za3bdv-sm-bf0c2a55.webp",
    "position": 36,
-   "caption": "Bottom sheet list of minimum balance amount options with radio button selectors."
+   "caption": "Bottom sheet list of minimum balance amount options with radio button selectors.",
+   "types": [
+    "Select",
+    "Set"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp3nnjy8t73xqr5sr9-sm-6a3a7ce8.webp",
    "position": 37,
-   "caption": "Auto reload configuration page with updated minimum balance and an active save button."
+   "caption": "Auto reload configuration page with updated minimum balance and an active save button.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp6r31zrbgdpwqq0y7-sm-ca84c203.webp",
    "position": 38,
-   "caption": "Auto reload configuration page displaying a loading spinner inside the save button."
+   "caption": "Auto reload configuration page displaying a loading spinner inside the save button.",
+   "types": [
+    "Loading",
+    "Set"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppy0ka7kqjhgdmf9h5-sm-3bd0a02e.webp",
    "position": 39,
-   "caption": "Wallet management screen showing balance details and a green confirmation toast for auto reload."
+   "caption": "Wallet management screen showing balance details and a green confirmation toast for auto reload.",
+   "types": [
+    "Acknowledgement and Success",
+    "Wallet and Balance"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppfhvjykjv1z6df540-sm-16c7e39d.webp",
    "position": 40,
-   "caption": "Promotional sweepstakes game intro screen with buttons to start playing or view instructions."
+   "caption": "Promotional sweepstakes game intro screen with buttons to start playing or view instructions.",
+   "types": [
+    "Feature Info",
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppchgt74g55htwhmnx-sm-02b568e7.webp",
    "position": 41,
-   "caption": "Rules and instructions for a promotional match-and-win game shown on a modal overlay."
+   "caption": "Rules and instructions for a promotional match-and-win game shown on a modal overlay.",
+   "types": [
+    "Feature Info",
+    "Promotions and Rewards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp25eh5dq7vgt7ce8g-sm-ad93c541.webp",
    "position": 42,
-   "caption": "Grid of nine hidden tiles to tap and match for a chance to win a cash prize."
+   "caption": "Grid of nine hidden tiles to tap and match for a chance to win a cash prize.",
+   "types": [
+    "Promotions and Rewards",
+    "Other Action",
+    "Misc"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp8nx06wb46ybtd4ny-sm-839e46e5.webp",
    "position": 43,
-   "caption": "Promotional sweepstakes page featuring energy drinks with entry count and a barcode button."
+   "caption": "Promotional sweepstakes page featuring energy drinks with entry count and a barcode button.",
+   "types": [
+    "Promotions and Rewards",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppj3598gd029x92svm-sm-a948606d.webp",
    "position": 44,
-   "caption": "Details and how-it-works instructions for an energy drink sweepstakes campaign."
+   "caption": "Details and how-it-works instructions for an energy drink sweepstakes campaign.",
+   "types": [
+    "Feature Info",
+    "Promotions and Rewards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppa74p04hsvk10snsf-sm-d0f36a0f.webp",
    "position": 45,
-   "caption": "Order storefront with search bar, category chips, wallet balance, and food banners."
+   "caption": "Order storefront with search bar, category chips, wallet balance, and food banners.",
+   "types": [
+    "Shop and Storefront",
+    "Home"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppxy7mkhstbfgref7f-sm-604b3503.webp",
    "position": 46,
-   "caption": "Food ordering menu with an active order banner at the top and category filters."
+   "caption": "Food ordering menu with an active order banner at the top and category filters.",
+   "types": [
+    "Shop and Storefront"
+   ],
+   "elements": [
+    "Search Bar",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pph3g0zrfa753wtaca-sm-d1471b4f.webp",
    "position": 47,
-   "caption": "Order menu screen showing a floating View Cart button with two items selected."
+   "caption": "Order menu screen showing a floating View Cart button with two items selected.",
+   "types": [
+    "Shop and Storefront"
+   ],
+   "elements": [
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp8084ys9j2dc8eq51-sm-7274a491.webp",
    "position": 48,
-   "caption": "Search input screen displaying popular search queries with an open virtual keyboard."
+   "caption": "Search input screen displaying popular search queries with an open virtual keyboard.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppfs2ggtj0x41qzt3e-sm-428e511f.webp",
    "position": 49,
-   "caption": "Search screen with skeleton loading placeholders for search results."
+   "caption": "Search screen with skeleton loading placeholders for search results.",
+   "types": [
+    "Loading",
+    "Search"
+   ],
+   "elements": [
+    "Skeleton"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppkc4aj7hv1bw29pxv-sm-9bb5ba92.webp",
    "position": 50,
-   "caption": "Search results page showing a 2-column grid of snack chips with prices and add buttons."
+   "caption": "Search results page showing a 2-column grid of snack chips with prices and add buttons.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Card",
+    "Divider"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp2pyss4dbx236vtxc-sm-11f3c119.webp",
    "position": 51,
-   "caption": "Product detail page for Cheetos with image, quantity stepper, price, and flavor options."
+   "caption": "Product detail page for Cheetos with image, quantity stepper, price, and flavor options.",
+   "types": [
+    "Pricing"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppm1kabk1zn1qpzn7m-sm-ac69817d.webp",
    "position": 52,
-   "caption": "Product detail page with Xxtra Flamin Hot flavor selected, updating image and details."
+   "caption": "Product detail page with Xxtra Flamin Hot flavor selected, updating image and details.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppejkmkezw8213wajz-sm-40837c95.webp",
    "position": 53,
-   "caption": "Product options detail view showing size chips selection and expanded information sections."
+   "caption": "Product options detail view showing size chips selection and expanded information sections.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Accordion",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppbz9xmsj18bjpg1gt-sm-9cae8c7c.webp",
    "position": 54,
-   "caption": "Product detail view scrolled to display detailed nutrition information facts."
+   "caption": "Product detail view scrolled to display detailed nutrition information facts.",
+   "types": [],
+   "elements": [
+    "Accordion",
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppn4wbfrhw213v8ayw-sm-c6426022.webp",
    "position": 55,
-   "caption": "Product detail view scrolled down to show complete ingredients list and allergen warnings."
+   "caption": "Product detail view scrolled down to show complete ingredients list and allergen warnings.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp88c11p49fsk1dact-sm-14362647.webp",
    "position": 56,
-   "caption": "Product search results for chips with an item added to cart confirmation toast and cart button."
+   "caption": "Product search results for chips with an item added to cart confirmation toast and cart button.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppen1w26b80hn6f92z-sm-6ef9f4d7.webp",
    "position": 57,
-   "caption": "Shopping cart showing selected snack items, member savings banner, and itemized subtotal."
+   "caption": "Shopping cart showing selected snack items, member savings banner, and itemized subtotal.",
+   "types": [
+    "Cart and Bag"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppb53j31vqaf6a8v7r-sm-2c503316.webp",
    "position": 58,
-   "caption": "Cart overview with a free reward item, small basket fee alert, and checkout button."
+   "caption": "Cart overview with a free reward item, small basket fee alert, and checkout button.",
+   "types": [
+    "Cart and Bag"
+   ],
+   "elements": [
+    "Divider"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp59rtjt51wpkqwm9h-sm-50827c9b.webp",
    "position": 59,
-   "caption": "Loading state showing skeleton placeholders for upsell product recommendations before checkout."
+   "caption": "Loading state showing skeleton placeholders for upsell product recommendations before checkout.",
+   "types": [
+    "Loading",
+    "Suggestions and Similar Items"
+   ],
+   "elements": [
+    "Skeleton"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pppbqchy0xev7kf8w0-sm-205f8417.webp",
    "position": 60,
-   "caption": "Last chance upsell grid presenting snacks, pizza, and drinks with quick-add buttons."
+   "caption": "Last chance upsell grid presenting snacks, pizza, and drinks with quick-add buttons.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Shop and Storefront"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppxmwgkk8y7p7rgn3f-sm-fdf0c675.webp",
    "position": 61,
-   "caption": "Checkout screen with delivery time estimates, recipient address, delivery instructions, and driver tip."
+   "caption": "Checkout screen with delivery time estimates, recipient address, delivery instructions, and driver tip.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp8yteh3xvasnga5ha-sm-17ee3ba3.webp",
    "position": 62,
-   "caption": "Checkout payment section showing itemized totals and an insufficient funds warning on wallet balance."
+   "caption": "Checkout payment section showing itemized totals and an insufficient funds warning on wallet balance.",
+   "types": [
+    "Error",
+    "Checkout"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppcx3gn5qxgv47tv9d-sm-8f72d58a.webp",
    "position": 63,
-   "caption": "Checkout payment step displaying price breakdown and wallet balance ready to pay."
+   "caption": "Checkout payment step displaying price breakdown and wallet balance ready to pay.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppwpwsqn6z3f2pyj49-sm-4acc4d2c.webp",
    "position": 64,
-   "caption": "Order processing screen displaying a progress spinner, order contents, and a cancel button."
+   "caption": "Order processing screen displaying a progress spinner, order contents, and a cancel button.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppvn80fhjhh4sp36sg-sm-36dbfa29.webp",
    "position": 65,
-   "caption": "Order confirmation screen showing an illustration of a shopping basket and rewards savings details."
+   "caption": "Order confirmation screen showing an illustration of a shopping basket and rewards savings details.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp626098aw45brahhy-sm-806053b9.webp",
    "position": 66,
-   "caption": "Grid of free beverage items to select, featuring Slurpee flavours and sizes with add buttons."
+   "caption": "Grid of free beverage items to select, featuring Slurpee flavours and sizes with add buttons.",
+   "types": [
+    "Promotions and Rewards",
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppgd3dtr4y6bxrn2g7-sm-2313950e.webp",
    "position": 67,
-   "caption": "Selection screen for free items with Cherry Slurpee marked as selected."
+   "caption": "Selection screen for free items with Cherry Slurpee marked as selected.",
+   "types": [
+    "Promotions and Rewards",
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppnm468wk4mnkc6p9y-sm-e988dbbf.webp",
    "position": 68,
-   "caption": "Shopping cart showing items, quantity steppers, applied Gold Pass discount, and added free item."
+   "caption": "Shopping cart showing items, quantity steppers, applied Gold Pass discount, and added free item.",
+   "types": [
+    "Cart and Bag"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppttahjvm30v6zyyd3-sm-78f59022.webp",
    "position": 69,
-   "caption": "Bottom sheet modal for driver delivery instructions with radio button options and an empty note field."
+   "caption": "Bottom sheet modal for driver delivery instructions with radio button options and an empty note field.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pppbddsmam9cj0fheb-sm-974f1222.webp",
    "position": 70,
-   "caption": "Delivery instructions bottom sheet with the 'Hand it to me' radio button option selected."
+   "caption": "Delivery instructions bottom sheet with the 'Hand it to me' radio button option selected.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp8qpej39t1xgqzna2-sm-392d163d.webp",
    "position": 71,
-   "caption": "Delivery instructions bottom sheet with custom driver note entered in the text field."
+   "caption": "Delivery instructions bottom sheet with custom driver note entered in the text field.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppx3p409qbgh7bhre6-sm-125841ff.webp",
    "position": 72,
-   "caption": "Checkout screen showing delivery address, contact info, driver instructions, and order pricing."
+   "caption": "Checkout screen showing delivery address, contact info, driver instructions, and order pricing.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pppde1s8p7czx40s84-sm-824ad13b.webp",
    "position": 73,
-   "caption": "Cart summary bottom sheet displaying itemized list, pricing details, and order subtotal during checkout."
+   "caption": "Cart summary bottom sheet displaying itemized list, pricing details, and order subtotal during checkout.",
+   "types": [
+    "Checkout",
+    "Cart and Bag"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppy1xq4j3jm8f0psgq-sm-f50f38a9.webp",
    "position": 74,
-   "caption": "Driver tip selection bottom sheet with preset amount chips and an Add Tip button."
+   "caption": "Driver tip selection bottom sheet with preset amount chips and an Add Tip button.",
+   "types": [
+    "Checkout",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pppgr01m315ccf6emq-sm-082aa9d4.webp",
    "position": 75,
-   "caption": "Driver tip bottom sheet with a two-dollar preset selected and an Add Tip confirmation button."
+   "caption": "Driver tip bottom sheet with a two-dollar preset selected and an Add Tip confirmation button.",
+   "types": [
+    "Checkout",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pphk07jztawwtrkpv5-sm-79e612ef.webp",
    "position": 76,
-   "caption": "Checkout screen showing delivery address, delivery instructions, cart summary, and updated driver tip."
+   "caption": "Checkout screen showing delivery address, delivery instructions, cart summary, and updated driver tip.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppz3skrn994q327sjz-sm-1fc54494.webp",
    "position": 77,
-   "caption": "Payment methods bottom sheet with selectable radio options for Apple Pay, wallet balance, and cards."
+   "caption": "Payment methods bottom sheet with selectable radio options for Apple Pay, wallet balance, and cards.",
+   "types": [
+    "Checkout",
+    "Payment Method"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pphar5dkx55ersr26x-sm-fc711fce.webp",
    "position": 78,
-   "caption": "Checkout summary with item subtotal, fees, driver tip, total price, and a Pay button."
+   "caption": "Checkout summary with item subtotal, fees, driver tip, total price, and a Pay button.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp5bm1y4dnxmsbk6q5-sm-2c35e04d.webp",
    "position": 79,
-   "caption": "Order status screen showing a horizontal progress bar at the placed stage and estimated delivery time."
+   "caption": "Order status screen showing a horizontal progress bar at the placed stage and estimated delivery time.",
+   "types": [],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp3aj8njjmfacrwzhk-sm-312ec10f.webp",
    "position": 80,
-   "caption": "Order status screen with an out for delivery progress indicator, courier name, and contact actions."
+   "caption": "Order status screen with an out for delivery progress indicator, courier name, and contact actions.",
+   "types": [
+    "Progress",
+    "Date and Time"
+   ],
+   "elements": [
+    "Button",
+    "Progress Indicator",
+    "Full-Screen Overlay",
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppn75qy0w54z63t1ht-sm-b8ce9d9b.webp",
    "position": 81,
-   "caption": "Completed delivery screen displaying a full progress bar and the timestamp of delivery."
+   "caption": "Completed delivery screen displaying a full progress bar and the timestamp of delivery.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp0qv9ja2gyrgk5je0-sm-6712ce57.webp",
    "position": 82,
-   "caption": "Order details screen with collapsible sections for order summary and delivery address."
+   "caption": "Order details screen with collapsible sections for order summary and delivery address.",
+   "types": [],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppd0vmpjh98h73npw4-sm-ab428b38.webp",
    "position": 83,
-   "caption": "Receipt breakdown showing purchased items, itemized fees, tip, total price, and payment method."
+   "caption": "Receipt breakdown showing purchased items, itemized fees, tip, total price, and payment method.",
+   "types": [
+    "Billing"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pptywxah2qvx6dztpy-sm-0672a0ea.webp",
    "position": 84,
-   "caption": "Live delivery tracking map with estimated arrival time, route overview, and driver status."
+   "caption": "Live delivery tracking map with estimated arrival time, route overview, and driver status.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppb1a0mj8xn82vgwn8-sm-d003cd45.webp",
    "position": 85,
-   "caption": "Delivery driver info card with contact button and delivery progress tracker."
+   "caption": "Delivery driver info card with contact button and delivery progress tracker.",
+   "types": [],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppznt27btj4b2gytvq-sm-45a06d30.webp",
    "position": 86,
-   "caption": "Order progress timeline detailing pickup and transit status updates."
+   "caption": "Order progress timeline detailing pickup and transit status updates.",
+   "types": [],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppbt7nxahnz1msb97y-sm-f9a1c049.webp",
    "position": 87,
-   "caption": "Order details screen displaying delivery address, drop-off option, subtotal, and driver tip."
+   "caption": "Order details screen displaying delivery address, drop-off option, subtotal, and driver tip.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppr1kwbsrvx88w8t23-sm-1f4787b0.webp",
    "position": 88,
-   "caption": "Delivery instructions section with drop-off notes, building access details, and edit button."
+   "caption": "Delivery instructions section with drop-off notes, building access details, and edit button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pphxae6krvy9dp4d3f-sm-d6de176a.webp",
    "position": 89,
-   "caption": "Order help menu with support options, cancellation request, and related FAQ articles."
+   "caption": "Order help menu with support options, cancellation request, and related FAQ articles.",
+   "types": [
+    "Action Option",
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppy4zpwb8ejscb1g25-sm-869055e7.webp",
    "position": 90,
-   "caption": "Cancel order bottom sheet displaying a list of cancellation reasons with radio buttons."
+   "caption": "Cancel order bottom sheet displaying a list of cancellation reasons with radio buttons.",
+   "types": [
+    "Help and Support",
+    "Cancel"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pprxcx3g3n0re9p6m5-sm-fa60b265.webp",
    "position": 91,
-   "caption": "Cancellation sheet with an option selected and an enabled continue button."
+   "caption": "Cancellation sheet with an option selected and an enabled continue button.",
+   "types": [
+    "Action Option",
+    "Cancel"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp8dezwz9abkya4h6v-sm-ce0615dc.webp",
    "position": 92,
-   "caption": "Confirmation alert asking the user to confirm canceling their order for a full refund."
+   "caption": "Confirmation alert asking the user to confirm canceling their order for a full refund.",
+   "types": [
+    "Confirmation",
+    "Cancel"
+   ],
+   "elements": [
+    "Button",
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pph04jdajyf474gn8m-sm-0683a999.webp",
    "position": 93,
-   "caption": "Order details page indicating the delivery order status has been canceled."
+   "caption": "Order details page indicating the delivery order status has been canceled.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppc66h1ffn89bzfgsz-sm-ca6c0a86.webp",
    "position": 94,
-   "caption": "Contact support bottom sheet over a help menu with a button to initiate chat support."
+   "caption": "Contact support bottom sheet over a help menu with a button to initiate chat support.",
+   "types": [
+    "Action Option",
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppsmbbtzzmc4855gvp-sm-70e23541.webp",
    "position": 95,
-   "caption": "Chat window with an automated support bot presenting order selection options."
+   "caption": "Chat window with an automated support bot presenting order selection options.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppdc4hwjv650888vv7-sm-3ce62345.webp",
    "position": 96,
-   "caption": "Order rating prompt modal with five empty stars and a submit feedback button."
+   "caption": "Order rating prompt modal with five empty stars and a submit feedback button.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pprfg9nwg66qm5vjqc-sm-0caea807.webp",
    "position": 97,
-   "caption": "Five-star rating selection with feedback category checkboxes and a comment text box."
+   "caption": "Five-star rating selection with feedback category checkboxes and a comment text box.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp50nbt3a0d2b95qmh-sm-96087b2e.webp",
    "position": 98,
-   "caption": "Order review form with selected checkbox options and an optional feedback input field."
+   "caption": "Order review form with selected checkbox options and an optional feedback input field.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp7j5rs4kqjnee3r2g-sm-aac88500.webp",
    "position": 99,
-   "caption": "Delivered order status screen displaying a progress timeline and a feedback confirmation toast."
+   "caption": "Delivered order status screen displaying a progress timeline and a feedback confirmation toast.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppnpp3f5m954k7g1af-sm-92ca0636.webp",
    "position": 100,
-   "caption": "Order options sheet selecting delivery or pickup and confirming a delivery address."
+   "caption": "Order options sheet selecting delivery or pickup and confirming a delivery address.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppr3k2h41z6zkk30ca-sm-647c0e91.webp",
    "position": 101,
-   "caption": "Address search screen with current location and list of previous addresses."
+   "caption": "Address search screen with current location and list of previous addresses.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppm7vhp6vrmre5agv6-sm-018d6187.webp",
    "position": 102,
-   "caption": "Search address input with autosuggested delivery address result."
+   "caption": "Search address input with autosuggested delivery address result.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppav05ddkp5tp6ty7n-sm-2263d217.webp",
    "position": 103,
-   "caption": "Order options sheet displaying selected new delivery address to confirm."
+   "caption": "Order options sheet displaying selected new delivery address to confirm.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppy5p94vt3zx3vj2q5-sm-526c6f36.webp",
    "position": 104,
-   "caption": "Storefront order page with an alert banner asking to verify delivery address."
+   "caption": "Storefront order page with an alert banner asking to verify delivery address.",
+   "types": [
+    "Confirmation",
+    "Shop and Storefront"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp4djdc32rhwj59r32-sm-c8fc4852.webp",
    "position": 105,
-   "caption": "Order options sheet switching between delivery and pickup with a location search entry."
+   "caption": "Order options sheet switching between delivery and pickup with a location search entry.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppt2xqdxqnvbj2kqr3-sm-36d15644.webp",
    "position": 106,
-   "caption": "Map locator showing nearby store pins and a searchable list of locations."
+   "caption": "Map locator showing nearby store pins and a searchable list of locations.",
+   "types": [],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp18f90fdjp322t40t-sm-e7e75cab.webp",
    "position": 107,
-   "caption": "Map focused on a selected store pin with a store confirmation sheet below."
+   "caption": "Map focused on a selected store pin with a store confirmation sheet below.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pppcnvzhg4jhwdw76g-sm-58a16053.webp",
    "position": 108,
-   "caption": "Order options sheet displaying the chosen pickup store and a confirm button."
+   "caption": "Order options sheet displaying the chosen pickup store and a confirm button.",
+   "types": [
+    "Action Option",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppdz68x438g6qaf9vr-sm-a323fb4a.webp",
    "position": 109,
-   "caption": "Skeleton placeholder loading state of the storefront menu page."
+   "caption": "Skeleton placeholder loading state of the storefront menu page.",
+   "types": [
+    "Loading",
+    "Shop and Storefront"
+   ],
+   "elements": [
+    "Skeleton"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppd0kq8r5nkc079a30-sm-21f72409.webp",
    "position": 110,
-   "caption": "Order menu screen with food promo banners, category chips, and item cards."
+   "caption": "Order menu screen with food promo banners, category chips, and item cards.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppeq1a4smmct39183s-sm-b6a3685e.webp",
    "position": 111,
-   "caption": "Storefront screen with promotional banners, product grid, and a view cart button."
+   "caption": "Storefront screen with promotional banners, product grid, and a view cart button.",
+   "types": [
+    "Shop and Storefront",
+    "Cart and Bag"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppcd9ngz5fx28145db-sm-bf46c459.webp",
    "position": 112,
-   "caption": "Shopping cart showing added items, a promotional reward banner, order subtotal, and checkout button."
+   "caption": "Shopping cart showing added items, a promotional reward banner, order subtotal, and checkout button.",
+   "types": [
+    "Cart and Bag"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppj0x4zser074zh96n-sm-b435b0d6.webp",
    "position": 113,
-   "caption": "Checkout screen showing pickup store location, contact details, item breakdown, and payment methods."
+   "caption": "Checkout screen showing pickup store location, contact details, item breakdown, and payment methods.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp5vegw55c1gtx0zyr-sm-a8cfe6bb.webp",
    "position": 114,
-   "caption": "Checkout summary with selected wallet payment method and a bottom pay button."
+   "caption": "Checkout summary with selected wallet payment method and a bottom pay button.",
+   "types": [
+    "Checkout"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppzayz6wv9303011cb-sm-f7dc4b5b.webp",
    "position": 115,
-   "caption": "Order processing screen displaying a circular loading spinner, delivery details, and a cancel button."
+   "caption": "Order processing screen displaying a circular loading spinner, delivery details, and a cancel button.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppsppys67d2xtd8fe6-sm-8ab2a3dc.webp",
    "position": 116,
-   "caption": "Order confirmation screen featuring a shopping basket illustration and a view order status button."
+   "caption": "Order confirmation screen featuring a shopping basket illustration and a view order status button.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppfqehf2pp2cd20c55-sm-42df7689.webp",
    "position": 117,
-   "caption": "Order tracking screen showing pickup location, estimated ready time, and a step progress bar."
+   "caption": "Order tracking screen showing pickup location, estimated ready time, and a step progress bar.",
+   "types": [
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppx7caxxx3d6m5rkah-sm-49a0fa01.webp",
    "position": 118,
-   "caption": "Order status screen indicating an in-progress preparation step with estimated pickup time."
+   "caption": "Order status screen indicating an in-progress preparation step with estimated pickup time.",
+   "types": [
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppw3kyx9dgphe720vy-sm-79531770.webp",
    "position": 119,
-   "caption": "Help menu for a completed pickup order with issue reporting options and related FAQ topics."
+   "caption": "Help menu for a completed pickup order with issue reporting options and related FAQ topics.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppw1fb585shw194x3x-sm-56929f29.webp",
    "position": 120,
-   "caption": "Checklist to select order items that require customer support or issue reporting."
+   "caption": "Checklist to select order items that require customer support or issue reporting.",
+   "types": [
+    "Help and Support",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppcexkng7yq0nr78k7-sm-3181989c.webp",
    "position": 121,
-   "caption": "Bottom sheet to select the issue type and item quantity for reporting a problem."
+   "caption": "Bottom sheet to select the issue type and item quantity for reporting a problem.",
+   "types": [
+    "Help and Support",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppta1q4heye8b0h3zp-sm-23d5f265.webp",
    "position": 122,
-   "caption": "Bottom sheet with incorrect item selected from the issue list and an enabled save button."
+   "caption": "Bottom sheet with incorrect item selected from the issue list and an enabled save button.",
+   "types": [
+    "Help and Support",
+    "Select",
+    "Flag and Report"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp0f13xk0znytdjrhp-sm-000863f8.webp",
    "position": 123,
-   "caption": "Order item list displaying the selected problem item with an active continue button."
+   "caption": "Order item list displaying the selected problem item with an active continue button.",
+   "types": [
+    "Help and Support",
+    "Select"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp0kvbjpgpaneg76bn-sm-df4f8509.webp",
    "position": 124,
-   "caption": "Support contact form with an explanation text field, photo upload area, and a submit button."
+   "caption": "Support contact form with an explanation text field, photo upload area, and a submit button.",
+   "types": [
+    "Feedback",
+    "Help and Support",
+    "Flag and Report"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppwn4c7kcqc5edc4qz-sm-820fb16a.webp",
    "position": 125,
-   "caption": "Deals dashboard with point balance, promotional banners, category tabs, and food combo offers."
+   "caption": "Deals dashboard with point balance, promotional banners, category tabs, and food combo offers.",
+   "types": [
+    "Promotions and Rewards",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Tab"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppxnx3c1gqdmypysqz-sm-9d686355.webp",
    "position": 126,
-   "caption": "Reward redemption catalog organized by point values with unlockable food and drink items."
+   "caption": "Reward redemption catalog organized by point values with unlockable food and drink items.",
+   "types": [
+    "Promotions and Rewards",
+    "Shop and Storefront"
+   ],
+   "elements": [
+    "Tile",
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppcg5xr7s2d6as3ajd-sm-b93f11b4.webp",
    "position": 127,
-   "caption": "My Rewards screen showing point balance, promotional banner, and empty state cards for saved rewards."
+   "caption": "My Rewards screen showing point balance, promotional banner, and empty state cards for saved rewards.",
+   "types": [
+    "Empty State",
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppxzfjac3nbpqsk40s-sm-e2518c42.webp",
    "position": 128,
-   "caption": "My Rewards screen displaying an active monthly perk card ready to use and in-progress rewards."
+   "caption": "My Rewards screen displaying an active monthly perk card ready to use and in-progress rewards.",
+   "types": [
+    "Promotions and Rewards",
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppa7h1q6mf3yfg2jms-sm-04c2a6e0.webp",
    "position": 129,
-   "caption": "Deals screen filtered to the Clubs tab, displaying punch card tracking for beverage purchases."
+   "caption": "Deals screen filtered to the Clubs tab, displaying punch card tracking for beverage purchases.",
+   "types": [
+    "Promotions and Rewards",
+    "Achievements and Awards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppd17c1kymza5rj3n1-sm-6296923f.webp",
    "position": 130,
-   "caption": "Deals screen displaying fuel discounts and wallet savings under the Fuel Deals category."
+   "caption": "Deals screen displaying fuel discounts and wallet savings under the Fuel Deals category.",
+   "types": [
+    "Promotions and Rewards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppr1djfpgjy674hhkb-sm-aca40eef.webp",
    "position": 131,
-   "caption": "Perk selection overlay with radio buttons to choose and lock in a monthly loyalty reward."
+   "caption": "Perk selection overlay with radio buttons to choose and lock in a monthly loyalty reward.",
+   "types": [
+    "Promotions and Rewards",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppxd78aav1ngz3fnn4-sm-961957a9.webp",
    "position": 132,
-   "caption": "Deals page displaying a toast confirmation banner after successfully selecting a monthly perk."
+   "caption": "Deals page displaying a toast confirmation banner after successfully selecting a monthly perk.",
+   "types": [
+    "Acknowledgement and Success",
+    "Promotions and Rewards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppx4yp7bpaxmm7mbr1-sm-9b6f7dee.webp",
    "position": 133,
-   "caption": "Reward details for fresh bananas with a button to redeem using points."
+   "caption": "Reward details for fresh bananas with a button to redeem using points.",
+   "types": [
+    "Promotions and Rewards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppxwrj6aasf47bm0dk-sm-e6b7acfd.webp",
    "position": 134,
-   "caption": "Confirmation dialog prompting the user to confirm redeeming points for the reward."
+   "caption": "Confirmation dialog prompting the user to confirm redeeming points for the reward.",
+   "types": [
+    "Confirmation",
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppz797b0d81m59dxjd-sm-7f42e856.webp",
    "position": 135,
-   "caption": "Rewards catalog with a green toast notification confirming points redeemed."
+   "caption": "Rewards catalog with a green toast notification confirming points redeemed.",
+   "types": [
+    "Promotions and Rewards",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppg4tzmx8b8dc4aq9s-sm-eac94bcc.webp",
    "position": 136,
-   "caption": "Fuel and car wash screen with nearby gas stations, current gas prices, and price lock promotion."
+   "caption": "Fuel and car wash screen with nearby gas stations, current gas prices, and price lock promotion.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppbpxbt7hm5jc1gtct-sm-10b47272.webp",
    "position": 137,
-   "caption": "Fuel screen displaying a locked gas price banner and list of gas stations with locked pricing."
+   "caption": "Fuel screen displaying a locked gas price banner and list of gas stations with locked pricing.",
+   "types": [
+    "Promotions and Rewards",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Chip",
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp66vzbfyaataxbjgz-sm-89fc1d71.webp",
    "position": 138,
-   "caption": "Bottom sheet introducing the fuel price lock feature with an illustration and action button."
+   "caption": "Bottom sheet introducing the fuel price lock feature with an illustration and action button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp7vgv1z92xg4wnd20-sm-32a8ed1a.webp",
    "position": 139,
-   "caption": "Fuel grade selection screen listing Regular, Mid-Grade, Premium, and Diesel options."
+   "caption": "Fuel grade selection screen listing Regular, Mid-Grade, Premium, and Diesel options.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppeebrxpvm0d71xea8-sm-adb9f603.webp",
    "position": 140,
-   "caption": "Fuel grade selection screen with Regular selected and a Lock Price button at the bottom."
+   "caption": "Fuel grade selection screen with Regular selected and a Lock Price button at the bottom.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppwabftzzq8rqkw5r4-sm-81b39e4e.webp",
    "position": 141,
-   "caption": "Loading screen with a padlock illustration and a circular progress spinner."
+   "caption": "Loading screen with a padlock illustration and a circular progress spinner.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp8rvjy244kgzyf2a4-sm-bb5e7ed7.webp",
    "position": 142,
-   "caption": "Confirmation screen showing the locked fuel price per gallon, expiration notice, and store finder."
+   "caption": "Confirmation screen showing the locked fuel price per gallon, expiration notice, and store finder.",
+   "types": [
+    "Acknowledgement and Success",
+    "Promotions and Rewards"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppahasck9wjkvk8xsk-sm-3dc6aeab.webp",
    "position": 143,
-   "caption": "Dialog prompt asking to confirm removal of the locked fuel price with Cancel and Remove buttons."
+   "caption": "Dialog prompt asking to confirm removal of the locked fuel price with Cancel and Remove buttons.",
+   "types": [
+    "Confirmation",
+    "Cancel"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppqdjxfyf17pn3ajwg-sm-553ae0da.webp",
    "position": 144,
-   "caption": "Lock removal screen with an animated padlock illustration and top progress indicator."
+   "caption": "Lock removal screen with an animated padlock illustration and top progress indicator.",
+   "types": [
+    "Loading",
+    "Progress"
+   ],
+   "elements": [
+    "Loading Indicator",
+    "Progress Indicator",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp4vedz0x42f5nqafb-sm-a9f86195.webp",
    "position": 145,
-   "caption": "List of nearby fuel stations with prices, distance, and expanded store options."
+   "caption": "List of nearby fuel stations with prices, distance, and expanded store options.",
+   "types": [
+    "Action Option",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppd3q2wtearz7n5hcw-sm-b359c030.webp",
    "position": 146,
-   "caption": "Store details page displaying fuel prices per grade and available store amenities."
+   "caption": "Store details page displaying fuel prices per grade and available store amenities.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp12zq2qtjymbxq19s-sm-305097ef.webp",
    "position": 147,
-   "caption": "Information screen explaining how to use mobile fuel pay with numbered steps."
+   "caption": "Information screen explaining how to use mobile fuel pay with numbered steps.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp7ry9bjpv55efxr6n-sm-5d273c3d.webp",
    "position": 148,
-   "caption": "Bottom sheet showing a breakdown of fuel prices, locked price, and savings."
+   "caption": "Bottom sheet showing a breakdown of fuel prices, locked price, and savings.",
+   "types": [
+    "Pricing",
+    "Promotions and Rewards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp62jy44q45mp3jpdg-sm-ddfc240e.webp",
    "position": 149,
-   "caption": "Interactive map showing nearby gas stations with prices pinned on the map."
+   "caption": "Interactive map showing nearby gas stations with prices pinned on the map.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp01k084vx72f7awan-sm-41df44a6.webp",
    "position": 150,
-   "caption": "Bottom sheet with radio buttons for selecting fuel grade with Regular selected."
+   "caption": "Bottom sheet with radio buttons for selecting fuel grade with Regular selected.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp4xxg8penrr7ebfn5-sm-8d92e9a0.webp",
    "position": 151,
-   "caption": "Bottom sheet for choosing fuel grade with Mid-Grade selected and an active Apply button."
+   "caption": "Bottom sheet for choosing fuel grade with Mid-Grade selected and an active Apply button.",
+   "types": [
+    "Filter and Sort",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pppqrqktxzcdt23k03-sm-335ef10e.webp",
    "position": 152,
-   "caption": "Fuel and car wash screen showing promotional banners and nearby station listings."
+   "caption": "Fuel and car wash screen showing promotional banners and nearby station listings.",
+   "types": [
+    "Promotions and Rewards",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pppcsj3ew63qwzhkya-sm-0a750b83.webp",
    "position": 153,
-   "caption": "Bottom sheet listing multiple fuel saving options and discounts."
+   "caption": "Bottom sheet listing multiple fuel saving options and discounts.",
+   "types": [
+    "Action Option",
+    "Promotions and Rewards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp0jdb5xja2rmwpwa5-sm-13a54214.webp",
    "position": 154,
-   "caption": "Onboarding step explaining self-checkout and barcode scanning on mobile."
+   "caption": "Onboarding step explaining self-checkout and barcode scanning on mobile.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Progress Indicator",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppkxxm2y22emhfp50j-sm-52307e2b.webp",
    "position": 155,
-   "caption": "Onboarding step demonstrating secure in-app payment for mobile checkout."
+   "caption": "Onboarding step demonstrating secure in-app payment for mobile checkout.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Progress Indicator",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppwknyvxten45k24a4-sm-c36e1a76.webp",
    "position": 156,
-   "caption": "Barcode scanning viewfinder interface for in-store self-checkout."
+   "caption": "Barcode scanning viewfinder interface for in-store self-checkout.",
+   "types": [
+    "Cart and Bag"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp6y2st04nf4jqb62e-sm-c68fae66.webp",
    "position": 157,
-   "caption": "Information screen prompting user to visit a participating store to use checkout."
+   "caption": "Information screen prompting user to visit a participating store to use checkout.",
+   "types": [
+    "Empty State",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp8sa6qfvmcqk226th-sm-e0644bb3.webp",
    "position": 158,
-   "caption": "Scanner interface showing an error toast when barcode is not detected."
+   "caption": "Scanner interface showing an error toast when barcode is not detected.",
+   "types": [
+    "Error"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppy5ev61brfhb3kr3k-sm-1c35ea18.webp",
    "position": 159,
-   "caption": "Bottom sheet showing scanned product details, quantity stepper, and price."
+   "caption": "Bottom sheet showing scanned product details, quantity stepper, and price.",
+   "types": [
+    "Cart and Bag"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppf5bgetb8snmrxv2d-sm-d7cb8d13.webp",
    "position": 160,
-   "caption": "Barcode scanning viewfinder with an updated basket bar reflecting scanned items."
+   "caption": "Barcode scanning viewfinder with an updated basket bar reflecting scanned items.",
+   "types": [
+    "Cart and Bag"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp2jpjccxehvg32ebn-sm-32854b45.webp",
    "position": 161,
-   "caption": "Shopping basket showing added items, subtotal breakdown, and checkout button."
+   "caption": "Shopping basket showing added items, subtotal breakdown, and checkout button.",
+   "types": [
+    "Cart and Bag"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppbpejd8ep9xeh3s66-sm-d1b6bcb1.webp",
    "position": 162,
-   "caption": "Checkout screen with payment methods, order summary totals, and pay button."
+   "caption": "Checkout screen with payment methods, order summary totals, and pay button.",
+   "types": [
+    "Checkout",
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppww6y0qyvk3tyw6jw-sm-4e462def.webp",
    "position": 163,
-   "caption": "Confirmation screen displaying a timestamp, item count, and instructions to skip the line."
+   "caption": "Confirmation screen displaying a timestamp, item count, and instructions to skip the line.",
+   "types": [
+    "Acknowledgement and Success",
+    "Date and Time"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppymvakdm00amj1h7m-sm-940411ac.webp",
    "position": 164,
-   "caption": "Top section of transaction details with rewards applied, completion status, and purchased items."
+   "caption": "Top section of transaction details with rewards applied, completion status, and purchased items.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppt6qvttgcvfx6cy8b-sm-d133d956.webp",
    "position": 165,
-   "caption": "Transaction detail screen scrolled to totals, wallet payment method, and store address."
+   "caption": "Transaction detail screen scrolled to totals, wallet payment method, and store address.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp6j3jsypj6tpaszfa-sm-b1af7ac2.webp",
    "position": 166,
-   "caption": "Transaction receipt bottom view showing store address and star rating control."
+   "caption": "Transaction receipt bottom view showing store address and star rating control.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppsxnq1zdrw25fywey-sm-3a06a7ee.webp",
    "position": 167,
-   "caption": "Feedback form with a five-star rating selector and an empty text field for comments."
+   "caption": "Feedback form with a five-star rating selector and an empty text field for comments.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppj8fy39nnm2hxxevr-sm-1753761d.webp",
    "position": 168,
-   "caption": "Star rating screen with entered feedback text in the comment box and a submit button."
+   "caption": "Star rating screen with entered feedback text in the comment box and a submit button.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppdwnerc89mswfvx60-sm-ae0fcafe.webp",
    "position": 169,
-   "caption": "Home screen showing promotional offer cards with a floating feedback confirmation toast."
+   "caption": "Home screen showing promotional offer cards with a floating feedback confirmation toast.",
+   "types": [
+    "Acknowledgement and Success",
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp78mb4ddf2jxycg1w-sm-10600ad9.webp",
    "position": 170,
-   "caption": "Product catalog with categories and grocery items above a persistent view basket bar."
+   "caption": "Product catalog with categories and grocery items above a persistent view basket bar.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp3gmqgpzrac1694yg-sm-3d8cc9e3.webp",
    "position": 171,
-   "caption": "Item catalog showing an added fruit with an active quantity stepper and basket total bar."
+   "caption": "Item catalog showing an added fruit with an active quantity stepper and basket total bar.",
+   "types": [
+    "Shop and Storefront",
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppv08vrey1hz711yg8-sm-7cf74501.webp",
    "position": 172,
-   "caption": "Map view showing nearby locations with a bottom sheet listing stores and gas prices."
+   "caption": "Map view showing nearby locations with a bottom sheet listing stores and gas prices.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppd2rss4kbf3xr7gjh-sm-d8fe1ea1.webp",
    "position": 173,
-   "caption": "Expanded store locator list with a search input and filter chips for fuel and checkout."
+   "caption": "Expanded store locator list with a search input and filter chips for fuel and checkout.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Search Bar",
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppq98akht1nhr5bb8r-sm-39dd3926.webp",
    "position": 174,
-   "caption": "Store detail overlay displaying address, get directions action, and fuel price comparison."
+   "caption": "Store detail overlay displaying address, get directions action, and fuel price comparison.",
+   "types": [],
+   "elements": [
+    "Table"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pphegwtj52v48k0yxb-sm-ddb1f7b1.webp",
    "position": 175,
-   "caption": "User profile menu with a membership promo banner and account navigation links."
+   "caption": "User profile menu with a membership promo banner and account navigation links.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppntwf7ftqnnc368vb-sm-32cc961a.webp",
    "position": 176,
-   "caption": "User profile menu showing active membership status and account option links."
+   "caption": "User profile menu showing active membership status and account option links.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppst0bszshj1h5f7yx-sm-671d2a85.webp",
    "position": 177,
-   "caption": "Bottom section of user profile menu featuring account actions, sign out, and delete account buttons."
+   "caption": "Bottom section of user profile menu featuring account actions, sign out, and delete account buttons.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp9jmrnqv6ym8aweqf-sm-48e1b074.webp",
    "position": 178,
-   "caption": "Membership subscription screen with a monthly or yearly plan toggle, pricing details, and free trial button."
+   "caption": "Membership subscription screen with a monthly or yearly plan toggle, pricing details, and free trial button.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppawya385xmmwe1xx7-sm-ab75819a.webp",
    "position": 179,
-   "caption": "Subscription benefits list showing free drinks, fuel discounts, and free delivery perks."
+   "caption": "Subscription benefits list showing free drinks, fuel discounts, and free delivery perks.",
+   "types": [
+    "Feature Info",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp722v63n5y360zz53-sm-9f1fc074.webp",
    "position": 180,
-   "caption": "Expanded subscription perk details explaining free monthly drinks and refills."
+   "caption": "Expanded subscription perk details explaining free monthly drinks and refills.",
+   "types": [
+    "Feature Info",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppb2ba04q6rdbshqfn-sm-d7dd11ae.webp",
    "position": 181,
-   "caption": "Student discount promotion section with ID.me verification banner on a subscription page."
+   "caption": "Student discount promotion section with ID.me verification banner on a subscription page.",
+   "types": [
+    "Promotions and Rewards",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppq1sdqayxkdjxr7vr-sm-c04fec83.webp",
    "position": 182,
-   "caption": "FAQ section on a subscription screen with collapsible questions and answers."
+   "caption": "FAQ section on a subscription screen with collapsible questions and answers.",
+   "types": [
+    "Help and Support",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp3bkk5x7cmw9w06y7-sm-6bca3983.webp",
    "position": 183,
-   "caption": "Subscription terms and conditions with an agreement checkbox before starting a trial."
+   "caption": "Subscription terms and conditions with an agreement checkbox before starting a trial.",
+   "types": [
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp2r91p00frhxtrxvm-sm-60c4ad7d.webp",
    "position": 184,
-   "caption": "Validation error highlighting the required agreement checkbox and terms text in red."
+   "caption": "Validation error highlighting the required agreement checkbox and terms text in red.",
+   "types": [
+    "Error"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppyv0m0fw498fz2kwr-sm-9a3ba9c4.webp",
    "position": 185,
-   "caption": "Subscription screen with the terms agreement checkbox selected before starting trial."
+   "caption": "Subscription screen with the terms agreement checkbox selected before starting trial.",
+   "types": [
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppt4h0kj893hhh1kf6-sm-892ad2ec.webp",
    "position": 186,
-   "caption": "Loading screen with an isometric illustration while activating membership perks."
+   "caption": "Loading screen with an isometric illustration while activating membership perks.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp4qaj0nq2sb0sagkh-sm-1c7483ad.webp",
    "position": 187,
-   "caption": "Success bottom sheet confirming the start of a 30-day free subscription trial."
+   "caption": "Success bottom sheet confirming the start of a 30-day free subscription trial.",
+   "types": [
+    "Acknowledgement and Success",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp6xnvwe5nvvtgt6ze-sm-15297914.webp",
    "position": 188,
-   "caption": "List of member benefits and perks with expandable accordions and icons."
+   "caption": "List of member benefits and perks with expandable accordions and icons.",
+   "types": [
+    "Feature Info",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Accordion"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pphwbv3p3jwx20v3kp-sm-414986ab.webp",
    "position": 189,
-   "caption": "Subscription details page displaying plan status, billing amount, and renewal date."
+   "caption": "Subscription details page displaying plan status, billing amount, and renewal date.",
+   "types": [
+    "Billing",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp86ah5gze9y0tea6k-sm-85907f00.webp",
    "position": 190,
-   "caption": "Bottom sheet survey asking for the reason to cancel a subscription with radio options."
+   "caption": "Bottom sheet survey asking for the reason to cancel a subscription with radio options.",
+   "types": [
+    "Feedback",
+    "Cancel"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppq81n5g5v5naren41-sm-76432a99.webp",
    "position": 191,
-   "caption": "Cancellation survey with one reason selected and an enabled continue button."
+   "caption": "Cancellation survey with one reason selected and an enabled continue button.",
+   "types": [
+    "Feedback",
+    "Cancel"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppqt61h2khnqq88gng-sm-2f6cc9a2.webp",
    "position": 192,
-   "caption": "Confirmation bottom sheet stating the subscription has been canceled."
+   "caption": "Confirmation bottom sheet stating the subscription has been canceled.",
+   "types": [
+    "Acknowledgement and Success",
+    "Cancel"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppfk2rw1fjc4qmcj8w-sm-1d40d2ce.webp",
    "position": 193,
-   "caption": "Subscription details screen showing a canceled status and a button to reactivate."
+   "caption": "Subscription details screen showing a canceled status and a button to reactivate.",
+   "types": [
+    "Billing",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppqjt1r17vwcrzznsb-sm-6bfd6b19.webp",
    "position": 194,
-   "caption": "Account details list showing user profile information and membership ID."
+   "caption": "Account details list showing user profile information and membership ID.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp80p89szzdnkhsbj6-sm-82e2028d.webp",
    "position": 195,
-   "caption": "Empty state for inbox with an open mailbox illustration and no messages notice."
+   "caption": "Empty state for inbox with an open mailbox illustration and no messages notice.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pprwpbj35z4jwm51tp-sm-ad878eee.webp",
    "position": 196,
-   "caption": "Transaction history feed listing past purchases, wallet loads, and rewards earned."
+   "caption": "Transaction history feed listing past purchases, wallet loads, and rewards earned.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppc6nvcbwj3v1n120e-sm-179a0649.webp",
    "position": 197,
-   "caption": "Transaction filter modal with an unselected list of purchase categories."
+   "caption": "Transaction filter modal with an unselected list of purchase categories.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppfkkcfaybz0tbjwys-sm-9a03df19.webp",
    "position": 198,
-   "caption": "Filter options overlay with Car Wash selected and a view results button at the bottom."
+   "caption": "Filter options overlay with Car Wash selected and a view results button at the bottom.",
+   "types": [
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Checkbox"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp0d24xe9dbt6xbppa-sm-bb5e0d06.webp",
    "position": 199,
-   "caption": "Empty state for transaction history with an illustration and active filter indicator."
+   "caption": "Empty state for transaction history with an illustration and active filter indicator.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppagemy6rsmcqt51fg-sm-400cb723.webp",
    "position": 200,
-   "caption": "Rewards return screen listing a redeemable fresh banana reward with its expiration date."
+   "caption": "Rewards return screen listing a redeemable fresh banana reward with its expiration date.",
+   "types": [
+    "Promotions and Rewards",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp5v41v441by09xa8e-sm-eafea586.webp",
    "position": 201,
-   "caption": "Confirmation dialog asking whether to return the selected reward to receive points back."
+   "caption": "Confirmation dialog asking whether to return the selected reward to receive points back.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppvhemh8x53zw7nwtr-sm-beb07c24.webp",
    "position": 202,
-   "caption": "Empty state illustration with a success toast notification confirming the reward return."
+   "caption": "Empty state illustration with a success toast notification confirming the reward return.",
+   "types": [
+    "Acknowledgement and Success",
+    "Empty State"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppf938kpmwqasj6jjf-sm-0b864193.webp",
    "position": 203,
-   "caption": "Payment methods menu showing saved Apple Pay, a promotional wallet banner, and payment options."
+   "caption": "Payment methods menu showing saved Apple Pay, a promotional wallet banner, and payment options.",
+   "types": [
+    "Payment Method"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppdjrzxjxwae66927v-sm-5663ab9b.webp",
    "position": 204,
-   "caption": "Payment methods list showing saved cards, wallet, Apple Pay, and add payment options."
+   "caption": "Payment methods list showing saved cards, wallet, Apple Pay, and add payment options.",
+   "types": [
+    "Payment Method"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppy7s1h6t65k9hg4fh-sm-a12cb10d.webp",
    "position": 205,
-   "caption": "Card input form with card number, expiration, and name fields above a numeric keypad."
+   "caption": "Card input form with card number, expiration, and name fields above a numeric keypad.",
+   "types": [
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppse68xt624zvt44tj-sm-33e6ae47.webp",
    "position": 206,
-   "caption": "Completed card entry form with default payment toggled on and an Add Card button."
+   "caption": "Completed card entry form with default payment toggled on and an Add Card button.",
+   "types": [
+    "Payment Method"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp9n5c8h65n8rb84x1-sm-cf799f7e.webp",
    "position": 207,
-   "caption": "Card details screen with masked card numbers, CVV field, default toggle, and delete action."
+   "caption": "Card details screen with masked card numbers, CVV field, default toggle, and delete action.",
+   "types": [
+    "Payment Method",
+    "Edit"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppg3r5pdrpbqwep138-sm-f064b845.webp",
    "position": 208,
-   "caption": "Confirmation dialog prompting to confirm deletion of a saved payment method."
+   "caption": "Confirmation dialog prompting to confirm deletion of a saved payment method.",
+   "types": [
+    "Confirmation",
+    "Delete"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppp6a036dhcm7p9ttc-sm-58763a06.webp",
    "position": 209,
-   "caption": "Payment methods screen displaying wallet promo, saved cards, and options to add methods."
+   "caption": "Payment methods screen displaying wallet promo, saved cards, and options to add methods.",
+   "types": [
+    "Payment Method",
+    "Wallet and Balance"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppv19892573tqeha6y-sm-98c23c45.webp",
    "position": 210,
-   "caption": "Preferences screen listing links for notifications, age restricted products, and security."
+   "caption": "Preferences screen listing links for notifications, age restricted products, and security.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppgchc3xkkrhe2xnrr-sm-85e7ce46.webp",
    "position": 211,
-   "caption": "Notification settings page with push, email, and disabled SMS toggle controls."
+   "caption": "Notification settings page with push, email, and disabled SMS toggle controls.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp0324sp7k8q2tw3cv-sm-f6ee698f.webp",
    "position": 212,
-   "caption": "Notification settings page with push, email, and enabled SMS toggle controls."
+   "caption": "Notification settings page with push, email, and enabled SMS toggle controls.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppg41tjqjtzhjy3vv7-sm-2cc116e1.webp",
    "position": 213,
-   "caption": "Age restricted products section with an option to start age and identity verification."
+   "caption": "Age restricted products section with an option to start age and identity verification.",
+   "types": [
+    "Verification",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppkn11vdx7b2gwmbqz-sm-50079184.webp",
    "position": 214,
-   "caption": "Age verification modal with an ID illustration and a button to begin verification."
+   "caption": "Age verification modal with an ID illustration and a button to begin verification.",
+   "types": [
+    "Verification",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp89tv8prjx7g9h2cf-sm-696ec40c.webp",
    "position": 215,
-   "caption": "Input form for first and last legal name with an on-screen keyboard."
+   "caption": "Input form for first and last legal name with an on-screen keyboard.",
+   "types": [
+    "Account Setup",
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppqn3cqfcndjevda8a-sm-dbfbc064.webp",
    "position": 216,
-   "caption": "Completed legal name input form with active continue button and keyboard."
+   "caption": "Completed legal name input form with active continue button and keyboard.",
+   "types": [
+    "Account Setup",
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppf7f1zzdptstbq8dz-sm-51d897ff.webp",
    "position": 217,
-   "caption": "Birthdate entry field with a numeric keypad."
+   "caption": "Birthdate entry field with a numeric keypad.",
+   "types": [
+    "Verification",
+    "Date and Time"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppttr4ytmj64jc98r9-sm-f3d589aa.webp",
    "position": 218,
-   "caption": "Filled birthdate entry field with an enabled continue button."
+   "caption": "Filled birthdate entry field with an enabled continue button.",
+   "types": [
+    "Verification",
+    "Date and Time"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppey6ntp7y4ms7nvda-sm-5aacd0aa.webp",
    "position": 219,
-   "caption": "Address search input field with an on-screen keyboard."
+   "caption": "Address search input field with an on-screen keyboard.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppth5jkf2kajmyn5y2-sm-cdab5f35.webp",
    "position": 220,
-   "caption": "Address search field with autocomplete suggestions list and keyboard."
+   "caption": "Address search field with autocomplete suggestions list and keyboard.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp68d7p5c4tn3eqczz-sm-0bf176dd.webp",
    "position": 221,
-   "caption": "Mobile number verification prompt with a button to send a verification code."
+   "caption": "Mobile number verification prompt with a button to send a verification code.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp4xksnhr4emhbjwa3-sm-494a56d1.webp",
    "position": 222,
-   "caption": "One-time passcode entry screen with six input boxes and a numeric keypad."
+   "caption": "One-time passcode entry screen with six input boxes and a numeric keypad.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp0he3w6kac8jp3ccf-sm-cd565bae.webp",
    "position": 223,
-   "caption": "Filled one-time passcode verification screen with a verify button."
+   "caption": "Filled one-time passcode verification screen with a verify button.",
+   "types": [
+    "Verification"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppgw9gzdny79c6at2k-sm-f331cc0d.webp",
    "position": 224,
-   "caption": "Identity verified confirmation dialog overlay with a confirmation button."
+   "caption": "Identity verified confirmation dialog overlay with a confirmation button.",
+   "types": [
+    "Acknowledgement and Success",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppj9dgv705hec83qy0-sm-424b2133.webp",
    "position": 225,
-   "caption": "Age-restricted products settings screen with verification status and category toggle switches."
+   "caption": "Age-restricted products settings screen with verification status and category toggle switches.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp8ydsynmpvzhsmcj1-sm-8822a6bf.webp",
    "position": 226,
-   "caption": "Security settings page with a toggle switch to require a passcode when opening the app."
+   "caption": "Security settings page with a toggle switch to require a passcode when opening the app.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppdheg4017egqjqk92-sm-9ba94c12.webp",
    "position": 227,
-   "caption": "Passcode setup screen with four empty PIN circles and a numeric keypad."
+   "caption": "Passcode setup screen with four empty PIN circles and a numeric keypad.",
+   "types": [
+    "Verification",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppqft2k5vjycsj1csg-sm-4c5236d6.webp",
    "position": 228,
-   "caption": "Passcode confirmation screen prompting to re-enter the newly created PIN."
+   "caption": "Passcode confirmation screen prompting to re-enter the newly created PIN.",
+   "types": [
+    "Verification",
+    "Confirmation",
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp1erc0wfc6mbpe964-sm-54657d7c.webp",
    "position": 229,
-   "caption": "Green confirmation screen displaying a checkmark and message indicating the passcode has been set."
+   "caption": "Green confirmation screen displaying a checkmark and message indicating the passcode has been set.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppnv0q7qk935cyjc43-sm-24a9dd30.webp",
    "position": 230,
-   "caption": "Security settings screen showing an active passcode toggle and a Change Passcode button."
+   "caption": "Security settings screen showing an active passcode toggle and a Change Passcode button.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppppabmydqv9x2dphk-sm-a1638875.webp",
    "position": 231,
-   "caption": "Help Center page with recent points card, support messages link, and FAQ search bar with categories."
+   "caption": "Help Center page with recent points card, support messages link, and FAQ search bar with categories.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp08z1z1fa076afsqa-sm-899df649.webp",
    "position": 232,
-   "caption": "List of Help Center topic categories and a Give Feedback button at the bottom."
+   "caption": "List of Help Center topic categories and a Give Feedback button at the bottom.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppe8tchbxrrps63pnx-sm-6441cf29.webp",
    "position": 233,
-   "caption": "FAQ list screen for deals and rewards questions."
+   "caption": "FAQ list screen for deals and rewards questions.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppsp2krbnbqhsvsde9-sm-2aea11fc.webp",
    "position": 234,
-   "caption": "Article screen explaining rewards program with a helpfulness rating prompt."
+   "caption": "Article screen explaining rewards program with a helpfulness rating prompt.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppazhj5n6x2f3sew60-sm-b51f406b.webp",
    "position": 235,
-   "caption": "Bottom sheet asking feedback contact preferences over help center categories."
+   "caption": "Bottom sheet asking feedback contact preferences over help center categories.",
+   "types": [
+    "Feedback",
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppnjzex5d0wx47wg8w-sm-de84235e.webp",
    "position": 236,
-   "caption": "Feedback form with a multi-line text input and contact radio buttons."
+   "caption": "Feedback form with a multi-line text input and contact radio buttons.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Radio Button",
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp5fxjmwk96qznr4pp-sm-3ebb8639.webp",
    "position": 237,
-   "caption": "Filled feedback form with entered comment and contact option selected."
+   "caption": "Filled feedback form with entered comment and contact option selected.",
+   "types": [
+    "Feedback"
+   ],
+   "elements": [
+    "Radio Button",
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/pp3tscf8ezryhac1cm-sm-5a11071f.webp",
    "position": 238,
-   "caption": "Help center screen displaying a success toast banner confirming feedback submission."
+   "caption": "Help center screen displaying a success toast banner confirming feedback submission.",
+   "types": [
+    "Acknowledgement and Success",
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppm2bxg2zrtgr51hs6-sm-9d3a93de.webp",
    "position": 239,
-   "caption": "Community discounts page listing savings by group with verification CTA."
+   "caption": "Community discounts page listing savings by group with verification CTA.",
+   "types": [
+    "Verification",
+    "Promotions and Rewards"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8D5AFF0HSHVHD89R8JD80F8/ppnnkcwq774a4bm440-sm-4d8cce14.webp",
    "position": 240,
-   "caption": "Profile screen with a sign-out confirmation dialog overlay."
+   "caption": "Profile screen with a sign-out confirmation dialog overlay.",
+   "types": [
+    "My Account and Profile",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   }
  ]
 }

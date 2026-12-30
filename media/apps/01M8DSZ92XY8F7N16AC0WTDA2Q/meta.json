@@ -14,1132 +14,2370 @@
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppsex02ktgfqxmgrvv-lg-85a57154.webp",
    "position": 1,
-   "caption": "App launch screen displaying the brand logo centered on a black background."
+   "caption": "App launch screen displaying the brand logo centered on a black background.",
+   "types": [],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppp3mw6gnpe5yqwvvj-lg-b748b0ea.webp",
    "position": 2,
-   "caption": "Product overview displaying the smart ring with options to buy or connect an existing device."
+   "caption": "Product overview displaying the smart ring with options to buy or connect an existing device.",
+   "types": [
+    "Shop and Storefront"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppr2w9mcm7737p2y4t-lg-bfa0936b.webp",
    "position": 3,
-   "caption": "Device connection prompt with a button to connect an existing smart ring."
+   "caption": "Device connection prompt with a button to connect an existing smart ring.",
+   "types": [
+    "Shop and Storefront"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppeym3643z1f3ns9zj-lg-1fa69feb.webp",
    "position": 4,
-   "caption": "Modal overlay prompting user to sign in using Apple or Google accounts."
+   "caption": "Modal overlay prompting user to sign in using Apple or Google accounts.",
+   "types": [
+    "Signup",
+    "Login"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppthj13njzpr9rg7es-lg-b27b367b.webp",
    "position": 5,
-   "caption": "Google account selection page within an in-app browser."
+   "caption": "Google account selection page within an in-app browser.",
+   "types": [
+    "Verification",
+    "Login"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp32d4nnz2bpz0ypvj-lg-44622ac8.webp",
    "position": 6,
-   "caption": "Google sign-in confirmation screen detailing shared profile data with action buttons."
+   "caption": "Google sign-in confirmation screen detailing shared profile data with action buttons.",
+   "types": [
+    "Login",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppadc6jcb279gfqzx2-lg-854b9cc2.webp",
    "position": 7,
-   "caption": "Setup step instructing the user to plug the ring charging dock into a power source."
+   "caption": "Setup step instructing the user to plug the ring charging dock into a power source.",
+   "types": [
+    "Account Setup",
+    "Guided Tour and Tutorial"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp7wnbygg24n6enb7v-lg-93cd68a6.webp",
    "position": 8,
-   "caption": "Setup step showing the charging dock LED turning purple to indicate it is ready."
+   "caption": "Setup step showing the charging dock LED turning purple to indicate it is ready.",
+   "types": [
+    "Account Setup",
+    "Guided Tour and Tutorial"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppzcyhrvg5ggk0g0ea-lg-a319ddc4.webp",
    "position": 9,
-   "caption": "Smart ring connection status screen displaying ring model and sensor diagnostics."
+   "caption": "Smart ring connection status screen displaying ring model and sensor diagnostics.",
+   "types": [
+    "Account Setup",
+    "Loading",
+    "Progress"
+   ],
+   "elements": [
+    "Progress Indicator",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp345ktrqmhzc69yqz-lg-be511d33.webp",
    "position": 10,
-   "caption": "Height selection screen with centimeter or feet toggle and dial selector."
+   "caption": "Height selection screen with centimeter or feet toggle and dial selector.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp4zs6m2fwxtcaf10v-lg-398bd6ee.webp",
    "position": 11,
-   "caption": "Height entry screen displaying 178 cm on a circular dial selector."
+   "caption": "Height entry screen displaying 178 cm on a circular dial selector.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppf2ec8b87ndqgkf6e-lg-022b744a.webp",
    "position": 12,
-   "caption": "Demographic survey screen asking for gender and activity level."
+   "caption": "Demographic survey screen asking for gender and activity level.",
+   "types": [
+    "Account Setup",
+    "Quiz"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp66sbcy0dk4tbkj0z-lg-d52b6abd.webp",
    "position": 13,
-   "caption": "Demographic selection screen with Male and Medium activity level highlighted."
+   "caption": "Demographic selection screen with Male and Medium activity level highlighted.",
+   "types": [
+    "Account Setup",
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppbm8518yw6af7neye-lg-78b9a03d.webp",
    "position": 14,
-   "caption": "Welcome screen introducing the smart ring features with continue button."
+   "caption": "Welcome screen introducing the smart ring features with continue button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppd84y02h9j3678rn1-lg-87d4e2d9.webp",
    "position": 15,
-   "caption": "Feature highlight screen describing water resistance alongside an underwater photo."
+   "caption": "Feature highlight screen describing water resistance alongside an underwater photo.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppnryg0ewjs30wepcg-lg-5894d9ef.webp",
    "position": 16,
-   "caption": "Health metrics dashboard displaying heart rate, cardio age, and battery status cards."
+   "caption": "Health metrics dashboard displaying heart rate, cardio age, and battery status cards.",
+   "types": [
+    "Home",
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp5f50rs36vfg6y59q-lg-abf0f940.webp",
    "position": 17,
-   "caption": "Daily health overview dashboard with status cards for movement, sleep, ultra age, and cycle tracking."
+   "caption": "Daily health overview dashboard with status cards for movement, sleep, ultra age, and cycle tracking.",
+   "types": [
+    "Home",
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppg385xdgwhsfe735r-lg-7f5d1c21.webp",
    "position": 18,
-   "caption": "Biomarker tiles for heart rate and skin temperature above a ring battery status indicator."
+   "caption": "Biomarker tiles for heart rate and skin temperature above a ring battery status indicator.",
+   "types": [
+    "Empty State",
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp7sdhzb2042a6nsfd-lg-7ec690f5.webp",
    "position": 19,
-   "caption": "Circadian rhythm clock dial showing sleep window guidance above a daily movement index bar chart."
+   "caption": "Circadian rhythm clock dial showing sleep window guidance above a daily movement index bar chart.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp3ttw9y53my6pv7j6-lg-30ab3f1a.webp",
    "position": 20,
-   "caption": "Stress rhythm gauge and caffeine restriction window timeline with quick start workout buttons."
+   "caption": "Stress rhythm gauge and caffeine restriction window timeline with quick start workout buttons.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppj8230zzj2f8j02nv-sm-bd4e076d.webp",
    "position": 21,
-   "caption": "Group zones invitation banner above detailed heart rate, temperature, and HRV baseline graphs."
+   "caption": "Group zones invitation banner above detailed heart rate, temperature, and HRV baseline graphs.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp11ve75r7m1zw40dz-sm-a82666bc.webp",
    "position": 22,
-   "caption": "Timeline empty state with a logging button, store link, and friend referral prompt."
+   "caption": "Timeline empty state with a logging button, store link, and friend referral prompt.",
+   "types": [
+    "Empty State",
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppd3t0t1y2tbm3cfzm-sm-7c42e527.webp",
    "position": 23,
-   "caption": "Expanded speed-dial action menu displaying activity and health logging options over the dashboard."
+   "caption": "Expanded speed-dial action menu displaying activity and health logging options over the dashboard.",
+   "types": [
+    "Action Option"
+   ],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pppdz1q5smpchdfg55-sm-dfbbd5e5.webp",
    "position": 24,
-   "caption": "Tag selection screen displaying searchable lifestyle and symptom tags as chips."
+   "caption": "Tag selection screen displaying searchable lifestyle and symptom tags as chips.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppp1qx3sb53qp999s8-sm-9f26b85c.webp",
    "position": 25,
-   "caption": "Tag selection view showing a selected tag in the bottom bar with a time assignment option."
+   "caption": "Tag selection view showing a selected tag in the bottom bar with a time assignment option.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pppxgm3x84qegbs87c-sm-69cf250e.webp",
    "position": 26,
-   "caption": "Horizontal carousel of time intervals for tagging morning or custom times."
+   "caption": "Horizontal carousel of time intervals for tagging morning or custom times.",
+   "types": [
+    "Select",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppfvgv9vspyqrss2sb-sm-fc80f31e.webp",
    "position": 27,
-   "caption": "Time interval selection carousel scrolled to evening and night options."
+   "caption": "Time interval selection carousel scrolled to evening and night options.",
+   "types": [
+    "Select",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppkx98w40qzv2ban86-sm-a693879f.webp",
    "position": 28,
-   "caption": "Configured tag with a night timeframe selected, ready for confirmation."
+   "caption": "Configured tag with a night timeframe selected, ready for confirmation.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pprbj0bc4k4da0ff7p-sm-88a17bbc.webp",
    "position": 29,
-   "caption": "Confirmation screen indicating the tag has been added, accompanied by contextual health insights."
+   "caption": "Confirmation screen indicating the tag has been added, accompanied by contextual health insights.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pph3pm65qcdy200rb2-sm-a36343e1.webp",
    "position": 30,
-   "caption": "Dashboard displaying a tag added notice with circadian rhythm recovery guidance."
+   "caption": "Dashboard displaying a tag added notice with circadian rhythm recovery guidance.",
+   "types": [
+    "Home",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppzshn5g8zrbzewyva-sm-fe9737f8.webp",
    "position": 31,
-   "caption": "Monthly calendar view with phase color indicators for selecting period start and end dates."
+   "caption": "Monthly calendar view with phase color indicators for selecting period start and end dates.",
+   "types": [
+    "Calendar",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppja1n05b7s9q4qkjz-sm-3980332c.webp",
    "position": 32,
-   "caption": "Calendar view showing selected date range for menstrual cycle with an active continue button."
+   "caption": "Calendar view showing selected date range for menstrual cycle with an active continue button.",
+   "types": [
+    "Calendar",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppvdt58ahkbg4fbeqv-sm-34a7efe3.webp",
    "position": 33,
-   "caption": "Flow intensity selector sheet with options for light, medium, heavy, or no flow."
+   "caption": "Flow intensity selector sheet with options for light, medium, heavy, or no flow.",
+   "types": [
+    "Edit",
+    "Select",
+    "Set"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppcqfpe3xq3kwpmymh-sm-97684934.webp",
    "position": 34,
-   "caption": "Confirmation bottom sheet stating that period data has been updated with a got it button."
+   "caption": "Confirmation bottom sheet stating that period data has been updated with a got it button.",
+   "types": [
+    "Acknowledgement and Success",
+    "Confirmation"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppwy1hm2qj57m2n209-sm-5d852030.webp",
    "position": 35,
-   "caption": "Cycle tracking dashboard highlighting follicular phase with predictions and an action button."
+   "caption": "Cycle tracking dashboard highlighting follicular phase with predictions and an action button.",
+   "types": [
+    "Dashboard",
+    "Progress"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp8rgd7297q19kg03f-sm-63745eae.webp",
    "position": 36,
-   "caption": "Cycle tracking screen showing cycle predictions and empty biomarker data chart."
+   "caption": "Cycle tracking screen showing cycle predictions and empty biomarker data chart.",
+   "types": [
+    "Charts",
+    "Dashboard",
+    "Date and Time"
+   ],
+   "elements": [
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppc9mefzf0nfxmagm2-sm-e22ce5a7.webp",
    "position": 37,
-   "caption": "Activity search list with an active search field, list of workout types, and open keyboard."
+   "caption": "Activity search list with an active search field, list of workout types, and open keyboard.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppry94hsda9bydzh64-sm-3bf2a14e.webp",
    "position": 38,
-   "caption": "Search results list for running workouts with text entered in the search bar and an active keyboard."
+   "caption": "Search results list for running workouts with text entered in the search bar and an active keyboard.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppm2px49wf54xtwpca-sm-4411b399.webp",
    "position": 39,
-   "caption": "Activity detail form showing start time and end time selectors for a running workout."
+   "caption": "Activity detail form showing start time and end time selectors for a running workout.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppa5weqmetwysfq07y-sm-2106e2bd.webp",
    "position": 40,
-   "caption": "Time picker wheel overlay adjusting the start time for a logged activity."
+   "caption": "Time picker wheel overlay adjusting the start time for a logged activity.",
+   "types": [
+    "Edit",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppnymzghg9w3v8pcvd-sm-056b3230.webp",
    "position": 41,
-   "caption": "Activity details form with updated start and end times ready to be saved."
+   "caption": "Activity details form with updated start and end times ready to be saved.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppj0djdv3k6ab930em-sm-15dbc736.webp",
    "position": 42,
-   "caption": "Loading state displaying a spinner and saving label over the dimmed activity edit screen."
+   "caption": "Loading state displaying a spinner and saving label over the dimmed activity edit screen.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppwxy6msv3f489sahe-sm-266fc51c.webp",
    "position": 43,
-   "caption": "Dashboard timeline displaying the newly logged running workout card and bottom navigation."
+   "caption": "Dashboard timeline displaying the newly logged running workout card and bottom navigation.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppf45jsb4syzgrd04d-sm-8aa59f9c.webp",
    "position": 44,
-   "caption": "Empty food search screen with date and time selectors above an active on-screen keyboard."
+   "caption": "Empty food search screen with date and time selectors above an active on-screen keyboard.",
+   "types": [
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppa6cnwptj3daqy0ab-sm-be331524.webp",
    "position": 45,
-   "caption": "Food search input for yogurt displaying matching items with nutritional details."
+   "caption": "Food search input for yogurt displaying matching items with nutritional details.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppkv3v2gbp9czzh559-sm-171ccdb4.webp",
    "position": 46,
-   "caption": "Food search screen showing a selected yogurt item chip above an active keyboard."
+   "caption": "Food search screen showing a selected yogurt item chip above an active keyboard.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppec6ybk716anr3n27-sm-476f7da1.webp",
    "position": 47,
-   "caption": "Food search results for strawberries while previously selected item chip is displayed."
+   "caption": "Food search results for strawberries while previously selected item chip is displayed.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppvbxqmk79cd53aexy-sm-ee07f5dc.webp",
    "position": 48,
-   "caption": "Food search view displaying selected food chips for plain yogurt and strawberries."
+   "caption": "Food search view displaying selected food chips for plain yogurt and strawberries.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp5c4ty5efq1ktp2n2-sm-d2bbfad2.webp",
    "position": 49,
-   "caption": "Meal logging summary page displaying meal start time and selected food items."
+   "caption": "Meal logging summary page displaying meal start time and selected food items.",
+   "types": [
+    "Edit"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pprp3rzymbwvvfd1a3-sm-1cb49eb8.webp",
    "position": 50,
-   "caption": "Meal summary details showing items, add item button, and macro split breakdown."
+   "caption": "Meal summary details showing items, add item button, and macro split breakdown.",
+   "types": [
+    "Confirmation",
+    "Dashboard",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppnd9ppa6wjpqdwqxv-sm-786bed7e.webp",
    "position": 51,
-   "caption": "Activity timeline dashboard displaying logged meals and running activity."
+   "caption": "Activity timeline dashboard displaying logged meals and running activity.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp9nkmfxg1msx3yws8-sm-57da0307.webp",
    "position": 52,
-   "caption": "Nutritional breakdown and portion quantity editor with an active number pad."
+   "caption": "Nutritional breakdown and portion quantity editor with an active number pad.",
+   "types": [
+    "Edit",
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp8mxcj1j1hthrk3xw-sm-dc6a791c.webp",
    "position": 53,
-   "caption": "Updated food quantity displaying recalculated calories and macronutrients."
+   "caption": "Updated food quantity displaying recalculated calories and macronutrients.",
+   "types": [
+    "Edit",
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp39q7byftnqdasqvv-sm-9c69cce5.webp",
    "position": 54,
-   "caption": "Meal portion unit selection menu displayed over a food quantity editor."
+   "caption": "Meal portion unit selection menu displayed over a food quantity editor.",
+   "types": [
+    "Edit",
+    "Select"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp2xb103fcwka8cz55-sm-0ebd6221.webp",
    "position": 55,
-   "caption": "Food quantity update with selected portion unit and updated nutritional values."
+   "caption": "Food quantity update with selected portion unit and updated nutritional values.",
+   "types": [
+    "Edit",
+    "Set"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppg5ncn6zf16n3jn41-sm-597a5018.webp",
    "position": 56,
-   "caption": "Logged meal overview showing items, portion units, and total calorie count."
+   "caption": "Logged meal overview showing items, portion units, and total calorie count.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppp7vsmgnkpd8a8m7s-sm-22b5bd8e.webp",
    "position": 57,
-   "caption": "Meal summary displaying logged food items, glucose response stats, and total calories."
+   "caption": "Meal summary displaying logged food items, glucose response stats, and total calories.",
+   "types": [
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppnk5hc2s614bfjhca-sm-d4543073.webp",
    "position": 58,
-   "caption": "Nutritional macro split breakdown for a meal with edit and remove options."
+   "caption": "Nutritional macro split breakdown for a meal with edit and remove options.",
+   "types": [
+    "Dashboard",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppb960jfjy0n0c2pcc-sm-4072a360.webp",
    "position": 59,
-   "caption": "Glucose response statistics and optimization insights for a logged food item."
+   "caption": "Glucose response statistics and optimization insights for a logged food item.",
+   "types": [],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppq6hxfkfachkfp94j-sm-cfc8859f.webp",
    "position": 60,
-   "caption": "Food insight details explaining expected glucose response and individual variability."
+   "caption": "Food insight details explaining expected glucose response and individual variability.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppy8kssh6jv8xft4z8-sm-adc8acea.webp",
    "position": 61,
-   "caption": "Loading screen with a microchip icon while AI generates food optimization insights."
+   "caption": "Loading screen with a microchip icon while AI generates food optimization insights.",
+   "types": [
+    "Loading"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pppfm14172jysm10h1-sm-79799701.webp",
    "position": 62,
-   "caption": "AI food optimization tips to prevent glucose spikes for plain yogurt and strawberries."
+   "caption": "AI food optimization tips to prevent glucose spikes for plain yogurt and strawberries.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppxx1ce18grpvje29e-sm-84738c6d.webp",
    "position": 63,
-   "caption": "Scrolled view of AI food tips ending with a Powered by ChatGPT disclaimer."
+   "caption": "Scrolled view of AI food tips ending with a Powered by ChatGPT disclaimer.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppp4yg5xsptxzvq77s-sm-5893bfc5.webp",
    "position": 64,
-   "caption": "List of breathing protocols categorized into non-sleep deep rest and exercise routines."
+   "caption": "List of breathing protocols categorized into non-sleep deep rest and exercise routines.",
+   "types": [
+    "Browse and Discover",
+    "Select"
+   ],
+   "elements": [
+    "Stacked List",
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppa6wgk8fdh32yyt7j-sm-0fe4dc41.webp",
    "position": 65,
-   "caption": "Confirmation alert warning about increased ring battery usage during breathwork tracking."
+   "caption": "Confirmation alert warning about increased ring battery usage during breathwork tracking.",
+   "types": [
+    "Action Option",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppegx3cqw879qhgewm-sm-2fc445e6.webp",
    "position": 66,
-   "caption": "Instruction screen explaining deep breathing steps before starting the session."
+   "caption": "Instruction screen explaining deep breathing steps before starting the session.",
+   "types": [
+    "Guided Tour and Tutorial",
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppr4b8p16gt0d0ahxm-sm-e518e5e0.webp",
    "position": 67,
-   "caption": "Countdown screen showing the final second before starting a deep breathing routine."
+   "caption": "Countdown screen showing the final second before starting a deep breathing routine.",
+   "types": [
+    "Loading",
+    "Timer and Clock"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppw3cx7rma4ce7a9r2-sm-9228c139.webp",
    "position": 68,
-   "caption": "Guided breathing screen prompting to inhale slowly with an animated visual guide."
+   "caption": "Guided breathing screen prompting to inhale slowly with an animated visual guide.",
+   "types": [
+    "Progress",
+    "Timer and Clock"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppj0s1ak0j8v0yaqtm-sm-28c04833.webp",
    "position": 69,
-   "caption": "Guided breathwork hold prompt accompanied by live heart rate and temperature data."
+   "caption": "Guided breathwork hold prompt accompanied by live heart rate and temperature data.",
+   "types": [
+    "Dashboard",
+    "Timer and Clock"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pprst1h77dp3c7hbrj-sm-d041a0dc.webp",
    "position": 70,
-   "caption": "Exhale guidance display presenting ongoing session duration and real-time biometrics."
+   "caption": "Exhale guidance display presenting ongoing session duration and real-time biometrics.",
+   "types": [
+    "Dashboard",
+    "Timer and Clock"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppzf4tzq2f0tzvwk4w-sm-7750352b.webp",
    "position": 71,
-   "caption": "Session completion screen displaying skeleton loading cards for the session summary."
+   "caption": "Session completion screen displaying skeleton loading cards for the session summary.",
+   "types": [
+    "Loading",
+    "Progress"
+   ],
+   "elements": [
+    "Skeleton"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp7djebp7qtfepx8ew-sm-baa19f2e.webp",
    "position": 72,
-   "caption": "Deep breathing session overview displaying a decorative motif, heart rate chart, and state breakdown."
+   "caption": "Deep breathing session overview displaying a decorative motif, heart rate chart, and state breakdown.",
+   "types": [
+    "Charts",
+    "Progress"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pphmpz9ttyhsc639r6-sm-0c2e3d40.webp",
    "position": 73,
-   "caption": "Session metrics showing detailed charts and readings for heart rate variability and temperature."
+   "caption": "Session metrics showing detailed charts and readings for heart rate variability and temperature.",
+   "types": [
+    "Charts",
+    "Progress"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppntgps6tj6jx61r67-sm-d3fa0763.webp",
    "position": 74,
-   "caption": "Bottom sheet explaining non-sleep deep rest with an overview paragraph and dismiss button."
+   "caption": "Bottom sheet explaining non-sleep deep rest with an overview paragraph and dismiss button.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp9rjw3ehj2afcckcc-sm-bd8a9cc2.webp",
    "position": 75,
-   "caption": "Workout mode battery notice modal dialog over dashboard."
+   "caption": "Workout mode battery notice modal dialog over dashboard.",
+   "types": [
+    "Confirmation",
+    "Feature Info"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppc3t94zfgk8kd4kgp-sm-911f8121.webp",
    "position": 76,
-   "caption": "Workout activity list with search input field."
+   "caption": "Workout activity list with search input field.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppftpg0fx3ey7wjx20-sm-dd4f2aac.webp",
    "position": 77,
-   "caption": "Search field with text query and filtered workout list above keyboard."
+   "caption": "Search field with text query and filtered workout list above keyboard.",
+   "types": [
+    "Search",
+    "Select"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp6xq6n0ds089esd3r-sm-eaf77195.webp",
    "position": 78,
-   "caption": "Information sheet explaining heart rate zones calculation methods."
+   "caption": "Information sheet explaining heart rate zones calculation methods.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp25r71755ykn5npfa-sm-89687c55.webp",
    "position": 79,
-   "caption": "Indoor walking ready screen with ring care notice and start button."
+   "caption": "Indoor walking ready screen with ring care notice and start button.",
+   "types": [
+    "Action Option",
+    "Goal and Task"
+   ],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppkywefbjn9b3jemg9-sm-75c87211.webp",
    "position": 80,
-   "caption": "Live workout tracking screen showing initial timer and empty heart rate gauge."
+   "caption": "Live workout tracking screen showing initial timer and empty heart rate gauge.",
+   "types": [
+    "Loading",
+    "Progress",
+    "Timer and Clock"
+   ],
+   "elements": [
+    "Loading Indicator"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppzhh93jb4mmjfavnr-sm-a2ce1bd6.webp",
    "position": 81,
-   "caption": "Live workout monitor with elapsed time, Zone 1 indicator, and heart rate."
+   "caption": "Live workout monitor with elapsed time, Zone 1 indicator, and heart rate.",
+   "types": [
+    "Progress",
+    "Timer and Clock"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppt0r0p4xm5k4cwx6k-sm-6acff36e.webp",
    "position": 82,
-   "caption": "Live workout tracker displaying elapsed time and Zone 2 heart rate data."
+   "caption": "Live workout tracker displaying elapsed time and Zone 2 heart rate data.",
+   "types": [
+    "Charts",
+    "Progress",
+    "Timer and Clock"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pprnem5q4x2a669zd8-sm-2327cfba.webp",
    "position": 83,
-   "caption": "Alert dialog asking to confirm ending the current workout session."
+   "caption": "Alert dialog asking to confirm ending the current workout session.",
+   "types": [
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp3kdskxfvt8j1wfzk-sm-b7ae3fcd.webp",
    "position": 84,
-   "caption": "Workout summary showing heart rate zones, average BPM, and heart rate graph."
+   "caption": "Workout summary showing heart rate zones, average BPM, and heart rate graph.",
+   "types": [
+    "Charts",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppj2hw1ta8aj238yeb-sm-bb3c3a3f.webp",
    "position": 85,
-   "caption": "Workout summary display using the Karvonen calculation mode."
+   "caption": "Workout summary display using the Karvonen calculation mode.",
+   "types": [
+    "Charts",
+    "Progress"
+   ],
+   "elements": [
+    "Full-Screen Overlay"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppwg3739sbqfy6xnh5-sm-016c26c2.webp",
    "position": 86,
-   "caption": "Bottom sheet grid for selecting an event type to log."
+   "caption": "Bottom sheet grid for selecting an event type to log.",
+   "types": [
+    "Action Option",
+    "Select"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp87k2n3cvnwbbtcbg-sm-4c5b755f.webp",
    "position": 87,
-   "caption": "Form for logging a stress event with date and time selectors."
+   "caption": "Form for logging a stress event with date and time selectors.",
+   "types": [
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pprcz4236hjmrnmen9-sm-81de8e17.webp",
    "position": 88,
-   "caption": "Timeline view displaying daily logged events including stress, food, and workouts."
+   "caption": "Timeline view displaying daily logged events including stress, food, and workouts.",
+   "types": [
+    "Feature Info",
+    "Home"
+   ],
+   "elements": [
+    "Card",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp9zr38w1abpenvwz2-sm-54cc0aea.webp",
    "position": 89,
-   "caption": "Daily sleep index score with breakdown cards for total sleep, restorative sleep, and key metrics."
+   "caption": "Daily sleep index score with breakdown cards for total sleep, restorative sleep, and key metrics.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Badge"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pph7qmzrrkf5j1xmbe-sm-2e7f7729.webp",
    "position": 90,
-   "caption": "List of sleep contributors with progress bars and ratings for efficiency, temperature, and restfulness."
+   "caption": "List of sleep contributors with progress bars and ratings for efficiency, temperature, and restfulness.",
+   "types": [
+    "Dashboard",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppz80qn426k7dkas57-sm-4793b594.webp",
    "position": 91,
-   "caption": "Sleep stages breakdown with duration percentages and an interactive hypnogram timeline chart."
+   "caption": "Sleep stages breakdown with duration percentages and an interactive hypnogram timeline chart.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp2d7ybc351q7bfvxm-sm-3f89970f.webp",
    "position": 92,
-   "caption": "Hypnogram sleep chart accompanied by sleep cycle counts and a nighttime movements timeline."
+   "caption": "Hypnogram sleep chart accompanied by sleep cycle counts and a nighttime movements timeline.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppebzyn0n39qjy47t3-sm-395d57bc.webp",
    "position": 93,
-   "caption": "Detailed inspection of a specific interval on the sleep stages chart showing light sleep duration."
+   "caption": "Detailed inspection of a specific interval on the sleep stages chart showing light sleep duration.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppkfdqmy2by101dvx6-sm-d933915c.webp",
    "position": 94,
-   "caption": "Overnight heart rate line graph highlighting lowest heart rate and the lowest heart rate zone."
+   "caption": "Overnight heart rate line graph highlighting lowest heart rate and the lowest heart rate zone.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppd9hyh5nw3dn45qhr-sm-c1208982.webp",
    "position": 95,
-   "caption": "Heart rate variability chart graphing overnight HRV trends against a seven-day baseline."
+   "caption": "Heart rate variability chart graphing overnight HRV trends against a seven-day baseline.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppr6awapr1jm2xhxzy-sm-1492d7e1.webp",
    "position": 96,
-   "caption": "Morning alertness bar chart showing optimal zone tracking with actionable sleep inertia tips."
+   "caption": "Morning alertness bar chart showing optimal zone tracking with actionable sleep inertia tips.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp9e07v5p5yf80re9t-sm-ce2502b1.webp",
    "position": 97,
-   "caption": "Sleep index overview with daily score bar chart and contributing sleep health metrics."
+   "caption": "Sleep index overview with daily score bar chart and contributing sleep health metrics.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp8hppatshy1zfgm6f-sm-9b0cabf0.webp",
    "position": 98,
-   "caption": "Sleep tracking view showing temperature line graph and overnight metrics."
+   "caption": "Sleep tracking view showing temperature line graph and overnight metrics.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp06hdp6bzn93ss0m0-sm-5f9bb0c2.webp",
    "position": 99,
-   "caption": "Daily sleep index trend line chart with time period filter and explanatory summary."
+   "caption": "Daily sleep index trend line chart with time period filter and explanatory summary.",
+   "types": [
+    "Charts",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppvpcvwt9bb99e4jre-sm-64037c8d.webp",
    "position": 100,
-   "caption": "Weekly sleep index chart displaying average score and detailed explanation."
+   "caption": "Weekly sleep index chart displaying average score and detailed explanation.",
+   "types": [
+    "Charts",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppa6x6kdtaz6bhghvg-sm-3ad1e973.webp",
    "position": 101,
-   "caption": "Sleep index share card editor with background styling options and customization toolbar."
+   "caption": "Sleep index share card editor with background styling options and customization toolbar.",
+   "types": [
+    "Share"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppt2eqvtazzq1vswkj-sm-17fd15c0.webp",
    "position": 102,
-   "caption": "Dynamic recovery score breakdown with bar chart and biometric contributors list."
+   "caption": "Dynamic recovery score breakdown with bar chart and biometric contributors list.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppd2b0g8j2jen3r50f-sm-4cdbff05.webp",
    "position": 103,
-   "caption": "Recovery analysis displaying stress rhythm score, HRV interpretation, and trend preview."
+   "caption": "Recovery analysis displaying stress rhythm score, HRV interpretation, and trend preview.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp7aw1wg8ft6k3r97f-sm-5860cc62.webp",
    "position": 104,
-   "caption": "Overnight sleep HRV line graph displaying fluctuations and awake period markers."
+   "caption": "Overnight sleep HRV line graph displaying fluctuations and awake period markers.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pprcmvdz75fg1qq57p-sm-a6f53984.webp",
    "position": 105,
-   "caption": "Resting heart rate chart screen showing daily score contribution and comparison metrics."
+   "caption": "Resting heart rate chart screen showing daily score contribution and comparison metrics.",
+   "types": [
+    "Charts",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppd5x1jr31vzj43m7s-sm-ff7f8dfe.webp",
    "position": 106,
-   "caption": "Heart rate score contribution breakdown with comparison bars and improvement tips."
+   "caption": "Heart rate score contribution breakdown with comparison bars and improvement tips.",
+   "types": [
+    "Charts",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp1ncyzw0k5bbz0qfv-sm-46b07584.webp",
    "position": 107,
-   "caption": "Stress rhythm score overview with daily bar chart and detailed timeline breakdown."
+   "caption": "Stress rhythm score overview with daily bar chart and detailed timeline breakdown.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pprqyz86a452wyjvae-sm-968b7193.webp",
    "position": 108,
-   "caption": "Stress rhythm timeline with circadian phase markers and state percentages."
+   "caption": "Stress rhythm timeline with circadian phase markers and state percentages.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppzsrm9fbt6tmqkjca-sm-2aaa77bb.webp",
    "position": 109,
-   "caption": "Stress timeline graph highlighting an activity peak and heart rate details."
+   "caption": "Stress timeline graph highlighting an activity peak and heart rate details.",
+   "types": [
+    "Charts",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppexk66z9wy4kae28g-sm-b1b20e90.webp",
    "position": 110,
-   "caption": "Stress breakdown section detailing circadian phase stages and calibration status."
+   "caption": "Stress breakdown section detailing circadian phase stages and calibration status.",
+   "types": [
+    "Dashboard",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp53q50qsn44rem688-sm-8d12643d.webp",
    "position": 111,
-   "caption": "Temperature deviation chart and skin temperature hourly plot."
+   "caption": "Temperature deviation chart and skin temperature hourly plot.",
+   "types": [
+    "Charts",
+    "Progress"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp73m7bhsewmdw69vp-sm-6e96cc59.webp",
    "position": 112,
-   "caption": "Skin temperature details with time range filters and informational summary text."
+   "caption": "Skin temperature details with time range filters and informational summary text.",
+   "types": [
+    "Charts"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppp8kgjexm1vhk2689-sm-2a118441.webp",
    "position": 113,
-   "caption": "Daily sleep and recovery metrics dashboard with score cards and status details."
+   "caption": "Daily sleep and recovery metrics dashboard with score cards and status details.",
+   "types": [
+    "Dashboard",
+    "Progress"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppdgne4dybmj3y9eyz-sm-00e6fedc.webp",
    "position": 114,
-   "caption": "Stress rhythm and daily movement tracking cards with timeline bar charts."
+   "caption": "Stress rhythm and daily movement tracking cards with timeline bar charts.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppep5zfamyavp6e7rn-sm-6697d06b.webp",
    "position": 115,
-   "caption": "Individual health markers showing heart rate chart, cardio age, and baseline stats."
+   "caption": "Individual health markers showing heart rate chart, cardio age, and baseline stats.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppded14fm0krjge0vt-sm-970b889a.webp",
    "position": 116,
-   "caption": "Activity timeline empty state with quick logging action chips and referral banner."
+   "caption": "Activity timeline empty state with quick logging action chips and referral banner.",
+   "types": [
+    "Empty State",
+    "Dashboard"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppwn0g42xtr5gnjs28-sm-d84f7dc8.webp",
    "position": 117,
-   "caption": "Monthly calendar bottom sheet displaying daily progress rings for movement, sleep, and recovery."
+   "caption": "Monthly calendar bottom sheet displaying daily progress rings for movement, sleep, and recovery.",
+   "types": [
+    "Progress",
+    "Calendar"
+   ],
+   "elements": [
+    "Progress Indicator"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pppmyr9r1ycg1z24s1-sm-70261ae4.webp",
    "position": 118,
-   "caption": "Device settings bottom sheet showing ring connection status, battery level, and toggles."
+   "caption": "Device settings bottom sheet showing ring connection status, battery level, and toggles.",
+   "types": [
+    "Settings and Preferences",
+    "Date and Time"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp4etx5hjyntd9dprs-sm-5ff27088.webp",
    "position": 119,
-   "caption": "Selection list of ring battery usage modes with descriptions and checkmark indicators."
+   "caption": "Selection list of ring battery usage modes with descriptions and checkmark indicators.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppqehzvecwrc6bhcp2-sm-480026ea.webp",
    "position": 120,
-   "caption": "Battery mode selection screen showing a success toast after changing to Chill Mode."
+   "caption": "Battery mode selection screen showing a success toast after changing to Chill Mode.",
+   "types": [
+    "Acknowledgement and Success",
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppbt8saptd6r5amrr1-sm-bc60b992.webp",
    "position": 121,
-   "caption": "Promo page for the M1 biosensor with options to start or request access."
+   "caption": "Promo page for the M1 biosensor with options to start or request access.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppbgsfafs539c9rcc5-sm-a6f780cd.webp",
    "position": 122,
-   "caption": "Overview explaining real-time continuous glucose tracking paired with a sensor graphic."
+   "caption": "Overview explaining real-time continuous glucose tracking paired with a sensor graphic.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pphcfrx4sdj6hmy4h7-sm-223a0ff7.webp",
    "position": 123,
-   "caption": "Community highlight showcasing an athlete wearing the biosensor with an action button to request access."
+   "caption": "Community highlight showcasing an athlete wearing the biosensor with an action button to request access.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp7a0n1dg4d16tq2wz-sm-a38128fc.webp",
    "position": 124,
-   "caption": "Intro screen welcoming user to the Ultrahuman M1 request form with estimated completion time."
+   "caption": "Intro screen welcoming user to the Ultrahuman M1 request form with estimated completion time.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pptpahfg19jnmpjpmc-sm-91bd3d6c.webp",
    "position": 125,
-   "caption": "First name input field on a vibrant gradient background with an OK button."
+   "caption": "First name input field on a vibrant gradient background with an OK button.",
+   "types": [
+    "Account Setup",
+    "Quiz"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppqh8ctwds3kvp2895-sm-7fa653ae.webp",
    "position": 126,
-   "caption": "First name entry field filled with a name and an OK button to proceed."
+   "caption": "First name entry field filled with a name and an OK button to proceed.",
+   "types": [
+    "Account Setup",
+    "Quiz"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppse0rs46k6ptsf0ww-sm-219f9a8a.webp",
    "position": 127,
-   "caption": "Single-choice question asking for sex at birth with option buttons."
+   "caption": "Single-choice question asking for sex at birth with option buttons.",
+   "types": [
+    "Account Setup",
+    "Quiz"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pptvs3hp04v9mjd04b-sm-a07cfc90.webp",
    "position": 128,
-   "caption": "Sex at birth question with the male option selected and navigation controls."
+   "caption": "Sex at birth question with the male option selected and navigation controls.",
+   "types": [
+    "Account Setup",
+    "Quiz"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp0b16rbs3njmmxgbe-sm-984ac037.webp",
    "position": 129,
-   "caption": "Goal selection question with multiple list options and a submit button."
+   "caption": "Goal selection question with multiple list options and a submit button.",
+   "types": [
+    "Goal and Task",
+    "Quiz"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppa0bcq51s6kz0pj4k-sm-077c3363.webp",
    "position": 130,
-   "caption": "Goal selection question with the lose weight option selected and a submit button."
+   "caption": "Goal selection question with the lose weight option selected and a submit button.",
+   "types": [
+    "Goal and Task",
+    "Quiz"
+   ],
+   "elements": [
+    "Radio Button"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pphzfeq4mrsr6568y9-sm-416440a1.webp",
    "position": 131,
-   "caption": "Country selection prompt with a dropdown picker field on a gradient background."
+   "caption": "Country selection prompt with a dropdown picker field on a gradient background.",
+   "types": [
+    "Account Setup"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppf2aybx4xmbq08kwa-sm-db775ff5.webp",
    "position": 132,
-   "caption": "Country selection list displaying various countries to choose from."
+   "caption": "Country selection list displaying various countries to choose from.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp3h71tdj7e4wf4py9-sm-3e8a56e6.webp",
    "position": 133,
-   "caption": "Country selection list with United States selected."
+   "caption": "Country selection list with United States selected.",
+   "types": [
+    "Select"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppkr0rwr8vhs7jmbab-sm-0435ef41.webp",
    "position": 134,
-   "caption": "Form question asking for city of residence with an empty text input field."
+   "caption": "Form question asking for city of residence with an empty text input field.",
+   "types": [
+    "Quiz"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp18wmexvzxjrdmcgw-sm-5eff30c0.webp",
    "position": 135,
-   "caption": "City text input step with a colorful gradient background in an access request questionnaire."
+   "caption": "City text input step with a colorful gradient background in an access request questionnaire.",
+   "types": [
+    "Quiz"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppbj2dtwd0qayk04wd-sm-95f3e2bd.webp",
    "position": 136,
-   "caption": "Confirmation screen showing waitlist status for Ultrahuman M1 biosensor."
+   "caption": "Confirmation screen showing waitlist status for Ultrahuman M1 biosensor.",
+   "types": [
+    "Acknowledgement and Success",
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp49g8wvym21rzyv8v-sm-64b6e3c9.webp",
    "position": 137,
-   "caption": "Welcome screen for Zones feature with options to create a zone or share score."
+   "caption": "Welcome screen for Zones feature with options to create a zone or share score.",
+   "types": [
+    "Empty State"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppsp44jrqfk2654p7a-sm-81d4d06a.webp",
    "position": 138,
-   "caption": "Zones overview displaying active group 10k with member score and sharing options."
+   "caption": "Zones overview displaying active group 10k with member score and sharing options.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppzwtqfdjxzkzh8zge-sm-0aad5914.webp",
    "position": 139,
-   "caption": "Zone name input field and device type selection with an open keyboard."
+   "caption": "Zone name input field and device type selection with an open keyboard.",
+   "types": [],
+   "elements": [
+    "Radio Button",
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppkkkamg3pfw2785me-sm-e7b69519.webp",
    "position": 140,
-   "caption": "Zone name form with Ring selected as default score type."
+   "caption": "Zone name form with Ring selected as default score type.",
+   "types": [
+    "Select"
+   ],
+   "elements": [
+    "Radio Button",
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppkzpc6ddadsq63ehb-sm-fbbf85a0.webp",
    "position": 141,
-   "caption": "Alias input screen for entering a display name within the new zone."
+   "caption": "Alias input screen for entering a display name within the new zone.",
+   "types": [],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppf3fhk4mf4pa2a7xz-sm-07bf079e.webp",
    "position": 142,
-   "caption": "Bottom sheet displaying a shareable invite link to join the newly created zone."
+   "caption": "Bottom sheet displaying a shareable invite link to join the newly created zone.",
+   "types": [
+    "Invite Teammates",
+    "Invite and Refer Friends",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppv5t4gbbanx0h4drv-sm-f3c4d669.webp",
    "position": 143,
-   "caption": "Invite link bottom sheet with a clipboard copy confirmation banner at the top."
+   "caption": "Invite link bottom sheet with a clipboard copy confirmation banner at the top.",
+   "types": [
+    "Acknowledgement and Success",
+    "Invite and Refer Friends"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp3fx55c0qq88ejzyt-sm-5aa517a7.webp",
    "position": 144,
-   "caption": "Zones dashboard showing created fitness groups and score sharing options."
+   "caption": "Zones dashboard showing created fitness groups and score sharing options.",
+   "types": [
+    "Home"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppq5q6xxn42q2hk75z-sm-d5693962.webp",
    "position": 145,
-   "caption": "Zone detail page displaying group members along with their movement index scores."
+   "caption": "Zone detail page displaying group members along with their movement index scores.",
+   "types": [
+    "User / Group Profile",
+    "Leaderboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppsbtadp4m6fzeg1gm-sm-964b13a2.webp",
    "position": 146,
-   "caption": "Member activity breakdown with movement stats, calorie burn, and an event timeline."
+   "caption": "Member activity breakdown with movement stats, calorie burn, and an event timeline.",
+   "types": [
+    "Dashboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppen8kf4jd9e03bg8e-sm-9811a0d9.webp",
    "position": 147,
-   "caption": "Zone leaderboard with a sort by popup menu open over member metrics."
+   "caption": "Zone leaderboard with a sort by popup menu open over member metrics.",
+   "types": [
+    "Filter and Sort",
+    "Leaderboard"
+   ],
+   "elements": [
+    "Dropdown Menu"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pptqsfgazvz7hf55nn-sm-0e5ee6a7.webp",
    "position": 148,
-   "caption": "Zone member details showing individual movement scores and rank changes."
+   "caption": "Zone member details showing individual movement scores and rank changes.",
+   "types": [
+    "Leaderboard"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp69n9qybvr1wp85tj-sm-3f9b918b.webp",
    "position": 149,
-   "caption": "Sharing menu with options to create a zone or share score with friends."
+   "caption": "Sharing menu with options to create a zone or share score with friends.",
+   "types": [
+    "Action Option",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppwrgcbcs02nzbeegc-sm-1f0f1be1.webp",
    "position": 150,
-   "caption": "Email entry field with an active keyboard for sharing fitness scores."
+   "caption": "Email entry field with an active keyboard for sharing fitness scores.",
+   "types": [
+    "Invite and Refer Friends",
+    "Share"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppftwtr0v43zz24qa1-sm-cc75e3f3.webp",
    "position": 151,
-   "caption": "Filled email input field with an invite button to share health scores."
+   "caption": "Filled email input field with an invite button to share health scores.",
+   "types": [
+    "Invite and Refer Friends",
+    "Share"
+   ],
+   "elements": [
+    "Text Field"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppv3539mfaez4d6f7e-sm-aebeec8b.webp",
    "position": 152,
-   "caption": "Discover feed with recommended breathing exercise, category shortcuts, and metabolic education."
+   "caption": "Discover feed with recommended breathing exercise, category shortcuts, and metabolic education.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp1f2srm1cpcy2dq8g-sm-7993ea06.webp",
    "position": 153,
-   "caption": "Metabolic fitness videos and podcast episodes displayed in horizontal card carousels."
+   "caption": "Metabolic fitness videos and podcast episodes displayed in horizontal card carousels.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp5fy0zs052jxhds11-sm-e9288dbc.webp",
    "position": 154,
-   "caption": "Workout recovery educational cards and podcast recommendations in a discover feed."
+   "caption": "Workout recovery educational cards and podcast recommendations in a discover feed.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pprzxryf2zgk7ryapy-sm-0f7d1e4e.webp",
    "position": 155,
-   "caption": "Workout programs feed featuring Pilates, yoga, and weight loss video series cards."
+   "caption": "Workout programs feed featuring Pilates, yoga, and weight loss video series cards.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pppd6yrznbcgdf0t2v-sm-7690b607.webp",
    "position": 156,
-   "caption": "Mindfulness and meditation series catalog with featured mind and focus session cards."
+   "caption": "Mindfulness and meditation series catalog with featured mind and focus session cards.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppn7135d6gvdrepkc5-sm-371178ea.webp",
    "position": 157,
-   "caption": "Audio tracks and bedtime stories cards listed under soundscapes and sleep sections."
+   "caption": "Audio tracks and bedtime stories cards listed under soundscapes and sleep sections.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppyqwp5825e6d5ne1y-sm-e15fbf6b.webp",
    "position": 158,
-   "caption": "Search view with an active keyboard and body category tiles like full body, chest, and arms."
+   "caption": "Search view with an active keyboard and body category tiles like full body, chest, and arms.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppekne3k3rvf2d2awy-sm-68489686.webp",
    "position": 159,
-   "caption": "Search results for yoga displaying a vertical list of workout series and playlists."
+   "caption": "Search results for yoga displaying a vertical list of workout series and playlists.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp25yqkgbnbtzvzew5-sm-81a59ee4.webp",
    "position": 160,
-   "caption": "Search results with series listings and navigation links for all artists, series, and singles."
+   "caption": "Search results with series listings and navigation links for all artists, series, and singles.",
+   "types": [
+    "Browse and Discover",
+    "Search"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp4zan3nye8kzxyvrz-sm-73970dc1.webp",
    "position": 161,
-   "caption": "Workout series overview page with cover image, instructor name, tags, description, and session list."
+   "caption": "Workout series overview page with cover image, instructor name, tags, description, and session list.",
+   "types": [
+    "Browse and Discover",
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppf0c4e2zqx04zf64b-sm-56bd4b9b.webp",
    "position": 162,
-   "caption": "Directory listing all artists, coaches, authors, and narrators with circular profile placeholders."
+   "caption": "Directory listing all artists, coaches, authors, and narrators with circular profile placeholders.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pppm6x9c48k0qsq0am-sm-3c9f9e4b.webp",
    "position": 163,
-   "caption": "Fullscreen animated video playback displayed horizontally without interface controls."
+   "caption": "Fullscreen animated video playback displayed horizontally without interface controls.",
+   "types": [],
+   "elements": [
+    "Animation and Video"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppfk48tpkgym53a3nd-sm-d9967bf0.webp",
    "position": 164,
-   "caption": "Video player interface overlay with play-pause controls, skip buttons, scrubber bar, and close button."
+   "caption": "Video player interface overlay with play-pause controls, skip buttons, scrubber bar, and close button.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp6vcy50p0kaam491k-sm-0ee0146d.webp",
    "position": 165,
-   "caption": "Confirmation dialog during video playback offering options to mark completed, quit, or resume."
+   "caption": "Confirmation dialog during video playback offering options to mark completed, quit, or resume.",
+   "types": [
+    "Action Option",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppv7jvpbdkcqnqtmhf-sm-37633d80.webp",
    "position": 166,
-   "caption": "Completion screen celebrating learning with an illustrated summary card and share button."
+   "caption": "Completion screen celebrating learning with an illustrated summary card and share button.",
+   "types": [
+    "Acknowledgement and Success",
+    "Share"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pphct08wyp31taa868-sm-a072a7f8.webp",
    "position": 167,
-   "caption": "Completion summary screen with a top toast banner confirming the image was saved to Photos."
+   "caption": "Completion summary screen with a top toast banner confirming the image was saved to Photos.",
+   "types": [
+    "Acknowledgement and Success"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp8vnhyx85nedxb2md-sm-5da6ed60.webp",
    "position": 168,
-   "caption": "Now-playing podcast audio player screen with playback controls and scrub bar."
+   "caption": "Now-playing podcast audio player screen with playback controls and scrub bar.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pptv8wfcgksdradvz9-sm-f613c3da.webp",
    "position": 169,
-   "caption": "Discover feed displaying metabolic fitness videos and podcast carousels with a persistent mini-player."
+   "caption": "Discover feed displaying metabolic fitness videos and podcast carousels with a persistent mini-player.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Drawer"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp0z4pvgcg7191ekdw-sm-5c516c7a.webp",
    "position": 170,
-   "caption": "Podcast player screen showing the episode added to list indicated by a checkmark icon."
+   "caption": "Podcast player screen showing the episode added to list indicated by a checkmark icon.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppwnyj6g1zfmxzq01q-sm-fdd1d89f.webp",
    "position": 171,
-   "caption": "Metabolic Education section featuring video hero header and topic carousels."
+   "caption": "Metabolic Education section featuring video hero header and topic carousels.",
+   "types": [
+    "Browse and Discover",
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp1pnq3p8010kpschv-sm-0c2d822d.webp",
    "position": 172,
-   "caption": "Metabolic Education screen with horizontally scrolled video lesson cards."
+   "caption": "Metabolic Education screen with horizontally scrolled video lesson cards.",
+   "types": [
+    "Browse and Discover",
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppws6qqeaxdxm0h69a-sm-c925a2f7.webp",
    "position": 173,
-   "caption": "Workout series feed with a top search bar, video preview, and horizontally scrolling filter categories."
+   "caption": "Workout series feed with a top search bar, video preview, and horizontally scrolling filter categories.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppgzxhfp287zaqgb9s-sm-a527845c.webp",
    "position": 174,
-   "caption": "Workout discovery page showing a featured yoga series and scrolled category filter pills."
+   "caption": "Workout discovery page showing a featured yoga series and scrolled category filter pills.",
+   "types": [
+    "Browse and Discover",
+    "Filter and Sort"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppppqrpb8crntbdg7a-sm-b0052f73.webp",
    "position": 175,
-   "caption": "Strength training category feed displaying full-screen workout cards with duration and difficulty tags."
+   "caption": "Strength training category feed displaying full-screen workout cards with duration and difficulty tags.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp5b8e0xaz7wt54r7c-sm-ae795a40.webp",
    "position": 176,
-   "caption": "Workout discovery feed showing beginner HIIT pilates and weight loss category filter options."
+   "caption": "Workout discovery feed showing beginner HIIT pilates and weight loss category filter options.",
+   "types": [
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppxk96j7z6e3cx02hb-sm-69bc3252.webp",
    "position": 177,
-   "caption": "Workout series overview featuring cover photo, description, difficulty level, and session list."
+   "caption": "Workout series overview featuring cover photo, description, difficulty level, and session list.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": [
+    "Top Navigation Bar"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppxess5cerq1d70np6-sm-29c6fb18.webp",
    "position": 178,
-   "caption": "Expanded series description explaining program goals, month-long structure, and required equipment."
+   "caption": "Expanded series description explaining program goals, month-long structure, and required equipment.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppkvjn9mvtgs38k74z-sm-46e57fa5.webp",
    "position": 179,
-   "caption": "Weekly training syllabus listing day-by-day video workouts and scheduled rest days."
+   "caption": "Weekly training syllabus listing day-by-day video workouts and scheduled rest days.",
+   "types": [
+    "Class and Lesson Detail"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp3j080kw8atjn6237-sm-770535c4.webp",
    "position": 180,
-   "caption": "Soundscape album overview with a hero photo, description, play buttons, and track list."
+   "caption": "Soundscape album overview with a hero photo, description, play buttons, and track list.",
+   "types": [],
+   "elements": [
+    "Button"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppm7c08fpks7xartn1-sm-f6bb5f64.webp",
    "position": 181,
-   "caption": "Soundscape track listing and cast section featuring contributing musicians."
+   "caption": "Soundscape track listing and cast section featuring contributing musicians.",
+   "types": [],
+   "elements": [
+    "Avatar"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pppqa73tmjsnmvp16g-sm-b6e255e9.webp",
    "position": 182,
-   "caption": "Full-screen audio player with playback controls, progress scrubber, and a breathing prompt."
+   "caption": "Full-screen audio player with playback controls, progress scrubber, and a breathing prompt.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp629hwwbstatx96j6-sm-b025edaa.webp",
    "position": 183,
-   "caption": "Playback queue displaying the currently playing track and upcoming songs."
+   "caption": "Playback queue displaying the currently playing track and upcoming songs.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppz40keajhw9kw75bz-sm-28ddbea4.webp",
    "position": 184,
-   "caption": "Profile screen with a membership upgrade card, store link, and order history navigation."
+   "caption": "Profile screen with a membership upgrade card, store link, and order history navigation.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Banner"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppvw3g6eydjc8b4drk-sm-ae261a3f.webp",
    "position": 185,
-   "caption": "Account settings list showing order history, workout preferences, and app integration options."
+   "caption": "Account settings list showing order history, workout preferences, and app integration options.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppwd36e0284g5p98kk-sm-b66b44d2.webp",
    "position": 186,
-   "caption": "Settings section featuring workout preferences and a support chat prompt with specialists."
+   "caption": "Settings section featuring workout preferences and a support chat prompt with specialists.",
+   "types": [
+    "Settings and Preferences",
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppdrm55ebw2cdbdn3r-sm-1954bc61.webp",
    "position": 187,
-   "caption": "Store landing view displaying a metallic rotating membership emblem."
+   "caption": "Store landing view displaying a metallic rotating membership emblem.",
+   "types": [
+    "Shop and Storefront"
+   ],
+   "elements": [
+    "Logo"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp7jtymnat5qnevwx2-sm-6aebc421.webp",
    "position": 188,
-   "caption": "Membership storefront with perks carousel, CTA to join, and curated products preview."
+   "caption": "Membership storefront with perks carousel, CTA to join, and curated products preview.",
+   "types": [
+    "Shop and Storefront",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp25h5cy5q37m16cmj-sm-8eb8fd3b.webp",
    "position": 189,
-   "caption": "Store page highlighting theft and loss coverage benefit card with membership button."
+   "caption": "Store page highlighting theft and loss coverage benefit card with membership button.",
+   "types": [
+    "Shop and Storefront",
+    "Subscription and Paywall"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppahqq1z6w883298bk-sm-aa6ffa6a.webp",
    "position": 190,
-   "caption": "Product listing for blue light blocking glasses with sold-out indicator and reminder button."
+   "caption": "Product listing for blue light blocking glasses with sold-out indicator and reminder button.",
+   "types": [
+    "Suggestions and Similar Items",
+    "Shop and Storefront"
+   ],
+   "elements": [
+    "Card",
+    "Stacked List"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppqds4jad1n2bz5rcq-sm-e89c61dc.webp",
    "position": 191,
-   "caption": "Scrolled product feed showing daytime blue light glasses and restock notification buttons."
+   "caption": "Scrolled product feed showing daytime blue light glasses and restock notification buttons.",
+   "types": [
+    "Shop and Storefront"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppgetpjywgmjcbhn89-sm-b3ec624c.webp",
    "position": 192,
-   "caption": "Membership subscription plan selection with 1-year and discounted 2-year options."
+   "caption": "Membership subscription plan selection with 1-year and discounted 2-year options.",
+   "types": [
+    "Pricing",
+    "Subscription and Paywall"
+   ],
+   "elements": [
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppyqvn8p3v896dkmy5-sm-310bd87c.webp",
    "position": 193,
-   "caption": "Confirmation banner stating email notification will be sent when the product is in stock."
+   "caption": "Confirmation banner stating email notification will be sent when the product is in stock.",
+   "types": [
+    "Acknowledgement and Success",
+    "Shop and Storefront"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp19qt8x5r6fz8jjss-sm-ccf23aab.webp",
    "position": 194,
-   "caption": "Ring product promotion with an order card showing track status and button to connect ring."
+   "caption": "Ring product promotion with an order card showing track status and button to connect ring.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppy87ezjx1rmfx5nsz-sm-570db636.webp",
    "position": 195,
-   "caption": "Feature overview page prompting ring connection and highlighting product design details."
+   "caption": "Feature overview page prompting ring connection and highlighting product design details.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppw3pw3vyj447qebkd-sm-83da57ea.webp",
    "position": 196,
-   "caption": "Health overview metrics display with HRV score, movement index chart, and trade-in promotion."
+   "caption": "Health overview metrics display with HRV score, movement index chart, and trade-in promotion.",
+   "types": [
+    "Charts",
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp0r3mjrkpya4pa7nd-sm-84faa937.webp",
    "position": 197,
-   "caption": "Shipping confirmation screen showing smart ring 3D render, order number, and delivery address."
+   "caption": "Shipping confirmation screen showing smart ring 3D render, order number, and delivery address.",
+   "types": [],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppggqbzs2f2wx9t25s-sm-f257c3fa.webp",
    "position": 198,
-   "caption": "Training zone customization screen with heart rate method options and adjustable zone stepper buttons."
+   "caption": "Training zone customization screen with heart rate method options and adjustable zone stepper buttons.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppxakqfdej1vjgvedr-sm-323bf2d0.webp",
    "position": 199,
-   "caption": "Heart rate zone customizer with percentage steppers, reset option, and confirm button."
+   "caption": "Heart rate zone customizer with percentage steppers, reset option, and confirm button.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp902e0wy7agnqd0we-sm-3cc8c399.webp",
    "position": 200,
-   "caption": "Profile settings menu with success toast notification and links for orders, zones, and connections."
+   "caption": "Profile settings menu with success toast notification and links for orders, zones, and connections.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppvx63131s73j9ndbj-sm-7c88c38a.webp",
    "position": 201,
-   "caption": "Notification mode selection options and alert toggles with a Save Preference button."
+   "caption": "Notification mode selection options and alert toggles with a Save Preference button.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp0e7h19b49ast3bf6-sm-ab1be588.webp",
    "position": 202,
-   "caption": "Notification mode selection with Flow Mode selected and alert toggle controls."
+   "caption": "Notification mode selection with Flow Mode selected and alert toggle controls.",
+   "types": [
+    "Settings and Preferences",
+    "Notifications"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppq5sbf51t3jzq7qcb-sm-b0838370.webp",
    "position": 203,
-   "caption": "Profile settings list showing a confirmation toast for updated preferences at the top."
+   "caption": "Profile settings list showing a confirmation toast for updated preferences at the top.",
+   "types": [
+    "My Account and Profile",
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp88tkn2g7z9fb4mv8-sm-d54b15bb.webp",
    "position": 204,
-   "caption": "Help center knowledge base screen with an article search bar and featured FAQ topics."
+   "caption": "Help center knowledge base screen with an article search bar and featured FAQ topics.",
+   "types": [
+    "Help and Support",
+    "Browse and Discover"
+   ],
+   "elements": [
+    "Search Bar"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp9e71fx2bnyc3er06-sm-1461e387.webp",
    "position": 205,
-   "caption": "Support article page detailing steps to adjust ring size and colour in an order."
+   "caption": "Support article page detailing steps to adjust ring size and colour in an order.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppg2pjz3kqkja3mfgh-sm-e003c566.webp",
    "position": 206,
-   "caption": "Support page with an empty conversations graphic and a button to start a new chat."
+   "caption": "Support page with an empty conversations graphic and a button to start a new chat.",
+   "types": [
+    "Empty State",
+    "Help and Support"
+   ],
+   "elements": [
+    "Illustration"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppc40hmaznbvqghr9w-sm-44861d97.webp",
    "position": 207,
-   "caption": "Automated support chat welcome screen with quick-reply category buttons."
+   "caption": "Automated support chat welcome screen with quick-reply category buttons.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppc88jjf92c4s1gmwf-sm-e16d8261.webp",
    "position": 208,
-   "caption": "Support chat thread showing selected topic and a text input field at the bottom."
+   "caption": "Support chat thread showing selected topic and a text input field at the bottom.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppxnvyyj774prznj06-sm-16ef4d9e.webp",
    "position": 209,
-   "caption": "Support chat interface presenting issue category chips for troubleshooting."
+   "caption": "Support chat interface presenting issue category chips for troubleshooting.",
+   "types": [
+    "Help and Support"
+   ],
+   "elements": [
+    "Chip"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppqtdq8c9h2912w3p7-sm-0d92a4ff.webp",
    "position": 210,
-   "caption": "Support chat message confirmation asking for additional details with a text input box."
+   "caption": "Support chat message confirmation asking for additional details with a text input box.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp9zfwzdepn47e6cdb-sm-de8165eb.webp",
    "position": 211,
-   "caption": "Settings menu displaying account email, feature toggles, and profile navigation rows."
+   "caption": "Settings menu displaying account email, feature toggles, and profile navigation rows.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppa8z14trynptqbz8c-sm-ee6d6816.webp",
    "position": 212,
-   "caption": "Lower section of settings showing partner preferences, legal links, logout, and delete account."
+   "caption": "Lower section of settings showing partner preferences, legal links, logout, and delete account.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp8ztccrgfmtn0942z-sm-c625cff9.webp",
    "position": 213,
-   "caption": "List of available languages with radio selection buttons in dark mode settings."
+   "caption": "List of available languages with radio selection buttons in dark mode settings.",
+   "types": [
+    "Settings and Preferences",
+    "Select"
+   ],
+   "elements": [
+    "Radio Button",
+    "Tile"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppymtzjxmdza6e0cz7-sm-d64a8d27.webp",
    "position": 214,
-   "caption": "Confirmation dialog asking to proceed with switching the app language."
+   "caption": "Confirmation dialog asking to proceed with switching the app language.",
+   "types": [
+    "Settings and Preferences",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppztgzwka2pnadbd85-sm-092b9268.webp",
    "position": 215,
-   "caption": "Dialog notifying that language was updated successfully and prompting to restart."
+   "caption": "Dialog notifying that language was updated successfully and prompting to restart.",
+   "types": [
+    "Acknowledgement and Success",
+    "Confirmation"
+   ],
+   "elements": [
+    "Dialog"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp3bw5b2ew53m51yek-sm-1a7f6409.webp",
    "position": 216,
-   "caption": "Settings menu in Chinese showing account details and toggle preferences."
+   "caption": "Settings menu in Chinese showing account details and toggle preferences.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp77g31yqy3y9chvr2-sm-eccf8363.webp",
    "position": 217,
-   "caption": "Health overview dashboard in Chinese with ring pairing status and cycle phase."
+   "caption": "Health overview dashboard in Chinese with ring pairing status and cycle phase.",
+   "types": [
+    "Home",
+    "Dashboard"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppwh78j0ppt3hctfyq-sm-d6512ec9.webp",
    "position": 218,
-   "caption": "Metabolism page with biosensor private beta announcement and waitlist status."
+   "caption": "Metabolism page with biosensor private beta announcement and waitlist status.",
+   "types": [
+    "Feature Info"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppj0n53mrr5qzh8340-sm-34070bbe.webp",
    "position": 219,
-   "caption": "User profile with email address, premium membership promo card and store link."
+   "caption": "User profile with email address, premium membership promo card and store link.",
+   "types": [
+    "My Account and Profile"
+   ],
+   "elements": [
+    "Card"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp730kdwrt2f08mvha-sm-885edcc9.webp",
    "position": 220,
-   "caption": "Settings page displaying account options and silent mode toggle switch turned on."
+   "caption": "Settings page displaying account options and silent mode toggle switch turned on.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": [
+    "Switch"
+   ]
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppenhqppwqxy30gxgm-sm-3f87d7b4.webp",
    "position": 221,
-   "caption": "Preferences menu with segmented controls to toggle measurement units and time format."
+   "caption": "Preferences menu with segmented controls to toggle measurement units and time format.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp6ztz04t32asjvk1e-sm-a5407f8c.webp",
    "position": 222,
-   "caption": "Preferences menu showing Celsius selected for temperature preference."
+   "caption": "Preferences menu showing Celsius selected for temperature preference.",
+   "types": [
+    "Settings and Preferences",
+    "Set"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp9w7qcq33z492ddev-sm-90e1602f.webp",
    "position": 223,
-   "caption": "In-app privacy policy detailing account creation and personal data collection."
+   "caption": "In-app privacy policy detailing account creation and personal data collection.",
+   "types": [],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppdta4396cgbxhrvbn-sm-ea754c2d.webp",
    "position": 224,
-   "caption": "Settings screen listing account options, language switch, app version, and legal links."
+   "caption": "Settings screen listing account options, language switch, app version, and legal links.",
+   "types": [
+    "Settings and Preferences"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/ppqn1pt6sw3d03z0sx-sm-091500e8.webp",
    "position": 225,
-   "caption": "Sign-in prompt offering options to continue with Google or Apple."
+   "caption": "Sign-in prompt offering options to continue with Google or Apple.",
+   "types": [
+    "Login"
+   ],
+   "elements": []
   },
   {
    "file": "media/apps/01M8DSZ92XY8F7N16AC0WTDA2Q/pp29e12158b14pf7rw-sm-0313697c.webp",
    "position": 226,
-   "caption": "Overview of home screen widgets tracking movement, steps, recovery score, and sleep."
+   "caption": "Overview of home screen widgets tracking movement, steps, recovery score, and sleep.",
+   "types": [],
+   "elements": [
+    "Card"
+   ]
   }
  ]
 }
